@@ -223,6 +223,8 @@ RULES: list[Rule] = [
         "was added in Python 3.13",
     ),
     *_paths(PYTHON, ">=3.14", ["annotationlib", "string.templatelib", "compression.zstd"], "was added in Python 3.14"),
+    # Builtins whose signature older Pythons don't expose, so the generator can't diff them.
+    Rule(PYTHON, "keyword", "builtins.zip", ">=3.10", "`zip(strict=...)` was added in Python 3.10", keyword="strict"),
     Rule(PYTHON, "method", "removeprefix", ">=3.9", "`str.removeprefix()` was added in Python 3.9"),
     Rule(PYTHON, "method", "removesuffix", ">=3.9", "`str.removesuffix()` was added in Python 3.9"),
     # ---------------- Python itself: stdlib removals ----------------

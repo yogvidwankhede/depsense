@@ -39,8 +39,9 @@ class Analysis:
 
 
 class _Visitor(ast.NodeVisitor):
-    def __init__(self, result: Analysis) -> None:
+    def __init__(self, result: Analysis, builtins: frozenset[str] = frozenset()) -> None:
         self.r = result
+        self.builtins = builtins  # builtin names the script doesn't redefine
         self.aliases: dict[str, str] = result.aliases
         self.loop = 0
 
@@ -51,8 +52,11 @@ class _Visitor(ast.NodeVisitor):
         while isinstance(node, ast.Attribute):
             parts.append(node.attr)
             node = node.value
-        if isinstance(node, ast.Name) and node.id in self.aliases:
-            return ".".join([self.aliases[node.id], *reversed(parts)])
+        if isinstance(node, ast.Name):
+            if node.id in self.aliases:
+                return ".".join([self.aliases[node.id], *reversed(parts)])
+            if node.id in self.builtins:
+                return ".".join(["builtins", node.id, *reversed(parts)])
         return None
 
     def _feature(self, version: str, reason: str, node: ast.AST) -> None:
@@ -108,8 +112,12 @@ class _Visitor(ast.NodeVisitor):
         self.generic_visit(node)
 
     def visit_Name(self, node: ast.Name) -> None:
-        if node.id in self.aliases and isinstance(node.ctx, ast.Load):
+        if not isinstance(node.ctx, ast.Load):
+            return
+        if node.id in self.aliases:
             self.r.paths.append((self.aliases[node.id], node.lineno))
+        elif node.id in self.builtins:
+            self.r.paths.append((f"builtins.{node.id}", node.lineno))
 
     def visit_Call(self, node: ast.Call) -> None:
         path = self._dotted(node.func) if isinstance(node.func, (ast.Attribute, ast.Name)) else None
@@ -225,5 +233,22 @@ def analyze_source(source: str, filename: str = "<script>") -> Analysis:
         isinstance(n, ast.ImportFrom) and n.module == "__future__" and any(a.name == "annotations" for a in n.names)
         for n in tree.body
     )
-    _Visitor(result).visit(tree)
+    from .generated import builtin_names
+
+    _Visitor(result, builtin_names() - _defined_names(tree)).visit(tree)
     return result
+
+
+def _defined_names(tree: ast.AST) -> set[str]:
+    """Names the script binds itself (assignments, defs, params, imports): these shadow builtins."""
+    out: set[str] = set()
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Name) and not isinstance(n.ctx, ast.Load):
+            out.add(n.id)
+        elif isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+            out.add(n.name)
+        elif isinstance(n, ast.arg):
+            out.add(n.arg)
+        elif isinstance(n, ast.alias):
+            out.add((n.asname or n.name).split(".")[0])
+    return out

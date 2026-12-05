@@ -56,6 +56,14 @@ Options go anywhere; arguments meant for your script go after `--`:
 - **Cross constraints**: an old library pins Python too. depsense asks PyPI which release uv will actually install and which CPython versions that release has wheels for, so `numpy<1.24` resolves to 1.23.5 and caps Python at `<3.12`. Responses are cached for a day in `~/.cache/depsense`. With `--offline`, or if PyPI can't be reached, it falls back to a small built-in table.
 - **Conflicts**: if the code needs `numpy>=2.0` in one place and `<1.24` in another, it says so and points to both lines.
 
+## Where the rules come from
+
+Most rules are generated, not written by hand. `tools/genrules.py` installs the latest patch of every minor release of a library (and every Python from 3.8 to 3.15) in throwaway uv environments, records the public API of each one (module attributes, class members including inherited ones, and the keyword arguments each callable accepts), and diffs consecutive releases. A name that appears in numpy 2.0 becomes `numpy>=2.0`; a keyword that disappears from `read_csv` in pandas 2.0 becomes `pandas<2.0`. Only names that changed are stored, in `src/depsense/data/`.
+
+The generator skips anything it can't be sure about: modules that imported in some releases but not others, keywords of callables whose signature isn't visible everywhere, and member names that also exist in the standard library. Hand-written rules in `knowledge.py` cover what the generator can't see and replace generated rules for the same name, since their messages are clearer.
+
+Current data: the stdlib (3.8 to 3.15) plus numpy, pandas, scikit-learn, scipy, matplotlib, pydantic, SQLAlchemy, networkx and Pillow. It was generated on Apple Silicon, so releases without arm64 macOS wheels (numpy before 1.21, for example) aren't sampled yet; their rules start at the oldest release that installs.
+
 ## Benchmarking
 
 ```
@@ -114,7 +122,7 @@ Rules live in `src/depsense/knowledge.py`. Each rule carries the reason shown to
 
 ## Known gaps / next up
 
-- Rules are hand-curated. The plan is to generate them by diffing library APIs across releases.
+- Generate rules on Linux in CI so releases without arm64 macOS wheels get sampled too, and add more libraries.
 - Method calls on unknown objects (`df.append`) can't be resolved without type inference.
 - Bench whole projects, not just single scripts, and let you mark the function to time.
 - More swaps (polars for simple pandas pipelines, msgspec, rapidfuzz rewrites) and an `--apply` that edits the file once you accept a suggestion.

@@ -1,0 +1,5248 @@
+{
+"attrs": {
+"aggfunc": [
+0,
+6
+],
+"apply_index": [
+0,
+2
+],
+"applymap": [
+0,
+6
+],
+"backfill": [
+0,
+6
+],
+"column": [
+0,
+6
+],
+"date_offset": [
+0,
+1
+],
+"delta": [
+0,
+2
+],
+"freq_group_code": [
+0,
+1
+],
+"from_date_offset": [
+0,
+1
+],
+"holds_integer": [
+0,
+6
+],
+"isAnchored": [
+0,
+2
+],
+"is_all_dates": [
+0,
+2
+],
+"is_anchored": [
+0,
+6
+],
+"is_boolean": [
+0,
+6
+],
+"is_categorical": [
+0,
+6
+],
+"is_dtype_equal": [
+0,
+2
+],
+"is_floating": [
+0,
+6
+],
+"is_interval": [
+0,
+6
+],
+"is_lexsorted": [
+0,
+2
+],
+"is_mixed": [
+0,
+2
+],
+"is_monotonic": [
+0,
+2
+],
+"is_numeric": [
+0,
+6
+],
+"is_object": [
+0,
+6
+],
+"is_populated": [
+0,
+2
+],
+"is_type_compatible": [
+0,
+2
+],
+"lexsort_depth": [
+0,
+2
+],
+"onOffset": [
+0,
+2
+],
+"set_value": [
+0,
+2
+],
+"slice_shift": [
+0,
+2
+],
+"take_nd": [
+0,
+2
+],
+"to_gbq": [
+0,
+6
+],
+"to_native_types": [
+0,
+2
+],
+"to_perioddelta": [
+0,
+2
+],
+"tshift": [
+0,
+2
+],
+"union_many": [
+0,
+2
+],
+"write_cells": [
+0,
+2
+]
+},
+"import": "pandas",
+"kind": "package",
+"kwargs": {
+"pandas.Categorical": {
+"fastpath": [
+0,
+6
+]
+},
+"pandas.DatetimeIndex": {
+"closed": [
+0,
+6
+],
+"normalize": [
+0,
+6
+]
+},
+"pandas.ExcelFile": {
+"engine_kwargs": [
+4,
+8
+]
+},
+"pandas.MultiIndex": {
+"dtype": [
+0,
+6
+]
+},
+"pandas.Series": {
+"fastpath": [
+0,
+6
+]
+},
+"pandas.StringDtype": {
+"na_value": [
+6,
+8
+]
+},
+"pandas.TimedeltaIndex": {
+"closed": [
+0,
+6
+],
+"unit": [
+0,
+6
+]
+},
+"pandas.Timestamp": {
+"freq": [
+0,
+2
+]
+},
+"pandas.arrays.ArrowStringArray": {
+"dtype": [
+7,
+8
+]
+},
+"pandas.arrays.Categorical": {
+"fastpath": [
+0,
+6
+]
+},
+"pandas.arrays.DatetimeArray": {
+"data": [
+7,
+8
+],
+"values": [
+0,
+6
+]
+},
+"pandas.arrays.PeriodArray": {
+"freq": [
+0,
+6
+]
+},
+"pandas.arrays.SparseArray": {
+"index": [
+0,
+2
+]
+},
+"pandas.arrays.StringArray": {
+"dtype": [
+7,
+8
+]
+},
+"pandas.arrays.TimedeltaArray": {
+"data": [
+7,
+8
+],
+"values": [
+0,
+6
+]
+},
+"pandas.concat": {
+"union_categories": [
+8,
+8
+]
+},
+"pandas.eval": {
+"truediv": [
+0,
+2
+]
+},
+"pandas.factorize": {
+"na_sentinel": [
+0,
+2
+],
+"use_na_sentinel": [
+2,
+8
+]
+},
+"pandas.infer_freq": {
+"warn": [
+0,
+2
+]
+},
+"pandas.lreshape": {
+"label": [
+0,
+2
+]
+},
+"pandas.read_csv": {
+"date_format": [
+3,
+8
+],
+"date_parser": [
+0,
+6
+],
+"delim_whitespace": [
+0,
+6
+],
+"dtype_backend": [
+3,
+8
+],
+"error_bad_lines": [
+0,
+2
+],
+"infer_datetime_format": [
+0,
+6
+],
+"keep_date_col": [
+0,
+6
+],
+"mangle_dupe_cols": [
+0,
+2
+],
+"prefix": [
+0,
+2
+],
+"squeeze": [
+0,
+2
+],
+"verbose": [
+0,
+6
+],
+"warn_bad_lines": [
+0,
+2
+]
+},
+"pandas.read_excel": {
+"convert_float": [
+0,
+2
+],
+"date_format": [
+3,
+8
+],
+"date_parser": [
+0,
+6
+],
+"decimal": [
+1,
+8
+],
+"dtype_backend": [
+3,
+8
+],
+"engine_kwargs": [
+4,
+8
+],
+"mangle_dupe_cols": [
+0,
+2
+],
+"squeeze": [
+0,
+2
+]
+},
+"pandas.read_feather": {
+"dtype_backend": [
+3,
+8
+]
+},
+"pandas.read_html": {
+"dtype_backend": [
+3,
+8
+],
+"extract_links": [
+2,
+8
+],
+"storage_options": [
+4,
+8
+]
+},
+"pandas.read_json": {
+"dtype_backend": [
+3,
+8
+],
+"engine": [
+3,
+8
+],
+"numpy": [
+0,
+2
+]
+},
+"pandas.read_sas": {
+"compression": [
+2,
+8
+]
+},
+"pandas.read_sql": {
+"dtype": [
+3,
+8
+],
+"dtype_backend": [
+3,
+8
+]
+},
+"pandas.read_sql_query": {
+"dtype_backend": [
+3,
+8
+]
+},
+"pandas.read_sql_table": {
+"dtype_backend": [
+3,
+8
+]
+},
+"pandas.read_table": {
+"date_format": [
+3,
+8
+],
+"date_parser": [
+0,
+6
+],
+"delim_whitespace": [
+0,
+6
+],
+"dtype_backend": [
+3,
+8
+],
+"error_bad_lines": [
+0,
+2
+],
+"infer_datetime_format": [
+0,
+6
+],
+"keep_date_col": [
+0,
+6
+],
+"mangle_dupe_cols": [
+0,
+2
+],
+"prefix": [
+0,
+2
+],
+"squeeze": [
+0,
+2
+],
+"storage_options": [
+1,
+8
+],
+"verbose": [
+0,
+6
+],
+"warn_bad_lines": [
+0,
+2
+]
+},
+"pandas.read_xml": {
+"converters": [
+2,
+8
+],
+"dtype": [
+2,
+8
+],
+"dtype_backend": [
+3,
+8
+],
+"iterparse": [
+2,
+8
+],
+"parse_dates": [
+2,
+8
+]
+},
+"pandas.test": {
+"run_doctests": [
+4,
+8
+]
+},
+"pandas.timedelta_range": {
+"unit": [
+3,
+8
+]
+},
+"pandas.to_datetime": {
+"infer_datetime_format": [
+0,
+6
+]
+},
+"pandas.to_numeric": {
+"dtype_backend": [
+3,
+8
+]
+}
+},
+"paths": {
+"pandas.ArrowDtype": [
+2,
+8
+],
+"pandas.ArrowDtype.construct_array_type": [
+2,
+8
+],
+"pandas.ArrowDtype.construct_from_string": [
+2,
+8
+],
+"pandas.ArrowDtype.empty": [
+2,
+8
+],
+"pandas.ArrowDtype.index_class": [
+5,
+8
+],
+"pandas.ArrowDtype.is_dtype": [
+2,
+8
+],
+"pandas.ArrowDtype.itemsize": [
+2,
+8
+],
+"pandas.ArrowDtype.kind": [
+2,
+8
+],
+"pandas.ArrowDtype.na_value": [
+2,
+8
+],
+"pandas.ArrowDtype.name": [
+2,
+8
+],
+"pandas.ArrowDtype.names": [
+2,
+8
+],
+"pandas.ArrowDtype.numpy_dtype": [
+2,
+8
+],
+"pandas.ArrowDtype.storage": [
+7,
+8
+],
+"pandas.ArrowDtype.type": [
+2,
+8
+],
+"pandas.BooleanDtype.empty": [
+1,
+8
+],
+"pandas.BooleanDtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.BooleanDtype.index_class": [
+5,
+8
+],
+"pandas.Categorical.count": [
+8,
+8
+],
+"pandas.Categorical.duplicated": [
+5,
+8
+],
+"pandas.Categorical.interpolate": [
+4,
+8
+],
+"pandas.Categorical.is_dtype_equal": [
+0,
+2
+],
+"pandas.Categorical.item": [
+7,
+8
+],
+"pandas.Categorical.itemsize": [
+0,
+1
+],
+"pandas.Categorical.mode": [
+0,
+2
+],
+"pandas.Categorical.putmask": [
+0,
+0
+],
+"pandas.Categorical.replace": [
+0,
+2
+],
+"pandas.Categorical.round": [
+8,
+8
+],
+"pandas.Categorical.sort": [
+8,
+8
+],
+"pandas.Categorical.take_nd": [
+0,
+2
+],
+"pandas.Categorical.to_dense": [
+0,
+2
+],
+"pandas.Categorical.to_list": [
+0,
+6
+],
+"pandas.Categorical.where": [
+0,
+0
+],
+"pandas.CategoricalDtype.empty": [
+1,
+8
+],
+"pandas.CategoricalDtype.index_class": [
+5,
+8
+],
+"pandas.CategoricalIndex.asi8": [
+0,
+2
+],
+"pandas.CategoricalIndex.diff": [
+4,
+8
+],
+"pandas.CategoricalIndex.format": [
+0,
+6
+],
+"pandas.CategoricalIndex.get_value": [
+0,
+2
+],
+"pandas.CategoricalIndex.holds_integer": [
+0,
+6
+],
+"pandas.CategoricalIndex.infer_objects": [
+3,
+8
+],
+"pandas.CategoricalIndex.is_all_dates": [
+0,
+2
+],
+"pandas.CategoricalIndex.is_boolean": [
+0,
+6
+],
+"pandas.CategoricalIndex.is_categorical": [
+0,
+6
+],
+"pandas.CategoricalIndex.is_dtype_equal": [
+0,
+2
+],
+"pandas.CategoricalIndex.is_floating": [
+0,
+6
+],
+"pandas.CategoricalIndex.is_integer": [
+0,
+6
+],
+"pandas.CategoricalIndex.is_interval": [
+0,
+6
+],
+"pandas.CategoricalIndex.is_mixed": [
+0,
+2
+],
+"pandas.CategoricalIndex.is_monotonic": [
+0,
+2
+],
+"pandas.CategoricalIndex.is_numeric": [
+0,
+6
+],
+"pandas.CategoricalIndex.is_object": [
+0,
+6
+],
+"pandas.CategoricalIndex.is_type_compatible": [
+0,
+2
+],
+"pandas.CategoricalIndex.replace": [
+8,
+8
+],
+"pandas.CategoricalIndex.round": [
+4,
+8
+],
+"pandas.CategoricalIndex.set_value": [
+0,
+2
+],
+"pandas.CategoricalIndex.sort": [
+0,
+6
+],
+"pandas.CategoricalIndex.take_nd": [
+0,
+2
+],
+"pandas.CategoricalIndex.to_native_types": [
+0,
+2
+],
+"pandas.DataFrame.append": [
+0,
+2
+],
+"pandas.DataFrame.applymap": [
+0,
+6
+],
+"pandas.DataFrame.backfill": [
+0,
+6
+],
+"pandas.DataFrame.bool": [
+0,
+6
+],
+"pandas.DataFrame.first": [
+0,
+6
+],
+"pandas.DataFrame.from_arrow": [
+7,
+8
+],
+"pandas.DataFrame.isetitem": [
+2,
+8
+],
+"pandas.DataFrame.iteritems": [
+0,
+2
+],
+"pandas.DataFrame.last": [
+0,
+6
+],
+"pandas.DataFrame.lookup": [
+0,
+2
+],
+"pandas.DataFrame.mad": [
+0,
+2
+],
+"pandas.DataFrame.map": [
+4,
+8
+],
+"pandas.DataFrame.pad": [
+0,
+6
+],
+"pandas.DataFrame.select": [
+8,
+8
+],
+"pandas.DataFrame.slice_shift": [
+0,
+2
+],
+"pandas.DataFrame.swapaxes": [
+0,
+6
+],
+"pandas.DataFrame.to_gbq": [
+0,
+6
+],
+"pandas.DataFrame.to_iceberg": [
+7,
+8
+],
+"pandas.DataFrame.to_orc": [
+2,
+8
+],
+"pandas.DataFrame.tshift": [
+0,
+2
+],
+"pandas.DateOffset.apply": [
+0,
+2
+],
+"pandas.DateOffset.apply_index": [
+0,
+2
+],
+"pandas.DateOffset.isAnchored": [
+0,
+2
+],
+"pandas.DateOffset.is_anchored": [
+0,
+6
+],
+"pandas.DateOffset.onOffset": [
+0,
+2
+],
+"pandas.DatetimeIndex.as_unit": [
+3,
+8
+],
+"pandas.DatetimeIndex.diff": [
+4,
+8
+],
+"pandas.DatetimeIndex.format": [
+0,
+6
+],
+"pandas.DatetimeIndex.get_value": [
+0,
+2
+],
+"pandas.DatetimeIndex.holds_integer": [
+0,
+6
+],
+"pandas.DatetimeIndex.infer_objects": [
+3,
+8
+],
+"pandas.DatetimeIndex.is_all_dates": [
+0,
+2
+],
+"pandas.DatetimeIndex.is_boolean": [
+0,
+6
+],
+"pandas.DatetimeIndex.is_categorical": [
+0,
+6
+],
+"pandas.DatetimeIndex.is_floating": [
+0,
+6
+],
+"pandas.DatetimeIndex.is_integer": [
+0,
+6
+],
+"pandas.DatetimeIndex.is_interval": [
+0,
+6
+],
+"pandas.DatetimeIndex.is_mixed": [
+0,
+2
+],
+"pandas.DatetimeIndex.is_monotonic": [
+0,
+2
+],
+"pandas.DatetimeIndex.is_numeric": [
+0,
+6
+],
+"pandas.DatetimeIndex.is_object": [
+0,
+6
+],
+"pandas.DatetimeIndex.is_type_compatible": [
+0,
+2
+],
+"pandas.DatetimeIndex.replace": [
+8,
+8
+],
+"pandas.DatetimeIndex.set_value": [
+0,
+2
+],
+"pandas.DatetimeIndex.sort": [
+0,
+6
+],
+"pandas.DatetimeIndex.to_native_types": [
+0,
+2
+],
+"pandas.DatetimeIndex.to_perioddelta": [
+0,
+2
+],
+"pandas.DatetimeIndex.union_many": [
+0,
+2
+],
+"pandas.DatetimeIndex.unit": [
+3,
+8
+],
+"pandas.DatetimeIndex.week": [
+0,
+2
+],
+"pandas.DatetimeIndex.weekofyear": [
+0,
+2
+],
+"pandas.DatetimeTZDtype.empty": [
+1,
+8
+],
+"pandas.DatetimeTZDtype.index_class": [
+5,
+8
+],
+"pandas.ExcelFile.CalamineReader": [
+5,
+8
+],
+"pandas.ExcelWriter.book": [
+2,
+8
+],
+"pandas.ExcelWriter.cur_sheet": [
+2,
+2
+],
+"pandas.ExcelWriter.date_format": [
+2,
+8
+],
+"pandas.ExcelWriter.datetime_format": [
+2,
+8
+],
+"pandas.ExcelWriter.handles": [
+2,
+2
+],
+"pandas.ExcelWriter.if_sheet_exists": [
+2,
+8
+],
+"pandas.ExcelWriter.path": [
+0,
+2
+],
+"pandas.ExcelWriter.save": [
+0,
+2
+],
+"pandas.ExcelWriter.sheets": [
+2,
+8
+],
+"pandas.ExcelWriter.write_cells": [
+0,
+2
+],
+"pandas.Float32Dtype.empty": [
+1,
+8
+],
+"pandas.Float32Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.Float32Dtype.index_class": [
+5,
+8
+],
+"pandas.Float32Dtype.is_signed_integer": [
+2,
+8
+],
+"pandas.Float32Dtype.is_unsigned_integer": [
+2,
+8
+],
+"pandas.Float64Dtype.empty": [
+1,
+8
+],
+"pandas.Float64Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.Float64Dtype.index_class": [
+5,
+8
+],
+"pandas.Float64Dtype.is_signed_integer": [
+2,
+8
+],
+"pandas.Float64Dtype.is_unsigned_integer": [
+2,
+8
+],
+"pandas.Float64Index": [
+0,
+2
+],
+"pandas.Float64Index.T": [
+0,
+2
+],
+"pandas.Float64Index.all": [
+0,
+2
+],
+"pandas.Float64Index.any": [
+0,
+2
+],
+"pandas.Float64Index.append": [
+0,
+2
+],
+"pandas.Float64Index.argmax": [
+0,
+2
+],
+"pandas.Float64Index.argmin": [
+0,
+2
+],
+"pandas.Float64Index.argsort": [
+0,
+2
+],
+"pandas.Float64Index.array": [
+0,
+2
+],
+"pandas.Float64Index.asi8": [
+0,
+2
+],
+"pandas.Float64Index.asof": [
+0,
+2
+],
+"pandas.Float64Index.asof_locs": [
+0,
+2
+],
+"pandas.Float64Index.astype": [
+0,
+2
+],
+"pandas.Float64Index.copy": [
+0,
+2
+],
+"pandas.Float64Index.delete": [
+0,
+2
+],
+"pandas.Float64Index.difference": [
+0,
+2
+],
+"pandas.Float64Index.drop": [
+0,
+2
+],
+"pandas.Float64Index.drop_duplicates": [
+0,
+2
+],
+"pandas.Float64Index.droplevel": [
+0,
+2
+],
+"pandas.Float64Index.dropna": [
+0,
+2
+],
+"pandas.Float64Index.dtype": [
+0,
+2
+],
+"pandas.Float64Index.duplicated": [
+0,
+2
+],
+"pandas.Float64Index.empty": [
+0,
+2
+],
+"pandas.Float64Index.equals": [
+0,
+2
+],
+"pandas.Float64Index.factorize": [
+0,
+2
+],
+"pandas.Float64Index.fillna": [
+0,
+2
+],
+"pandas.Float64Index.format": [
+0,
+2
+],
+"pandas.Float64Index.get_indexer": [
+0,
+2
+],
+"pandas.Float64Index.get_indexer_for": [
+0,
+2
+],
+"pandas.Float64Index.get_indexer_non_unique": [
+0,
+2
+],
+"pandas.Float64Index.get_level_values": [
+0,
+2
+],
+"pandas.Float64Index.get_loc": [
+0,
+2
+],
+"pandas.Float64Index.get_slice_bound": [
+0,
+2
+],
+"pandas.Float64Index.get_value": [
+0,
+2
+],
+"pandas.Float64Index.groupby": [
+0,
+2
+],
+"pandas.Float64Index.has_duplicates": [
+0,
+2
+],
+"pandas.Float64Index.hasnans": [
+0,
+2
+],
+"pandas.Float64Index.holds_integer": [
+0,
+2
+],
+"pandas.Float64Index.identical": [
+0,
+2
+],
+"pandas.Float64Index.inferred_type": [
+0,
+2
+],
+"pandas.Float64Index.insert": [
+0,
+2
+],
+"pandas.Float64Index.intersection": [
+0,
+2
+],
+"pandas.Float64Index.is_": [
+0,
+2
+],
+"pandas.Float64Index.is_all_dates": [
+0,
+2
+],
+"pandas.Float64Index.is_boolean": [
+0,
+2
+],
+"pandas.Float64Index.is_categorical": [
+0,
+2
+],
+"pandas.Float64Index.is_floating": [
+0,
+2
+],
+"pandas.Float64Index.is_integer": [
+0,
+2
+],
+"pandas.Float64Index.is_interval": [
+0,
+2
+],
+"pandas.Float64Index.is_mixed": [
+0,
+2
+],
+"pandas.Float64Index.is_monotonic": [
+0,
+2
+],
+"pandas.Float64Index.is_monotonic_decreasing": [
+0,
+2
+],
+"pandas.Float64Index.is_monotonic_increasing": [
+0,
+2
+],
+"pandas.Float64Index.is_numeric": [
+0,
+2
+],
+"pandas.Float64Index.is_object": [
+0,
+2
+],
+"pandas.Float64Index.is_type_compatible": [
+0,
+2
+],
+"pandas.Float64Index.is_unique": [
+0,
+2
+],
+"pandas.Float64Index.isin": [
+0,
+2
+],
+"pandas.Float64Index.isna": [
+0,
+2
+],
+"pandas.Float64Index.isnull": [
+0,
+2
+],
+"pandas.Float64Index.item": [
+0,
+2
+],
+"pandas.Float64Index.join": [
+0,
+2
+],
+"pandas.Float64Index.map": [
+0,
+2
+],
+"pandas.Float64Index.max": [
+0,
+2
+],
+"pandas.Float64Index.memory_usage": [
+0,
+2
+],
+"pandas.Float64Index.min": [
+0,
+2
+],
+"pandas.Float64Index.name": [
+0,
+2
+],
+"pandas.Float64Index.names": [
+0,
+2
+],
+"pandas.Float64Index.nbytes": [
+0,
+2
+],
+"pandas.Float64Index.ndim": [
+0,
+2
+],
+"pandas.Float64Index.nlevels": [
+0,
+2
+],
+"pandas.Float64Index.notna": [
+0,
+2
+],
+"pandas.Float64Index.notnull": [
+0,
+2
+],
+"pandas.Float64Index.nunique": [
+0,
+2
+],
+"pandas.Float64Index.putmask": [
+0,
+2
+],
+"pandas.Float64Index.ravel": [
+0,
+2
+],
+"pandas.Float64Index.reindex": [
+0,
+2
+],
+"pandas.Float64Index.rename": [
+0,
+2
+],
+"pandas.Float64Index.repeat": [
+0,
+2
+],
+"pandas.Float64Index.searchsorted": [
+0,
+2
+],
+"pandas.Float64Index.set_names": [
+0,
+2
+],
+"pandas.Float64Index.set_value": [
+0,
+2
+],
+"pandas.Float64Index.shape": [
+0,
+2
+],
+"pandas.Float64Index.shift": [
+0,
+2
+],
+"pandas.Float64Index.size": [
+0,
+2
+],
+"pandas.Float64Index.slice_indexer": [
+0,
+2
+],
+"pandas.Float64Index.slice_locs": [
+0,
+2
+],
+"pandas.Float64Index.sort": [
+0,
+2
+],
+"pandas.Float64Index.sort_values": [
+0,
+2
+],
+"pandas.Float64Index.sortlevel": [
+0,
+2
+],
+"pandas.Float64Index.str": [
+0,
+2
+],
+"pandas.Float64Index.symmetric_difference": [
+0,
+2
+],
+"pandas.Float64Index.take": [
+0,
+2
+],
+"pandas.Float64Index.to_flat_index": [
+0,
+2
+],
+"pandas.Float64Index.to_frame": [
+0,
+2
+],
+"pandas.Float64Index.to_list": [
+0,
+2
+],
+"pandas.Float64Index.to_native_types": [
+0,
+2
+],
+"pandas.Float64Index.to_numpy": [
+0,
+2
+],
+"pandas.Float64Index.to_series": [
+0,
+2
+],
+"pandas.Float64Index.tolist": [
+0,
+2
+],
+"pandas.Float64Index.transpose": [
+0,
+2
+],
+"pandas.Float64Index.union": [
+0,
+2
+],
+"pandas.Float64Index.unique": [
+0,
+2
+],
+"pandas.Float64Index.value_counts": [
+0,
+2
+],
+"pandas.Float64Index.values": [
+0,
+2
+],
+"pandas.Float64Index.view": [
+0,
+2
+],
+"pandas.Float64Index.where": [
+0,
+2
+],
+"pandas.Grouper.ax": [
+0,
+6
+],
+"pandas.Grouper.grouper": [
+3,
+6
+],
+"pandas.Grouper.groups": [
+0,
+6
+],
+"pandas.Grouper.indexer": [
+3,
+6
+],
+"pandas.Grouper.obj": [
+3,
+6
+],
+"pandas.HDFStore.iteritems": [
+0,
+2
+],
+"pandas.Index.asi8": [
+0,
+2
+],
+"pandas.Index.diff": [
+4,
+8
+],
+"pandas.Index.format": [
+0,
+6
+],
+"pandas.Index.get_value": [
+0,
+2
+],
+"pandas.Index.holds_integer": [
+0,
+6
+],
+"pandas.Index.infer_objects": [
+3,
+8
+],
+"pandas.Index.is_all_dates": [
+0,
+2
+],
+"pandas.Index.is_boolean": [
+0,
+6
+],
+"pandas.Index.is_categorical": [
+0,
+6
+],
+"pandas.Index.is_floating": [
+0,
+6
+],
+"pandas.Index.is_integer": [
+0,
+6
+],
+"pandas.Index.is_interval": [
+0,
+6
+],
+"pandas.Index.is_mixed": [
+0,
+2
+],
+"pandas.Index.is_monotonic": [
+0,
+2
+],
+"pandas.Index.is_numeric": [
+0,
+6
+],
+"pandas.Index.is_object": [
+0,
+6
+],
+"pandas.Index.is_type_compatible": [
+0,
+2
+],
+"pandas.Index.replace": [
+8,
+8
+],
+"pandas.Index.round": [
+4,
+8
+],
+"pandas.Index.set_value": [
+0,
+2
+],
+"pandas.Index.sort": [
+0,
+6
+],
+"pandas.Index.to_native_types": [
+0,
+2
+],
+"pandas.Int16Dtype.empty": [
+1,
+8
+],
+"pandas.Int16Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.Int16Dtype.index_class": [
+5,
+8
+],
+"pandas.Int32Dtype.empty": [
+1,
+8
+],
+"pandas.Int32Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.Int32Dtype.index_class": [
+5,
+8
+],
+"pandas.Int64Dtype.empty": [
+1,
+8
+],
+"pandas.Int64Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.Int64Dtype.index_class": [
+5,
+8
+],
+"pandas.Int64Index": [
+0,
+2
+],
+"pandas.Int64Index.T": [
+0,
+2
+],
+"pandas.Int64Index.all": [
+0,
+2
+],
+"pandas.Int64Index.any": [
+0,
+2
+],
+"pandas.Int64Index.append": [
+0,
+2
+],
+"pandas.Int64Index.argmax": [
+0,
+2
+],
+"pandas.Int64Index.argmin": [
+0,
+2
+],
+"pandas.Int64Index.argsort": [
+0,
+2
+],
+"pandas.Int64Index.array": [
+0,
+2
+],
+"pandas.Int64Index.asi8": [
+0,
+2
+],
+"pandas.Int64Index.asof": [
+0,
+2
+],
+"pandas.Int64Index.asof_locs": [
+0,
+2
+],
+"pandas.Int64Index.astype": [
+0,
+2
+],
+"pandas.Int64Index.copy": [
+0,
+2
+],
+"pandas.Int64Index.delete": [
+0,
+2
+],
+"pandas.Int64Index.difference": [
+0,
+2
+],
+"pandas.Int64Index.drop": [
+0,
+2
+],
+"pandas.Int64Index.drop_duplicates": [
+0,
+2
+],
+"pandas.Int64Index.droplevel": [
+0,
+2
+],
+"pandas.Int64Index.dropna": [
+0,
+2
+],
+"pandas.Int64Index.dtype": [
+0,
+2
+],
+"pandas.Int64Index.duplicated": [
+0,
+2
+],
+"pandas.Int64Index.empty": [
+0,
+2
+],
+"pandas.Int64Index.equals": [
+0,
+2
+],
+"pandas.Int64Index.factorize": [
+0,
+2
+],
+"pandas.Int64Index.fillna": [
+0,
+2
+],
+"pandas.Int64Index.format": [
+0,
+2
+],
+"pandas.Int64Index.get_indexer": [
+0,
+2
+],
+"pandas.Int64Index.get_indexer_for": [
+0,
+2
+],
+"pandas.Int64Index.get_indexer_non_unique": [
+0,
+2
+],
+"pandas.Int64Index.get_level_values": [
+0,
+2
+],
+"pandas.Int64Index.get_loc": [
+0,
+2
+],
+"pandas.Int64Index.get_slice_bound": [
+0,
+2
+],
+"pandas.Int64Index.get_value": [
+0,
+2
+],
+"pandas.Int64Index.groupby": [
+0,
+2
+],
+"pandas.Int64Index.has_duplicates": [
+0,
+2
+],
+"pandas.Int64Index.hasnans": [
+0,
+2
+],
+"pandas.Int64Index.holds_integer": [
+0,
+2
+],
+"pandas.Int64Index.identical": [
+0,
+2
+],
+"pandas.Int64Index.inferred_type": [
+0,
+2
+],
+"pandas.Int64Index.insert": [
+0,
+2
+],
+"pandas.Int64Index.intersection": [
+0,
+2
+],
+"pandas.Int64Index.is_": [
+0,
+2
+],
+"pandas.Int64Index.is_all_dates": [
+0,
+2
+],
+"pandas.Int64Index.is_boolean": [
+0,
+2
+],
+"pandas.Int64Index.is_categorical": [
+0,
+2
+],
+"pandas.Int64Index.is_floating": [
+0,
+2
+],
+"pandas.Int64Index.is_integer": [
+0,
+2
+],
+"pandas.Int64Index.is_interval": [
+0,
+2
+],
+"pandas.Int64Index.is_mixed": [
+0,
+2
+],
+"pandas.Int64Index.is_monotonic": [
+0,
+2
+],
+"pandas.Int64Index.is_monotonic_decreasing": [
+0,
+2
+],
+"pandas.Int64Index.is_monotonic_increasing": [
+0,
+2
+],
+"pandas.Int64Index.is_numeric": [
+0,
+2
+],
+"pandas.Int64Index.is_object": [
+0,
+2
+],
+"pandas.Int64Index.is_type_compatible": [
+0,
+2
+],
+"pandas.Int64Index.is_unique": [
+0,
+2
+],
+"pandas.Int64Index.isin": [
+0,
+2
+],
+"pandas.Int64Index.isna": [
+0,
+2
+],
+"pandas.Int64Index.isnull": [
+0,
+2
+],
+"pandas.Int64Index.item": [
+0,
+2
+],
+"pandas.Int64Index.join": [
+0,
+2
+],
+"pandas.Int64Index.map": [
+0,
+2
+],
+"pandas.Int64Index.max": [
+0,
+2
+],
+"pandas.Int64Index.memory_usage": [
+0,
+2
+],
+"pandas.Int64Index.min": [
+0,
+2
+],
+"pandas.Int64Index.name": [
+0,
+2
+],
+"pandas.Int64Index.names": [
+0,
+2
+],
+"pandas.Int64Index.nbytes": [
+0,
+2
+],
+"pandas.Int64Index.ndim": [
+0,
+2
+],
+"pandas.Int64Index.nlevels": [
+0,
+2
+],
+"pandas.Int64Index.notna": [
+0,
+2
+],
+"pandas.Int64Index.notnull": [
+0,
+2
+],
+"pandas.Int64Index.nunique": [
+0,
+2
+],
+"pandas.Int64Index.putmask": [
+0,
+2
+],
+"pandas.Int64Index.ravel": [
+0,
+2
+],
+"pandas.Int64Index.reindex": [
+0,
+2
+],
+"pandas.Int64Index.rename": [
+0,
+2
+],
+"pandas.Int64Index.repeat": [
+0,
+2
+],
+"pandas.Int64Index.searchsorted": [
+0,
+2
+],
+"pandas.Int64Index.set_names": [
+0,
+2
+],
+"pandas.Int64Index.set_value": [
+0,
+2
+],
+"pandas.Int64Index.shape": [
+0,
+2
+],
+"pandas.Int64Index.shift": [
+0,
+2
+],
+"pandas.Int64Index.size": [
+0,
+2
+],
+"pandas.Int64Index.slice_indexer": [
+0,
+2
+],
+"pandas.Int64Index.slice_locs": [
+0,
+2
+],
+"pandas.Int64Index.sort": [
+0,
+2
+],
+"pandas.Int64Index.sort_values": [
+0,
+2
+],
+"pandas.Int64Index.sortlevel": [
+0,
+2
+],
+"pandas.Int64Index.str": [
+0,
+2
+],
+"pandas.Int64Index.symmetric_difference": [
+0,
+2
+],
+"pandas.Int64Index.take": [
+0,
+2
+],
+"pandas.Int64Index.to_flat_index": [
+0,
+2
+],
+"pandas.Int64Index.to_frame": [
+0,
+2
+],
+"pandas.Int64Index.to_list": [
+0,
+2
+],
+"pandas.Int64Index.to_native_types": [
+0,
+2
+],
+"pandas.Int64Index.to_numpy": [
+0,
+2
+],
+"pandas.Int64Index.to_series": [
+0,
+2
+],
+"pandas.Int64Index.tolist": [
+0,
+2
+],
+"pandas.Int64Index.transpose": [
+0,
+2
+],
+"pandas.Int64Index.union": [
+0,
+2
+],
+"pandas.Int64Index.unique": [
+0,
+2
+],
+"pandas.Int64Index.value_counts": [
+0,
+2
+],
+"pandas.Int64Index.values": [
+0,
+2
+],
+"pandas.Int64Index.view": [
+0,
+2
+],
+"pandas.Int64Index.where": [
+0,
+2
+],
+"pandas.Int8Dtype.empty": [
+1,
+8
+],
+"pandas.Int8Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.Int8Dtype.index_class": [
+5,
+8
+],
+"pandas.IntervalDtype.empty": [
+1,
+8
+],
+"pandas.IntervalDtype.index_class": [
+5,
+8
+],
+"pandas.IntervalIndex.asi8": [
+0,
+2
+],
+"pandas.IntervalIndex.diff": [
+4,
+8
+],
+"pandas.IntervalIndex.format": [
+0,
+6
+],
+"pandas.IntervalIndex.get_value": [
+0,
+2
+],
+"pandas.IntervalIndex.holds_integer": [
+0,
+6
+],
+"pandas.IntervalIndex.infer_objects": [
+3,
+8
+],
+"pandas.IntervalIndex.is_all_dates": [
+0,
+2
+],
+"pandas.IntervalIndex.is_boolean": [
+0,
+6
+],
+"pandas.IntervalIndex.is_categorical": [
+0,
+6
+],
+"pandas.IntervalIndex.is_floating": [
+0,
+6
+],
+"pandas.IntervalIndex.is_integer": [
+0,
+6
+],
+"pandas.IntervalIndex.is_interval": [
+0,
+6
+],
+"pandas.IntervalIndex.is_mixed": [
+0,
+2
+],
+"pandas.IntervalIndex.is_monotonic": [
+0,
+2
+],
+"pandas.IntervalIndex.is_numeric": [
+0,
+6
+],
+"pandas.IntervalIndex.is_object": [
+0,
+6
+],
+"pandas.IntervalIndex.is_type_compatible": [
+0,
+2
+],
+"pandas.IntervalIndex.replace": [
+8,
+8
+],
+"pandas.IntervalIndex.round": [
+4,
+8
+],
+"pandas.IntervalIndex.set_value": [
+0,
+2
+],
+"pandas.IntervalIndex.sort": [
+0,
+6
+],
+"pandas.IntervalIndex.to_native_types": [
+0,
+2
+],
+"pandas.MultiIndex.asi8": [
+0,
+2
+],
+"pandas.MultiIndex.diff": [
+4,
+8
+],
+"pandas.MultiIndex.format": [
+0,
+6
+],
+"pandas.MultiIndex.get_value": [
+0,
+2
+],
+"pandas.MultiIndex.holds_integer": [
+0,
+6
+],
+"pandas.MultiIndex.infer_objects": [
+3,
+8
+],
+"pandas.MultiIndex.is_all_dates": [
+0,
+2
+],
+"pandas.MultiIndex.is_boolean": [
+0,
+6
+],
+"pandas.MultiIndex.is_categorical": [
+0,
+6
+],
+"pandas.MultiIndex.is_floating": [
+0,
+6
+],
+"pandas.MultiIndex.is_integer": [
+0,
+6
+],
+"pandas.MultiIndex.is_interval": [
+0,
+6
+],
+"pandas.MultiIndex.is_lexsorted": [
+0,
+2
+],
+"pandas.MultiIndex.is_mixed": [
+0,
+2
+],
+"pandas.MultiIndex.is_monotonic": [
+0,
+2
+],
+"pandas.MultiIndex.is_numeric": [
+0,
+6
+],
+"pandas.MultiIndex.is_object": [
+0,
+6
+],
+"pandas.MultiIndex.is_type_compatible": [
+0,
+2
+],
+"pandas.MultiIndex.lexsort_depth": [
+0,
+2
+],
+"pandas.MultiIndex.replace": [
+8,
+8
+],
+"pandas.MultiIndex.round": [
+4,
+8
+],
+"pandas.MultiIndex.set_value": [
+0,
+2
+],
+"pandas.MultiIndex.sort": [
+0,
+6
+],
+"pandas.MultiIndex.to_native_types": [
+0,
+2
+],
+"pandas.NamedAgg.aggfunc": [
+0,
+6
+],
+"pandas.NamedAgg.args": [
+7,
+8
+],
+"pandas.NamedAgg.column": [
+0,
+6
+],
+"pandas.NamedAgg.count": [
+0,
+6
+],
+"pandas.NamedAgg.index": [
+0,
+6
+],
+"pandas.NamedFunc": [
+8,
+8
+],
+"pandas.NamedFunc.args": [
+8,
+8
+],
+"pandas.PeriodDtype.date_offset": [
+0,
+1
+],
+"pandas.PeriodDtype.empty": [
+1,
+8
+],
+"pandas.PeriodDtype.freq_group_code": [
+0,
+1
+],
+"pandas.PeriodDtype.from_date_offset": [
+0,
+1
+],
+"pandas.PeriodDtype.index_class": [
+5,
+8
+],
+"pandas.PeriodDtype.resolution": [
+1,
+1
+],
+"pandas.PeriodIndex.diff": [
+4,
+8
+],
+"pandas.PeriodIndex.format": [
+0,
+6
+],
+"pandas.PeriodIndex.from_fields": [
+5,
+8
+],
+"pandas.PeriodIndex.from_ordinals": [
+5,
+8
+],
+"pandas.PeriodIndex.get_value": [
+0,
+2
+],
+"pandas.PeriodIndex.holds_integer": [
+0,
+6
+],
+"pandas.PeriodIndex.infer_objects": [
+3,
+8
+],
+"pandas.PeriodIndex.inferred_freq": [
+0,
+2
+],
+"pandas.PeriodIndex.is_all_dates": [
+0,
+2
+],
+"pandas.PeriodIndex.is_boolean": [
+0,
+6
+],
+"pandas.PeriodIndex.is_categorical": [
+0,
+6
+],
+"pandas.PeriodIndex.is_floating": [
+0,
+6
+],
+"pandas.PeriodIndex.is_integer": [
+0,
+6
+],
+"pandas.PeriodIndex.is_interval": [
+0,
+6
+],
+"pandas.PeriodIndex.is_mixed": [
+0,
+2
+],
+"pandas.PeriodIndex.is_monotonic": [
+0,
+2
+],
+"pandas.PeriodIndex.is_numeric": [
+0,
+6
+],
+"pandas.PeriodIndex.is_object": [
+0,
+6
+],
+"pandas.PeriodIndex.is_type_compatible": [
+0,
+2
+],
+"pandas.PeriodIndex.replace": [
+8,
+8
+],
+"pandas.PeriodIndex.round": [
+4,
+8
+],
+"pandas.PeriodIndex.set_value": [
+0,
+2
+],
+"pandas.PeriodIndex.sort": [
+0,
+6
+],
+"pandas.PeriodIndex.to_native_types": [
+0,
+2
+],
+"pandas.RangeIndex.asi8": [
+0,
+2
+],
+"pandas.RangeIndex.diff": [
+4,
+8
+],
+"pandas.RangeIndex.format": [
+0,
+6
+],
+"pandas.RangeIndex.get_value": [
+0,
+2
+],
+"pandas.RangeIndex.holds_integer": [
+0,
+6
+],
+"pandas.RangeIndex.infer_objects": [
+3,
+8
+],
+"pandas.RangeIndex.is_all_dates": [
+0,
+2
+],
+"pandas.RangeIndex.is_boolean": [
+0,
+6
+],
+"pandas.RangeIndex.is_categorical": [
+0,
+6
+],
+"pandas.RangeIndex.is_floating": [
+0,
+6
+],
+"pandas.RangeIndex.is_integer": [
+0,
+6
+],
+"pandas.RangeIndex.is_interval": [
+0,
+6
+],
+"pandas.RangeIndex.is_mixed": [
+0,
+2
+],
+"pandas.RangeIndex.is_monotonic": [
+0,
+2
+],
+"pandas.RangeIndex.is_numeric": [
+0,
+6
+],
+"pandas.RangeIndex.is_object": [
+0,
+6
+],
+"pandas.RangeIndex.is_type_compatible": [
+0,
+2
+],
+"pandas.RangeIndex.replace": [
+8,
+8
+],
+"pandas.RangeIndex.round": [
+4,
+8
+],
+"pandas.RangeIndex.set_value": [
+0,
+2
+],
+"pandas.RangeIndex.sort": [
+0,
+6
+],
+"pandas.RangeIndex.to_native_types": [
+0,
+2
+],
+"pandas.Series.append": [
+0,
+2
+],
+"pandas.Series.backfill": [
+0,
+6
+],
+"pandas.Series.bool": [
+0,
+6
+],
+"pandas.Series.case_when": [
+5,
+8
+],
+"pandas.Series.first": [
+0,
+6
+],
+"pandas.Series.from_arrow": [
+7,
+8
+],
+"pandas.Series.info": [
+1,
+8
+],
+"pandas.Series.is_monotonic": [
+0,
+2
+],
+"pandas.Series.iteritems": [
+0,
+2
+],
+"pandas.Series.last": [
+0,
+6
+],
+"pandas.Series.list": [
+5,
+8
+],
+"pandas.Series.mad": [
+0,
+2
+],
+"pandas.Series.pad": [
+0,
+6
+],
+"pandas.Series.ravel": [
+0,
+6
+],
+"pandas.Series.slice_shift": [
+0,
+2
+],
+"pandas.Series.struct": [
+5,
+8
+],
+"pandas.Series.swapaxes": [
+0,
+6
+],
+"pandas.Series.tshift": [
+0,
+2
+],
+"pandas.Series.view": [
+0,
+6
+],
+"pandas.SparseDtype.empty": [
+1,
+8
+],
+"pandas.SparseDtype.index_class": [
+5,
+8
+],
+"pandas.StringDtype.empty": [
+1,
+8
+],
+"pandas.StringDtype.index_class": [
+5,
+8
+],
+"pandas.StringDtype.storage": [
+7,
+8
+],
+"pandas.Timedelta.as_unit": [
+3,
+8
+],
+"pandas.Timedelta.delta": [
+0,
+2
+],
+"pandas.Timedelta.freq": [
+0,
+2
+],
+"pandas.Timedelta.is_populated": [
+0,
+2
+],
+"pandas.Timedelta.unit": [
+3,
+8
+],
+"pandas.TimedeltaIndex.as_unit": [
+3,
+8
+],
+"pandas.TimedeltaIndex.diff": [
+4,
+8
+],
+"pandas.TimedeltaIndex.format": [
+0,
+6
+],
+"pandas.TimedeltaIndex.get_value": [
+0,
+2
+],
+"pandas.TimedeltaIndex.holds_integer": [
+0,
+6
+],
+"pandas.TimedeltaIndex.infer_objects": [
+3,
+8
+],
+"pandas.TimedeltaIndex.is_all_dates": [
+0,
+2
+],
+"pandas.TimedeltaIndex.is_boolean": [
+0,
+6
+],
+"pandas.TimedeltaIndex.is_categorical": [
+0,
+6
+],
+"pandas.TimedeltaIndex.is_floating": [
+0,
+6
+],
+"pandas.TimedeltaIndex.is_integer": [
+0,
+6
+],
+"pandas.TimedeltaIndex.is_interval": [
+0,
+6
+],
+"pandas.TimedeltaIndex.is_mixed": [
+0,
+2
+],
+"pandas.TimedeltaIndex.is_monotonic": [
+0,
+2
+],
+"pandas.TimedeltaIndex.is_numeric": [
+0,
+6
+],
+"pandas.TimedeltaIndex.is_object": [
+0,
+6
+],
+"pandas.TimedeltaIndex.is_type_compatible": [
+0,
+2
+],
+"pandas.TimedeltaIndex.replace": [
+8,
+8
+],
+"pandas.TimedeltaIndex.set_value": [
+0,
+2
+],
+"pandas.TimedeltaIndex.sort": [
+0,
+6
+],
+"pandas.TimedeltaIndex.to_native_types": [
+0,
+2
+],
+"pandas.TimedeltaIndex.unit": [
+3,
+8
+],
+"pandas.Timestamp.as_unit": [
+3,
+8
+],
+"pandas.Timestamp.freq": [
+0,
+2
+],
+"pandas.Timestamp.freqstr": [
+0,
+2
+],
+"pandas.Timestamp.unit": [
+3,
+8
+],
+"pandas.UInt16Dtype.empty": [
+1,
+8
+],
+"pandas.UInt16Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.UInt16Dtype.index_class": [
+5,
+8
+],
+"pandas.UInt32Dtype.empty": [
+1,
+8
+],
+"pandas.UInt32Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.UInt32Dtype.index_class": [
+5,
+8
+],
+"pandas.UInt64Dtype.empty": [
+1,
+8
+],
+"pandas.UInt64Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.UInt64Dtype.index_class": [
+5,
+8
+],
+"pandas.UInt64Index": [
+0,
+2
+],
+"pandas.UInt64Index.T": [
+0,
+2
+],
+"pandas.UInt64Index.all": [
+0,
+2
+],
+"pandas.UInt64Index.any": [
+0,
+2
+],
+"pandas.UInt64Index.append": [
+0,
+2
+],
+"pandas.UInt64Index.argmax": [
+0,
+2
+],
+"pandas.UInt64Index.argmin": [
+0,
+2
+],
+"pandas.UInt64Index.argsort": [
+0,
+2
+],
+"pandas.UInt64Index.array": [
+0,
+2
+],
+"pandas.UInt64Index.asi8": [
+0,
+2
+],
+"pandas.UInt64Index.asof": [
+0,
+2
+],
+"pandas.UInt64Index.asof_locs": [
+0,
+2
+],
+"pandas.UInt64Index.astype": [
+0,
+2
+],
+"pandas.UInt64Index.copy": [
+0,
+2
+],
+"pandas.UInt64Index.delete": [
+0,
+2
+],
+"pandas.UInt64Index.difference": [
+0,
+2
+],
+"pandas.UInt64Index.drop": [
+0,
+2
+],
+"pandas.UInt64Index.drop_duplicates": [
+0,
+2
+],
+"pandas.UInt64Index.droplevel": [
+0,
+2
+],
+"pandas.UInt64Index.dropna": [
+0,
+2
+],
+"pandas.UInt64Index.dtype": [
+0,
+2
+],
+"pandas.UInt64Index.duplicated": [
+0,
+2
+],
+"pandas.UInt64Index.empty": [
+0,
+2
+],
+"pandas.UInt64Index.equals": [
+0,
+2
+],
+"pandas.UInt64Index.factorize": [
+0,
+2
+],
+"pandas.UInt64Index.fillna": [
+0,
+2
+],
+"pandas.UInt64Index.format": [
+0,
+2
+],
+"pandas.UInt64Index.get_indexer": [
+0,
+2
+],
+"pandas.UInt64Index.get_indexer_for": [
+0,
+2
+],
+"pandas.UInt64Index.get_indexer_non_unique": [
+0,
+2
+],
+"pandas.UInt64Index.get_level_values": [
+0,
+2
+],
+"pandas.UInt64Index.get_loc": [
+0,
+2
+],
+"pandas.UInt64Index.get_slice_bound": [
+0,
+2
+],
+"pandas.UInt64Index.get_value": [
+0,
+2
+],
+"pandas.UInt64Index.groupby": [
+0,
+2
+],
+"pandas.UInt64Index.has_duplicates": [
+0,
+2
+],
+"pandas.UInt64Index.hasnans": [
+0,
+2
+],
+"pandas.UInt64Index.holds_integer": [
+0,
+2
+],
+"pandas.UInt64Index.identical": [
+0,
+2
+],
+"pandas.UInt64Index.inferred_type": [
+0,
+2
+],
+"pandas.UInt64Index.insert": [
+0,
+2
+],
+"pandas.UInt64Index.intersection": [
+0,
+2
+],
+"pandas.UInt64Index.is_": [
+0,
+2
+],
+"pandas.UInt64Index.is_all_dates": [
+0,
+2
+],
+"pandas.UInt64Index.is_boolean": [
+0,
+2
+],
+"pandas.UInt64Index.is_categorical": [
+0,
+2
+],
+"pandas.UInt64Index.is_floating": [
+0,
+2
+],
+"pandas.UInt64Index.is_integer": [
+0,
+2
+],
+"pandas.UInt64Index.is_interval": [
+0,
+2
+],
+"pandas.UInt64Index.is_mixed": [
+0,
+2
+],
+"pandas.UInt64Index.is_monotonic": [
+0,
+2
+],
+"pandas.UInt64Index.is_monotonic_decreasing": [
+0,
+2
+],
+"pandas.UInt64Index.is_monotonic_increasing": [
+0,
+2
+],
+"pandas.UInt64Index.is_numeric": [
+0,
+2
+],
+"pandas.UInt64Index.is_object": [
+0,
+2
+],
+"pandas.UInt64Index.is_type_compatible": [
+0,
+2
+],
+"pandas.UInt64Index.is_unique": [
+0,
+2
+],
+"pandas.UInt64Index.isin": [
+0,
+2
+],
+"pandas.UInt64Index.isna": [
+0,
+2
+],
+"pandas.UInt64Index.isnull": [
+0,
+2
+],
+"pandas.UInt64Index.item": [
+0,
+2
+],
+"pandas.UInt64Index.join": [
+0,
+2
+],
+"pandas.UInt64Index.map": [
+0,
+2
+],
+"pandas.UInt64Index.max": [
+0,
+2
+],
+"pandas.UInt64Index.memory_usage": [
+0,
+2
+],
+"pandas.UInt64Index.min": [
+0,
+2
+],
+"pandas.UInt64Index.name": [
+0,
+2
+],
+"pandas.UInt64Index.names": [
+0,
+2
+],
+"pandas.UInt64Index.nbytes": [
+0,
+2
+],
+"pandas.UInt64Index.ndim": [
+0,
+2
+],
+"pandas.UInt64Index.nlevels": [
+0,
+2
+],
+"pandas.UInt64Index.notna": [
+0,
+2
+],
+"pandas.UInt64Index.notnull": [
+0,
+2
+],
+"pandas.UInt64Index.nunique": [
+0,
+2
+],
+"pandas.UInt64Index.putmask": [
+0,
+2
+],
+"pandas.UInt64Index.ravel": [
+0,
+2
+],
+"pandas.UInt64Index.reindex": [
+0,
+2
+],
+"pandas.UInt64Index.rename": [
+0,
+2
+],
+"pandas.UInt64Index.repeat": [
+0,
+2
+],
+"pandas.UInt64Index.searchsorted": [
+0,
+2
+],
+"pandas.UInt64Index.set_names": [
+0,
+2
+],
+"pandas.UInt64Index.set_value": [
+0,
+2
+],
+"pandas.UInt64Index.shape": [
+0,
+2
+],
+"pandas.UInt64Index.shift": [
+0,
+2
+],
+"pandas.UInt64Index.size": [
+0,
+2
+],
+"pandas.UInt64Index.slice_indexer": [
+0,
+2
+],
+"pandas.UInt64Index.slice_locs": [
+0,
+2
+],
+"pandas.UInt64Index.sort": [
+0,
+2
+],
+"pandas.UInt64Index.sort_values": [
+0,
+2
+],
+"pandas.UInt64Index.sortlevel": [
+0,
+2
+],
+"pandas.UInt64Index.str": [
+0,
+2
+],
+"pandas.UInt64Index.symmetric_difference": [
+0,
+2
+],
+"pandas.UInt64Index.take": [
+0,
+2
+],
+"pandas.UInt64Index.to_flat_index": [
+0,
+2
+],
+"pandas.UInt64Index.to_frame": [
+0,
+2
+],
+"pandas.UInt64Index.to_list": [
+0,
+2
+],
+"pandas.UInt64Index.to_native_types": [
+0,
+2
+],
+"pandas.UInt64Index.to_numpy": [
+0,
+2
+],
+"pandas.UInt64Index.to_series": [
+0,
+2
+],
+"pandas.UInt64Index.tolist": [
+0,
+2
+],
+"pandas.UInt64Index.transpose": [
+0,
+2
+],
+"pandas.UInt64Index.union": [
+0,
+2
+],
+"pandas.UInt64Index.unique": [
+0,
+2
+],
+"pandas.UInt64Index.value_counts": [
+0,
+2
+],
+"pandas.UInt64Index.values": [
+0,
+2
+],
+"pandas.UInt64Index.view": [
+0,
+2
+],
+"pandas.UInt64Index.where": [
+0,
+2
+],
+"pandas.UInt8Dtype.empty": [
+1,
+8
+],
+"pandas.UInt8Dtype.from_numpy_dtype": [
+2,
+8
+],
+"pandas.UInt8Dtype.index_class": [
+5,
+8
+],
+"pandas.annotations": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.T": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.all": [
+3,
+8
+],
+"pandas.arrays.ArrowExtensionArray.any": [
+3,
+8
+],
+"pandas.arrays.ArrowExtensionArray.argmax": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.argmin": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.argsort": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.astype": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.copy": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.count": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.delete": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.dropna": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.dtype": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.ArrowExtensionArray.equals": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.factorize": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.fillna": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.insert": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.ArrowExtensionArray.isin": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.isna": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.item": [
+7,
+8
+],
+"pandas.arrays.ArrowExtensionArray.kurt": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.map": [
+4,
+8
+],
+"pandas.arrays.ArrowExtensionArray.max": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.mean": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.median": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.min": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.nbytes": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.ndim": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.prod": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.ravel": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.repeat": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.reshape": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.round": [
+3,
+8
+],
+"pandas.arrays.ArrowExtensionArray.searchsorted": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.sem": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.shape": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.shift": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.size": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.skew": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.sort": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.std": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.sum": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.take": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.to_numpy": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.tolist": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.transpose": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.unique": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.value_counts": [
+2,
+8
+],
+"pandas.arrays.ArrowExtensionArray.var": [
+8,
+8
+],
+"pandas.arrays.ArrowExtensionArray.view": [
+2,
+8
+],
+"pandas.arrays.ArrowStringArray.all": [
+3,
+8
+],
+"pandas.arrays.ArrowStringArray.any": [
+3,
+8
+],
+"pandas.arrays.ArrowStringArray.count": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.ArrowStringArray.insert": [
+1,
+8
+],
+"pandas.arrays.ArrowStringArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.ArrowStringArray.item": [
+7,
+8
+],
+"pandas.arrays.ArrowStringArray.kurt": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.map": [
+4,
+8
+],
+"pandas.arrays.ArrowStringArray.max": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.mean": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.median": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.min": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.prod": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.reshape": [
+2,
+8
+],
+"pandas.arrays.ArrowStringArray.round": [
+3,
+8
+],
+"pandas.arrays.ArrowStringArray.sem": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.skew": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.sort": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.std": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.sum": [
+8,
+8
+],
+"pandas.arrays.ArrowStringArray.tolist": [
+1,
+8
+],
+"pandas.arrays.ArrowStringArray.var": [
+8,
+8
+],
+"pandas.arrays.BooleanArray.count": [
+8,
+8
+],
+"pandas.arrays.BooleanArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.BooleanArray.insert": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.BooleanArray.item": [
+7,
+8
+],
+"pandas.arrays.BooleanArray.kurt": [
+8,
+8
+],
+"pandas.arrays.BooleanArray.map": [
+4,
+8
+],
+"pandas.arrays.BooleanArray.max": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.mean": [
+3,
+8
+],
+"pandas.arrays.BooleanArray.median": [
+8,
+8
+],
+"pandas.arrays.BooleanArray.min": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.prod": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.reshape": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.round": [
+2,
+8
+],
+"pandas.arrays.BooleanArray.sem": [
+8,
+8
+],
+"pandas.arrays.BooleanArray.skew": [
+8,
+8
+],
+"pandas.arrays.BooleanArray.sort": [
+8,
+8
+],
+"pandas.arrays.BooleanArray.std": [
+3,
+8
+],
+"pandas.arrays.BooleanArray.sum": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.swapaxes": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.tolist": [
+1,
+8
+],
+"pandas.arrays.BooleanArray.var": [
+3,
+8
+],
+"pandas.arrays.Categorical.count": [
+8,
+8
+],
+"pandas.arrays.Categorical.duplicated": [
+5,
+8
+],
+"pandas.arrays.Categorical.interpolate": [
+4,
+8
+],
+"pandas.arrays.Categorical.is_dtype_equal": [
+0,
+2
+],
+"pandas.arrays.Categorical.item": [
+7,
+8
+],
+"pandas.arrays.Categorical.itemsize": [
+0,
+1
+],
+"pandas.arrays.Categorical.mode": [
+0,
+2
+],
+"pandas.arrays.Categorical.putmask": [
+0,
+0
+],
+"pandas.arrays.Categorical.replace": [
+0,
+2
+],
+"pandas.arrays.Categorical.round": [
+8,
+8
+],
+"pandas.arrays.Categorical.sort": [
+8,
+8
+],
+"pandas.arrays.Categorical.take_nd": [
+0,
+2
+],
+"pandas.arrays.Categorical.to_dense": [
+0,
+2
+],
+"pandas.arrays.Categorical.to_list": [
+0,
+6
+],
+"pandas.arrays.Categorical.where": [
+0,
+0
+],
+"pandas.arrays.DatetimeArray.as_unit": [
+3,
+8
+],
+"pandas.arrays.DatetimeArray.count": [
+8,
+8
+],
+"pandas.arrays.DatetimeArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.DatetimeArray.freq": [
+0,
+7
+],
+"pandas.arrays.DatetimeArray.freqstr": [
+0,
+7
+],
+"pandas.arrays.DatetimeArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.DatetimeArray.item": [
+7,
+8
+],
+"pandas.arrays.DatetimeArray.putmask": [
+0,
+0
+],
+"pandas.arrays.DatetimeArray.resolution": [
+0,
+7
+],
+"pandas.arrays.DatetimeArray.sort": [
+8,
+8
+],
+"pandas.arrays.DatetimeArray.to_perioddelta": [
+0,
+2
+],
+"pandas.arrays.DatetimeArray.tolist": [
+1,
+8
+],
+"pandas.arrays.DatetimeArray.unit": [
+3,
+8
+],
+"pandas.arrays.DatetimeArray.week": [
+0,
+2
+],
+"pandas.arrays.DatetimeArray.weekofyear": [
+0,
+2
+],
+"pandas.arrays.DatetimeArray.where": [
+0,
+0
+],
+"pandas.arrays.FloatingArray.all": [
+1,
+8
+],
+"pandas.arrays.FloatingArray.any": [
+1,
+8
+],
+"pandas.arrays.FloatingArray.count": [
+8,
+8
+],
+"pandas.arrays.FloatingArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.FloatingArray.insert": [
+1,
+8
+],
+"pandas.arrays.FloatingArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.FloatingArray.item": [
+7,
+8
+],
+"pandas.arrays.FloatingArray.kurt": [
+8,
+8
+],
+"pandas.arrays.FloatingArray.map": [
+4,
+8
+],
+"pandas.arrays.FloatingArray.mean": [
+3,
+8
+],
+"pandas.arrays.FloatingArray.median": [
+8,
+8
+],
+"pandas.arrays.FloatingArray.reshape": [
+1,
+8
+],
+"pandas.arrays.FloatingArray.sem": [
+8,
+8
+],
+"pandas.arrays.FloatingArray.skew": [
+8,
+8
+],
+"pandas.arrays.FloatingArray.sort": [
+8,
+8
+],
+"pandas.arrays.FloatingArray.std": [
+3,
+8
+],
+"pandas.arrays.FloatingArray.swapaxes": [
+1,
+8
+],
+"pandas.arrays.FloatingArray.tolist": [
+1,
+8
+],
+"pandas.arrays.FloatingArray.var": [
+3,
+8
+],
+"pandas.arrays.IntegerArray.all": [
+1,
+8
+],
+"pandas.arrays.IntegerArray.any": [
+1,
+8
+],
+"pandas.arrays.IntegerArray.count": [
+8,
+8
+],
+"pandas.arrays.IntegerArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.IntegerArray.insert": [
+1,
+8
+],
+"pandas.arrays.IntegerArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.IntegerArray.item": [
+7,
+8
+],
+"pandas.arrays.IntegerArray.kurt": [
+8,
+8
+],
+"pandas.arrays.IntegerArray.map": [
+4,
+8
+],
+"pandas.arrays.IntegerArray.mean": [
+3,
+8
+],
+"pandas.arrays.IntegerArray.median": [
+8,
+8
+],
+"pandas.arrays.IntegerArray.reshape": [
+1,
+8
+],
+"pandas.arrays.IntegerArray.sem": [
+8,
+8
+],
+"pandas.arrays.IntegerArray.skew": [
+8,
+8
+],
+"pandas.arrays.IntegerArray.sort": [
+8,
+8
+],
+"pandas.arrays.IntegerArray.std": [
+3,
+8
+],
+"pandas.arrays.IntegerArray.swapaxes": [
+1,
+8
+],
+"pandas.arrays.IntegerArray.tolist": [
+1,
+8
+],
+"pandas.arrays.IntegerArray.var": [
+3,
+8
+],
+"pandas.arrays.IntervalArray.count": [
+8,
+8
+],
+"pandas.arrays.IntervalArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.IntervalArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.IntervalArray.item": [
+7,
+8
+],
+"pandas.arrays.IntervalArray.map": [
+4,
+8
+],
+"pandas.arrays.IntervalArray.max": [
+1,
+8
+],
+"pandas.arrays.IntervalArray.min": [
+1,
+8
+],
+"pandas.arrays.IntervalArray.putmask": [
+0,
+0
+],
+"pandas.arrays.IntervalArray.round": [
+8,
+8
+],
+"pandas.arrays.IntervalArray.sort": [
+8,
+8
+],
+"pandas.arrays.IntervalArray.tolist": [
+1,
+8
+],
+"pandas.arrays.NumpyExtensionArray": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.T": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.all": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.any": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.argmax": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.argmin": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.argsort": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.astype": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.copy": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.count": [
+8,
+8
+],
+"pandas.arrays.NumpyExtensionArray.delete": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.dropna": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.dtype": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.NumpyExtensionArray.equals": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.factorize": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.fillna": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.insert": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.isin": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.isna": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.item": [
+7,
+8
+],
+"pandas.arrays.NumpyExtensionArray.kurt": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.map": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.max": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.mean": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.median": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.min": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.nbytes": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.ndim": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.prod": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.ravel": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.repeat": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.reshape": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.round": [
+8,
+8
+],
+"pandas.arrays.NumpyExtensionArray.searchsorted": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.sem": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.shape": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.shift": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.size": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.skew": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.sort": [
+8,
+8
+],
+"pandas.arrays.NumpyExtensionArray.std": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.sum": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.swapaxes": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.take": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.to_numpy": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.tolist": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.transpose": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.unique": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.value_counts": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.var": [
+4,
+8
+],
+"pandas.arrays.NumpyExtensionArray.view": [
+4,
+8
+],
+"pandas.arrays.PandasArray": [
+0,
+3
+],
+"pandas.arrays.PandasArray.T": [
+0,
+3
+],
+"pandas.arrays.PandasArray.all": [
+0,
+3
+],
+"pandas.arrays.PandasArray.any": [
+0,
+3
+],
+"pandas.arrays.PandasArray.argmax": [
+0,
+3
+],
+"pandas.arrays.PandasArray.argmin": [
+0,
+3
+],
+"pandas.arrays.PandasArray.argsort": [
+0,
+3
+],
+"pandas.arrays.PandasArray.astype": [
+0,
+3
+],
+"pandas.arrays.PandasArray.copy": [
+0,
+3
+],
+"pandas.arrays.PandasArray.delete": [
+0,
+3
+],
+"pandas.arrays.PandasArray.dropna": [
+0,
+3
+],
+"pandas.arrays.PandasArray.dtype": [
+0,
+3
+],
+"pandas.arrays.PandasArray.equals": [
+0,
+3
+],
+"pandas.arrays.PandasArray.factorize": [
+0,
+3
+],
+"pandas.arrays.PandasArray.fillna": [
+0,
+3
+],
+"pandas.arrays.PandasArray.insert": [
+0,
+3
+],
+"pandas.arrays.PandasArray.isin": [
+0,
+3
+],
+"pandas.arrays.PandasArray.isna": [
+0,
+3
+],
+"pandas.arrays.PandasArray.kurt": [
+0,
+3
+],
+"pandas.arrays.PandasArray.max": [
+0,
+3
+],
+"pandas.arrays.PandasArray.mean": [
+0,
+3
+],
+"pandas.arrays.PandasArray.median": [
+0,
+3
+],
+"pandas.arrays.PandasArray.min": [
+0,
+3
+],
+"pandas.arrays.PandasArray.nbytes": [
+0,
+3
+],
+"pandas.arrays.PandasArray.ndim": [
+0,
+3
+],
+"pandas.arrays.PandasArray.prod": [
+0,
+3
+],
+"pandas.arrays.PandasArray.putmask": [
+0,
+0
+],
+"pandas.arrays.PandasArray.ravel": [
+0,
+3
+],
+"pandas.arrays.PandasArray.repeat": [
+0,
+3
+],
+"pandas.arrays.PandasArray.reshape": [
+0,
+3
+],
+"pandas.arrays.PandasArray.searchsorted": [
+0,
+3
+],
+"pandas.arrays.PandasArray.sem": [
+0,
+3
+],
+"pandas.arrays.PandasArray.shape": [
+0,
+3
+],
+"pandas.arrays.PandasArray.shift": [
+0,
+3
+],
+"pandas.arrays.PandasArray.size": [
+0,
+3
+],
+"pandas.arrays.PandasArray.skew": [
+0,
+3
+],
+"pandas.arrays.PandasArray.std": [
+0,
+3
+],
+"pandas.arrays.PandasArray.sum": [
+0,
+3
+],
+"pandas.arrays.PandasArray.swapaxes": [
+0,
+3
+],
+"pandas.arrays.PandasArray.take": [
+0,
+3
+],
+"pandas.arrays.PandasArray.to_numpy": [
+0,
+3
+],
+"pandas.arrays.PandasArray.tolist": [
+1,
+3
+],
+"pandas.arrays.PandasArray.transpose": [
+0,
+3
+],
+"pandas.arrays.PandasArray.unique": [
+0,
+3
+],
+"pandas.arrays.PandasArray.value_counts": [
+0,
+3
+],
+"pandas.arrays.PandasArray.var": [
+0,
+3
+],
+"pandas.arrays.PandasArray.view": [
+0,
+3
+],
+"pandas.arrays.PandasArray.where": [
+0,
+0
+],
+"pandas.arrays.PeriodArray.count": [
+8,
+8
+],
+"pandas.arrays.PeriodArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.PeriodArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.PeriodArray.item": [
+7,
+8
+],
+"pandas.arrays.PeriodArray.putmask": [
+0,
+0
+],
+"pandas.arrays.PeriodArray.resolution": [
+0,
+7
+],
+"pandas.arrays.PeriodArray.round": [
+8,
+8
+],
+"pandas.arrays.PeriodArray.sort": [
+8,
+8
+],
+"pandas.arrays.PeriodArray.tolist": [
+1,
+8
+],
+"pandas.arrays.PeriodArray.where": [
+0,
+0
+],
+"pandas.arrays.SparseArray.count": [
+8,
+8
+],
+"pandas.arrays.SparseArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.SparseArray.from_indices": [
+8,
+8
+],
+"pandas.arrays.SparseArray.insert": [
+1,
+8
+],
+"pandas.arrays.SparseArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.SparseArray.item": [
+7,
+8
+],
+"pandas.arrays.SparseArray.kurt": [
+8,
+8
+],
+"pandas.arrays.SparseArray.median": [
+8,
+8
+],
+"pandas.arrays.SparseArray.memory_usage": [
+8,
+8
+],
+"pandas.arrays.SparseArray.prod": [
+8,
+8
+],
+"pandas.arrays.SparseArray.round": [
+8,
+8
+],
+"pandas.arrays.SparseArray.sem": [
+8,
+8
+],
+"pandas.arrays.SparseArray.skew": [
+8,
+8
+],
+"pandas.arrays.SparseArray.sort": [
+8,
+8
+],
+"pandas.arrays.SparseArray.std": [
+8,
+8
+],
+"pandas.arrays.SparseArray.tolist": [
+1,
+8
+],
+"pandas.arrays.SparseArray.var": [
+8,
+8
+],
+"pandas.arrays.StringArray.count": [
+8,
+8
+],
+"pandas.arrays.StringArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.StringArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.StringArray.item": [
+7,
+8
+],
+"pandas.arrays.StringArray.map": [
+4,
+8
+],
+"pandas.arrays.StringArray.putmask": [
+0,
+0
+],
+"pandas.arrays.StringArray.round": [
+8,
+8
+],
+"pandas.arrays.StringArray.sort": [
+8,
+8
+],
+"pandas.arrays.StringArray.tolist": [
+1,
+8
+],
+"pandas.arrays.StringArray.where": [
+0,
+0
+],
+"pandas.arrays.TimedeltaArray.as_unit": [
+3,
+8
+],
+"pandas.arrays.TimedeltaArray.count": [
+8,
+8
+],
+"pandas.arrays.TimedeltaArray.days_docstring": [
+4,
+8
+],
+"pandas.arrays.TimedeltaArray.duplicated": [
+5,
+8
+],
+"pandas.arrays.TimedeltaArray.freq": [
+0,
+7
+],
+"pandas.arrays.TimedeltaArray.freqstr": [
+0,
+7
+],
+"pandas.arrays.TimedeltaArray.interpolate": [
+4,
+8
+],
+"pandas.arrays.TimedeltaArray.item": [
+7,
+8
+],
+"pandas.arrays.TimedeltaArray.microseconds_docstring": [
+4,
+8
+],
+"pandas.arrays.TimedeltaArray.nanoseconds_docstring": [
+4,
+8
+],
+"pandas.arrays.TimedeltaArray.putmask": [
+0,
+0
+],
+"pandas.arrays.TimedeltaArray.resolution": [
+0,
+7
+],
+"pandas.arrays.TimedeltaArray.seconds_docstring": [
+4,
+8
+],
+"pandas.arrays.TimedeltaArray.sort": [
+8,
+8
+],
+"pandas.arrays.TimedeltaArray.tolist": [
+1,
+8
+],
+"pandas.arrays.TimedeltaArray.unit": [
+3,
+8
+],
+"pandas.arrays.TimedeltaArray.where": [
+0,
+0
+],
+"pandas.col": [
+7,
+8
+],
+"pandas.errors.AbstractMethodError.add_note": [
+2,
+8
+],
+"pandas.errors.AccessorRegistrationWarning": [
+0,
+3
+],
+"pandas.errors.AccessorRegistrationWarning.add_note": [
+2,
+3
+],
+"pandas.errors.AccessorRegistrationWarning.args": [
+0,
+3
+],
+"pandas.errors.AccessorRegistrationWarning.with_traceback": [
+0,
+3
+],
+"pandas.errors.AttributeConflictWarning": [
+2,
+8
+],
+"pandas.errors.AttributeConflictWarning.add_note": [
+2,
+8
+],
+"pandas.errors.AttributeConflictWarning.args": [
+2,
+8
+],
+"pandas.errors.AttributeConflictWarning.with_traceback": [
+2,
+8
+],
+"pandas.errors.CSSWarning": [
+2,
+8
+],
+"pandas.errors.CSSWarning.add_note": [
+2,
+8
+],
+"pandas.errors.CSSWarning.args": [
+2,
+8
+],
+"pandas.errors.CSSWarning.with_traceback": [
+2,
+8
+],
+"pandas.errors.CategoricalConversionWarning": [
+2,
+8
+],
+"pandas.errors.CategoricalConversionWarning.add_note": [
+2,
+8
+],
+"pandas.errors.CategoricalConversionWarning.args": [
+2,
+8
+],
+"pandas.errors.CategoricalConversionWarning.with_traceback": [
+2,
+8
+],
+"pandas.errors.ChainedAssignmentError": [
+3,
+8
+],
+"pandas.errors.ChainedAssignmentError.add_note": [
+3,
+8
+],
+"pandas.errors.ChainedAssignmentError.args": [
+3,
+8
+],
+"pandas.errors.ChainedAssignmentError.with_traceback": [
+3,
+8
+],
+"pandas.errors.ClosedFileError": [
+2,
+8
+],
+"pandas.errors.ClosedFileError.add_note": [
+2,
+8
+],
+"pandas.errors.ClosedFileError.args": [
+2,
+8
+],
+"pandas.errors.ClosedFileError.with_traceback": [
+2,
+8
+],
+"pandas.errors.DataError": [
+2,
+8
+],
+"pandas.errors.DataError.add_note": [
+2,
+8
+],
+"pandas.errors.DataError.args": [
+2,
+8
+],
+"pandas.errors.DataError.with_traceback": [
+2,
+8
+],
+"pandas.errors.DatabaseError": [
+2,
+8
+],
+"pandas.errors.DatabaseError.add_note": [
+2,
+8
+],
+"pandas.errors.DatabaseError.args": [
+2,
+8
+],
+"pandas.errors.DatabaseError.characters_written": [
+2,
+8
+],
+"pandas.errors.DatabaseError.errno": [
+2,
+8
+],
+"pandas.errors.DatabaseError.filename": [
+2,
+8
+],
+"pandas.errors.DatabaseError.filename2": [
+2,
+8
+],
+"pandas.errors.DatabaseError.strerror": [
+2,
+8
+],
+"pandas.errors.DatabaseError.with_traceback": [
+2,
+8
+],
+"pandas.errors.DtypeWarning.add_note": [
+2,
+8
+],
+"pandas.errors.DuplicateLabelError.add_note": [
+2,
+8
+],
+"pandas.errors.EmptyDataError.add_note": [
+2,
+8
+],
+"pandas.errors.IncompatibilityWarning": [
+2,
+8
+],
+"pandas.errors.IncompatibilityWarning.add_note": [
+2,
+8
+],
+"pandas.errors.IncompatibilityWarning.args": [
+2,
+8
+],
+"pandas.errors.IncompatibilityWarning.with_traceback": [
+2,
+8
+],
+"pandas.errors.IncompatibleFrequency": [
+7,
+8
+],
+"pandas.errors.IncompatibleFrequency.add_note": [
+7,
+8
+],
+"pandas.errors.IncompatibleFrequency.args": [
+7,
+8
+],
+"pandas.errors.IncompatibleFrequency.with_traceback": [
+7,
+8
+],
+"pandas.errors.IndexingError": [
+2,
+8
+],
+"pandas.errors.IndexingError.add_note": [
+2,
+8
+],
+"pandas.errors.IndexingError.args": [
+2,
+8
+],
+"pandas.errors.IndexingError.with_traceback": [
+2,
+8
+],
+"pandas.errors.IntCastingNaNError.add_note": [
+2,
+8
+],
+"pandas.errors.InvalidColumnName": [
+2,
+8
+],
+"pandas.errors.InvalidColumnName.add_note": [
+2,
+8
+],
+"pandas.errors.InvalidColumnName.args": [
+2,
+8
+],
+"pandas.errors.InvalidColumnName.with_traceback": [
+2,
+8
+],
+"pandas.errors.InvalidComparison": [
+3,
+8
+],
+"pandas.errors.InvalidComparison.add_note": [
+3,
+8
+],
+"pandas.errors.InvalidComparison.args": [
+3,
+8
+],
+"pandas.errors.InvalidComparison.with_traceback": [
+3,
+8
+],
+"pandas.errors.InvalidIndexError.add_note": [
+2,
+8
+],
+"pandas.errors.InvalidVersion": [
+3,
+8
+],
+"pandas.errors.InvalidVersion.add_note": [
+3,
+8
+],
+"pandas.errors.InvalidVersion.args": [
+3,
+8
+],
+"pandas.errors.InvalidVersion.with_traceback": [
+3,
+8
+],
+"pandas.errors.LossySetitemError": [
+3,
+8
+],
+"pandas.errors.LossySetitemError.add_note": [
+3,
+8
+],
+"pandas.errors.LossySetitemError.args": [
+3,
+8
+],
+"pandas.errors.LossySetitemError.with_traceback": [
+3,
+8
+],
+"pandas.errors.MergeError.add_note": [
+2,
+8
+],
+"pandas.errors.NoBufferPresent": [
+3,
+8
+],
+"pandas.errors.NoBufferPresent.add_note": [
+3,
+8
+],
+"pandas.errors.NoBufferPresent.args": [
+3,
+8
+],
+"pandas.errors.NoBufferPresent.with_traceback": [
+3,
+8
+],
+"pandas.errors.NullFrequencyError.add_note": [
+2,
+8
+],
+"pandas.errors.NumExprClobberingError": [
+2,
+8
+],
+"pandas.errors.NumExprClobberingError.add_note": [
+2,
+8
+],
+"pandas.errors.NumExprClobberingError.args": [
+2,
+8
+],
+"pandas.errors.NumExprClobberingError.name": [
+2,
+8
+],
+"pandas.errors.NumExprClobberingError.with_traceback": [
+2,
+8
+],
+"pandas.errors.NumbaUtilError.add_note": [
+2,
+8
+],
+"pandas.errors.OptionError.add_note": [
+2,
+8
+],
+"pandas.errors.OutOfBoundsDatetime.add_note": [
+2,
+8
+],
+"pandas.errors.OutOfBoundsTimedelta.add_note": [
+2,
+8
+],
+"pandas.errors.Pandas4Warning": [
+7,
+8
+],
+"pandas.errors.Pandas4Warning.add_note": [
+7,
+8
+],
+"pandas.errors.Pandas4Warning.args": [
+7,
+8
+],
+"pandas.errors.Pandas4Warning.version": [
+7,
+8
+],
+"pandas.errors.Pandas4Warning.with_traceback": [
+7,
+8
+],
+"pandas.errors.Pandas5Warning": [
+7,
+8
+],
+"pandas.errors.Pandas5Warning.add_note": [
+7,
+8
+],
+"pandas.errors.Pandas5Warning.args": [
+7,
+8
+],
+"pandas.errors.Pandas5Warning.version": [
+7,
+8
+],
+"pandas.errors.Pandas5Warning.with_traceback": [
+7,
+8
+],
+"pandas.errors.PandasChangeWarning": [
+7,
+8
+],
+"pandas.errors.PandasChangeWarning.add_note": [
+7,
+8
+],
+"pandas.errors.PandasChangeWarning.args": [
+7,
+8
+],
+"pandas.errors.PandasChangeWarning.version": [
+7,
+8
+],
+"pandas.errors.PandasChangeWarning.with_traceback": [
+7,
+8
+],
+"pandas.errors.PandasDeprecationWarning": [
+7,
+8
+],
+"pandas.errors.PandasDeprecationWarning.add_note": [
+7,
+8
+],
+"pandas.errors.PandasDeprecationWarning.args": [
+7,
+8
+],
+"pandas.errors.PandasDeprecationWarning.version": [
+7,
+8
+],
+"pandas.errors.PandasDeprecationWarning.with_traceback": [
+7,
+8
+],
+"pandas.errors.PandasFutureWarning": [
+7,
+8
+],
+"pandas.errors.PandasFutureWarning.add_note": [
+7,
+8
+],
+"pandas.errors.PandasFutureWarning.args": [
+7,
+8
+],
+"pandas.errors.PandasFutureWarning.version": [
+7,
+8
+],
+"pandas.errors.PandasFutureWarning.with_traceback": [
+7,
+8
+],
+"pandas.errors.PandasPendingDeprecationWarning": [
+7,
+8
+],
+"pandas.errors.PandasPendingDeprecationWarning.add_note": [
+7,
+8
+],
+"pandas.errors.PandasPendingDeprecationWarning.args": [
+7,
+8
+],
+"pandas.errors.PandasPendingDeprecationWarning.version": [
+7,
+8
+],
+"pandas.errors.PandasPendingDeprecationWarning.with_traceback": [
+7,
+8
+],
+"pandas.errors.ParserError.add_note": [
+2,
+8
+],
+"pandas.errors.ParserWarning.add_note": [
+2,
+8
+],
+"pandas.errors.PerformanceWarning.add_note": [
+2,
+8
+],
+"pandas.errors.PossibleDataLossError": [
+2,
+8
+],
+"pandas.errors.PossibleDataLossError.add_note": [
+2,
+8
+],
+"pandas.errors.PossibleDataLossError.args": [
+2,
+8
+],
+"pandas.errors.PossibleDataLossError.with_traceback": [
+2,
+8
+],
+"pandas.errors.PossiblePrecisionLoss": [
+2,
+8
+],
+"pandas.errors.PossiblePrecisionLoss.add_note": [
+2,
+8
+],
+"pandas.errors.PossiblePrecisionLoss.args": [
+2,
+8
+],
+"pandas.errors.PossiblePrecisionLoss.with_traceback": [
+2,
+8
+],
+"pandas.errors.PyperclipException": [
+2,
+8
+],
+"pandas.errors.PyperclipException.add_note": [
+2,
+8
+],
+"pandas.errors.PyperclipException.args": [
+2,
+8
+],
+"pandas.errors.PyperclipException.with_traceback": [
+2,
+8
+],
+"pandas.errors.PyperclipWindowsException": [
+2,
+8
+],
+"pandas.errors.PyperclipWindowsException.add_note": [
+2,
+8
+],
+"pandas.errors.PyperclipWindowsException.args": [
+2,
+8
+],
+"pandas.errors.PyperclipWindowsException.with_traceback": [
+2,
+8
+],
+"pandas.errors.SettingWithCopyError": [
+2,
+6
+],
+"pandas.errors.SettingWithCopyError.add_note": [
+2,
+6
+],
+"pandas.errors.SettingWithCopyError.args": [
+2,
+6
+],
+"pandas.errors.SettingWithCopyError.with_traceback": [
+2,
+6
+],
+"pandas.errors.SettingWithCopyWarning": [
+2,
+6
+],
+"pandas.errors.SettingWithCopyWarning.add_note": [
+2,
+6
+],
+"pandas.errors.SettingWithCopyWarning.args": [
+2,
+6
+],
+"pandas.errors.SettingWithCopyWarning.with_traceback": [
+2,
+6
+],
+"pandas.errors.SpecificationError": [
+2,
+8
+],
+"pandas.errors.SpecificationError.add_note": [
+2,
+8
+],
+"pandas.errors.SpecificationError.args": [
+2,
+8
+],
+"pandas.errors.SpecificationError.with_traceback": [
+2,
+8
+],
+"pandas.errors.UndefinedVariableError": [
+2,
+8
+],
+"pandas.errors.UndefinedVariableError.add_note": [
+2,
+8
+],
+"pandas.errors.UndefinedVariableError.args": [
+2,
+8
+],
+"pandas.errors.UndefinedVariableError.name": [
+2,
+8
+],
+"pandas.errors.UndefinedVariableError.with_traceback": [
+2,
+8
+],
+"pandas.errors.UnsortedIndexError.add_note": [
+2,
+8
+],
+"pandas.errors.UnsupportedFunctionCall.add_note": [
+2,
+8
+],
+"pandas.errors.ValueLabelTypeMismatch": [
+2,
+8
+],
+"pandas.errors.ValueLabelTypeMismatch.add_note": [
+2,
+8
+],
+"pandas.errors.ValueLabelTypeMismatch.args": [
+2,
+8
+],
+"pandas.errors.ValueLabelTypeMismatch.with_traceback": [
+2,
+8
+],
+"pandas.errors.annotations": [
+2,
+8
+],
+"pandas.from_dummies": [
+2,
+8
+],
+"pandas.io.TYPE_CHECKING": [
+1,
+8
+],
+"pandas.read_gbq": [
+0,
+6
+],
+"pandas.read_iceberg": [
+7,
+8
+],
+"pandas.tseries.TYPE_CHECKING": [
+1,
+8
+],
+"pandas.util.Appender": [
+0,
+3
+],
+"pandas.util.Substitution": [
+0,
+3
+],
+"pandas.util.Substitution.update": [
+0,
+3
+],
+"pandas.util.cache_readonly": [
+0,
+3
+],
+"pandas.util.cache_readonly.fget": [
+1,
+3
+],
+"pandas.util.cache_readonly.func": [
+0,
+0
+],
+"pandas.util.cache_readonly.name": [
+0,
+3
+],
+"pandas.util.capitalize_first_letter": [
+5,
+6
+],
+"pandas.value_counts": [
+0,
+6
+]
+},
+"target": "pandas",
+"versions": [
+"1.3",
+"1.4",
+"1.5",
+"2.0",
+"2.1",
+"2.2",
+"2.3",
+"3.0",
+"3.1"
+]
+}

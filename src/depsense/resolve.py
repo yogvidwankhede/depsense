@@ -9,12 +9,22 @@ import re
 import sys
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from functools import cache
 from pathlib import Path
 
 from packaging.version import Version
 
 from .analyzer import Analysis, analyze_source
-from .knowledge import IMPORT_TO_PACKAGE, NEW_STDLIB, PYTHON, PYTHON_CAPS, REMOVED_STDLIB, REMOVED_STDLIB_NOTES, RULES
+from .generated import all_rules
+from .knowledge import (
+    IMPORT_TO_PACKAGE,
+    NEW_STDLIB,
+    PYTHON,
+    PYTHON_CAPS,
+    REMOVED_STDLIB,
+    REMOVED_STDLIB_NOTES,
+    Rule,
+)
 from .pypi import PyPIClient, PyPIError
 from .sources import Source, iter_project_files, load_file, local_module_names
 
@@ -114,8 +124,28 @@ def _is_local(module: str, script_dir: Path | None, local_names: set[str]) -> bo
     return (script_dir / f"{module}.py").exists() or (script_dir / module).is_dir()
 
 
-def _matches(path: str, rule_path: str) -> bool:
-    return path == rule_path or path.startswith(rule_path + ".")
+@dataclass
+class _Index:
+    paths: dict[str, list[tuple[int, Rule]]] = field(default_factory=dict)
+    keywords: dict[tuple[str, str], list[tuple[int, Rule]]] = field(default_factory=dict)
+    methods: dict[str, list[tuple[int, Rule]]] = field(default_factory=dict)
+    attrs: dict[str, list[tuple[int, Rule]]] = field(default_factory=dict)
+
+
+@cache
+def _rule_index() -> _Index:
+    """Rules keyed for O(1) lookup: there are thousands once generated rules are loaded."""
+    idx = _Index()
+    for i, r in enumerate(all_rules()):
+        if r.kind == "path":
+            idx.paths.setdefault(r.match, []).append((i, r))
+        elif r.kind == "keyword":
+            idx.keywords.setdefault((r.match, r.keyword or ""), []).append((i, r))
+        elif r.kind == "method":
+            idx.methods.setdefault(r.match, []).append((i, r))
+        else:
+            idx.attrs.setdefault(r.match, []).append((i, r))
+    return idx
 
 
 def resolve(
@@ -164,7 +194,7 @@ def collect(
     allowed = {"high"} if min_confidence == "high" else {"high", "medium"}
     seen: set[tuple[int, int]] = set()  # (rule index, line) dedupe
 
-    def hit(i: int, rule, line: int) -> None:
+    def hit(i: int, rule: Rule, line: int) -> None:
         if rule.confidence not in allowed or (i, line) in seen:
             return
         seen.add((i, line))
@@ -176,21 +206,21 @@ def collect(
         if pkg is not None:
             pkg.bounds.add(ev)
 
-    for i, rule in enumerate(RULES):
-        if rule.kind == "path":
-            for path, line in analysis.paths:
-                if _matches(path, rule.match):
-                    hit(i, rule, line)
-        elif rule.kind == "keyword":
-            for path, kws, line in analysis.calls:
-                if path == rule.match and rule.keyword in kws:
-                    hit(i, rule, line)
-        else:
-            if rule.gate and rule.gate not in analysis.imports:
-                continue
-            source = analysis.methods if rule.kind == "method" else analysis.attrs
-            for name, line in source:
-                if name == rule.match:
+    idx = _rule_index()
+    for path, line in analysis.paths:
+        parts = path.split(".")
+        for n in range(1, len(parts) + 1):  # a rule on `numpy.compat` matches `numpy.compat.py3k`
+            for i, rule in idx.paths.get(".".join(parts[:n]), ()):
+                hit(i, rule, line)
+    for path, kws, line in analysis.calls:
+        for kw in kws:
+            for i, rule in idx.keywords.get((path, kw), ()):
+                hit(i, rule, line)
+    for kind, source in (("method", analysis.methods), ("attr", analysis.attrs)):
+        table = idx.methods if kind == "method" else idx.attrs
+        for name, line in source:
+            for i, rule in table.get(name, ()):
+                if not rule.gate or rule.gate in analysis.imports:
                     hit(i, rule, line)
 
     return Requirements(python, list(packages.values()), local)

@@ -1,0 +1,14507 @@
+{
+"attrs": {},
+"kind": "python",
+"kwargs": {
+"argparse.Action": {
+"deprecated": [
+5,
+7
+]
+},
+"argparse.ArgumentDefaultsHelpFormatter": {
+"color": [
+6,
+6
+]
+},
+"argparse.ArgumentParser": {
+"color": [
+6,
+7
+],
+"exit_on_error": [
+1,
+7
+],
+"suggest_on_error": [
+6,
+7
+]
+},
+"argparse.BooleanOptionalAction": {
+"choices": [
+1,
+5
+],
+"deprecated": [
+5,
+7
+],
+"metavar": [
+1,
+5
+],
+"type": [
+1,
+5
+]
+},
+"argparse.HelpFormatter": {
+"color": [
+6,
+6
+]
+},
+"argparse.MetavarTypeHelpFormatter": {
+"color": [
+6,
+6
+]
+},
+"argparse.RawDescriptionHelpFormatter": {
+"color": [
+6,
+6
+]
+},
+"argparse.RawTextHelpFormatter": {
+"color": [
+6,
+6
+]
+},
+"ast.dump": {
+"color": [
+7,
+7
+],
+"indent": [
+1,
+7
+],
+"show_empty": [
+5,
+7
+]
+},
+"ast.main": {
+"args": [
+6,
+7
+]
+},
+"ast.parse": {
+"module": [
+7,
+7
+],
+"optimize": [
+5,
+7
+]
+},
+"asyncio.BoundedSemaphore": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.Condition": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.Event": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.LifoQueue": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.Lock": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.PriorityQueue": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.Queue": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.Semaphore": {
+"loop": [
+0,
+2
+]
+},
+"asyncio.Server": {
+"ssl_shutdown_timeout": [
+3,
+7
+]
+},
+"asyncio.Task": {
+"context": [
+3,
+7
+],
+"eager_start": [
+4,
+7
+]
+},
+"asyncio.as_completed": {
+"loop": [
+0,
+1
+]
+},
+"asyncio.gather": {
+"loop": [
+0,
+1
+]
+},
+"asyncio.run": {
+"loop_factory": [
+4,
+7
+]
+},
+"asyncio.shield": {
+"loop": [
+0,
+1
+]
+},
+"asyncio.sleep": {
+"loop": [
+0,
+1
+]
+},
+"asyncio.wait": {
+"loop": [
+0,
+1
+]
+},
+"asyncio.wait_for": {
+"loop": [
+0,
+1
+]
+},
+"base64.a85decode": {
+"canonical": [
+7,
+7
+]
+},
+"base64.b16decode": {
+"ignorechars": [
+7,
+7
+]
+},
+"base64.b16encode": {
+"wrapcol": [
+7,
+7
+]
+},
+"base64.b32decode": {
+"canonical": [
+7,
+7
+],
+"ignorechars": [
+7,
+7
+],
+"padded": [
+7,
+7
+]
+},
+"base64.b32encode": {
+"padded": [
+7,
+7
+],
+"wrapcol": [
+7,
+7
+]
+},
+"base64.b32hexdecode": {
+"canonical": [
+7,
+7
+],
+"ignorechars": [
+7,
+7
+],
+"padded": [
+7,
+7
+]
+},
+"base64.b32hexencode": {
+"padded": [
+7,
+7
+],
+"wrapcol": [
+7,
+7
+]
+},
+"base64.b64decode": {
+"canonical": [
+7,
+7
+],
+"ignorechars": [
+7,
+7
+],
+"padded": [
+7,
+7
+]
+},
+"base64.b64encode": {
+"padded": [
+7,
+7
+],
+"wrapcol": [
+7,
+7
+]
+},
+"base64.b85decode": {
+"canonical": [
+7,
+7
+],
+"ignorechars": [
+7,
+7
+]
+},
+"base64.b85encode": {
+"wrapcol": [
+7,
+7
+]
+},
+"base64.urlsafe_b64decode": {
+"padded": [
+7,
+7
+]
+},
+"base64.urlsafe_b64encode": {
+"padded": [
+7,
+7
+]
+},
+"base64.z85decode": {
+"canonical": [
+7,
+7
+],
+"ignorechars": [
+7,
+7
+]
+},
+"base64.z85encode": {
+"pad": [
+7,
+7
+],
+"wrapcol": [
+7,
+7
+]
+},
+"bdb.Bdb": {
+"backend": [
+6,
+7
+]
+},
+"bdb.Tdb": {
+"backend": [
+6,
+7
+]
+},
+"binascii.a2b_hex": {
+"ignorechars": [
+7,
+7
+]
+},
+"binascii.b2a_base64": {
+"alphabet": [
+7,
+7
+],
+"padded": [
+7,
+7
+],
+"wrapcol": [
+7,
+7
+]
+},
+"binascii.unhexlify": {
+"ignorechars": [
+7,
+7
+]
+},
+"builtins.compile": {
+"module": [
+7,
+7
+]
+},
+"builtins.eval": {
+"globals": [
+5,
+7
+],
+"locals": [
+5,
+7
+]
+},
+"builtins.exec": {
+"closure": [
+3,
+7
+],
+"globals": [
+5,
+7
+],
+"locals": [
+5,
+7
+]
+},
+"bz2.BZ2File": {
+"buffering": [
+0,
+0
+]
+},
+"code.InteractiveConsole": {
+"local_exit": [
+5,
+7
+]
+},
+"code.interact": {
+"local_exit": [
+5,
+7
+]
+},
+"codeop.compile_command": {
+"flags": [
+6,
+7
+]
+},
+"compileall.compile_dir": {
+"hardlink_dupes": [
+1,
+7
+],
+"limit_sl_dest": [
+1,
+7
+],
+"prependdir": [
+1,
+7
+],
+"stripdir": [
+1,
+7
+]
+},
+"compileall.compile_file": {
+"hardlink_dupes": [
+1,
+7
+],
+"limit_sl_dest": [
+1,
+7
+],
+"prependdir": [
+1,
+7
+],
+"stripdir": [
+1,
+7
+]
+},
+"configparser.ConfigParser": {
+"allow_unnamed_section": [
+5,
+7
+]
+},
+"configparser.ParsingError": {
+"filename": [
+0,
+3
+]
+},
+"configparser.RawConfigParser": {
+"allow_unnamed_section": [
+5,
+7
+]
+},
+"dataclasses.Field": {
+"doc": [
+6,
+7
+],
+"kw_only": [
+2,
+7
+]
+},
+"dataclasses.dataclass": {
+"kw_only": [
+2,
+7
+],
+"match_args": [
+2,
+7
+],
+"slots": [
+2,
+7
+],
+"weakref_slot": [
+3,
+7
+]
+},
+"dataclasses.field": {
+"doc": [
+6,
+7
+],
+"kw_only": [
+2,
+7
+]
+},
+"dataclasses.make_dataclass": {
+"decorator": [
+6,
+7
+],
+"kw_only": [
+2,
+7
+],
+"match_args": [
+2,
+7
+],
+"module": [
+4,
+7
+],
+"slots": [
+2,
+7
+],
+"weakref_slot": [
+3,
+7
+]
+},
+"difflib.unified_diff": {
+"color": [
+7,
+7
+]
+},
+"dis.Bytecode": {
+"adaptive": [
+3,
+7
+],
+"show_caches": [
+3,
+7
+],
+"show_offsets": [
+5,
+7
+],
+"show_positions": [
+6,
+7
+]
+},
+"dis.Formatter": {
+"show_positions": [
+6,
+7
+]
+},
+"dis.Instruction": {
+"cache_info": [
+5,
+7
+],
+"is_jump_target": [
+0,
+4
+],
+"label": [
+5,
+7
+],
+"line_number": [
+5,
+7
+],
+"positions": [
+3,
+7
+],
+"start_offset": [
+5,
+7
+]
+},
+"dis.dis": {
+"adaptive": [
+3,
+7
+],
+"show_caches": [
+3,
+7
+],
+"show_offsets": [
+5,
+7
+],
+"show_positions": [
+6,
+7
+]
+},
+"dis.disassemble": {
+"adaptive": [
+3,
+7
+],
+"show_caches": [
+3,
+7
+],
+"show_offsets": [
+5,
+7
+],
+"show_positions": [
+6,
+7
+]
+},
+"dis.disco": {
+"adaptive": [
+3,
+7
+],
+"show_caches": [
+3,
+7
+],
+"show_offsets": [
+5,
+7
+],
+"show_positions": [
+6,
+7
+]
+},
+"dis.distb": {
+"adaptive": [
+3,
+7
+],
+"show_caches": [
+3,
+7
+],
+"show_offsets": [
+5,
+7
+],
+"show_positions": [
+6,
+7
+]
+},
+"dis.get_instructions": {
+"adaptive": [
+3,
+7
+],
+"show_caches": [
+3,
+7
+]
+},
+"dis.main": {
+"args": [
+4,
+7
+]
+},
+"doctest.TestResults": {
+"skipped": [
+5,
+7
+]
+},
+"enum.Enum": {
+"boundary": [
+3,
+7
+],
+"value": [
+0,
+3
+]
+},
+"enum.EnumCheck": {
+"boundary": [
+3,
+3
+],
+"module": [
+3,
+3
+],
+"names": [
+3,
+3
+],
+"qualname": [
+3,
+3
+],
+"start": [
+3,
+3
+],
+"type": [
+3,
+3
+],
+"value": [
+3,
+3
+]
+},
+"enum.Flag": {
+"boundary": [
+3,
+7
+],
+"value": [
+0,
+3
+]
+},
+"enum.FlagBoundary": {
+"boundary": [
+3,
+3
+],
+"module": [
+3,
+3
+],
+"names": [
+3,
+3
+],
+"qualname": [
+3,
+3
+],
+"start": [
+3,
+3
+],
+"type": [
+3,
+3
+],
+"value": [
+3,
+3
+]
+},
+"enum.IntEnum": {
+"boundary": [
+3,
+7
+],
+"value": [
+0,
+3
+]
+},
+"enum.IntFlag": {
+"boundary": [
+3,
+7
+],
+"value": [
+0,
+3
+]
+},
+"enum.ReprEnum": {
+"value": [
+3,
+3
+]
+},
+"enum.StrEnum": {
+"value": [
+3,
+3
+]
+},
+"enum.auto": {
+"value": [
+3,
+7
+]
+},
+"filecmp.dircmp": {
+"shallow": [
+5,
+7
+]
+},
+"fileinput.FileInput": {
+"encoding": [
+2,
+7
+],
+"errors": [
+2,
+7
+]
+},
+"fileinput.hook_compressed": {
+"encoding": [
+2,
+7
+],
+"errors": [
+2,
+7
+]
+},
+"fileinput.input": {
+"encoding": [
+2,
+7
+],
+"errors": [
+2,
+7
+]
+},
+"ftplib.FTP": {
+"encoding": [
+1,
+7
+]
+},
+"ftplib.FTP_TLS": {
+"certfile": [
+0,
+3
+],
+"encoding": [
+1,
+7
+],
+"keyfile": [
+0,
+3
+]
+},
+"genericpath.commonprefix": {
+"m": [
+0,
+6
+]
+},
+"genericpath.getatime": {
+"filename": [
+0,
+6
+]
+},
+"genericpath.getctime": {
+"filename": [
+0,
+6
+]
+},
+"genericpath.getmtime": {
+"filename": [
+0,
+6
+]
+},
+"genericpath.getsize": {
+"filename": [
+0,
+6
+]
+},
+"genericpath.samefile": {
+"f1": [
+0,
+6
+],
+"f2": [
+0,
+6
+]
+},
+"genericpath.samestat": {
+"s1": [
+0,
+6
+],
+"s2": [
+0,
+6
+]
+},
+"getpass.fallback_getpass": {
+"echo_char": [
+6,
+7
+]
+},
+"getpass.getpass": {
+"echo_char": [
+6,
+7
+]
+},
+"getpass.unix_getpass": {
+"echo_char": [
+6,
+7
+]
+},
+"getpass.win_getpass": {
+"echo_char": [
+6,
+7
+]
+},
+"gettext.Catalog": {
+"codeset": [
+0,
+2
+]
+},
+"gettext.install": {
+"codeset": [
+0,
+2
+]
+},
+"gettext.translation": {
+"codeset": [
+0,
+2
+]
+},
+"glob.glob": {
+"dir_fd": [
+2,
+7
+],
+"include_hidden": [
+3,
+7
+],
+"root_dir": [
+2,
+7
+]
+},
+"glob.iglob": {
+"dir_fd": [
+2,
+7
+],
+"include_hidden": [
+3,
+7
+],
+"root_dir": [
+2,
+7
+]
+},
+"hashlib.md5": {
+"data": [
+5,
+7
+],
+"usedforsecurity": [
+1,
+7
+]
+},
+"hashlib.sha1": {
+"data": [
+5,
+7
+],
+"usedforsecurity": [
+1,
+7
+]
+},
+"hashlib.sha224": {
+"data": [
+5,
+7
+],
+"usedforsecurity": [
+1,
+7
+]
+},
+"hashlib.sha256": {
+"data": [
+5,
+7
+],
+"usedforsecurity": [
+1,
+7
+]
+},
+"hashlib.sha384": {
+"data": [
+5,
+7
+],
+"usedforsecurity": [
+1,
+7
+]
+},
+"hashlib.sha3_224": {
+"data": [
+5,
+7
+]
+},
+"hashlib.sha3_256": {
+"data": [
+5,
+7
+]
+},
+"hashlib.sha3_384": {
+"data": [
+5,
+7
+]
+},
+"hashlib.sha3_512": {
+"data": [
+5,
+7
+]
+},
+"hashlib.sha512": {
+"data": [
+5,
+7
+],
+"usedforsecurity": [
+1,
+7
+]
+},
+"hashlib.shake_128": {
+"data": [
+5,
+7
+]
+},
+"hashlib.shake_256": {
+"data": [
+5,
+7
+]
+},
+"http.HTTPMethod": {
+"boundary": [
+3,
+3
+],
+"module": [
+3,
+3
+],
+"names": [
+3,
+3
+],
+"qualname": [
+3,
+3
+],
+"start": [
+3,
+3
+],
+"type": [
+3,
+3
+],
+"value": [
+3,
+3
+]
+},
+"http.HTTPStatus": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"imaplib.IMAP4": {
+"timeout": [
+1,
+7
+]
+},
+"imaplib.IMAP4_SSL": {
+"certfile": [
+0,
+3
+],
+"keyfile": [
+0,
+3
+],
+"timeout": [
+1,
+7
+]
+},
+"inspect.FrameInfo": {
+"positions": [
+3,
+7
+]
+},
+"inspect.Traceback": {
+"positions": [
+3,
+7
+]
+},
+"inspect.formatannotation": {
+"quote_annotation_strings": [
+6,
+7
+]
+},
+"inspect.getdoc": {
+"fallback_to_class_doc": [
+7,
+7
+],
+"inherit_class_doc": [
+7,
+7
+]
+},
+"inspect.getfullargspec": {
+"annotation_format": [
+7,
+7
+]
+},
+"inspect.signature": {
+"annotation_format": [
+6,
+7
+],
+"eval_str": [
+2,
+7
+],
+"globals": [
+2,
+7
+],
+"locals": [
+2,
+7
+]
+},
+"itertools.batched": {
+"strict": [
+5,
+7
+]
+},
+"json.JSONDecoder": {
+"array_hook": [
+7,
+7
+]
+},
+"logging.FileHandler": {
+"errors": [
+1,
+7
+]
+},
+"logging.Formatter": {
+"defaults": [
+2,
+7
+]
+},
+"logging.LoggerAdapter": {
+"merge_extra": [
+5,
+7
+]
+},
+"logging.PercentStyle": {
+"defaults": [
+2,
+7
+]
+},
+"logging.StrFormatStyle": {
+"defaults": [
+2,
+7
+]
+},
+"marshal.dump": {
+"allow_code": [
+5,
+7
+]
+},
+"marshal.dumps": {
+"allow_code": [
+5,
+7
+]
+},
+"marshal.load": {
+"allow_code": [
+5,
+7
+]
+},
+"marshal.loads": {
+"allow_code": [
+5,
+7
+]
+},
+"math.nextafter": {
+"steps": [
+4,
+7
+]
+},
+"os.makedirs": {
+"parent_mode": [
+7,
+7
+]
+},
+"pdb.Pdb": {
+"backend": [
+6,
+7
+],
+"colorize": [
+6,
+7
+],
+"mode": [
+6,
+7
+]
+},
+"pdb.set_trace": {
+"commands": [
+6,
+7
+]
+},
+"pickle.FunctionType": {
+"kwdefaults": [
+5,
+7
+]
+},
+"pickle.loads": {
+"data": [
+0,
+0
+]
+},
+"pickletools.read_stringnl": {
+"encoding": [
+4,
+7
+]
+},
+"pkgutil.resolve_name": {
+"strict": [
+7,
+7
+]
+},
+"platform.uname_result": {
+"processor": [
+0,
+0
+]
+},
+"plistlib.PlistFormat": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"plistlib.dump": {
+"aware_datetime": [
+5,
+7
+]
+},
+"plistlib.dumps": {
+"aware_datetime": [
+5,
+7
+]
+},
+"plistlib.load": {
+"aware_datetime": [
+5,
+7
+],
+"use_builtin_types": [
+0,
+0
+]
+},
+"plistlib.loads": {
+"aware_datetime": [
+5,
+7
+],
+"use_builtin_types": [
+0,
+0
+]
+},
+"poplib.POP3_SSL": {
+"certfile": [
+0,
+3
+],
+"keyfile": [
+0,
+3
+]
+},
+"posixpath.basename": {
+"p": [
+0,
+6
+]
+},
+"posixpath.dirname": {
+"p": [
+0,
+6
+]
+},
+"posixpath.isabs": {
+"s": [
+0,
+6
+]
+},
+"posixpath.join": {
+"a": [
+0,
+6
+]
+},
+"posixpath.normcase": {
+"s": [
+0,
+6
+]
+},
+"posixpath.realpath": {
+"filename": [
+0,
+6
+],
+"strict": [
+1,
+7
+]
+},
+"posixpath.split": {
+"p": [
+0,
+6
+]
+},
+"posixpath.splitdrive": {
+"p": [
+0,
+6
+]
+},
+"posixpath.splitext": {
+"p": [
+0,
+6
+]
+},
+"posixpath.splitroot": {
+"p": [
+4,
+6
+]
+},
+"pprint.PrettyPrinter": {
+"expand": [
+7,
+7
+],
+"underscore_numbers": [
+2,
+7
+]
+},
+"pprint.pformat": {
+"expand": [
+7,
+7
+],
+"underscore_numbers": [
+2,
+7
+]
+},
+"pprint.pprint": {
+"expand": [
+7,
+7
+],
+"underscore_numbers": [
+2,
+7
+]
+},
+"pstats.SortKey": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"py_compile.PycInvalidationMode": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"py_compile.main": {
+"args": [
+0,
+1
+]
+},
+"pyclbr.Class": {
+"end_lineno": [
+2,
+7
+],
+"super": [
+0,
+1
+],
+"super_": [
+2,
+7
+]
+},
+"pyclbr.Function": {
+"end_lineno": [
+2,
+7
+],
+"is_async": [
+2,
+7
+]
+},
+"pydoc.doc": {
+"is_cli": [
+3,
+7
+]
+},
+"pydoc.pager": {
+"title": [
+5,
+7
+]
+},
+"random.sample": {
+"counts": [
+1,
+7
+]
+},
+"random.shuffle": {
+"random": [
+0,
+2
+]
+},
+"re.RegexFlag": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"reprlib.Repr": {
+"fillvalue": [
+4,
+7
+],
+"indent": [
+4,
+7
+],
+"maxarray": [
+4,
+7
+],
+"maxdeque": [
+4,
+7
+],
+"maxdict": [
+4,
+7
+],
+"maxfrozenset": [
+4,
+7
+],
+"maxlevel": [
+4,
+7
+],
+"maxlist": [
+4,
+7
+],
+"maxlong": [
+4,
+7
+],
+"maxother": [
+4,
+7
+],
+"maxset": [
+4,
+7
+],
+"maxstring": [
+4,
+7
+],
+"maxtuple": [
+4,
+7
+]
+},
+"sched.Event": {
+"sequence": [
+2,
+7
+]
+},
+"shelve.BsdDbShelf": {
+"deserializer": [
+7,
+7
+],
+"serializer": [
+7,
+7
+]
+},
+"shelve.DbfilenameShelf": {
+"deserializer": [
+7,
+7
+],
+"serializer": [
+7,
+7
+]
+},
+"shelve.Shelf": {
+"deserializer": [
+7,
+7
+],
+"serializer": [
+7,
+7
+]
+},
+"shelve.open": {
+"deserializer": [
+7,
+7
+],
+"serializer": [
+7,
+7
+]
+},
+"shutil.chown": {
+"dir_fd": [
+5,
+7
+],
+"follow_symlinks": [
+5,
+7
+]
+},
+"shutil.rmtree": {
+"dir_fd": [
+3,
+7
+],
+"onexc": [
+4,
+7
+]
+},
+"signal.Handlers": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"signal.Sigmasks": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"signal.Signals": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"signal.getsignal": {
+"signalnum": [
+1,
+7
+]
+},
+"signal.pthread_sigmask": {
+"how": [
+1,
+7
+],
+"mask": [
+1,
+7
+]
+},
+"signal.signal": {
+"handler": [
+1,
+7
+],
+"signalnum": [
+1,
+7
+]
+},
+"signal.sigwait": {
+"sigset": [
+1,
+7
+]
+},
+"smtplib.LMTP": {
+"timeout": [
+1,
+7
+]
+},
+"smtplib.SMTP_SSL": {
+"certfile": [
+0,
+3
+],
+"keyfile": [
+0,
+3
+]
+},
+"socket.AddressFamily": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"socket.AddressInfo": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"socket.MsgFlag": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"socket.SocketKind": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"socket.create_connection": {
+"all_errors": [
+3,
+7
+]
+},
+"statistics.correlation": {
+"method": [
+4,
+7
+]
+},
+"statistics.fmean": {
+"weights": [
+3,
+7
+]
+},
+"statistics.harmonic_mean": {
+"weights": [
+2,
+7
+]
+},
+"statistics.linear_regression": {
+"proportional": [
+3,
+7
+]
+},
+"subprocess.Popen": {
+"extra_groups": [
+1,
+7
+],
+"group": [
+1,
+7
+],
+"pipesize": [
+2,
+7
+],
+"process_group": [
+3,
+7
+],
+"umask": [
+1,
+7
+],
+"user": [
+1,
+7
+]
+},
+"subprocess.getoutput": {
+"encoding": [
+3,
+7
+],
+"errors": [
+3,
+7
+]
+},
+"subprocess.getstatusoutput": {
+"encoding": [
+3,
+7
+],
+"errors": [
+3,
+7
+]
+},
+"symtable.symtable": {
+"module": [
+7,
+7
+]
+},
+"sysconfig.is_python_build": {
+"check_home": [
+0,
+6
+]
+},
+"tarfile.TarFile": {
+"mtime": [
+7,
+7
+],
+"stream": [
+5,
+7
+]
+},
+"tempfile.NamedTemporaryFile": {
+"delete_on_close": [
+4,
+7
+]
+},
+"tempfile.TemporaryDirectory": {
+"delete": [
+4,
+7
+],
+"ignore_cleanup_errors": [
+2,
+7
+]
+},
+"threading.Thread": {
+"context": [
+6,
+7
+]
+},
+"traceback.TracebackException": {
+"compact": [
+2,
+7
+],
+"max_group_depth": [
+3,
+7
+],
+"max_group_width": [
+3,
+7
+],
+"save_exc_type": [
+5,
+7
+]
+},
+"tracemalloc.Traceback": {
+"total_nframe": [
+1,
+7
+]
+},
+"types.FunctionType": {
+"kwdefaults": [
+5,
+7
+]
+},
+"types.LambdaType": {
+"kwdefaults": [
+5,
+7
+]
+},
+"typing.ForwardRef": {
+"is_class": [
+1,
+5
+],
+"module": [
+1,
+5
+]
+},
+"typing.get_type_hints": {
+"format": [
+6,
+7
+],
+"include_extras": [
+1,
+7
+]
+},
+"unittest.TestProgram": {
+"durations": [
+4,
+7
+]
+},
+"unittest.TextTestResult": {
+"durations": [
+4,
+7
+]
+},
+"unittest.TextTestRunner": {
+"durations": [
+4,
+7
+]
+},
+"unittest.main": {
+"durations": [
+4,
+7
+]
+},
+"uuid.SafeUUID": {
+"boundary": [
+3,
+3
+],
+"module": [
+0,
+3
+],
+"names": [
+0,
+3
+],
+"qualname": [
+0,
+3
+],
+"start": [
+0,
+3
+],
+"type": [
+0,
+3
+],
+"value": [
+0,
+3
+]
+},
+"uuid.getnode": {
+"getters": [
+0,
+0
+]
+},
+"warnings.catch_warnings": {
+"action": [
+3,
+5
+],
+"append": [
+3,
+5
+],
+"category": [
+3,
+5
+],
+"lineno": [
+3,
+5
+]
+},
+"webbrowser.main": {
+"arg_list": [
+5,
+7
+]
+},
+"zipfile.FastLookup": {
+"metadata_encoding": [
+3,
+3
+]
+},
+"zipfile.ZipFile": {
+"metadata_encoding": [
+3,
+7
+]
+},
+"zlib.compress": {
+"wbits": [
+3,
+7
+]
+}
+},
+"methods_added": {
+"bit_count": [
+2,
+7
+],
+"removeprefix": [
+1,
+7
+],
+"removesuffix": [
+1,
+7
+],
+"take_bytes": [
+7,
+7
+]
+},
+"paths": {
+"abc.update_abstractmethods": [
+2,
+7
+],
+"aifc": [
+0,
+4
+],
+"aifc.Error.add_note": [
+3,
+4
+],
+"aifc.openfp": [
+0,
+0
+],
+"annotationlib": [
+6,
+7
+],
+"argparse.Action.format_usage": [
+1,
+7
+],
+"argparse.ArgumentError.add_note": [
+3,
+7
+],
+"argparse.ArgumentTypeError.add_note": [
+3,
+7
+],
+"argparse.BooleanOptionalAction": [
+1,
+7
+],
+"argparse.BooleanOptionalAction.format_usage": [
+1,
+7
+],
+"array.ArrayType.clear": [
+5,
+7
+],
+"array.ArrayType.fromstring": [
+0,
+0
+],
+"array.ArrayType.tostring": [
+0,
+0
+],
+"array.array.clear": [
+5,
+7
+],
+"array.array.fromstring": [
+0,
+0
+],
+"array.array.tostring": [
+0,
+0
+],
+"ast.AnnAssign.end_col_offset": [
+1,
+7
+],
+"ast.AnnAssign.end_lineno": [
+1,
+7
+],
+"ast.AnnAssign.value": [
+1,
+7
+],
+"ast.Assert.end_col_offset": [
+1,
+7
+],
+"ast.Assert.end_lineno": [
+1,
+7
+],
+"ast.Assert.msg": [
+1,
+7
+],
+"ast.Assign.end_col_offset": [
+1,
+7
+],
+"ast.Assign.end_lineno": [
+1,
+7
+],
+"ast.Assign.type_comment": [
+1,
+7
+],
+"ast.AsyncFor.end_col_offset": [
+1,
+7
+],
+"ast.AsyncFor.end_lineno": [
+1,
+7
+],
+"ast.AsyncFor.type_comment": [
+1,
+7
+],
+"ast.AsyncFunctionDef.end_col_offset": [
+1,
+7
+],
+"ast.AsyncFunctionDef.end_lineno": [
+1,
+7
+],
+"ast.AsyncFunctionDef.returns": [
+1,
+7
+],
+"ast.AsyncFunctionDef.type_comment": [
+1,
+7
+],
+"ast.AsyncWith.end_col_offset": [
+1,
+7
+],
+"ast.AsyncWith.end_lineno": [
+1,
+7
+],
+"ast.AsyncWith.type_comment": [
+1,
+7
+],
+"ast.Attribute.end_col_offset": [
+1,
+7
+],
+"ast.Attribute.end_lineno": [
+1,
+7
+],
+"ast.AugAssign.end_col_offset": [
+1,
+7
+],
+"ast.AugAssign.end_lineno": [
+1,
+7
+],
+"ast.Await.end_col_offset": [
+1,
+7
+],
+"ast.Await.end_lineno": [
+1,
+7
+],
+"ast.BinOp.end_col_offset": [
+1,
+7
+],
+"ast.BinOp.end_lineno": [
+1,
+7
+],
+"ast.BoolOp.end_col_offset": [
+1,
+7
+],
+"ast.BoolOp.end_lineno": [
+1,
+7
+],
+"ast.Break.end_col_offset": [
+1,
+7
+],
+"ast.Break.end_lineno": [
+1,
+7
+],
+"ast.Bytes": [
+0,
+3
+],
+"ast.Bytes.end_col_offset": [
+1,
+3
+],
+"ast.Bytes.end_lineno": [
+1,
+3
+],
+"ast.Bytes.kind": [
+1,
+3
+],
+"ast.Bytes.n": [
+0,
+3
+],
+"ast.Bytes.s": [
+0,
+3
+],
+"ast.Call.end_col_offset": [
+1,
+7
+],
+"ast.Call.end_lineno": [
+1,
+7
+],
+"ast.ClassDef.end_col_offset": [
+1,
+7
+],
+"ast.ClassDef.end_lineno": [
+1,
+7
+],
+"ast.Compare.end_col_offset": [
+1,
+7
+],
+"ast.Compare.end_lineno": [
+1,
+7
+],
+"ast.Constant.end_col_offset": [
+1,
+7
+],
+"ast.Constant.end_lineno": [
+1,
+7
+],
+"ast.Constant.kind": [
+1,
+7
+],
+"ast.Constant.n": [
+0,
+5
+],
+"ast.Constant.s": [
+0,
+5
+],
+"ast.Continue.end_col_offset": [
+1,
+7
+],
+"ast.Continue.end_lineno": [
+1,
+7
+],
+"ast.Delete.end_col_offset": [
+1,
+7
+],
+"ast.Delete.end_lineno": [
+1,
+7
+],
+"ast.Dict.end_col_offset": [
+1,
+7
+],
+"ast.Dict.end_lineno": [
+1,
+7
+],
+"ast.DictComp.end_col_offset": [
+1,
+7
+],
+"ast.DictComp.end_lineno": [
+1,
+7
+],
+"ast.DictComp.value": [
+7,
+7
+],
+"ast.Ellipsis": [
+0,
+3
+],
+"ast.Ellipsis.end_col_offset": [
+1,
+3
+],
+"ast.Ellipsis.end_lineno": [
+1,
+3
+],
+"ast.Ellipsis.kind": [
+1,
+3
+],
+"ast.Ellipsis.n": [
+0,
+3
+],
+"ast.Ellipsis.s": [
+0,
+3
+],
+"ast.ExceptHandler.end_col_offset": [
+1,
+7
+],
+"ast.ExceptHandler.end_lineno": [
+1,
+7
+],
+"ast.ExceptHandler.name": [
+1,
+7
+],
+"ast.ExceptHandler.type": [
+1,
+7
+],
+"ast.Expr.end_col_offset": [
+1,
+7
+],
+"ast.Expr.end_lineno": [
+1,
+7
+],
+"ast.For.end_col_offset": [
+1,
+7
+],
+"ast.For.end_lineno": [
+1,
+7
+],
+"ast.For.type_comment": [
+1,
+7
+],
+"ast.FormattedValue.conversion": [
+1,
+1
+],
+"ast.FormattedValue.end_col_offset": [
+1,
+7
+],
+"ast.FormattedValue.end_lineno": [
+1,
+7
+],
+"ast.FormattedValue.format_spec": [
+1,
+7
+],
+"ast.FunctionDef.end_col_offset": [
+1,
+7
+],
+"ast.FunctionDef.end_lineno": [
+1,
+7
+],
+"ast.FunctionDef.returns": [
+1,
+7
+],
+"ast.FunctionDef.type_comment": [
+1,
+7
+],
+"ast.GeneratorExp.end_col_offset": [
+1,
+7
+],
+"ast.GeneratorExp.end_lineno": [
+1,
+7
+],
+"ast.Global.end_col_offset": [
+1,
+7
+],
+"ast.Global.end_lineno": [
+1,
+7
+],
+"ast.If.end_col_offset": [
+1,
+7
+],
+"ast.If.end_lineno": [
+1,
+7
+],
+"ast.IfExp.end_col_offset": [
+1,
+7
+],
+"ast.IfExp.end_lineno": [
+1,
+7
+],
+"ast.Import.end_col_offset": [
+1,
+7
+],
+"ast.Import.end_lineno": [
+1,
+7
+],
+"ast.Import.is_lazy": [
+7,
+7
+],
+"ast.ImportFrom.end_col_offset": [
+1,
+7
+],
+"ast.ImportFrom.end_lineno": [
+1,
+7
+],
+"ast.ImportFrom.is_lazy": [
+7,
+7
+],
+"ast.ImportFrom.level": [
+1,
+7
+],
+"ast.ImportFrom.module": [
+1,
+7
+],
+"ast.Interpolation": [
+6,
+7
+],
+"ast.Interpolation.end_col_offset": [
+6,
+7
+],
+"ast.Interpolation.end_lineno": [
+6,
+7
+],
+"ast.Interpolation.format_spec": [
+6,
+7
+],
+"ast.JoinedStr.end_col_offset": [
+1,
+7
+],
+"ast.JoinedStr.end_lineno": [
+1,
+7
+],
+"ast.Lambda.end_col_offset": [
+1,
+7
+],
+"ast.Lambda.end_lineno": [
+1,
+7
+],
+"ast.List.end_col_offset": [
+1,
+7
+],
+"ast.List.end_lineno": [
+1,
+7
+],
+"ast.ListComp.end_col_offset": [
+1,
+7
+],
+"ast.ListComp.end_lineno": [
+1,
+7
+],
+"ast.Match": [
+2,
+7
+],
+"ast.Match.end_col_offset": [
+2,
+7
+],
+"ast.Match.end_lineno": [
+2,
+7
+],
+"ast.MatchAs": [
+2,
+7
+],
+"ast.MatchAs.name": [
+2,
+7
+],
+"ast.MatchAs.pattern": [
+2,
+7
+],
+"ast.MatchClass": [
+2,
+7
+],
+"ast.MatchMapping": [
+2,
+7
+],
+"ast.MatchMapping.rest": [
+2,
+7
+],
+"ast.MatchOr": [
+2,
+7
+],
+"ast.MatchSequence": [
+2,
+7
+],
+"ast.MatchSingleton": [
+2,
+7
+],
+"ast.MatchStar": [
+2,
+7
+],
+"ast.MatchStar.name": [
+2,
+7
+],
+"ast.MatchValue": [
+2,
+7
+],
+"ast.Name.end_col_offset": [
+1,
+7
+],
+"ast.Name.end_lineno": [
+1,
+7
+],
+"ast.NameConstant": [
+0,
+3
+],
+"ast.NameConstant.end_col_offset": [
+1,
+3
+],
+"ast.NameConstant.end_lineno": [
+1,
+3
+],
+"ast.NameConstant.kind": [
+1,
+3
+],
+"ast.NameConstant.n": [
+0,
+3
+],
+"ast.NameConstant.s": [
+0,
+3
+],
+"ast.NamedExpr.end_col_offset": [
+1,
+7
+],
+"ast.NamedExpr.end_lineno": [
+1,
+7
+],
+"ast.NodeTransformer.visit_Constant": [
+0,
+5
+],
+"ast.NodeVisitor.visit_Constant": [
+0,
+5
+],
+"ast.Nonlocal.end_col_offset": [
+1,
+7
+],
+"ast.Nonlocal.end_lineno": [
+1,
+7
+],
+"ast.Num": [
+0,
+3
+],
+"ast.Num.end_col_offset": [
+1,
+3
+],
+"ast.Num.end_lineno": [
+1,
+3
+],
+"ast.Num.kind": [
+1,
+3
+],
+"ast.Num.n": [
+0,
+3
+],
+"ast.Num.s": [
+0,
+3
+],
+"ast.ParamSpec": [
+4,
+7
+],
+"ast.ParamSpec.default_value": [
+5,
+7
+],
+"ast.Pass.end_col_offset": [
+1,
+7
+],
+"ast.Pass.end_lineno": [
+1,
+7
+],
+"ast.PyCF_OPTIMIZED_AST": [
+5,
+7
+],
+"ast.Raise.cause": [
+1,
+7
+],
+"ast.Raise.end_col_offset": [
+1,
+7
+],
+"ast.Raise.end_lineno": [
+1,
+7
+],
+"ast.Raise.exc": [
+1,
+7
+],
+"ast.Return.end_col_offset": [
+1,
+7
+],
+"ast.Return.end_lineno": [
+1,
+7
+],
+"ast.Return.value": [
+1,
+7
+],
+"ast.Set.end_col_offset": [
+1,
+7
+],
+"ast.Set.end_lineno": [
+1,
+7
+],
+"ast.SetComp.end_col_offset": [
+1,
+7
+],
+"ast.SetComp.end_lineno": [
+1,
+7
+],
+"ast.Slice.end_col_offset": [
+1,
+7
+],
+"ast.Slice.end_lineno": [
+1,
+7
+],
+"ast.Slice.lower": [
+1,
+7
+],
+"ast.Slice.step": [
+1,
+7
+],
+"ast.Slice.upper": [
+1,
+7
+],
+"ast.Starred.end_col_offset": [
+1,
+7
+],
+"ast.Starred.end_lineno": [
+1,
+7
+],
+"ast.Str": [
+0,
+3
+],
+"ast.Str.end_col_offset": [
+1,
+3
+],
+"ast.Str.end_lineno": [
+1,
+3
+],
+"ast.Str.kind": [
+1,
+3
+],
+"ast.Str.n": [
+0,
+3
+],
+"ast.Str.s": [
+0,
+3
+],
+"ast.Subscript.end_col_offset": [
+1,
+7
+],
+"ast.Subscript.end_lineno": [
+1,
+7
+],
+"ast.TemplateStr": [
+6,
+7
+],
+"ast.TemplateStr.end_col_offset": [
+6,
+7
+],
+"ast.TemplateStr.end_lineno": [
+6,
+7
+],
+"ast.Try.end_col_offset": [
+1,
+7
+],
+"ast.Try.end_lineno": [
+1,
+7
+],
+"ast.TryStar": [
+3,
+7
+],
+"ast.TryStar.end_col_offset": [
+3,
+7
+],
+"ast.TryStar.end_lineno": [
+3,
+7
+],
+"ast.Tuple.dims": [
+1,
+7
+],
+"ast.Tuple.end_col_offset": [
+1,
+7
+],
+"ast.Tuple.end_lineno": [
+1,
+7
+],
+"ast.TypeAlias": [
+4,
+7
+],
+"ast.TypeAlias.end_col_offset": [
+4,
+7
+],
+"ast.TypeAlias.end_lineno": [
+4,
+7
+],
+"ast.TypeVar": [
+4,
+7
+],
+"ast.TypeVar.bound": [
+4,
+7
+],
+"ast.TypeVar.default_value": [
+5,
+7
+],
+"ast.TypeVarTuple": [
+4,
+7
+],
+"ast.TypeVarTuple.default_value": [
+5,
+7
+],
+"ast.UnaryOp.end_col_offset": [
+1,
+7
+],
+"ast.UnaryOp.end_lineno": [
+1,
+7
+],
+"ast.While.end_col_offset": [
+1,
+7
+],
+"ast.While.end_lineno": [
+1,
+7
+],
+"ast.With.end_col_offset": [
+1,
+7
+],
+"ast.With.end_lineno": [
+1,
+7
+],
+"ast.With.type_comment": [
+1,
+7
+],
+"ast.Yield.end_col_offset": [
+1,
+7
+],
+"ast.Yield.end_lineno": [
+1,
+7
+],
+"ast.Yield.value": [
+1,
+7
+],
+"ast.YieldFrom.end_col_offset": [
+1,
+7
+],
+"ast.YieldFrom.end_lineno": [
+1,
+7
+],
+"ast.alias.asname": [
+1,
+7
+],
+"ast.alias.end_col_offset": [
+2,
+7
+],
+"ast.alias.end_lineno": [
+2,
+7
+],
+"ast.arg.annotation": [
+1,
+7
+],
+"ast.arg.end_col_offset": [
+1,
+7
+],
+"ast.arg.end_lineno": [
+1,
+7
+],
+"ast.arg.type_comment": [
+1,
+7
+],
+"ast.arguments.kwarg": [
+1,
+7
+],
+"ast.arguments.vararg": [
+1,
+7
+],
+"ast.compare": [
+6,
+7
+],
+"ast.excepthandler.end_col_offset": [
+1,
+7
+],
+"ast.excepthandler.end_lineno": [
+1,
+7
+],
+"ast.expr.end_col_offset": [
+1,
+7
+],
+"ast.expr.end_lineno": [
+1,
+7
+],
+"ast.keyword.arg": [
+1,
+7
+],
+"ast.keyword.end_col_offset": [
+1,
+7
+],
+"ast.keyword.end_lineno": [
+1,
+7
+],
+"ast.main": [
+1,
+7
+],
+"ast.match_case": [
+2,
+7
+],
+"ast.match_case.guard": [
+2,
+7
+],
+"ast.pattern": [
+2,
+7
+],
+"ast.stmt.end_col_offset": [
+1,
+7
+],
+"ast.stmt.end_lineno": [
+1,
+7
+],
+"ast.type_param": [
+4,
+7
+],
+"ast.unparse": [
+1,
+7
+],
+"ast.withitem.optional_vars": [
+1,
+7
+],
+"asynchat": [
+0,
+3
+],
+"asynchat.warn": [
+2,
+2
+],
+"asyncio.AbstractChildWatcher": [
+0,
+5
+],
+"asyncio.AbstractChildWatcher.add_child_handler": [
+0,
+5
+],
+"asyncio.AbstractChildWatcher.attach_loop": [
+0,
+5
+],
+"asyncio.AbstractChildWatcher.close": [
+0,
+5
+],
+"asyncio.AbstractChildWatcher.is_active": [
+0,
+5
+],
+"asyncio.AbstractChildWatcher.remove_child_handler": [
+0,
+5
+],
+"asyncio.AbstractEventLoop.connect_accepted_socket": [
+2,
+7
+],
+"asyncio.AbstractEventLoop.shutdown_default_executor": [
+1,
+7
+],
+"asyncio.AbstractEventLoop.sock_recvfrom": [
+3,
+7
+],
+"asyncio.AbstractEventLoop.sock_recvfrom_into": [
+3,
+7
+],
+"asyncio.AbstractEventLoop.sock_sendto": [
+3,
+7
+],
+"asyncio.AbstractEventLoopPolicy": [
+0,
+5
+],
+"asyncio.AbstractEventLoopPolicy.get_child_watcher": [
+0,
+5
+],
+"asyncio.AbstractEventLoopPolicy.get_event_loop": [
+0,
+5
+],
+"asyncio.AbstractEventLoopPolicy.new_event_loop": [
+0,
+5
+],
+"asyncio.AbstractEventLoopPolicy.set_child_watcher": [
+0,
+5
+],
+"asyncio.AbstractEventLoopPolicy.set_event_loop": [
+0,
+5
+],
+"asyncio.AbstractServer.abort_clients": [
+5,
+7
+],
+"asyncio.AbstractServer.close_clients": [
+5,
+7
+],
+"asyncio.Barrier": [
+3,
+7
+],
+"asyncio.Barrier.abort": [
+3,
+7
+],
+"asyncio.Barrier.broken": [
+3,
+7
+],
+"asyncio.Barrier.n_waiting": [
+3,
+7
+],
+"asyncio.Barrier.parties": [
+3,
+7
+],
+"asyncio.Barrier.reset": [
+3,
+7
+],
+"asyncio.Barrier.wait": [
+3,
+7
+],
+"asyncio.BaseEventLoop.shutdown_default_executor": [
+1,
+7
+],
+"asyncio.BaseEventLoop.sock_recvfrom": [
+3,
+7
+],
+"asyncio.BaseEventLoop.sock_recvfrom_into": [
+3,
+7
+],
+"asyncio.BaseEventLoop.sock_sendto": [
+3,
+7
+],
+"asyncio.BrokenBarrierError": [
+3,
+7
+],
+"asyncio.BrokenBarrierError.add_note": [
+3,
+7
+],
+"asyncio.BrokenBarrierError.args": [
+3,
+7
+],
+"asyncio.BrokenBarrierError.with_traceback": [
+3,
+7
+],
+"asyncio.CancelledError.add_note": [
+3,
+7
+],
+"asyncio.DefaultEventLoopPolicy": [
+0,
+5
+],
+"asyncio.DefaultEventLoopPolicy.get_child_watcher": [
+0,
+5
+],
+"asyncio.DefaultEventLoopPolicy.get_event_loop": [
+0,
+5
+],
+"asyncio.DefaultEventLoopPolicy.new_event_loop": [
+0,
+5
+],
+"asyncio.DefaultEventLoopPolicy.set_child_watcher": [
+0,
+5
+],
+"asyncio.DefaultEventLoopPolicy.set_event_loop": [
+0,
+5
+],
+"asyncio.EventLoop": [
+5,
+7
+],
+"asyncio.EventLoop.add_reader": [
+5,
+7
+],
+"asyncio.EventLoop.add_signal_handler": [
+5,
+7
+],
+"asyncio.EventLoop.add_writer": [
+5,
+7
+],
+"asyncio.EventLoop.call_at": [
+5,
+7
+],
+"asyncio.EventLoop.call_exception_handler": [
+5,
+7
+],
+"asyncio.EventLoop.call_later": [
+5,
+7
+],
+"asyncio.EventLoop.call_soon": [
+5,
+7
+],
+"asyncio.EventLoop.call_soon_threadsafe": [
+5,
+7
+],
+"asyncio.EventLoop.close": [
+5,
+7
+],
+"asyncio.EventLoop.connect_accepted_socket": [
+5,
+7
+],
+"asyncio.EventLoop.connect_read_pipe": [
+5,
+7
+],
+"asyncio.EventLoop.connect_write_pipe": [
+5,
+7
+],
+"asyncio.EventLoop.create_connection": [
+5,
+7
+],
+"asyncio.EventLoop.create_datagram_endpoint": [
+5,
+7
+],
+"asyncio.EventLoop.create_future": [
+5,
+7
+],
+"asyncio.EventLoop.create_server": [
+5,
+7
+],
+"asyncio.EventLoop.create_task": [
+5,
+7
+],
+"asyncio.EventLoop.create_unix_connection": [
+5,
+7
+],
+"asyncio.EventLoop.create_unix_server": [
+5,
+7
+],
+"asyncio.EventLoop.default_exception_handler": [
+5,
+7
+],
+"asyncio.EventLoop.get_debug": [
+5,
+7
+],
+"asyncio.EventLoop.get_exception_handler": [
+5,
+7
+],
+"asyncio.EventLoop.get_task_factory": [
+5,
+7
+],
+"asyncio.EventLoop.getaddrinfo": [
+5,
+7
+],
+"asyncio.EventLoop.getnameinfo": [
+5,
+7
+],
+"asyncio.EventLoop.is_closed": [
+5,
+7
+],
+"asyncio.EventLoop.is_running": [
+5,
+7
+],
+"asyncio.EventLoop.remove_reader": [
+5,
+7
+],
+"asyncio.EventLoop.remove_signal_handler": [
+5,
+7
+],
+"asyncio.EventLoop.remove_writer": [
+5,
+7
+],
+"asyncio.EventLoop.run_forever": [
+5,
+7
+],
+"asyncio.EventLoop.run_in_executor": [
+5,
+7
+],
+"asyncio.EventLoop.run_until_complete": [
+5,
+7
+],
+"asyncio.EventLoop.sendfile": [
+5,
+7
+],
+"asyncio.EventLoop.set_debug": [
+5,
+7
+],
+"asyncio.EventLoop.set_default_executor": [
+5,
+7
+],
+"asyncio.EventLoop.set_exception_handler": [
+5,
+7
+],
+"asyncio.EventLoop.set_task_factory": [
+5,
+7
+],
+"asyncio.EventLoop.shutdown_asyncgens": [
+5,
+7
+],
+"asyncio.EventLoop.shutdown_default_executor": [
+5,
+7
+],
+"asyncio.EventLoop.sock_accept": [
+5,
+7
+],
+"asyncio.EventLoop.sock_connect": [
+5,
+7
+],
+"asyncio.EventLoop.sock_recv": [
+5,
+7
+],
+"asyncio.EventLoop.sock_recv_into": [
+5,
+7
+],
+"asyncio.EventLoop.sock_recvfrom": [
+5,
+7
+],
+"asyncio.EventLoop.sock_recvfrom_into": [
+5,
+7
+],
+"asyncio.EventLoop.sock_sendall": [
+5,
+7
+],
+"asyncio.EventLoop.sock_sendfile": [
+5,
+7
+],
+"asyncio.EventLoop.sock_sendto": [
+5,
+7
+],
+"asyncio.EventLoop.start_tls": [
+5,
+7
+],
+"asyncio.EventLoop.stop": [
+5,
+7
+],
+"asyncio.EventLoop.subprocess_exec": [
+5,
+7
+],
+"asyncio.EventLoop.subprocess_shell": [
+5,
+7
+],
+"asyncio.EventLoop.time": [
+5,
+7
+],
+"asyncio.FastChildWatcher": [
+0,
+5
+],
+"asyncio.FastChildWatcher.add_child_handler": [
+0,
+5
+],
+"asyncio.FastChildWatcher.attach_loop": [
+0,
+5
+],
+"asyncio.FastChildWatcher.close": [
+0,
+5
+],
+"asyncio.FastChildWatcher.is_active": [
+0,
+5
+],
+"asyncio.FastChildWatcher.remove_child_handler": [
+0,
+5
+],
+"asyncio.FrameCallGraphEntry": [
+6,
+7
+],
+"asyncio.FrameCallGraphEntry.frame": [
+6,
+7
+],
+"asyncio.FutureCallGraph": [
+6,
+7
+],
+"asyncio.FutureCallGraph.awaited_by": [
+6,
+7
+],
+"asyncio.FutureCallGraph.call_stack": [
+6,
+7
+],
+"asyncio.FutureCallGraph.future": [
+6,
+7
+],
+"asyncio.Handle.get_context": [
+4,
+7
+],
+"asyncio.IncompleteReadError.add_note": [
+3,
+7
+],
+"asyncio.InvalidStateError.add_note": [
+3,
+7
+],
+"asyncio.LifoQueue.shutdown": [
+5,
+7
+],
+"asyncio.LimitOverrunError.add_note": [
+3,
+7
+],
+"asyncio.MultiLoopChildWatcher": [
+0,
+5
+],
+"asyncio.MultiLoopChildWatcher.add_child_handler": [
+0,
+5
+],
+"asyncio.MultiLoopChildWatcher.attach_loop": [
+0,
+5
+],
+"asyncio.MultiLoopChildWatcher.close": [
+0,
+5
+],
+"asyncio.MultiLoopChildWatcher.is_active": [
+0,
+5
+],
+"asyncio.MultiLoopChildWatcher.remove_child_handler": [
+0,
+5
+],
+"asyncio.PidfdChildWatcher": [
+1,
+5
+],
+"asyncio.PidfdChildWatcher.add_child_handler": [
+1,
+5
+],
+"asyncio.PidfdChildWatcher.attach_loop": [
+1,
+5
+],
+"asyncio.PidfdChildWatcher.close": [
+1,
+5
+],
+"asyncio.PidfdChildWatcher.is_active": [
+1,
+5
+],
+"asyncio.PidfdChildWatcher.remove_child_handler": [
+1,
+5
+],
+"asyncio.PriorityQueue.shutdown": [
+5,
+7
+],
+"asyncio.Queue.shutdown": [
+5,
+7
+],
+"asyncio.QueueEmpty.add_note": [
+3,
+7
+],
+"asyncio.QueueFull.add_note": [
+3,
+7
+],
+"asyncio.QueueShutDown": [
+5,
+7
+],
+"asyncio.QueueShutDown.add_note": [
+5,
+7
+],
+"asyncio.QueueShutDown.args": [
+5,
+7
+],
+"asyncio.QueueShutDown.with_traceback": [
+5,
+7
+],
+"asyncio.Runner": [
+3,
+7
+],
+"asyncio.Runner.close": [
+3,
+7
+],
+"asyncio.Runner.get_loop": [
+3,
+7
+],
+"asyncio.Runner.run": [
+3,
+7
+],
+"asyncio.SafeChildWatcher": [
+0,
+5
+],
+"asyncio.SafeChildWatcher.add_child_handler": [
+0,
+5
+],
+"asyncio.SafeChildWatcher.attach_loop": [
+0,
+5
+],
+"asyncio.SafeChildWatcher.close": [
+0,
+5
+],
+"asyncio.SafeChildWatcher.is_active": [
+0,
+5
+],
+"asyncio.SafeChildWatcher.remove_child_handler": [
+0,
+5
+],
+"asyncio.SelectorEventLoop.shutdown_default_executor": [
+1,
+7
+],
+"asyncio.SelectorEventLoop.sock_recvfrom": [
+3,
+7
+],
+"asyncio.SelectorEventLoop.sock_recvfrom_into": [
+3,
+7
+],
+"asyncio.SelectorEventLoop.sock_sendto": [
+3,
+7
+],
+"asyncio.SendfileNotAvailableError.add_note": [
+3,
+7
+],
+"asyncio.Server": [
+1,
+7
+],
+"asyncio.Server.abort_clients": [
+5,
+7
+],
+"asyncio.Server.close": [
+1,
+7
+],
+"asyncio.Server.close_clients": [
+5,
+7
+],
+"asyncio.Server.get_loop": [
+1,
+7
+],
+"asyncio.Server.is_serving": [
+1,
+7
+],
+"asyncio.Server.serve_forever": [
+1,
+7
+],
+"asyncio.Server.sockets": [
+1,
+7
+],
+"asyncio.Server.start_serving": [
+1,
+7
+],
+"asyncio.Server.wait_closed": [
+1,
+7
+],
+"asyncio.StreamWriter.start_tls": [
+3,
+7
+],
+"asyncio.Task.all_tasks": [
+0,
+0
+],
+"asyncio.Task.cancelling": [
+3,
+7
+],
+"asyncio.Task.current_task": [
+0,
+0
+],
+"asyncio.Task.get_context": [
+4,
+7
+],
+"asyncio.Task.uncancel": [
+3,
+7
+],
+"asyncio.TaskGroup": [
+3,
+7
+],
+"asyncio.TaskGroup.cancel": [
+7,
+7
+],
+"asyncio.TaskGroup.create_task": [
+3,
+7
+],
+"asyncio.ThreadedChildWatcher": [
+0,
+5
+],
+"asyncio.ThreadedChildWatcher.add_child_handler": [
+0,
+5
+],
+"asyncio.ThreadedChildWatcher.attach_loop": [
+0,
+5
+],
+"asyncio.ThreadedChildWatcher.close": [
+0,
+5
+],
+"asyncio.ThreadedChildWatcher.is_active": [
+0,
+5
+],
+"asyncio.ThreadedChildWatcher.remove_child_handler": [
+0,
+5
+],
+"asyncio.Timeout": [
+3,
+7
+],
+"asyncio.Timeout.expired": [
+3,
+7
+],
+"asyncio.Timeout.reschedule": [
+3,
+7
+],
+"asyncio.Timeout.when": [
+3,
+7
+],
+"asyncio.TimeoutError.args": [
+0,
+2
+],
+"asyncio.TimeoutError.with_traceback": [
+0,
+2
+],
+"asyncio.TimerHandle.get_context": [
+4,
+7
+],
+"asyncio.Transport.get_write_buffer_limits": [
+1,
+7
+],
+"asyncio.WriteTransport.get_write_buffer_limits": [
+1,
+7
+],
+"asyncio.capture_call_graph": [
+6,
+7
+],
+"asyncio.coroutine": [
+0,
+2
+],
+"asyncio.create_eager_task_factory": [
+4,
+7
+],
+"asyncio.eager_task_factory": [
+4,
+7
+],
+"asyncio.format_call_graph": [
+6,
+7
+],
+"asyncio.future_add_to_awaited_by": [
+6,
+7
+],
+"asyncio.future_discard_from_awaited_by": [
+6,
+7
+],
+"asyncio.get_child_watcher": [
+0,
+5
+],
+"asyncio.print_call_graph": [
+6,
+7
+],
+"asyncio.set_child_watcher": [
+0,
+5
+],
+"asyncio.timeout": [
+3,
+7
+],
+"asyncio.timeout_at": [
+3,
+7
+],
+"asyncio.to_thread": [
+1,
+7
+],
+"asyncore": [
+0,
+3
+],
+"asyncore.ExitNow.add_note": [
+3,
+3
+],
+"audioop": [
+0,
+4
+],
+"audioop.error.add_note": [
+3,
+4
+],
+"base64.b32hexdecode": [
+2,
+7
+],
+"base64.b32hexencode": [
+2,
+7
+],
+"base64.decodestring": [
+0,
+0
+],
+"base64.encodestring": [
+0,
+0
+],
+"base64.test": [
+0,
+3
+],
+"base64.z85decode": [
+5,
+7
+],
+"base64.z85encode": [
+5,
+7
+],
+"bdb.Bdb.disable_current_event": [
+6,
+7
+],
+"bdb.Bdb.dispatch_opcode": [
+5,
+7
+],
+"bdb.Bdb.restart_events": [
+6,
+7
+],
+"bdb.Bdb.set_enterframe": [
+4,
+7
+],
+"bdb.Bdb.set_stepinstr": [
+5,
+7
+],
+"bdb.Bdb.start_trace": [
+6,
+7
+],
+"bdb.Bdb.stop_trace": [
+6,
+7
+],
+"bdb.Bdb.user_opcode": [
+5,
+7
+],
+"bdb.BdbQuit.add_note": [
+3,
+7
+],
+"bdb.Breakpoint.clearBreakpoints": [
+2,
+7
+],
+"bdb.E": [
+6,
+7
+],
+"bdb.Tdb.disable_current_event": [
+6,
+7
+],
+"bdb.Tdb.dispatch_opcode": [
+5,
+7
+],
+"bdb.Tdb.restart_events": [
+6,
+7
+],
+"bdb.Tdb.set_enterframe": [
+4,
+7
+],
+"bdb.Tdb.set_stepinstr": [
+5,
+7
+],
+"bdb.Tdb.start_trace": [
+6,
+7
+],
+"bdb.Tdb.stop_trace": [
+6,
+7
+],
+"bdb.Tdb.user_opcode": [
+5,
+7
+],
+"binascii.ASCII85_ALPHABET": [
+7,
+7
+],
+"binascii.BASE32HEX_ALPHABET": [
+7,
+7
+],
+"binascii.BASE32_ALPHABET": [
+7,
+7
+],
+"binascii.BASE64_ALPHABET": [
+7,
+7
+],
+"binascii.BASE85_ALPHABET": [
+7,
+7
+],
+"binascii.BINHEX_ALPHABET": [
+7,
+7
+],
+"binascii.CRYPT_ALPHABET": [
+7,
+7
+],
+"binascii.Error.add_note": [
+3,
+7
+],
+"binascii.Incomplete.add_note": [
+3,
+7
+],
+"binascii.URLSAFE_BASE64_ALPHABET": [
+7,
+7
+],
+"binascii.UU_ALPHABET": [
+7,
+7
+],
+"binascii.Z85_ALPHABET": [
+7,
+7
+],
+"binascii.a2b_ascii85": [
+7,
+7
+],
+"binascii.a2b_base32": [
+7,
+7
+],
+"binascii.a2b_base85": [
+7,
+7
+],
+"binascii.a2b_hqx": [
+0,
+2
+],
+"binascii.b2a_ascii85": [
+7,
+7
+],
+"binascii.b2a_base32": [
+7,
+7
+],
+"binascii.b2a_base85": [
+7,
+7
+],
+"binascii.b2a_hqx": [
+0,
+2
+],
+"binascii.rlecode_hqx": [
+0,
+2
+],
+"binascii.rledecode_hqx": [
+0,
+2
+],
+"binhex": [
+0,
+2
+],
+"builtins.ArithmeticError.add_note": [
+3,
+7
+],
+"builtins.AssertionError.add_note": [
+3,
+7
+],
+"builtins.AttributeError.add_note": [
+3,
+7
+],
+"builtins.AttributeError.name": [
+2,
+7
+],
+"builtins.AttributeError.obj": [
+2,
+7
+],
+"builtins.BaseException.add_note": [
+3,
+7
+],
+"builtins.BaseExceptionGroup": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.add_note": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.args": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.derive": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.exceptions": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.message": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.split": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.subgroup": [
+3,
+7
+],
+"builtins.BaseExceptionGroup.with_traceback": [
+3,
+7
+],
+"builtins.BlockingIOError.add_note": [
+3,
+7
+],
+"builtins.BrokenPipeError.add_note": [
+3,
+7
+],
+"builtins.BufferError.add_note": [
+3,
+7
+],
+"builtins.BytesWarning.add_note": [
+3,
+7
+],
+"builtins.ChildProcessError.add_note": [
+3,
+7
+],
+"builtins.ConnectionAbortedError.add_note": [
+3,
+7
+],
+"builtins.ConnectionError.add_note": [
+3,
+7
+],
+"builtins.ConnectionRefusedError.add_note": [
+3,
+7
+],
+"builtins.ConnectionResetError.add_note": [
+3,
+7
+],
+"builtins.DeprecationWarning.add_note": [
+3,
+7
+],
+"builtins.EOFError.add_note": [
+3,
+7
+],
+"builtins.EncodingWarning": [
+2,
+7
+],
+"builtins.EncodingWarning.add_note": [
+3,
+7
+],
+"builtins.EncodingWarning.args": [
+2,
+7
+],
+"builtins.EncodingWarning.with_traceback": [
+2,
+7
+],
+"builtins.EnvironmentError.add_note": [
+3,
+7
+],
+"builtins.Exception.add_note": [
+3,
+7
+],
+"builtins.ExceptionGroup": [
+3,
+7
+],
+"builtins.ExceptionGroup.add_note": [
+3,
+7
+],
+"builtins.ExceptionGroup.args": [
+3,
+7
+],
+"builtins.ExceptionGroup.derive": [
+3,
+7
+],
+"builtins.ExceptionGroup.exceptions": [
+3,
+7
+],
+"builtins.ExceptionGroup.message": [
+3,
+7
+],
+"builtins.ExceptionGroup.split": [
+3,
+7
+],
+"builtins.ExceptionGroup.subgroup": [
+3,
+7
+],
+"builtins.ExceptionGroup.with_traceback": [
+3,
+7
+],
+"builtins.FileExistsError.add_note": [
+3,
+7
+],
+"builtins.FileNotFoundError.add_note": [
+3,
+7
+],
+"builtins.FloatingPointError.add_note": [
+3,
+7
+],
+"builtins.FutureWarning.add_note": [
+3,
+7
+],
+"builtins.GeneratorExit.add_note": [
+3,
+7
+],
+"builtins.IOError.add_note": [
+3,
+7
+],
+"builtins.ImportCycleError": [
+7,
+7
+],
+"builtins.ImportCycleError.add_note": [
+7,
+7
+],
+"builtins.ImportCycleError.args": [
+7,
+7
+],
+"builtins.ImportCycleError.msg": [
+7,
+7
+],
+"builtins.ImportCycleError.name": [
+7,
+7
+],
+"builtins.ImportCycleError.name_from": [
+7,
+7
+],
+"builtins.ImportCycleError.path": [
+7,
+7
+],
+"builtins.ImportCycleError.with_traceback": [
+7,
+7
+],
+"builtins.ImportError.add_note": [
+3,
+7
+],
+"builtins.ImportError.name_from": [
+4,
+7
+],
+"builtins.ImportWarning.add_note": [
+3,
+7
+],
+"builtins.IndentationError.add_note": [
+3,
+7
+],
+"builtins.IndentationError.end_lineno": [
+2,
+7
+],
+"builtins.IndentationError.end_offset": [
+2,
+7
+],
+"builtins.IndexError.add_note": [
+3,
+7
+],
+"builtins.InterruptedError.add_note": [
+3,
+7
+],
+"builtins.IsADirectoryError.add_note": [
+3,
+7
+],
+"builtins.KeyError.add_note": [
+3,
+7
+],
+"builtins.KeyboardInterrupt.add_note": [
+3,
+7
+],
+"builtins.LookupError.add_note": [
+3,
+7
+],
+"builtins.MemoryError.add_note": [
+3,
+7
+],
+"builtins.ModuleNotFoundError.add_note": [
+3,
+7
+],
+"builtins.ModuleNotFoundError.name_from": [
+4,
+7
+],
+"builtins.NameError.add_note": [
+3,
+7
+],
+"builtins.NameError.name": [
+2,
+7
+],
+"builtins.NotADirectoryError.add_note": [
+3,
+7
+],
+"builtins.NotImplementedError.add_note": [
+3,
+7
+],
+"builtins.OSError.add_note": [
+3,
+7
+],
+"builtins.OverflowError.add_note": [
+3,
+7
+],
+"builtins.PendingDeprecationWarning.add_note": [
+3,
+7
+],
+"builtins.PermissionError.add_note": [
+3,
+7
+],
+"builtins.ProcessLookupError.add_note": [
+3,
+7
+],
+"builtins.PythonFinalizationError": [
+5,
+7
+],
+"builtins.PythonFinalizationError.add_note": [
+5,
+7
+],
+"builtins.PythonFinalizationError.args": [
+5,
+7
+],
+"builtins.PythonFinalizationError.with_traceback": [
+5,
+7
+],
+"builtins.RecursionError.add_note": [
+3,
+7
+],
+"builtins.ReferenceError.add_note": [
+3,
+7
+],
+"builtins.ResourceWarning.add_note": [
+3,
+7
+],
+"builtins.RuntimeError.add_note": [
+3,
+7
+],
+"builtins.RuntimeWarning.add_note": [
+3,
+7
+],
+"builtins.StopAsyncIteration.add_note": [
+3,
+7
+],
+"builtins.StopIteration.add_note": [
+3,
+7
+],
+"builtins.SyntaxError.add_note": [
+3,
+7
+],
+"builtins.SyntaxError.end_lineno": [
+2,
+7
+],
+"builtins.SyntaxError.end_offset": [
+2,
+7
+],
+"builtins.SyntaxWarning.add_note": [
+3,
+7
+],
+"builtins.SystemError.add_note": [
+3,
+7
+],
+"builtins.SystemExit.add_note": [
+3,
+7
+],
+"builtins.TabError.add_note": [
+3,
+7
+],
+"builtins.TabError.end_lineno": [
+2,
+7
+],
+"builtins.TabError.end_offset": [
+2,
+7
+],
+"builtins.TimeoutError.add_note": [
+3,
+7
+],
+"builtins.TypeError.add_note": [
+3,
+7
+],
+"builtins.UnboundLocalError.add_note": [
+3,
+7
+],
+"builtins.UnboundLocalError.name": [
+2,
+7
+],
+"builtins.UnicodeDecodeError.add_note": [
+3,
+7
+],
+"builtins.UnicodeEncodeError.add_note": [
+3,
+7
+],
+"builtins.UnicodeError.add_note": [
+3,
+7
+],
+"builtins.UnicodeTranslateError.add_note": [
+3,
+7
+],
+"builtins.UnicodeWarning.add_note": [
+3,
+7
+],
+"builtins.UserWarning.add_note": [
+3,
+7
+],
+"builtins.ValueError.add_note": [
+3,
+7
+],
+"builtins.Warning.add_note": [
+3,
+7
+],
+"builtins.ZeroDivisionError.add_note": [
+3,
+7
+],
+"builtins.aiter": [
+2,
+7
+],
+"builtins.anext": [
+2,
+7
+],
+"builtins.bool.bit_count": [
+2,
+7
+],
+"builtins.bool.is_integer": [
+4,
+7
+],
+"builtins.bytearray.removeprefix": [
+1,
+7
+],
+"builtins.bytearray.removesuffix": [
+1,
+7
+],
+"builtins.bytearray.resize": [
+6,
+7
+],
+"builtins.bytearray.take_bytes": [
+7,
+7
+],
+"builtins.bytes.removeprefix": [
+1,
+7
+],
+"builtins.bytes.removesuffix": [
+1,
+7
+],
+"builtins.complex.from_number": [
+6,
+7
+],
+"builtins.float.from_number": [
+6,
+7
+],
+"builtins.frozendict": [
+7,
+7
+],
+"builtins.frozendict.copy": [
+7,
+7
+],
+"builtins.frozendict.fromkeys": [
+7,
+7
+],
+"builtins.frozendict.get": [
+7,
+7
+],
+"builtins.frozendict.items": [
+7,
+7
+],
+"builtins.frozendict.keys": [
+7,
+7
+],
+"builtins.frozendict.values": [
+7,
+7
+],
+"builtins.int.bit_count": [
+2,
+7
+],
+"builtins.int.is_integer": [
+4,
+7
+],
+"builtins.memoryview.count": [
+6,
+7
+],
+"builtins.memoryview.index": [
+6,
+7
+],
+"builtins.sentinel": [
+7,
+7
+],
+"builtins.str.removeprefix": [
+1,
+7
+],
+"builtins.str.removesuffix": [
+1,
+7
+],
+"bz2.BZ2File.mode": [
+5,
+7
+],
+"bz2.BZ2File.name": [
+5,
+7
+],
+"cProfile.Profile": [
+0,
+6
+],
+"cProfile.Profile.clear": [
+0,
+6
+],
+"cProfile.Profile.create_stats": [
+0,
+6
+],
+"cProfile.Profile.disable": [
+0,
+6
+],
+"cProfile.Profile.dump_stats": [
+0,
+6
+],
+"cProfile.Profile.enable": [
+0,
+6
+],
+"cProfile.Profile.getstats": [
+0,
+6
+],
+"cProfile.Profile.print_stats": [
+0,
+6
+],
+"cProfile.Profile.run": [
+0,
+6
+],
+"cProfile.Profile.runcall": [
+0,
+6
+],
+"cProfile.Profile.runctx": [
+0,
+6
+],
+"cProfile.Profile.snapshot_stats": [
+0,
+6
+],
+"cProfile.label": [
+0,
+6
+],
+"cProfile.main": [
+0,
+6
+],
+"cProfile.run": [
+0,
+6
+],
+"cProfile.runctx": [
+0,
+6
+],
+"calendar.APRIL": [
+4,
+7
+],
+"calendar.AUGUST": [
+4,
+7
+],
+"calendar.DECEMBER": [
+4,
+7
+],
+"calendar.Day": [
+4,
+7
+],
+"calendar.Day.FRIDAY": [
+4,
+7
+],
+"calendar.Day.MONDAY": [
+4,
+7
+],
+"calendar.Day.SATURDAY": [
+4,
+7
+],
+"calendar.Day.SUNDAY": [
+4,
+7
+],
+"calendar.Day.THURSDAY": [
+4,
+7
+],
+"calendar.Day.TUESDAY": [
+4,
+7
+],
+"calendar.Day.WEDNESDAY": [
+4,
+7
+],
+"calendar.Day.as_integer_ratio": [
+4,
+7
+],
+"calendar.Day.bit_count": [
+4,
+7
+],
+"calendar.Day.bit_length": [
+4,
+7
+],
+"calendar.Day.conjugate": [
+4,
+7
+],
+"calendar.Day.denominator": [
+4,
+7
+],
+"calendar.Day.from_bytes": [
+4,
+7
+],
+"calendar.Day.imag": [
+4,
+7
+],
+"calendar.Day.is_integer": [
+4,
+7
+],
+"calendar.Day.numerator": [
+4,
+7
+],
+"calendar.Day.real": [
+4,
+7
+],
+"calendar.Day.to_bytes": [
+4,
+7
+],
+"calendar.FEBRUARY": [
+4,
+7
+],
+"calendar.February": [
+0,
+3
+],
+"calendar.HTMLCalendar.formatmonthpage": [
+7,
+7
+],
+"calendar.IllegalMonthError.add_note": [
+3,
+7
+],
+"calendar.IllegalWeekdayError.add_note": [
+3,
+7
+],
+"calendar.JANUARY": [
+4,
+7
+],
+"calendar.JULY": [
+4,
+7
+],
+"calendar.JUNE": [
+4,
+7
+],
+"calendar.January": [
+0,
+3
+],
+"calendar.LocaleHTMLCalendar.formatmonthpage": [
+7,
+7
+],
+"calendar.MARCH": [
+4,
+7
+],
+"calendar.MAY": [
+4,
+7
+],
+"calendar.Month": [
+4,
+7
+],
+"calendar.Month.APRIL": [
+4,
+7
+],
+"calendar.Month.AUGUST": [
+4,
+7
+],
+"calendar.Month.DECEMBER": [
+4,
+7
+],
+"calendar.Month.FEBRUARY": [
+4,
+7
+],
+"calendar.Month.JANUARY": [
+4,
+7
+],
+"calendar.Month.JULY": [
+4,
+7
+],
+"calendar.Month.JUNE": [
+4,
+7
+],
+"calendar.Month.MARCH": [
+4,
+7
+],
+"calendar.Month.MAY": [
+4,
+7
+],
+"calendar.Month.NOVEMBER": [
+4,
+7
+],
+"calendar.Month.OCTOBER": [
+4,
+7
+],
+"calendar.Month.SEPTEMBER": [
+4,
+7
+],
+"calendar.Month.as_integer_ratio": [
+4,
+7
+],
+"calendar.Month.bit_count": [
+4,
+7
+],
+"calendar.Month.bit_length": [
+4,
+7
+],
+"calendar.Month.conjugate": [
+4,
+7
+],
+"calendar.Month.denominator": [
+4,
+7
+],
+"calendar.Month.from_bytes": [
+4,
+7
+],
+"calendar.Month.imag": [
+4,
+7
+],
+"calendar.Month.is_integer": [
+4,
+7
+],
+"calendar.Month.numerator": [
+4,
+7
+],
+"calendar.Month.real": [
+4,
+7
+],
+"calendar.Month.to_bytes": [
+4,
+7
+],
+"calendar.NOVEMBER": [
+4,
+7
+],
+"calendar.OCTOBER": [
+4,
+7
+],
+"calendar.SEPTEMBER": [
+4,
+7
+],
+"calendar.standalone_month_abbr": [
+7,
+7
+],
+"calendar.standalone_month_name": [
+7,
+7
+],
+"cgi": [
+0,
+4
+],
+"cgitb": [
+0,
+4
+],
+"chunk": [
+0,
+4
+],
+"code.Quitter": [
+5,
+7
+],
+"codecs.unregister": [
+2,
+7
+],
+"codeop.PyCF_ALLOW_INCOMPLETE_INPUT": [
+2,
+7
+],
+"codeop.PyCF_ONLY_AST": [
+5,
+7
+],
+"collections.Counter.total": [
+2,
+7
+],
+"collections.UserString.removeprefix": [
+1,
+7
+],
+"collections.UserString.removesuffix": [
+1,
+7
+],
+"collections.heapq": [
+6,
+6
+],
+"compression": [
+6,
+7
+],
+"configparser.ConfigParser.readfp": [
+0,
+3
+],
+"configparser.DuplicateOptionError.add_note": [
+3,
+7
+],
+"configparser.DuplicateSectionError.add_note": [
+3,
+7
+],
+"configparser.Error.add_note": [
+3,
+7
+],
+"configparser.InterpolationDepthError.add_note": [
+3,
+7
+],
+"configparser.InterpolationError.add_note": [
+3,
+7
+],
+"configparser.InterpolationMissingOptionError.add_note": [
+3,
+7
+],
+"configparser.InterpolationSyntaxError.add_note": [
+3,
+7
+],
+"configparser.InvalidWriteError": [
+6,
+7
+],
+"configparser.InvalidWriteError.add_note": [
+6,
+7
+],
+"configparser.InvalidWriteError.args": [
+6,
+7
+],
+"configparser.InvalidWriteError.with_traceback": [
+6,
+7
+],
+"configparser.LegacyInterpolation": [
+0,
+4
+],
+"configparser.LegacyInterpolation.before_get": [
+0,
+4
+],
+"configparser.LegacyInterpolation.before_read": [
+0,
+4
+],
+"configparser.LegacyInterpolation.before_set": [
+0,
+4
+],
+"configparser.LegacyInterpolation.before_write": [
+0,
+4
+],
+"configparser.MissingSectionHeaderError.add_note": [
+3,
+7
+],
+"configparser.MissingSectionHeaderError.combine": [
+5,
+7
+],
+"configparser.MissingSectionHeaderError.filename": [
+0,
+3
+],
+"configparser.MultilineContinuationError": [
+5,
+7
+],
+"configparser.MultilineContinuationError.add_note": [
+5,
+7
+],
+"configparser.MultilineContinuationError.append": [
+5,
+7
+],
+"configparser.MultilineContinuationError.args": [
+5,
+7
+],
+"configparser.MultilineContinuationError.combine": [
+5,
+7
+],
+"configparser.MultilineContinuationError.with_traceback": [
+5,
+7
+],
+"configparser.NoOptionError.add_note": [
+3,
+7
+],
+"configparser.NoSectionError.add_note": [
+3,
+7
+],
+"configparser.ParsingError.add_note": [
+3,
+7
+],
+"configparser.ParsingError.combine": [
+5,
+7
+],
+"configparser.ParsingError.filename": [
+0,
+3
+],
+"configparser.RawConfigParser.readfp": [
+0,
+3
+],
+"configparser.SafeConfigParser": [
+0,
+3
+],
+"configparser.SafeConfigParser.BOOLEAN_STATES": [
+0,
+3
+],
+"configparser.SafeConfigParser.NONSPACECRE": [
+0,
+3
+],
+"configparser.SafeConfigParser.OPTCRE": [
+0,
+3
+],
+"configparser.SafeConfigParser.OPTCRE_NV": [
+0,
+3
+],
+"configparser.SafeConfigParser.SECTCRE": [
+0,
+3
+],
+"configparser.SafeConfigParser.add_section": [
+0,
+3
+],
+"configparser.SafeConfigParser.clear": [
+0,
+3
+],
+"configparser.SafeConfigParser.converters": [
+0,
+3
+],
+"configparser.SafeConfigParser.defaults": [
+0,
+3
+],
+"configparser.SafeConfigParser.get": [
+0,
+3
+],
+"configparser.SafeConfigParser.getboolean": [
+0,
+3
+],
+"configparser.SafeConfigParser.getfloat": [
+0,
+3
+],
+"configparser.SafeConfigParser.getint": [
+0,
+3
+],
+"configparser.SafeConfigParser.has_option": [
+0,
+3
+],
+"configparser.SafeConfigParser.has_section": [
+0,
+3
+],
+"configparser.SafeConfigParser.items": [
+0,
+3
+],
+"configparser.SafeConfigParser.keys": [
+0,
+3
+],
+"configparser.SafeConfigParser.options": [
+0,
+3
+],
+"configparser.SafeConfigParser.optionxform": [
+0,
+3
+],
+"configparser.SafeConfigParser.pop": [
+0,
+3
+],
+"configparser.SafeConfigParser.popitem": [
+0,
+3
+],
+"configparser.SafeConfigParser.read": [
+0,
+3
+],
+"configparser.SafeConfigParser.read_dict": [
+0,
+3
+],
+"configparser.SafeConfigParser.read_file": [
+0,
+3
+],
+"configparser.SafeConfigParser.read_string": [
+0,
+3
+],
+"configparser.SafeConfigParser.readfp": [
+0,
+3
+],
+"configparser.SafeConfigParser.remove_option": [
+0,
+3
+],
+"configparser.SafeConfigParser.remove_section": [
+0,
+3
+],
+"configparser.SafeConfigParser.sections": [
+0,
+3
+],
+"configparser.SafeConfigParser.set": [
+0,
+3
+],
+"configparser.SafeConfigParser.setdefault": [
+0,
+3
+],
+"configparser.SafeConfigParser.update": [
+0,
+3
+],
+"configparser.SafeConfigParser.values": [
+0,
+3
+],
+"configparser.SafeConfigParser.write": [
+0,
+3
+],
+"configparser.UNNAMED_SECTION": [
+5,
+7
+],
+"configparser.UnnamedSectionDisabledError": [
+6,
+7
+],
+"configparser.UnnamedSectionDisabledError.add_note": [
+6,
+7
+],
+"configparser.UnnamedSectionDisabledError.args": [
+6,
+7
+],
+"configparser.UnnamedSectionDisabledError.with_traceback": [
+6,
+7
+],
+"contextlib.AsyncContextDecorator": [
+2,
+7
+],
+"contextlib.MethodType": [
+0,
+6
+],
+"contextlib.aclosing": [
+2,
+7
+],
+"contextlib.chdir": [
+3,
+7
+],
+"contextvars.Context.copy": [
+2,
+7
+],
+"contextvars.Context.get": [
+2,
+7
+],
+"contextvars.Context.items": [
+2,
+7
+],
+"contextvars.Context.keys": [
+2,
+7
+],
+"contextvars.Context.run": [
+2,
+7
+],
+"contextvars.Context.values": [
+2,
+7
+],
+"contextvars.ContextVar.get": [
+2,
+7
+],
+"contextvars.ContextVar.name": [
+2,
+7
+],
+"contextvars.ContextVar.reset": [
+2,
+7
+],
+"contextvars.ContextVar.set": [
+2,
+7
+],
+"contextvars.Token.MISSING": [
+2,
+7
+],
+"contextvars.Token.old_value": [
+2,
+7
+],
+"contextvars.Token.var": [
+2,
+7
+],
+"copy.Error.add_note": [
+3,
+7
+],
+"copy.error.add_note": [
+3,
+7
+],
+"copy.replace": [
+5,
+7
+],
+"copyreg.pickle_super": [
+6,
+7
+],
+"copyreg.pickle_union": [
+2,
+7
+],
+"crypt": [
+0,
+4
+],
+"csv.Error.add_note": [
+3,
+7
+],
+"csv.QUOTE_NOTNULL": [
+4,
+7
+],
+"csv.QUOTE_STRINGS": [
+4,
+7
+],
+"dataclasses.Field.doc": [
+6,
+7
+],
+"dataclasses.Field.kw_only": [
+2,
+7
+],
+"dataclasses.FrozenInstanceError.add_note": [
+3,
+7
+],
+"dataclasses.FrozenInstanceError.name": [
+2,
+7
+],
+"dataclasses.FrozenInstanceError.obj": [
+2,
+7
+],
+"dataclasses.FunctionType": [
+2,
+4
+],
+"dataclasses.KW_ONLY": [
+2,
+7
+],
+"datetime.UTC": [
+3,
+7
+],
+"datetime.date.strptime": [
+6,
+7
+],
+"datetime.time.strptime": [
+6,
+7
+],
+"decimal.Clamped.add_note": [
+3,
+7
+],
+"decimal.ConversionSyntax.add_note": [
+3,
+7
+],
+"decimal.Decimal.from_number": [
+6,
+7
+],
+"decimal.DecimalException.add_note": [
+3,
+7
+],
+"decimal.DivisionByZero.add_note": [
+3,
+7
+],
+"decimal.DivisionImpossible.add_note": [
+3,
+7
+],
+"decimal.DivisionUndefined.add_note": [
+3,
+7
+],
+"decimal.FloatOperation.add_note": [
+3,
+7
+],
+"decimal.IEEEContext": [
+6,
+7
+],
+"decimal.IEEE_CONTEXT_MAX_BITS": [
+6,
+7
+],
+"decimal.Inexact.add_note": [
+3,
+7
+],
+"decimal.InvalidContext.add_note": [
+3,
+7
+],
+"decimal.InvalidOperation.add_note": [
+3,
+7
+],
+"decimal.Overflow.add_note": [
+3,
+7
+],
+"decimal.Rounded.add_note": [
+3,
+7
+],
+"decimal.SPEC_VERSION": [
+7,
+7
+],
+"decimal.Subnormal.add_note": [
+3,
+7
+],
+"decimal.Underflow.add_note": [
+3,
+7
+],
+"dis.ArgResolver": [
+5,
+7
+],
+"dis.ArgResolver.get_argval_argrepr": [
+5,
+7
+],
+"dis.ArgResolver.get_label_for_offset": [
+5,
+7
+],
+"dis.ArgResolver.offset_from_jump_arg": [
+5,
+7
+],
+"dis.BINARY_OP": [
+3,
+7
+],
+"dis.CACHE": [
+3,
+7
+],
+"dis.CALL_INTRINSIC_1": [
+4,
+7
+],
+"dis.CALL_INTRINSIC_2": [
+4,
+7
+],
+"dis.CONTAINS_OP": [
+6,
+7
+],
+"dis.CONVERT_VALUE": [
+5,
+7
+],
+"dis.END_ASYNC_FOR": [
+6,
+7
+],
+"dis.ENTER_EXECUTOR": [
+5,
+7
+],
+"dis.FORMAT_VALUE": [
+0,
+4
+],
+"dis.FORMAT_VALUE_CONVERTERS": [
+0,
+4
+],
+"dis.FOR_ITER": [
+4,
+7
+],
+"dis.FUNCTION_ATTR_FLAGS": [
+5,
+7
+],
+"dis.Formatter": [
+5,
+7
+],
+"dis.Formatter.print_exception_table": [
+5,
+7
+],
+"dis.Formatter.print_instruction": [
+5,
+7
+],
+"dis.Formatter.print_instruction_line": [
+5,
+7
+],
+"dis.IMPORT_NAME": [
+7,
+7
+],
+"dis.IS_OP": [
+6,
+7
+],
+"dis.Instruction.baseopcode": [
+5,
+7
+],
+"dis.Instruction.baseopname": [
+5,
+7
+],
+"dis.Instruction.cache_info": [
+5,
+7
+],
+"dis.Instruction.cache_offset": [
+5,
+7
+],
+"dis.Instruction.end_offset": [
+5,
+7
+],
+"dis.Instruction.jump_target": [
+5,
+7
+],
+"dis.Instruction.label": [
+5,
+7
+],
+"dis.Instruction.line_number": [
+5,
+7
+],
+"dis.Instruction.make": [
+6,
+7
+],
+"dis.Instruction.oparg": [
+5,
+7
+],
+"dis.Instruction.positions": [
+3,
+7
+],
+"dis.Instruction.start_offset": [
+5,
+7
+],
+"dis.JUMP_BACKWARD": [
+3,
+7
+],
+"dis.LOAD_ATTR": [
+4,
+7
+],
+"dis.LOAD_COMMON_CONSTANT": [
+6,
+7
+],
+"dis.LOAD_CONST": [
+3,
+5
+],
+"dis.LOAD_FAST_BORROW_LOAD_FAST_BORROW": [
+6,
+7
+],
+"dis.LOAD_FAST_LOAD_FAST": [
+5,
+7
+],
+"dis.LOAD_GLOBAL": [
+3,
+7
+],
+"dis.LOAD_SMALL_INT": [
+6,
+7
+],
+"dis.LOAD_SPECIAL": [
+6,
+7
+],
+"dis.LOAD_SUPER_ATTR": [
+4,
+7
+],
+"dis.MAKE_FUNCTION": [
+0,
+4
+],
+"dis.MAKE_FUNCTION_FLAGS": [
+0,
+4
+],
+"dis.Positions": [
+3,
+7
+],
+"dis.Positions.col_offset": [
+3,
+7
+],
+"dis.Positions.count": [
+3,
+7
+],
+"dis.Positions.end_col_offset": [
+3,
+7
+],
+"dis.Positions.end_lineno": [
+3,
+7
+],
+"dis.Positions.index": [
+3,
+7
+],
+"dis.Positions.lineno": [
+3,
+7
+],
+"dis.RETURN_CONST": [
+4,
+5
+],
+"dis.SEND": [
+4,
+7
+],
+"dis.SET_FUNCTION_ATTRIBUTE": [
+5,
+7
+],
+"dis.STORE_FAST_LOAD_FAST": [
+5,
+7
+],
+"dis.STORE_FAST_STORE_FAST": [
+5,
+7
+],
+"dis.UNKNOWN": [
+3,
+7
+],
+"dis.deoptmap": [
+3,
+7
+],
+"dis.get_executor": [
+5,
+7
+],
+"dis.hasarg": [
+4,
+7
+],
+"dis.hasexc": [
+4,
+7
+],
+"dis.hasjump": [
+5,
+7
+],
+"dis.hasnargs": [
+0,
+3
+],
+"dis.main": [
+3,
+7
+],
+"dis.name": [
+5,
+7
+],
+"dis.op": [
+5,
+7
+],
+"dis.print_instructions": [
+5,
+7
+],
+"dis.spec_op": [
+3,
+4
+],
+"dis.specialized": [
+3,
+4
+],
+"distutils": [
+0,
+3
+],
+"doctest.DebugRunner.report_skip": [
+7,
+7
+],
+"doctest.DocFileCase.assertAlmostEquals": [
+0,
+3
+],
+"doctest.DocFileCase.assertDictContainsSubset": [
+0,
+3
+],
+"doctest.DocFileCase.assertEndsWith": [
+6,
+7
+],
+"doctest.DocFileCase.assertEquals": [
+0,
+3
+],
+"doctest.DocFileCase.assertHasAttr": [
+6,
+7
+],
+"doctest.DocFileCase.assertIsSubclass": [
+6,
+7
+],
+"doctest.DocFileCase.assertNoLogs": [
+2,
+7
+],
+"doctest.DocFileCase.assertNotAlmostEquals": [
+0,
+3
+],
+"doctest.DocFileCase.assertNotEndsWith": [
+6,
+7
+],
+"doctest.DocFileCase.assertNotEquals": [
+0,
+3
+],
+"doctest.DocFileCase.assertNotHasAttr": [
+6,
+7
+],
+"doctest.DocFileCase.assertNotIsSubclass": [
+6,
+7
+],
+"doctest.DocFileCase.assertNotRegexpMatches": [
+0,
+3
+],
+"doctest.DocFileCase.assertNotStartsWith": [
+6,
+7
+],
+"doctest.DocFileCase.assertRaisesRegexp": [
+0,
+3
+],
+"doctest.DocFileCase.assertRegexpMatches": [
+0,
+3
+],
+"doctest.DocFileCase.assertStartsWith": [
+6,
+7
+],
+"doctest.DocFileCase.assert_": [
+0,
+3
+],
+"doctest.DocFileCase.enterClassContext": [
+3,
+7
+],
+"doctest.DocFileCase.enterContext": [
+3,
+7
+],
+"doctest.DocFileCase.failIf": [
+0,
+3
+],
+"doctest.DocFileCase.failIfAlmostEqual": [
+0,
+3
+],
+"doctest.DocFileCase.failIfEqual": [
+0,
+3
+],
+"doctest.DocFileCase.failUnless": [
+0,
+3
+],
+"doctest.DocFileCase.failUnlessAlmostEqual": [
+0,
+3
+],
+"doctest.DocFileCase.failUnlessEqual": [
+0,
+3
+],
+"doctest.DocFileCase.failUnlessRaises": [
+0,
+3
+],
+"doctest.DocTestCase.assertAlmostEquals": [
+0,
+3
+],
+"doctest.DocTestCase.assertDictContainsSubset": [
+0,
+3
+],
+"doctest.DocTestCase.assertEndsWith": [
+6,
+7
+],
+"doctest.DocTestCase.assertEquals": [
+0,
+3
+],
+"doctest.DocTestCase.assertHasAttr": [
+6,
+7
+],
+"doctest.DocTestCase.assertIsSubclass": [
+6,
+7
+],
+"doctest.DocTestCase.assertNoLogs": [
+2,
+7
+],
+"doctest.DocTestCase.assertNotAlmostEquals": [
+0,
+3
+],
+"doctest.DocTestCase.assertNotEndsWith": [
+6,
+7
+],
+"doctest.DocTestCase.assertNotEquals": [
+0,
+3
+],
+"doctest.DocTestCase.assertNotHasAttr": [
+6,
+7
+],
+"doctest.DocTestCase.assertNotIsSubclass": [
+6,
+7
+],
+"doctest.DocTestCase.assertNotRegexpMatches": [
+0,
+3
+],
+"doctest.DocTestCase.assertNotStartsWith": [
+6,
+7
+],
+"doctest.DocTestCase.assertRaisesRegexp": [
+0,
+3
+],
+"doctest.DocTestCase.assertRegexpMatches": [
+0,
+3
+],
+"doctest.DocTestCase.assertStartsWith": [
+6,
+7
+],
+"doctest.DocTestCase.assert_": [
+0,
+3
+],
+"doctest.DocTestCase.enterClassContext": [
+3,
+7
+],
+"doctest.DocTestCase.enterContext": [
+3,
+7
+],
+"doctest.DocTestCase.failIf": [
+0,
+3
+],
+"doctest.DocTestCase.failIfAlmostEqual": [
+0,
+3
+],
+"doctest.DocTestCase.failIfEqual": [
+0,
+3
+],
+"doctest.DocTestCase.failUnless": [
+0,
+3
+],
+"doctest.DocTestCase.failUnlessAlmostEqual": [
+0,
+3
+],
+"doctest.DocTestCase.failUnlessEqual": [
+0,
+3
+],
+"doctest.DocTestCase.failUnlessRaises": [
+0,
+3
+],
+"doctest.DocTestFailure.add_note": [
+3,
+7
+],
+"doctest.DocTestRunner.report_skip": [
+7,
+7
+],
+"doctest.SkipDocTestCase.assertAlmostEquals": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertDictContainsSubset": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertEndsWith": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assertEquals": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertHasAttr": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assertIsSubclass": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assertNoLogs": [
+2,
+7
+],
+"doctest.SkipDocTestCase.assertNotAlmostEquals": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertNotEndsWith": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assertNotEquals": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertNotHasAttr": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assertNotIsSubclass": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assertNotRegexpMatches": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertNotStartsWith": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assertRaisesRegexp": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertRegexpMatches": [
+0,
+3
+],
+"doctest.SkipDocTestCase.assertStartsWith": [
+6,
+7
+],
+"doctest.SkipDocTestCase.assert_": [
+0,
+3
+],
+"doctest.SkipDocTestCase.enterClassContext": [
+3,
+7
+],
+"doctest.SkipDocTestCase.enterContext": [
+3,
+7
+],
+"doctest.SkipDocTestCase.failIf": [
+0,
+3
+],
+"doctest.SkipDocTestCase.failIfAlmostEqual": [
+0,
+3
+],
+"doctest.SkipDocTestCase.failIfEqual": [
+0,
+3
+],
+"doctest.SkipDocTestCase.failUnless": [
+0,
+3
+],
+"doctest.SkipDocTestCase.failUnlessAlmostEqual": [
+0,
+3
+],
+"doctest.SkipDocTestCase.failUnlessEqual": [
+0,
+3
+],
+"doctest.SkipDocTestCase.failUnlessRaises": [
+0,
+3
+],
+"doctest.UnexpectedException.add_note": [
+3,
+7
+],
+"encodings.CodecRegistryError.add_note": [
+3,
+7
+],
+"enum.CONFORM": [
+3,
+7
+],
+"enum.CONTINUOUS": [
+3,
+7
+],
+"enum.EJECT": [
+3,
+7
+],
+"enum.EnumCheck": [
+3,
+7
+],
+"enum.EnumCheck.CONTINUOUS": [
+3,
+7
+],
+"enum.EnumCheck.NAMED_FLAGS": [
+3,
+7
+],
+"enum.EnumCheck.UNIQUE": [
+3,
+7
+],
+"enum.EnumCheck.capitalize": [
+3,
+7
+],
+"enum.EnumCheck.casefold": [
+3,
+7
+],
+"enum.EnumCheck.center": [
+3,
+7
+],
+"enum.EnumCheck.count": [
+3,
+7
+],
+"enum.EnumCheck.encode": [
+3,
+7
+],
+"enum.EnumCheck.endswith": [
+3,
+7
+],
+"enum.EnumCheck.expandtabs": [
+3,
+7
+],
+"enum.EnumCheck.find": [
+3,
+7
+],
+"enum.EnumCheck.format": [
+3,
+7
+],
+"enum.EnumCheck.format_map": [
+3,
+7
+],
+"enum.EnumCheck.index": [
+3,
+7
+],
+"enum.EnumCheck.isalnum": [
+3,
+7
+],
+"enum.EnumCheck.isalpha": [
+3,
+7
+],
+"enum.EnumCheck.isascii": [
+3,
+7
+],
+"enum.EnumCheck.isdecimal": [
+3,
+7
+],
+"enum.EnumCheck.isdigit": [
+3,
+7
+],
+"enum.EnumCheck.isidentifier": [
+3,
+7
+],
+"enum.EnumCheck.islower": [
+3,
+7
+],
+"enum.EnumCheck.isnumeric": [
+3,
+7
+],
+"enum.EnumCheck.isprintable": [
+3,
+7
+],
+"enum.EnumCheck.isspace": [
+3,
+7
+],
+"enum.EnumCheck.istitle": [
+3,
+7
+],
+"enum.EnumCheck.isupper": [
+3,
+7
+],
+"enum.EnumCheck.join": [
+3,
+7
+],
+"enum.EnumCheck.ljust": [
+3,
+7
+],
+"enum.EnumCheck.lower": [
+3,
+7
+],
+"enum.EnumCheck.lstrip": [
+3,
+7
+],
+"enum.EnumCheck.maketrans": [
+3,
+7
+],
+"enum.EnumCheck.partition": [
+3,
+7
+],
+"enum.EnumCheck.removeprefix": [
+3,
+7
+],
+"enum.EnumCheck.removesuffix": [
+3,
+7
+],
+"enum.EnumCheck.replace": [
+3,
+7
+],
+"enum.EnumCheck.rfind": [
+3,
+7
+],
+"enum.EnumCheck.rindex": [
+3,
+7
+],
+"enum.EnumCheck.rjust": [
+3,
+7
+],
+"enum.EnumCheck.rpartition": [
+3,
+7
+],
+"enum.EnumCheck.rsplit": [
+3,
+7
+],
+"enum.EnumCheck.rstrip": [
+3,
+7
+],
+"enum.EnumCheck.split": [
+3,
+7
+],
+"enum.EnumCheck.splitlines": [
+3,
+7
+],
+"enum.EnumCheck.startswith": [
+3,
+7
+],
+"enum.EnumCheck.strip": [
+3,
+7
+],
+"enum.EnumCheck.swapcase": [
+3,
+7
+],
+"enum.EnumCheck.title": [
+3,
+7
+],
+"enum.EnumCheck.translate": [
+3,
+7
+],
+"enum.EnumCheck.upper": [
+3,
+7
+],
+"enum.EnumCheck.zfill": [
+3,
+7
+],
+"enum.EnumDict": [
+5,
+7
+],
+"enum.EnumDict.clear": [
+5,
+7
+],
+"enum.EnumDict.copy": [
+5,
+7
+],
+"enum.EnumDict.fromkeys": [
+5,
+7
+],
+"enum.EnumDict.get": [
+5,
+7
+],
+"enum.EnumDict.items": [
+5,
+7
+],
+"enum.EnumDict.keys": [
+5,
+7
+],
+"enum.EnumDict.member_names": [
+5,
+7
+],
+"enum.EnumDict.pop": [
+5,
+7
+],
+"enum.EnumDict.popitem": [
+5,
+7
+],
+"enum.EnumDict.setdefault": [
+5,
+7
+],
+"enum.EnumDict.update": [
+5,
+7
+],
+"enum.EnumDict.values": [
+5,
+7
+],
+"enum.EnumType": [
+3,
+7
+],
+"enum.EnumType.mro": [
+3,
+7
+],
+"enum.FlagBoundary": [
+3,
+7
+],
+"enum.FlagBoundary.CONFORM": [
+3,
+7
+],
+"enum.FlagBoundary.EJECT": [
+3,
+7
+],
+"enum.FlagBoundary.KEEP": [
+3,
+7
+],
+"enum.FlagBoundary.STRICT": [
+3,
+7
+],
+"enum.FlagBoundary.capitalize": [
+3,
+7
+],
+"enum.FlagBoundary.casefold": [
+3,
+7
+],
+"enum.FlagBoundary.center": [
+3,
+7
+],
+"enum.FlagBoundary.count": [
+3,
+7
+],
+"enum.FlagBoundary.encode": [
+3,
+7
+],
+"enum.FlagBoundary.endswith": [
+3,
+7
+],
+"enum.FlagBoundary.expandtabs": [
+3,
+7
+],
+"enum.FlagBoundary.find": [
+3,
+7
+],
+"enum.FlagBoundary.format": [
+3,
+7
+],
+"enum.FlagBoundary.format_map": [
+3,
+7
+],
+"enum.FlagBoundary.index": [
+3,
+7
+],
+"enum.FlagBoundary.isalnum": [
+3,
+7
+],
+"enum.FlagBoundary.isalpha": [
+3,
+7
+],
+"enum.FlagBoundary.isascii": [
+3,
+7
+],
+"enum.FlagBoundary.isdecimal": [
+3,
+7
+],
+"enum.FlagBoundary.isdigit": [
+3,
+7
+],
+"enum.FlagBoundary.isidentifier": [
+3,
+7
+],
+"enum.FlagBoundary.islower": [
+3,
+7
+],
+"enum.FlagBoundary.isnumeric": [
+3,
+7
+],
+"enum.FlagBoundary.isprintable": [
+3,
+7
+],
+"enum.FlagBoundary.isspace": [
+3,
+7
+],
+"enum.FlagBoundary.istitle": [
+3,
+7
+],
+"enum.FlagBoundary.isupper": [
+3,
+7
+],
+"enum.FlagBoundary.join": [
+3,
+7
+],
+"enum.FlagBoundary.ljust": [
+3,
+7
+],
+"enum.FlagBoundary.lower": [
+3,
+7
+],
+"enum.FlagBoundary.lstrip": [
+3,
+7
+],
+"enum.FlagBoundary.maketrans": [
+3,
+7
+],
+"enum.FlagBoundary.partition": [
+3,
+7
+],
+"enum.FlagBoundary.removeprefix": [
+3,
+7
+],
+"enum.FlagBoundary.removesuffix": [
+3,
+7
+],
+"enum.FlagBoundary.replace": [
+3,
+7
+],
+"enum.FlagBoundary.rfind": [
+3,
+7
+],
+"enum.FlagBoundary.rindex": [
+3,
+7
+],
+"enum.FlagBoundary.rjust": [
+3,
+7
+],
+"enum.FlagBoundary.rpartition": [
+3,
+7
+],
+"enum.FlagBoundary.rsplit": [
+3,
+7
+],
+"enum.FlagBoundary.rstrip": [
+3,
+7
+],
+"enum.FlagBoundary.split": [
+3,
+7
+],
+"enum.FlagBoundary.splitlines": [
+3,
+7
+],
+"enum.FlagBoundary.startswith": [
+3,
+7
+],
+"enum.FlagBoundary.strip": [
+3,
+7
+],
+"enum.FlagBoundary.swapcase": [
+3,
+7
+],
+"enum.FlagBoundary.title": [
+3,
+7
+],
+"enum.FlagBoundary.translate": [
+3,
+7
+],
+"enum.FlagBoundary.upper": [
+3,
+7
+],
+"enum.FlagBoundary.zfill": [
+3,
+7
+],
+"enum.IntEnum.as_integer_ratio": [
+3,
+7
+],
+"enum.IntEnum.bit_count": [
+3,
+7
+],
+"enum.IntEnum.bit_length": [
+3,
+7
+],
+"enum.IntEnum.conjugate": [
+3,
+7
+],
+"enum.IntEnum.denominator": [
+3,
+7
+],
+"enum.IntEnum.from_bytes": [
+3,
+7
+],
+"enum.IntEnum.imag": [
+3,
+7
+],
+"enum.IntEnum.is_integer": [
+4,
+7
+],
+"enum.IntEnum.numerator": [
+3,
+7
+],
+"enum.IntEnum.real": [
+3,
+7
+],
+"enum.IntEnum.to_bytes": [
+3,
+7
+],
+"enum.IntFlag.as_integer_ratio": [
+3,
+7
+],
+"enum.IntFlag.bit_count": [
+3,
+7
+],
+"enum.IntFlag.bit_length": [
+3,
+7
+],
+"enum.IntFlag.conjugate": [
+3,
+7
+],
+"enum.IntFlag.denominator": [
+3,
+7
+],
+"enum.IntFlag.from_bytes": [
+3,
+7
+],
+"enum.IntFlag.imag": [
+3,
+7
+],
+"enum.IntFlag.is_integer": [
+4,
+7
+],
+"enum.IntFlag.numerator": [
+3,
+7
+],
+"enum.IntFlag.real": [
+3,
+7
+],
+"enum.IntFlag.to_bytes": [
+3,
+7
+],
+"enum.KEEP": [
+3,
+7
+],
+"enum.NAMED_FLAGS": [
+3,
+7
+],
+"enum.ReprEnum": [
+3,
+7
+],
+"enum.STRICT": [
+3,
+7
+],
+"enum.StrEnum": [
+3,
+7
+],
+"enum.StrEnum.capitalize": [
+3,
+7
+],
+"enum.StrEnum.casefold": [
+3,
+7
+],
+"enum.StrEnum.center": [
+3,
+7
+],
+"enum.StrEnum.count": [
+3,
+7
+],
+"enum.StrEnum.encode": [
+3,
+7
+],
+"enum.StrEnum.endswith": [
+3,
+7
+],
+"enum.StrEnum.expandtabs": [
+3,
+7
+],
+"enum.StrEnum.find": [
+3,
+7
+],
+"enum.StrEnum.format": [
+3,
+7
+],
+"enum.StrEnum.format_map": [
+3,
+7
+],
+"enum.StrEnum.index": [
+3,
+7
+],
+"enum.StrEnum.isalnum": [
+3,
+7
+],
+"enum.StrEnum.isalpha": [
+3,
+7
+],
+"enum.StrEnum.isascii": [
+3,
+7
+],
+"enum.StrEnum.isdecimal": [
+3,
+7
+],
+"enum.StrEnum.isdigit": [
+3,
+7
+],
+"enum.StrEnum.isidentifier": [
+3,
+7
+],
+"enum.StrEnum.islower": [
+3,
+7
+],
+"enum.StrEnum.isnumeric": [
+3,
+7
+],
+"enum.StrEnum.isprintable": [
+3,
+7
+],
+"enum.StrEnum.isspace": [
+3,
+7
+],
+"enum.StrEnum.istitle": [
+3,
+7
+],
+"enum.StrEnum.isupper": [
+3,
+7
+],
+"enum.StrEnum.join": [
+3,
+7
+],
+"enum.StrEnum.ljust": [
+3,
+7
+],
+"enum.StrEnum.lower": [
+3,
+7
+],
+"enum.StrEnum.lstrip": [
+3,
+7
+],
+"enum.StrEnum.maketrans": [
+3,
+7
+],
+"enum.StrEnum.partition": [
+3,
+7
+],
+"enum.StrEnum.removeprefix": [
+3,
+7
+],
+"enum.StrEnum.removesuffix": [
+3,
+7
+],
+"enum.StrEnum.replace": [
+3,
+7
+],
+"enum.StrEnum.rfind": [
+3,
+7
+],
+"enum.StrEnum.rindex": [
+3,
+7
+],
+"enum.StrEnum.rjust": [
+3,
+7
+],
+"enum.StrEnum.rpartition": [
+3,
+7
+],
+"enum.StrEnum.rsplit": [
+3,
+7
+],
+"enum.StrEnum.rstrip": [
+3,
+7
+],
+"enum.StrEnum.split": [
+3,
+7
+],
+"enum.StrEnum.splitlines": [
+3,
+7
+],
+"enum.StrEnum.startswith": [
+3,
+7
+],
+"enum.StrEnum.strip": [
+3,
+7
+],
+"enum.StrEnum.swapcase": [
+3,
+7
+],
+"enum.StrEnum.title": [
+3,
+7
+],
+"enum.StrEnum.translate": [
+3,
+7
+],
+"enum.StrEnum.upper": [
+3,
+7
+],
+"enum.StrEnum.zfill": [
+3,
+7
+],
+"enum.UNIQUE": [
+3,
+7
+],
+"enum.auto.value": [
+0,
+2
+],
+"enum.bin": [
+3,
+7
+],
+"enum.global_enum": [
+3,
+7
+],
+"enum.global_enum_repr": [
+3,
+7
+],
+"enum.global_flag_repr": [
+3,
+7
+],
+"enum.global_str": [
+3,
+7
+],
+"enum.member": [
+3,
+7
+],
+"enum.nonmember": [
+3,
+7
+],
+"enum.pickle_by_enum_name": [
+3,
+7
+],
+"enum.pickle_by_global_name": [
+3,
+7
+],
+"enum.property": [
+3,
+7
+],
+"enum.property.deleter": [
+3,
+7
+],
+"enum.property.getter": [
+3,
+7
+],
+"enum.property.member": [
+4,
+7
+],
+"enum.property.setter": [
+3,
+7
+],
+"enum.reduce": [
+3,
+4
+],
+"enum.show_flag_values": [
+3,
+7
+],
+"enum.verify": [
+3,
+7
+],
+"errno.ENOTCAPABLE": [
+7,
+7
+],
+"errno.EQFULL": [
+3,
+7
+],
+"faulthandler.dump_c_stack": [
+6,
+7
+],
+"fcntl.F_GETNOSIGPIPE": [
+5,
+7
+],
+"fcntl.F_GETPATH": [
+1,
+7
+],
+"fcntl.F_OFD_GETLK": [
+1,
+7
+],
+"fcntl.F_OFD_SETLK": [
+1,
+7
+],
+"fcntl.F_OFD_SETLKW": [
+1,
+7
+],
+"fcntl.F_RDAHEAD": [
+5,
+7
+],
+"fcntl.F_SETNOSIGPIPE": [
+5,
+7
+],
+"fnmatch.filterfalse": [
+6,
+7
+],
+"fractions.Fraction.from_number": [
+6,
+7
+],
+"fractions.Fraction.is_integer": [
+4,
+7
+],
+"fractions.gcd": [
+0,
+0
+],
+"ftplib.Error.add_note": [
+3,
+7
+],
+"ftplib.FTP.encoding": [
+0,
+0
+],
+"ftplib.FTP_TLS.encoding": [
+0,
+0
+],
+"ftplib.FTP_TLS.ssl_version": [
+0,
+3
+],
+"ftplib.error_perm.add_note": [
+3,
+7
+],
+"ftplib.error_proto.add_note": [
+3,
+7
+],
+"ftplib.error_reply.add_note": [
+3,
+7
+],
+"ftplib.error_temp.add_note": [
+3,
+7
+],
+"functools.FunctionType": [
+7,
+7
+],
+"functools.MappingProxyType": [
+6,
+7
+],
+"functools.MethodType": [
+6,
+7
+],
+"functools.Placeholder": [
+6,
+7
+],
+"functools.cache": [
+1,
+7
+],
+"gc.is_finalized": [
+1,
+7
+],
+"genericpath.ALLOW_MISSING": [
+1,
+7
+],
+"genericpath.ALL_BUT_LAST": [
+7,
+7
+],
+"genericpath.isdevdrive": [
+5,
+7
+],
+"genericpath.isjunction": [
+5,
+7
+],
+"genericpath.islink": [
+4,
+7
+],
+"genericpath.lexists": [
+5,
+7
+],
+"getopt.GetoptError.add_note": [
+3,
+7
+],
+"getopt.error.add_note": [
+3,
+7
+],
+"getpass.GetPassWarning.add_note": [
+3,
+7
+],
+"gettext.GNUTranslations.lgettext": [
+0,
+2
+],
+"gettext.GNUTranslations.lngettext": [
+0,
+2
+],
+"gettext.GNUTranslations.output_charset": [
+0,
+2
+],
+"gettext.GNUTranslations.set_output_charset": [
+0,
+2
+],
+"gettext.NullTranslations.lgettext": [
+0,
+2
+],
+"gettext.NullTranslations.lngettext": [
+0,
+2
+],
+"gettext.NullTranslations.output_charset": [
+0,
+2
+],
+"gettext.NullTranslations.set_output_charset": [
+0,
+2
+],
+"gettext.bind_textdomain_codeset": [
+0,
+2
+],
+"gettext.ldgettext": [
+0,
+2
+],
+"gettext.ldngettext": [
+0,
+2
+],
+"gettext.lgettext": [
+0,
+2
+],
+"gettext.lngettext": [
+0,
+2
+],
+"glob.glob0": [
+0,
+6
+],
+"glob.glob1": [
+0,
+6
+],
+"glob.translate": [
+5,
+7
+],
+"graphlib": [
+1,
+7
+],
+"graphlib.CycleError.add_note": [
+3,
+7
+],
+"gzip.BadGzipFile.add_note": [
+3,
+7
+],
+"gzip.GzipFile.filename": [
+0,
+3
+],
+"gzip.READ_BUFFER_SIZE": [
+4,
+7
+],
+"hashlib.file_digest": [
+3,
+7
+],
+"hashlib.sha3_224": [
+1,
+7
+],
+"hashlib.sha3_256": [
+1,
+7
+],
+"hashlib.sha3_384": [
+1,
+7
+],
+"hashlib.sha3_512": [
+1,
+7
+],
+"hashlib.shake_128": [
+1,
+7
+],
+"hashlib.shake_256": [
+1,
+7
+],
+"heapq.heapify_max": [
+6,
+7
+],
+"heapq.heappop_max": [
+6,
+7
+],
+"heapq.heappush_max": [
+6,
+7
+],
+"heapq.heappushpop_max": [
+6,
+7
+],
+"heapq.heapreplace_max": [
+6,
+7
+],
+"hmac.HMAC.block_size": [
+1,
+7
+],
+"hmac.HMAC.digest_cons": [
+1,
+1
+],
+"hmac.HMAC.digest_size": [
+1,
+7
+],
+"hmac.HMAC.inner": [
+1,
+1
+],
+"hmac.HMAC.outer": [
+1,
+1
+],
+"http.HTTPMethod": [
+3,
+7
+],
+"http.HTTPMethod.CONNECT": [
+3,
+7
+],
+"http.HTTPMethod.DELETE": [
+3,
+7
+],
+"http.HTTPMethod.GET": [
+3,
+7
+],
+"http.HTTPMethod.HEAD": [
+3,
+7
+],
+"http.HTTPMethod.OPTIONS": [
+3,
+7
+],
+"http.HTTPMethod.PATCH": [
+3,
+7
+],
+"http.HTTPMethod.POST": [
+3,
+7
+],
+"http.HTTPMethod.PUT": [
+3,
+7
+],
+"http.HTTPMethod.TRACE": [
+3,
+7
+],
+"http.HTTPMethod.capitalize": [
+3,
+7
+],
+"http.HTTPMethod.casefold": [
+3,
+7
+],
+"http.HTTPMethod.center": [
+3,
+7
+],
+"http.HTTPMethod.count": [
+3,
+7
+],
+"http.HTTPMethod.encode": [
+3,
+7
+],
+"http.HTTPMethod.endswith": [
+3,
+7
+],
+"http.HTTPMethod.expandtabs": [
+3,
+7
+],
+"http.HTTPMethod.find": [
+3,
+7
+],
+"http.HTTPMethod.format": [
+3,
+7
+],
+"http.HTTPMethod.format_map": [
+3,
+7
+],
+"http.HTTPMethod.index": [
+3,
+7
+],
+"http.HTTPMethod.isalnum": [
+3,
+7
+],
+"http.HTTPMethod.isalpha": [
+3,
+7
+],
+"http.HTTPMethod.isascii": [
+3,
+7
+],
+"http.HTTPMethod.isdecimal": [
+3,
+7
+],
+"http.HTTPMethod.isdigit": [
+3,
+7
+],
+"http.HTTPMethod.isidentifier": [
+3,
+7
+],
+"http.HTTPMethod.islower": [
+3,
+7
+],
+"http.HTTPMethod.isnumeric": [
+3,
+7
+],
+"http.HTTPMethod.isprintable": [
+3,
+7
+],
+"http.HTTPMethod.isspace": [
+3,
+7
+],
+"http.HTTPMethod.istitle": [
+3,
+7
+],
+"http.HTTPMethod.isupper": [
+3,
+7
+],
+"http.HTTPMethod.join": [
+3,
+7
+],
+"http.HTTPMethod.ljust": [
+3,
+7
+],
+"http.HTTPMethod.lower": [
+3,
+7
+],
+"http.HTTPMethod.lstrip": [
+3,
+7
+],
+"http.HTTPMethod.maketrans": [
+3,
+7
+],
+"http.HTTPMethod.partition": [
+3,
+7
+],
+"http.HTTPMethod.removeprefix": [
+3,
+7
+],
+"http.HTTPMethod.removesuffix": [
+3,
+7
+],
+"http.HTTPMethod.replace": [
+3,
+7
+],
+"http.HTTPMethod.rfind": [
+3,
+7
+],
+"http.HTTPMethod.rindex": [
+3,
+7
+],
+"http.HTTPMethod.rjust": [
+3,
+7
+],
+"http.HTTPMethod.rpartition": [
+3,
+7
+],
+"http.HTTPMethod.rsplit": [
+3,
+7
+],
+"http.HTTPMethod.rstrip": [
+3,
+7
+],
+"http.HTTPMethod.split": [
+3,
+7
+],
+"http.HTTPMethod.splitlines": [
+3,
+7
+],
+"http.HTTPMethod.startswith": [
+3,
+7
+],
+"http.HTTPMethod.strip": [
+3,
+7
+],
+"http.HTTPMethod.swapcase": [
+3,
+7
+],
+"http.HTTPMethod.title": [
+3,
+7
+],
+"http.HTTPMethod.translate": [
+3,
+7
+],
+"http.HTTPMethod.upper": [
+3,
+7
+],
+"http.HTTPMethod.zfill": [
+3,
+7
+],
+"http.HTTPStatus.CONTENT_TOO_LARGE": [
+5,
+7
+],
+"http.HTTPStatus.EARLY_HINTS": [
+1,
+7
+],
+"http.HTTPStatus.IM_A_TEAPOT": [
+1,
+7
+],
+"http.HTTPStatus.RANGE_NOT_SATISFIABLE": [
+5,
+7
+],
+"http.HTTPStatus.REQUESTED_RANGE_NOT_SATISFIABLE": [
+0,
+4
+],
+"http.HTTPStatus.REQUEST_ENTITY_TOO_LARGE": [
+0,
+4
+],
+"http.HTTPStatus.REQUEST_URI_TOO_LONG": [
+0,
+4
+],
+"http.HTTPStatus.TOO_EARLY": [
+1,
+7
+],
+"http.HTTPStatus.UNPROCESSABLE_CONTENT": [
+5,
+7
+],
+"http.HTTPStatus.UNPROCESSABLE_ENTITY": [
+0,
+4
+],
+"http.HTTPStatus.URI_TOO_LONG": [
+5,
+7
+],
+"http.HTTPStatus.as_integer_ratio": [
+3,
+7
+],
+"http.HTTPStatus.bit_count": [
+3,
+7
+],
+"http.HTTPStatus.bit_length": [
+3,
+7
+],
+"http.HTTPStatus.conjugate": [
+3,
+7
+],
+"http.HTTPStatus.denominator": [
+3,
+7
+],
+"http.HTTPStatus.from_bytes": [
+3,
+7
+],
+"http.HTTPStatus.imag": [
+3,
+7
+],
+"http.HTTPStatus.is_integer": [
+4,
+7
+],
+"http.HTTPStatus.numerator": [
+3,
+7
+],
+"http.HTTPStatus.real": [
+3,
+7
+],
+"http.HTTPStatus.to_bytes": [
+3,
+7
+],
+"imaplib.IMAP4.file": [
+6,
+7
+],
+"imaplib.IMAP4.idle": [
+6,
+7
+],
+"imaplib.IMAP4.unselect": [
+1,
+7
+],
+"imaplib.IMAP4_SSL.file": [
+6,
+7
+],
+"imaplib.IMAP4_SSL.idle": [
+6,
+7
+],
+"imaplib.IMAP4_SSL.unselect": [
+1,
+7
+],
+"imaplib.IMAP4_stream.file": [
+6,
+7
+],
+"imaplib.IMAP4_stream.idle": [
+6,
+7
+],
+"imaplib.IMAP4_stream.unselect": [
+1,
+7
+],
+"imaplib.Idler": [
+6,
+7
+],
+"imaplib.Idler.burst": [
+6,
+7
+],
+"imghdr": [
+0,
+4
+],
+"imp": [
+0,
+3
+],
+"importlib.find_loader": [
+0,
+3
+],
+"inspect.AGEN_CLOSED": [
+4,
+7
+],
+"inspect.AGEN_CREATED": [
+4,
+7
+],
+"inspect.AGEN_RUNNING": [
+4,
+7
+],
+"inspect.AGEN_SUSPENDED": [
+4,
+7
+],
+"inspect.ArgSpec": [
+0,
+2
+],
+"inspect.ArgSpec.args": [
+0,
+2
+],
+"inspect.ArgSpec.count": [
+0,
+2
+],
+"inspect.ArgSpec.defaults": [
+0,
+2
+],
+"inspect.ArgSpec.index": [
+0,
+2
+],
+"inspect.ArgSpec.keywords": [
+0,
+2
+],
+"inspect.ArgSpec.varargs": [
+0,
+2
+],
+"inspect.BufferFlags": [
+4,
+7
+],
+"inspect.BufferFlags.ANY_CONTIGUOUS": [
+7,
+7
+],
+"inspect.BufferFlags.CONTIG": [
+7,
+7
+],
+"inspect.BufferFlags.CONTIG_RO": [
+7,
+7
+],
+"inspect.BufferFlags.C_CONTIGUOUS": [
+7,
+7
+],
+"inspect.BufferFlags.FORMAT": [
+4,
+7
+],
+"inspect.BufferFlags.FULL": [
+7,
+7
+],
+"inspect.BufferFlags.FULL_RO": [
+7,
+7
+],
+"inspect.BufferFlags.F_CONTIGUOUS": [
+7,
+7
+],
+"inspect.BufferFlags.INDIRECT": [
+7,
+7
+],
+"inspect.BufferFlags.ND": [
+4,
+7
+],
+"inspect.BufferFlags.READ": [
+4,
+7
+],
+"inspect.BufferFlags.RECORDS": [
+7,
+7
+],
+"inspect.BufferFlags.RECORDS_RO": [
+7,
+7
+],
+"inspect.BufferFlags.SIMPLE": [
+7,
+7
+],
+"inspect.BufferFlags.STRIDED": [
+7,
+7
+],
+"inspect.BufferFlags.STRIDED_RO": [
+7,
+7
+],
+"inspect.BufferFlags.STRIDES": [
+7,
+7
+],
+"inspect.BufferFlags.WRITABLE": [
+4,
+7
+],
+"inspect.BufferFlags.WRITE": [
+4,
+7
+],
+"inspect.BufferFlags.as_integer_ratio": [
+4,
+7
+],
+"inspect.BufferFlags.bit_count": [
+4,
+7
+],
+"inspect.BufferFlags.bit_length": [
+4,
+7
+],
+"inspect.BufferFlags.conjugate": [
+4,
+7
+],
+"inspect.BufferFlags.denominator": [
+4,
+7
+],
+"inspect.BufferFlags.from_bytes": [
+4,
+7
+],
+"inspect.BufferFlags.imag": [
+4,
+7
+],
+"inspect.BufferFlags.is_integer": [
+4,
+7
+],
+"inspect.BufferFlags.numerator": [
+4,
+7
+],
+"inspect.BufferFlags.real": [
+4,
+7
+],
+"inspect.BufferFlags.to_bytes": [
+4,
+7
+],
+"inspect.CO_HAS_DOCSTRING": [
+6,
+7
+],
+"inspect.CO_METHOD": [
+6,
+7
+],
+"inspect.ClassFoundException": [
+1,
+7
+],
+"inspect.ClassFoundException.add_note": [
+3,
+7
+],
+"inspect.ClassFoundException.args": [
+1,
+7
+],
+"inspect.ClassFoundException.with_traceback": [
+1,
+7
+],
+"inspect.EndOfBlock.add_note": [
+3,
+7
+],
+"inspect.Signature.format": [
+5,
+7
+],
+"inspect.Signature.from_builtin": [
+0,
+2
+],
+"inspect.Signature.from_function": [
+0,
+2
+],
+"inspect.formatargspec": [
+0,
+2
+],
+"inspect.get_annotations": [
+2,
+5
+],
+"inspect.getargspec": [
+0,
+2
+],
+"inspect.getasyncgenlocals": [
+4,
+7
+],
+"inspect.getasyncgenstate": [
+4,
+7
+],
+"inspect.getmembers_static": [
+3,
+7
+],
+"inspect.iskeyword": [
+3,
+7
+],
+"inspect.ismethodwrapper": [
+3,
+7
+],
+"inspect.ispackage": [
+6,
+7
+],
+"inspect.k": [
+0,
+2
+],
+"inspect.markcoroutinefunction": [
+4,
+7
+],
+"inspect.mod_dict": [
+0,
+2
+],
+"inspect.v": [
+0,
+2
+],
+"io.OpenWrapper": [
+0,
+1
+],
+"io.Reader": [
+6,
+7
+],
+"io.Reader.read": [
+6,
+7
+],
+"io.UnsupportedOperation.add_note": [
+3,
+7
+],
+"io.Writer": [
+6,
+7
+],
+"io.Writer.write": [
+6,
+7
+],
+"io.text_encoding": [
+2,
+7
+],
+"ipaddress.AddressValueError.add_note": [
+3,
+7
+],
+"ipaddress.IPv4Address.ipv6_mapped": [
+5,
+7
+],
+"ipaddress.IPv4Interface.ipv6_mapped": [
+5,
+7
+],
+"ipaddress.IPv6Address.scope_id": [
+1,
+7
+],
+"ipaddress.IPv6Interface.scope_id": [
+1,
+7
+],
+"ipaddress.NetmaskValueError.add_note": [
+3,
+7
+],
+"itertools.batched": [
+4,
+7
+],
+"itertools.pairwise": [
+2,
+7
+],
+"json.JSONDecodeError.add_note": [
+3,
+7
+],
+"keyword.issoftkeyword": [
+1,
+7
+],
+"keyword.softkwlist": [
+1,
+7
+],
+"locale.Error.add_note": [
+3,
+7
+],
+"locale.format": [
+0,
+3
+],
+"locale.getencoding": [
+3,
+7
+],
+"locale.k": [
+0,
+2
+],
+"locale.localize": [
+2,
+7
+],
+"locale.resetlocale": [
+0,
+4
+],
+"locale.v": [
+0,
+2
+],
+"logging.Logger.getChildren": [
+4,
+7
+],
+"logging.RootLogger.getChildren": [
+4,
+7
+],
+"logging.getHandlerByName": [
+4,
+7
+],
+"logging.getHandlerNames": [
+4,
+7
+],
+"logging.getLevelNamesMapping": [
+3,
+7
+],
+"logging.logAsyncioTasks": [
+4,
+7
+],
+"lzma.LZMAError.add_note": [
+3,
+7
+],
+"lzma.LZMAFile.mode": [
+5,
+7
+],
+"lzma.LZMAFile.name": [
+5,
+7
+],
+"mailbox.Error.add_note": [
+3,
+7
+],
+"mailbox.ExternalClashError.add_note": [
+3,
+7
+],
+"mailbox.FormatError.add_note": [
+3,
+7
+],
+"mailbox.Maildir.add_flag": [
+5,
+7
+],
+"mailbox.Maildir.get_flags": [
+5,
+7
+],
+"mailbox.Maildir.get_info": [
+5,
+7
+],
+"mailbox.Maildir.remove_flag": [
+5,
+7
+],
+"mailbox.Maildir.set_flags": [
+5,
+7
+],
+"mailbox.Maildir.set_info": [
+5,
+7
+],
+"mailbox.NoSuchMailboxError.add_note": [
+3,
+7
+],
+"mailbox.NotEmptyError.add_note": [
+3,
+7
+],
+"mailcap": [
+0,
+4
+],
+"mailcap.UnsafeMailcapInput.add_note": [
+3,
+4
+],
+"math.cbrt": [
+3,
+7
+],
+"math.exp2": [
+3,
+7
+],
+"math.fma": [
+5,
+7
+],
+"math.fmax": [
+7,
+7
+],
+"math.fmin": [
+7,
+7
+],
+"math.isnormal": [
+7,
+7
+],
+"math.issubnormal": [
+7,
+7
+],
+"math.lcm": [
+1,
+7
+],
+"math.nextafter": [
+1,
+7
+],
+"math.signbit": [
+7,
+7
+],
+"math.sumprod": [
+4,
+7
+],
+"math.ulp": [
+1,
+7
+],
+"mimetypes.MimeTypes.guess_file_type": [
+5,
+7
+],
+"mimetypes.guess_file_type": [
+5,
+7
+],
+"mmap.MADV_FREE_REUSABLE": [
+2,
+7
+],
+"mmap.MADV_FREE_REUSE": [
+2,
+7
+],
+"mmap.MAP_32BIT": [
+5,
+7
+],
+"mmap.MAP_HASSEMAPHORE": [
+5,
+7
+],
+"mmap.MAP_JIT": [
+5,
+7
+],
+"mmap.MAP_NOCACHE": [
+5,
+7
+],
+"mmap.MAP_NOEXTEND": [
+5,
+7
+],
+"mmap.MAP_NORESERVE": [
+5,
+7
+],
+"mmap.MAP_RESILIENT_CODESIGN": [
+5,
+7
+],
+"mmap.MAP_RESILIENT_MEDIA": [
+5,
+7
+],
+"mmap.MAP_TPRO": [
+5,
+7
+],
+"mmap.MAP_TRANSLATED_ALLOW_EXECUTE": [
+5,
+7
+],
+"mmap.MAP_UNIX03": [
+5,
+7
+],
+"mmap.MS_ASYNC": [
+7,
+7
+],
+"mmap.MS_INVALIDATE": [
+7,
+7
+],
+"mmap.MS_SYNC": [
+7,
+7
+],
+"mmap.mmap.resize": [
+0,
+6
+],
+"mmap.mmap.seekable": [
+5,
+7
+],
+"mmap.mmap.set_name": [
+7,
+7
+],
+"modulefinder.EXTENDED_ARG": [
+0,
+2
+],
+"modulefinder.IMPORT_NAME": [
+0,
+2
+],
+"modulefinder.LOAD_CONST": [
+0,
+2
+],
+"modulefinder.STORE_GLOBAL": [
+0,
+2
+],
+"modulefinder.STORE_NAME": [
+0,
+2
+],
+"modulefinder.STORE_OPS": [
+0,
+2
+],
+"netrc.NetrcParseError.add_note": [
+3,
+7
+],
+"nntplib": [
+0,
+4
+],
+"nntplib.NNTP.xgtitle": [
+0,
+0
+],
+"nntplib.NNTP.xpath": [
+0,
+0
+],
+"nntplib.NNTPDataError.add_note": [
+3,
+4
+],
+"nntplib.NNTPError.add_note": [
+3,
+4
+],
+"nntplib.NNTPPermanentError.add_note": [
+3,
+4
+],
+"nntplib.NNTPProtocolError.add_note": [
+3,
+4
+],
+"nntplib.NNTPReplyError.add_note": [
+3,
+4
+],
+"nntplib.NNTPTemporaryError.add_note": [
+3,
+4
+],
+"nntplib.NNTP_SSL.xgtitle": [
+0,
+0
+],
+"nntplib.NNTP_SSL.xpath": [
+0,
+0
+],
+"opcode.ENABLE_SPECIALIZATION": [
+4,
+4
+],
+"opcode.MAX_PSEUDO_OPCODE": [
+4,
+4
+],
+"opcode.MIN_INSTRUMENTED_OPCODE": [
+4,
+7
+],
+"opcode.MIN_PSEUDO_OPCODE": [
+4,
+4
+],
+"opcode.hasarg": [
+4,
+7
+],
+"opcode.hasexc": [
+4,
+7
+],
+"opcode.hasjump": [
+5,
+7
+],
+"opcode.hasnargs": [
+0,
+3
+],
+"opcode.i": [
+4,
+7
+],
+"opcode.is_pseudo": [
+4,
+4
+],
+"opcode.m": [
+6,
+7
+],
+"opcode.op": [
+4,
+7
+],
+"opcode.oplists": [
+4,
+4
+],
+"operator.call": [
+3,
+7
+],
+"operator.is_none": [
+6,
+7
+],
+"operator.is_not_none": [
+6,
+7
+],
+"optparse.AmbiguousOptionError.add_note": [
+3,
+7
+],
+"optparse.BadOptionError.add_note": [
+3,
+7
+],
+"optparse.OptParseError.add_note": [
+3,
+7
+],
+"optparse.OptionConflictError.add_note": [
+3,
+7
+],
+"optparse.OptionError.add_note": [
+3,
+7
+],
+"optparse.OptionValueError.add_note": [
+3,
+7
+],
+"os.CLD_KILLED": [
+1,
+7
+],
+"os.CLD_STOPPED": [
+1,
+7
+],
+"os.NODEV": [
+7,
+7
+],
+"os.O_EVTONLY": [
+2,
+7
+],
+"os.O_FSYNC": [
+2,
+7
+],
+"os.O_NOFOLLOW_ANY": [
+2,
+7
+],
+"os.O_SYMLINK": [
+2,
+7
+],
+"os.PRIO_DARWIN_BG": [
+4,
+7
+],
+"os.PRIO_DARWIN_NONUI": [
+4,
+7
+],
+"os.PRIO_DARWIN_PROCESS": [
+4,
+7
+],
+"os.PRIO_DARWIN_THREAD": [
+4,
+7
+],
+"os.grantpt": [
+5,
+7
+],
+"os.login_tty": [
+3,
+7
+],
+"os.posix_openpt": [
+5,
+7
+],
+"os.process_cpu_count": [
+5,
+7
+],
+"os.ptsname": [
+5,
+7
+],
+"os.readinto": [
+6,
+7
+],
+"os.reload_environ": [
+6,
+7
+],
+"os.unlockpt": [
+5,
+7
+],
+"os.waitid": [
+5,
+7
+],
+"os.waitstatus_to_exitcode": [
+1,
+7
+],
+"pathlib.DirEntryInfo": [
+6,
+6
+],
+"pathlib.DirEntryInfo.exists": [
+6,
+6
+],
+"pathlib.DirEntryInfo.is_dir": [
+6,
+6
+],
+"pathlib.DirEntryInfo.is_file": [
+6,
+6
+],
+"pathlib.DirEntryInfo.is_symlink": [
+6,
+6
+],
+"pathlib.E2BIG": [
+6,
+7
+],
+"pathlib.EACCES": [
+6,
+7
+],
+"pathlib.EADDRINUSE": [
+6,
+7
+],
+"pathlib.EADDRNOTAVAIL": [
+6,
+7
+],
+"pathlib.EAFNOSUPPORT": [
+6,
+7
+],
+"pathlib.EAGAIN": [
+6,
+7
+],
+"pathlib.EALREADY": [
+6,
+7
+],
+"pathlib.EAUTH": [
+6,
+7
+],
+"pathlib.EBADARCH": [
+6,
+7
+],
+"pathlib.EBADEXEC": [
+6,
+7
+],
+"pathlib.EBADMACHO": [
+6,
+7
+],
+"pathlib.EBADMSG": [
+6,
+7
+],
+"pathlib.EBADRPC": [
+6,
+7
+],
+"pathlib.EBUSY": [
+6,
+7
+],
+"pathlib.ECANCELED": [
+6,
+7
+],
+"pathlib.ECHILD": [
+6,
+7
+],
+"pathlib.ECONNABORTED": [
+6,
+7
+],
+"pathlib.ECONNREFUSED": [
+6,
+7
+],
+"pathlib.ECONNRESET": [
+6,
+7
+],
+"pathlib.EDEADLK": [
+6,
+7
+],
+"pathlib.EDESTADDRREQ": [
+6,
+7
+],
+"pathlib.EDEVERR": [
+6,
+7
+],
+"pathlib.EDOM": [
+6,
+7
+],
+"pathlib.EDQUOT": [
+6,
+7
+],
+"pathlib.EEXIST": [
+6,
+7
+],
+"pathlib.EFAULT": [
+6,
+7
+],
+"pathlib.EFBIG": [
+6,
+7
+],
+"pathlib.EFTYPE": [
+6,
+7
+],
+"pathlib.EHOSTDOWN": [
+6,
+7
+],
+"pathlib.EHOSTUNREACH": [
+6,
+7
+],
+"pathlib.EIDRM": [
+6,
+7
+],
+"pathlib.EILSEQ": [
+6,
+7
+],
+"pathlib.EINPROGRESS": [
+6,
+7
+],
+"pathlib.EINTR": [
+6,
+7
+],
+"pathlib.EIO": [
+6,
+7
+],
+"pathlib.EISCONN": [
+6,
+7
+],
+"pathlib.EISDIR": [
+6,
+7
+],
+"pathlib.EMFILE": [
+6,
+7
+],
+"pathlib.EMLINK": [
+6,
+7
+],
+"pathlib.EMSGSIZE": [
+6,
+7
+],
+"pathlib.EMULTIHOP": [
+6,
+7
+],
+"pathlib.ENAMETOOLONG": [
+6,
+7
+],
+"pathlib.ENEEDAUTH": [
+6,
+7
+],
+"pathlib.ENETDOWN": [
+6,
+7
+],
+"pathlib.ENETRESET": [
+6,
+7
+],
+"pathlib.ENETUNREACH": [
+6,
+7
+],
+"pathlib.ENFILE": [
+6,
+7
+],
+"pathlib.ENOATTR": [
+6,
+7
+],
+"pathlib.ENOBUFS": [
+6,
+7
+],
+"pathlib.ENODATA": [
+6,
+7
+],
+"pathlib.ENODEV": [
+6,
+7
+],
+"pathlib.ENOEXEC": [
+6,
+7
+],
+"pathlib.ENOLCK": [
+6,
+7
+],
+"pathlib.ENOLINK": [
+6,
+7
+],
+"pathlib.ENOMEM": [
+6,
+7
+],
+"pathlib.ENOMSG": [
+6,
+7
+],
+"pathlib.ENOPOLICY": [
+6,
+7
+],
+"pathlib.ENOPROTOOPT": [
+6,
+7
+],
+"pathlib.ENOSPC": [
+6,
+7
+],
+"pathlib.ENOSR": [
+6,
+7
+],
+"pathlib.ENOSTR": [
+6,
+7
+],
+"pathlib.ENOSYS": [
+6,
+7
+],
+"pathlib.ENOTBLK": [
+6,
+7
+],
+"pathlib.ENOTCAPABLE": [
+7,
+7
+],
+"pathlib.ENOTCONN": [
+6,
+7
+],
+"pathlib.ENOTEMPTY": [
+6,
+7
+],
+"pathlib.ENOTRECOVERABLE": [
+6,
+7
+],
+"pathlib.ENOTSOCK": [
+6,
+7
+],
+"pathlib.ENOTSUP": [
+6,
+7
+],
+"pathlib.ENOTTY": [
+6,
+7
+],
+"pathlib.ENXIO": [
+6,
+7
+],
+"pathlib.EOPNOTSUPP": [
+6,
+7
+],
+"pathlib.EOVERFLOW": [
+6,
+7
+],
+"pathlib.EOWNERDEAD": [
+6,
+7
+],
+"pathlib.EPERM": [
+6,
+7
+],
+"pathlib.EPFNOSUPPORT": [
+6,
+7
+],
+"pathlib.EPIPE": [
+6,
+7
+],
+"pathlib.EPROCLIM": [
+6,
+7
+],
+"pathlib.EPROCUNAVAIL": [
+6,
+7
+],
+"pathlib.EPROGMISMATCH": [
+6,
+7
+],
+"pathlib.EPROGUNAVAIL": [
+6,
+7
+],
+"pathlib.EPROTO": [
+6,
+7
+],
+"pathlib.EPROTONOSUPPORT": [
+6,
+7
+],
+"pathlib.EPROTOTYPE": [
+6,
+7
+],
+"pathlib.EPWROFF": [
+6,
+7
+],
+"pathlib.EQFULL": [
+6,
+7
+],
+"pathlib.ERANGE": [
+6,
+7
+],
+"pathlib.EREMOTE": [
+6,
+7
+],
+"pathlib.EROFS": [
+6,
+7
+],
+"pathlib.ERPCMISMATCH": [
+6,
+7
+],
+"pathlib.ESHLIBVERS": [
+6,
+7
+],
+"pathlib.ESHUTDOWN": [
+6,
+7
+],
+"pathlib.ESOCKTNOSUPPORT": [
+6,
+7
+],
+"pathlib.ESPIPE": [
+6,
+7
+],
+"pathlib.ESRCH": [
+6,
+7
+],
+"pathlib.ESTALE": [
+6,
+7
+],
+"pathlib.ETIME": [
+6,
+7
+],
+"pathlib.ETIMEDOUT": [
+6,
+7
+],
+"pathlib.ETOOMANYREFS": [
+6,
+7
+],
+"pathlib.ETXTBSY": [
+6,
+7
+],
+"pathlib.EUSERS": [
+6,
+7
+],
+"pathlib.EWOULDBLOCK": [
+6,
+7
+],
+"pathlib.EXDEV": [
+6,
+7
+],
+"pathlib.Path.copy": [
+6,
+7
+],
+"pathlib.Path.copy_into": [
+6,
+7
+],
+"pathlib.Path.from_uri": [
+5,
+7
+],
+"pathlib.Path.full_match": [
+5,
+7
+],
+"pathlib.Path.hardlink_to": [
+2,
+7
+],
+"pathlib.Path.info": [
+6,
+7
+],
+"pathlib.Path.is_junction": [
+4,
+7
+],
+"pathlib.Path.is_relative_to": [
+1,
+7
+],
+"pathlib.Path.is_reserved": [
+0,
+6
+],
+"pathlib.Path.link_to": [
+0,
+3
+],
+"pathlib.Path.move": [
+6,
+7
+],
+"pathlib.Path.move_into": [
+6,
+7
+],
+"pathlib.Path.parser": [
+5,
+7
+],
+"pathlib.Path.readlink": [
+1,
+7
+],
+"pathlib.Path.walk": [
+4,
+7
+],
+"pathlib.Path.with_segments": [
+4,
+7
+],
+"pathlib.Path.with_stem": [
+1,
+7
+],
+"pathlib.PathInfo": [
+6,
+6
+],
+"pathlib.PathInfo.exists": [
+6,
+6
+],
+"pathlib.PathInfo.is_dir": [
+6,
+6
+],
+"pathlib.PathInfo.is_file": [
+6,
+6
+],
+"pathlib.PathInfo.is_symlink": [
+6,
+6
+],
+"pathlib.PosixPath.copy": [
+6,
+7
+],
+"pathlib.PosixPath.copy_into": [
+6,
+7
+],
+"pathlib.PosixPath.from_uri": [
+5,
+7
+],
+"pathlib.PosixPath.full_match": [
+5,
+7
+],
+"pathlib.PosixPath.hardlink_to": [
+2,
+7
+],
+"pathlib.PosixPath.info": [
+6,
+7
+],
+"pathlib.PosixPath.is_junction": [
+4,
+7
+],
+"pathlib.PosixPath.is_relative_to": [
+1,
+7
+],
+"pathlib.PosixPath.is_reserved": [
+0,
+6
+],
+"pathlib.PosixPath.link_to": [
+0,
+3
+],
+"pathlib.PosixPath.move": [
+6,
+7
+],
+"pathlib.PosixPath.move_into": [
+6,
+7
+],
+"pathlib.PosixPath.parser": [
+5,
+7
+],
+"pathlib.PosixPath.readlink": [
+1,
+7
+],
+"pathlib.PosixPath.walk": [
+4,
+7
+],
+"pathlib.PosixPath.with_segments": [
+4,
+7
+],
+"pathlib.PosixPath.with_stem": [
+1,
+7
+],
+"pathlib.PurePath.full_match": [
+5,
+7
+],
+"pathlib.PurePath.is_relative_to": [
+1,
+7
+],
+"pathlib.PurePath.is_reserved": [
+0,
+6
+],
+"pathlib.PurePath.parser": [
+5,
+7
+],
+"pathlib.PurePath.with_segments": [
+4,
+7
+],
+"pathlib.PurePath.with_stem": [
+1,
+7
+],
+"pathlib.PurePosixPath.full_match": [
+5,
+7
+],
+"pathlib.PurePosixPath.is_relative_to": [
+1,
+7
+],
+"pathlib.PurePosixPath.is_reserved": [
+0,
+6
+],
+"pathlib.PurePosixPath.parser": [
+5,
+7
+],
+"pathlib.PurePosixPath.with_segments": [
+4,
+7
+],
+"pathlib.PurePosixPath.with_stem": [
+1,
+7
+],
+"pathlib.PureWindowsPath.full_match": [
+5,
+7
+],
+"pathlib.PureWindowsPath.is_relative_to": [
+1,
+7
+],
+"pathlib.PureWindowsPath.is_reserved": [
+0,
+6
+],
+"pathlib.PureWindowsPath.parser": [
+5,
+7
+],
+"pathlib.PureWindowsPath.with_segments": [
+4,
+7
+],
+"pathlib.PureWindowsPath.with_stem": [
+1,
+7
+],
+"pathlib.S_IMODE": [
+7,
+7
+],
+"pathlib.UnsupportedOperation": [
+5,
+7
+],
+"pathlib.UnsupportedOperation.add_note": [
+5,
+7
+],
+"pathlib.UnsupportedOperation.args": [
+5,
+7
+],
+"pathlib.UnsupportedOperation.with_traceback": [
+5,
+7
+],
+"pathlib.WindowsPath.copy": [
+6,
+7
+],
+"pathlib.WindowsPath.copy_into": [
+6,
+7
+],
+"pathlib.WindowsPath.from_uri": [
+5,
+7
+],
+"pathlib.WindowsPath.full_match": [
+5,
+7
+],
+"pathlib.WindowsPath.hardlink_to": [
+2,
+7
+],
+"pathlib.WindowsPath.info": [
+6,
+7
+],
+"pathlib.WindowsPath.is_junction": [
+4,
+7
+],
+"pathlib.WindowsPath.is_relative_to": [
+1,
+7
+],
+"pathlib.WindowsPath.is_reserved": [
+0,
+6
+],
+"pathlib.WindowsPath.link_to": [
+0,
+3
+],
+"pathlib.WindowsPath.move": [
+6,
+7
+],
+"pathlib.WindowsPath.move_into": [
+6,
+7
+],
+"pathlib.WindowsPath.parser": [
+5,
+7
+],
+"pathlib.WindowsPath.readlink": [
+1,
+7
+],
+"pathlib.WindowsPath.walk": [
+4,
+7
+],
+"pathlib.WindowsPath.with_segments": [
+4,
+7
+],
+"pathlib.WindowsPath.with_stem": [
+1,
+7
+],
+"pathlib.copy_info": [
+6,
+6
+],
+"pathlib.copyfile2": [
+6,
+7
+],
+"pathlib.copyfileobj": [
+6,
+7
+],
+"pathlib.ensure_different_files": [
+6,
+7
+],
+"pathlib.ensure_distinct_paths": [
+6,
+7
+],
+"pathlib.errorcode": [
+6,
+7
+],
+"pathlib.magic_open": [
+6,
+6
+],
+"pathlib.nt": [
+0,
+0
+],
+"pathlib.supports_symlinks": [
+0,
+1
+],
+"pathlib.vfsopen": [
+7,
+7
+],
+"pathlib.vfspath": [
+7,
+7
+],
+"pdb.CodeType": [
+5,
+7
+],
+"pdb.Pdb.MAX_CHAINED_EXCEPTION_DEPTH": [
+5,
+7
+],
+"pdb.Pdb.complete_multiline_names": [
+6,
+7
+],
+"pdb.Pdb.curframe_locals": [
+6,
+7
+],
+"pdb.Pdb.disable_current_event": [
+6,
+7
+],
+"pdb.Pdb.dispatch_opcode": [
+5,
+7
+],
+"pdb.Pdb.do_exceptions": [
+5,
+7
+],
+"pdb.Pdb.execRcLines": [
+0,
+2
+],
+"pdb.Pdb.restart_events": [
+6,
+7
+],
+"pdb.Pdb.rlcompleter": [
+5,
+7
+],
+"pdb.Pdb.set_convenience_variable": [
+4,
+7
+],
+"pdb.Pdb.set_enterframe": [
+4,
+7
+],
+"pdb.Pdb.set_stepinstr": [
+5,
+7
+],
+"pdb.Pdb.set_trace_async": [
+6,
+7
+],
+"pdb.Pdb.start_trace": [
+6,
+7
+],
+"pdb.Pdb.stop_trace": [
+6,
+7
+],
+"pdb.Pdb.user_opcode": [
+5,
+7
+],
+"pdb.PdbPyReplInput": [
+7,
+7
+],
+"pdb.PdbPyReplInput.complete": [
+7,
+7
+],
+"pdb.PdbPyReplInput.gen_colors": [
+7,
+7
+],
+"pdb.PdbPyReplInput.readline": [
+7,
+7
+],
+"pdb.Restart.add_note": [
+3,
+7
+],
+"pdb.Union": [
+3,
+4
+],
+"pdb.attach": [
+6,
+7
+],
+"pdb.exit_with_permission_help_text": [
+6,
+7
+],
+"pdb.find_first_executable_line": [
+5,
+7
+],
+"pdb.get_default_backend": [
+6,
+7
+],
+"pdb.getsourcelines": [
+0,
+1
+],
+"pdb.parse_args": [
+6,
+7
+],
+"pdb.set_default_backend": [
+6,
+7
+],
+"pdb.set_trace_async": [
+6,
+7
+],
+"pickle.PickleError.add_note": [
+3,
+7
+],
+"pickle.PicklingError.add_note": [
+3,
+7
+],
+"pickle.PyStringMap": [
+0,
+3
+],
+"pickle.UnpicklingError.add_note": [
+3,
+7
+],
+"pipes": [
+0,
+4
+],
+"pkgutil.ImpImporter": [
+0,
+3
+],
+"pkgutil.ImpImporter.find_module": [
+0,
+3
+],
+"pkgutil.ImpImporter.iter_modules": [
+0,
+3
+],
+"pkgutil.ImpLoader": [
+0,
+3
+],
+"pkgutil.ImpLoader.code": [
+0,
+3
+],
+"pkgutil.ImpLoader.get_code": [
+0,
+3
+],
+"pkgutil.ImpLoader.get_data": [
+0,
+3
+],
+"pkgutil.ImpLoader.get_filename": [
+0,
+3
+],
+"pkgutil.ImpLoader.get_source": [
+0,
+3
+],
+"pkgutil.ImpLoader.is_package": [
+0,
+3
+],
+"pkgutil.ImpLoader.load_module": [
+0,
+3
+],
+"pkgutil.ImpLoader.source": [
+0,
+3
+],
+"pkgutil.ModuleType": [
+0,
+5
+],
+"pkgutil.find_loader": [
+0,
+5
+],
+"pkgutil.get_loader": [
+0,
+5
+],
+"pkgutil.resolve_name": [
+1,
+7
+],
+"platform.AndroidVer": [
+5,
+7
+],
+"platform.AndroidVer.api_level": [
+5,
+7
+],
+"platform.AndroidVer.count": [
+5,
+7
+],
+"platform.AndroidVer.device": [
+5,
+7
+],
+"platform.AndroidVer.index": [
+5,
+7
+],
+"platform.AndroidVer.is_emulator": [
+5,
+7
+],
+"platform.AndroidVer.manufacturer": [
+5,
+7
+],
+"platform.AndroidVer.model": [
+5,
+7
+],
+"platform.AndroidVer.release": [
+5,
+7
+],
+"platform.IOSVersionInfo": [
+5,
+7
+],
+"platform.IOSVersionInfo.count": [
+5,
+7
+],
+"platform.IOSVersionInfo.index": [
+5,
+7
+],
+"platform.IOSVersionInfo.is_simulator": [
+5,
+7
+],
+"platform.IOSVersionInfo.model": [
+5,
+7
+],
+"platform.IOSVersionInfo.release": [
+5,
+7
+],
+"platform.IOSVersionInfo.system": [
+5,
+7
+],
+"platform.android_ver": [
+5,
+7
+],
+"platform.freedesktop_os_release": [
+2,
+7
+],
+"platform.invalidate_caches": [
+6,
+7
+],
+"platform.ios_ver": [
+5,
+7
+],
+"platform.java_ver": [
+0,
+6
+],
+"plistlib.Data": [
+0,
+0
+],
+"plistlib.Data.asBase64": [
+0,
+0
+],
+"plistlib.Data.fromBase64": [
+0,
+0
+],
+"plistlib.InvalidFileException.add_note": [
+3,
+7
+],
+"plistlib.readPlist": [
+0,
+0
+],
+"plistlib.readPlistFromBytes": [
+0,
+0
+],
+"plistlib.warn": [
+0,
+0
+],
+"plistlib.writePlist": [
+0,
+0
+],
+"plistlib.writePlistToBytes": [
+0,
+0
+],
+"poplib.error_proto.add_note": [
+3,
+7
+],
+"posix.CLD_KILLED": [
+1,
+7
+],
+"posix.CLD_STOPPED": [
+1,
+7
+],
+"posix.DirEntry.is_junction": [
+4,
+7
+],
+"posix.NODEV": [
+7,
+7
+],
+"posix.O_EVTONLY": [
+2,
+7
+],
+"posix.O_FSYNC": [
+2,
+7
+],
+"posix.O_NOFOLLOW_ANY": [
+2,
+7
+],
+"posix.O_SYMLINK": [
+2,
+7
+],
+"posix.PRIO_DARWIN_BG": [
+4,
+7
+],
+"posix.PRIO_DARWIN_NONUI": [
+4,
+7
+],
+"posix.PRIO_DARWIN_PROCESS": [
+4,
+7
+],
+"posix.PRIO_DARWIN_THREAD": [
+4,
+7
+],
+"posix.grantpt": [
+5,
+7
+],
+"posix.login_tty": [
+3,
+7
+],
+"posix.posix_openpt": [
+5,
+7
+],
+"posix.ptsname": [
+5,
+7
+],
+"posix.readinto": [
+6,
+7
+],
+"posix.unlockpt": [
+5,
+7
+],
+"posix.waitid": [
+5,
+7
+],
+"posix.waitid_result": [
+5,
+7
+],
+"posix.waitid_result.count": [
+5,
+7
+],
+"posix.waitid_result.index": [
+5,
+7
+],
+"posix.waitid_result.n_fields": [
+5,
+7
+],
+"posix.waitid_result.n_sequence_fields": [
+5,
+7
+],
+"posix.waitid_result.n_unnamed_fields": [
+5,
+7
+],
+"posix.waitid_result.si_code": [
+5,
+7
+],
+"posix.waitid_result.si_pid": [
+5,
+7
+],
+"posix.waitid_result.si_signo": [
+5,
+7
+],
+"posix.waitid_result.si_status": [
+5,
+7
+],
+"posix.waitid_result.si_uid": [
+5,
+7
+],
+"posix.waitstatus_to_exitcode": [
+1,
+7
+],
+"posixpath.ALLOW_MISSING": [
+1,
+7
+],
+"posixpath.ALL_BUT_LAST": [
+7,
+7
+],
+"posixpath.isjunction": [
+4,
+4
+],
+"posixpath.islink": [
+0,
+3
+],
+"posixpath.lexists": [
+0,
+4
+],
+"posixpath.splitroot": [
+4,
+7
+],
+"profiling": [
+7,
+7
+],
+"pstats.Dict": [
+1,
+5
+],
+"pstats.FunctionProfile": [
+1,
+7
+],
+"pstats.SampledStats": [
+7,
+7
+],
+"pstats.SampledStats.add": [
+7,
+7
+],
+"pstats.SampledStats.calc_callees": [
+7,
+7
+],
+"pstats.SampledStats.dump_stats": [
+7,
+7
+],
+"pstats.SampledStats.eval_print_amount": [
+7,
+7
+],
+"pstats.SampledStats.get_print_list": [
+7,
+7
+],
+"pstats.SampledStats.get_sort_arg_defs": [
+7,
+7
+],
+"pstats.SampledStats.get_stats_profile": [
+7,
+7
+],
+"pstats.SampledStats.get_top_level_stats": [
+7,
+7
+],
+"pstats.SampledStats.init": [
+7,
+7
+],
+"pstats.SampledStats.load_stats": [
+7,
+7
+],
+"pstats.SampledStats.print_call_heading": [
+7,
+7
+],
+"pstats.SampledStats.print_call_line": [
+7,
+7
+],
+"pstats.SampledStats.print_call_subheading": [
+7,
+7
+],
+"pstats.SampledStats.print_callees": [
+7,
+7
+],
+"pstats.SampledStats.print_callers": [
+7,
+7
+],
+"pstats.SampledStats.print_line": [
+7,
+7
+],
+"pstats.SampledStats.print_stats": [
+7,
+7
+],
+"pstats.SampledStats.print_title": [
+7,
+7
+],
+"pstats.SampledStats.reverse_order": [
+7,
+7
+],
+"pstats.SampledStats.sort_arg_dict_default": [
+7,
+7
+],
+"pstats.SampledStats.sort_stats": [
+7,
+7
+],
+"pstats.SampledStats.strip_dirs": [
+7,
+7
+],
+"pstats.SortKey.capitalize": [
+3,
+7
+],
+"pstats.SortKey.casefold": [
+3,
+7
+],
+"pstats.SortKey.center": [
+3,
+7
+],
+"pstats.SortKey.count": [
+3,
+7
+],
+"pstats.SortKey.encode": [
+3,
+7
+],
+"pstats.SortKey.endswith": [
+3,
+7
+],
+"pstats.SortKey.expandtabs": [
+3,
+7
+],
+"pstats.SortKey.find": [
+3,
+7
+],
+"pstats.SortKey.format": [
+3,
+7
+],
+"pstats.SortKey.format_map": [
+3,
+7
+],
+"pstats.SortKey.index": [
+3,
+7
+],
+"pstats.SortKey.isalnum": [
+3,
+7
+],
+"pstats.SortKey.isalpha": [
+3,
+7
+],
+"pstats.SortKey.isascii": [
+3,
+7
+],
+"pstats.SortKey.isdecimal": [
+3,
+7
+],
+"pstats.SortKey.isdigit": [
+3,
+7
+],
+"pstats.SortKey.isidentifier": [
+3,
+7
+],
+"pstats.SortKey.islower": [
+3,
+7
+],
+"pstats.SortKey.isnumeric": [
+3,
+7
+],
+"pstats.SortKey.isprintable": [
+3,
+7
+],
+"pstats.SortKey.isspace": [
+3,
+7
+],
+"pstats.SortKey.istitle": [
+3,
+7
+],
+"pstats.SortKey.isupper": [
+3,
+7
+],
+"pstats.SortKey.join": [
+3,
+7
+],
+"pstats.SortKey.ljust": [
+3,
+7
+],
+"pstats.SortKey.lower": [
+3,
+7
+],
+"pstats.SortKey.lstrip": [
+3,
+7
+],
+"pstats.SortKey.maketrans": [
+3,
+7
+],
+"pstats.SortKey.partition": [
+3,
+7
+],
+"pstats.SortKey.removeprefix": [
+3,
+7
+],
+"pstats.SortKey.removesuffix": [
+3,
+7
+],
+"pstats.SortKey.replace": [
+3,
+7
+],
+"pstats.SortKey.rfind": [
+3,
+7
+],
+"pstats.SortKey.rindex": [
+3,
+7
+],
+"pstats.SortKey.rjust": [
+3,
+7
+],
+"pstats.SortKey.rpartition": [
+3,
+7
+],
+"pstats.SortKey.rsplit": [
+3,
+7
+],
+"pstats.SortKey.rstrip": [
+3,
+7
+],
+"pstats.SortKey.split": [
+3,
+7
+],
+"pstats.SortKey.splitlines": [
+3,
+7
+],
+"pstats.SortKey.startswith": [
+3,
+7
+],
+"pstats.SortKey.strip": [
+3,
+7
+],
+"pstats.SortKey.swapcase": [
+3,
+7
+],
+"pstats.SortKey.title": [
+3,
+7
+],
+"pstats.SortKey.translate": [
+3,
+7
+],
+"pstats.SortKey.upper": [
+3,
+7
+],
+"pstats.SortKey.zfill": [
+3,
+7
+],
+"pstats.Stats.get_stats_profile": [
+1,
+7
+],
+"pstats.Stats.print_call_subheading": [
+7,
+7
+],
+"pstats.StatsLoaderShim": [
+7,
+7
+],
+"pstats.StatsLoaderShim.create_stats": [
+7,
+7
+],
+"pstats.StatsProfile": [
+1,
+7
+],
+"pstats.stats_factory": [
+7,
+7
+],
+"pty.close": [
+2,
+7
+],
+"pty.master_open": [
+0,
+5
+],
+"pty.slave_open": [
+0,
+5
+],
+"pty.tcgetattr": [
+2,
+7
+],
+"pty.tcsetattr": [
+2,
+7
+],
+"pty.waitpid": [
+2,
+7
+],
+"py_compile.PyCompileError.add_note": [
+3,
+7
+],
+"pyclbr.DEDENT": [
+0,
+1
+],
+"pyclbr.NAME": [
+0,
+1
+],
+"pyclbr.OP": [
+0,
+1
+],
+"pydoc.Doc.STDLIB_DIR": [
+7,
+7
+],
+"pydoc.ErrorDuringImport.add_note": [
+3,
+7
+],
+"pydoc.HTMLDoc.STDLIB_DIR": [
+7,
+7
+],
+"pydoc.HTMLDoc.parentlink": [
+3,
+7
+],
+"pydoc.Helper.symbol": [
+0,
+2
+],
+"pydoc.Helper.symbols_": [
+0,
+2
+],
+"pydoc.Helper.topic": [
+0,
+2
+],
+"pydoc.TextDoc.STDLIB_DIR": [
+7,
+7
+],
+"pydoc.getpager": [
+0,
+4
+],
+"pydoc.parentname": [
+3,
+7
+],
+"pydoc.pipepager": [
+0,
+4
+],
+"pydoc.plain": [
+0,
+4
+],
+"pydoc.plainpager": [
+0,
+4
+],
+"pydoc.tempfilepager": [
+0,
+4
+],
+"pydoc.ttypager": [
+0,
+4
+],
+"queue.Empty.add_note": [
+3,
+7
+],
+"queue.Full.add_note": [
+3,
+7
+],
+"queue.LifoQueue.shutdown": [
+5,
+7
+],
+"queue.PriorityQueue.shutdown": [
+5,
+7
+],
+"queue.Queue.shutdown": [
+5,
+7
+],
+"queue.ShutDown": [
+5,
+7
+],
+"queue.ShutDown.add_note": [
+5,
+7
+],
+"queue.ShutDown.args": [
+5,
+7
+],
+"queue.ShutDown.with_traceback": [
+5,
+7
+],
+"random.Random.binomialvariate": [
+4,
+7
+],
+"random.Random.randbytes": [
+1,
+7
+],
+"random.SystemRandom.binomialvariate": [
+4,
+7
+],
+"random.SystemRandom.randbytes": [
+1,
+7
+],
+"random.binomialvariate": [
+4,
+7
+],
+"random.main": [
+5,
+7
+],
+"random.randbytes": [
+1,
+7
+],
+"re.NOFLAG": [
+3,
+7
+],
+"re.Pattern.prefixmatch": [
+7,
+7
+],
+"re.PatternError": [
+5,
+7
+],
+"re.PatternError.add_note": [
+5,
+7
+],
+"re.PatternError.args": [
+5,
+7
+],
+"re.PatternError.with_traceback": [
+5,
+7
+],
+"re.RegexFlag.A": [
+7,
+7
+],
+"re.RegexFlag.I": [
+7,
+7
+],
+"re.RegexFlag.L": [
+7,
+7
+],
+"re.RegexFlag.M": [
+7,
+7
+],
+"re.RegexFlag.NOFLAG": [
+7,
+7
+],
+"re.RegexFlag.S": [
+7,
+7
+],
+"re.RegexFlag.TEMPLATE": [
+0,
+4
+],
+"re.RegexFlag.U": [
+7,
+7
+],
+"re.RegexFlag.X": [
+7,
+7
+],
+"re.RegexFlag.as_integer_ratio": [
+3,
+7
+],
+"re.RegexFlag.bit_count": [
+3,
+7
+],
+"re.RegexFlag.bit_length": [
+3,
+7
+],
+"re.RegexFlag.conjugate": [
+3,
+7
+],
+"re.RegexFlag.denominator": [
+3,
+7
+],
+"re.RegexFlag.from_bytes": [
+3,
+7
+],
+"re.RegexFlag.imag": [
+3,
+7
+],
+"re.RegexFlag.is_integer": [
+4,
+7
+],
+"re.RegexFlag.numerator": [
+3,
+7
+],
+"re.RegexFlag.real": [
+3,
+7
+],
+"re.RegexFlag.to_bytes": [
+3,
+7
+],
+"re.T": [
+0,
+4
+],
+"re.TEMPLATE": [
+0,
+4
+],
+"re.error.add_note": [
+3,
+7
+],
+"re.prefixmatch": [
+7,
+7
+],
+"re.template": [
+0,
+4
+],
+"resource.RLIM_SAVED_CUR": [
+7,
+7
+],
+"resource.RLIM_SAVED_MAX": [
+7,
+7
+],
+"runpy.ModuleType": [
+3,
+7
+],
+"sched.Event.sequence": [
+2,
+7
+],
+"shelve.BsdDbShelf.reorganize": [
+7,
+7
+],
+"shelve.DEFAULT_PROTOCOL": [
+2,
+7
+],
+"shelve.DbfilenameShelf.reorganize": [
+7,
+7
+],
+"shelve.Shelf.reorganize": [
+7,
+7
+],
+"shelve.ShelveError": [
+7,
+7
+],
+"shelve.ShelveError.add_note": [
+7,
+7
+],
+"shelve.ShelveError.args": [
+7,
+7
+],
+"shelve.ShelveError.with_traceback": [
+7,
+7
+],
+"shelve.dumps": [
+7,
+7
+],
+"shelve.loads": [
+7,
+7
+],
+"shutil.Error.add_note": [
+3,
+7
+],
+"shutil.ExecError": [
+0,
+5
+],
+"shutil.ExecError.add_note": [
+3,
+5
+],
+"shutil.ExecError.args": [
+0,
+5
+],
+"shutil.ExecError.characters_written": [
+0,
+5
+],
+"shutil.ExecError.errno": [
+0,
+5
+],
+"shutil.ExecError.filename": [
+0,
+5
+],
+"shutil.ExecError.filename2": [
+0,
+5
+],
+"shutil.ExecError.strerror": [
+0,
+5
+],
+"shutil.ExecError.with_traceback": [
+0,
+5
+],
+"shutil.ReadError.add_note": [
+3,
+7
+],
+"shutil.RegistryError.add_note": [
+3,
+7
+],
+"shutil.SameFileError.add_note": [
+3,
+7
+],
+"shutil.SpecialFileError.add_note": [
+3,
+7
+],
+"shutil.getgrnam": [
+0,
+1
+],
+"shutil.getpwnam": [
+0,
+1
+],
+"signal.Handlers.as_integer_ratio": [
+3,
+7
+],
+"signal.Handlers.bit_count": [
+3,
+7
+],
+"signal.Handlers.bit_length": [
+3,
+7
+],
+"signal.Handlers.conjugate": [
+3,
+7
+],
+"signal.Handlers.denominator": [
+3,
+7
+],
+"signal.Handlers.from_bytes": [
+3,
+7
+],
+"signal.Handlers.imag": [
+3,
+7
+],
+"signal.Handlers.is_integer": [
+4,
+7
+],
+"signal.Handlers.numerator": [
+3,
+7
+],
+"signal.Handlers.real": [
+3,
+7
+],
+"signal.Handlers.to_bytes": [
+3,
+7
+],
+"signal.ItimerError.add_note": [
+3,
+7
+],
+"signal.Sigmasks.as_integer_ratio": [
+3,
+7
+],
+"signal.Sigmasks.bit_count": [
+3,
+7
+],
+"signal.Sigmasks.bit_length": [
+3,
+7
+],
+"signal.Sigmasks.conjugate": [
+3,
+7
+],
+"signal.Sigmasks.denominator": [
+3,
+7
+],
+"signal.Sigmasks.from_bytes": [
+3,
+7
+],
+"signal.Sigmasks.imag": [
+3,
+7
+],
+"signal.Sigmasks.is_integer": [
+4,
+7
+],
+"signal.Sigmasks.numerator": [
+3,
+7
+],
+"signal.Sigmasks.real": [
+3,
+7
+],
+"signal.Sigmasks.to_bytes": [
+3,
+7
+],
+"signal.Signals.as_integer_ratio": [
+3,
+7
+],
+"signal.Signals.bit_count": [
+3,
+7
+],
+"signal.Signals.bit_length": [
+3,
+7
+],
+"signal.Signals.conjugate": [
+3,
+7
+],
+"signal.Signals.denominator": [
+3,
+7
+],
+"signal.Signals.from_bytes": [
+3,
+7
+],
+"signal.Signals.imag": [
+3,
+7
+],
+"signal.Signals.is_integer": [
+4,
+7
+],
+"signal.Signals.numerator": [
+3,
+7
+],
+"signal.Signals.real": [
+3,
+7
+],
+"signal.Signals.to_bytes": [
+3,
+7
+],
+"site.StartupState": [
+7,
+7
+],
+"site.StartupState.addsitedir": [
+7,
+7
+],
+"site.StartupState.addsitepackages": [
+7,
+7
+],
+"site.StartupState.addusersitepackages": [
+7,
+7
+],
+"site.StartupState.process": [
+7,
+7
+],
+"site.gethistoryfile": [
+5,
+7
+],
+"site.register_readline": [
+5,
+7
+],
+"smtpd": [
+0,
+3
+],
+"smtpd.MailmanProxy": [
+0,
+2
+],
+"smtpd.MailmanProxy.accept": [
+0,
+2
+],
+"smtpd.MailmanProxy.accepting": [
+0,
+2
+],
+"smtpd.MailmanProxy.add_channel": [
+0,
+2
+],
+"smtpd.MailmanProxy.addr": [
+0,
+2
+],
+"smtpd.MailmanProxy.bind": [
+0,
+2
+],
+"smtpd.MailmanProxy.channel_class": [
+0,
+2
+],
+"smtpd.MailmanProxy.close": [
+0,
+2
+],
+"smtpd.MailmanProxy.closing": [
+0,
+2
+],
+"smtpd.MailmanProxy.connect": [
+0,
+2
+],
+"smtpd.MailmanProxy.connected": [
+0,
+2
+],
+"smtpd.MailmanProxy.connecting": [
+0,
+2
+],
+"smtpd.MailmanProxy.create_socket": [
+0,
+2
+],
+"smtpd.MailmanProxy.debug": [
+0,
+2
+],
+"smtpd.MailmanProxy.del_channel": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_accept": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_accepted": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_close": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_connect": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_connect_event": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_error": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_expt": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_expt_event": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_read": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_read_event": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_write": [
+0,
+2
+],
+"smtpd.MailmanProxy.handle_write_event": [
+0,
+2
+],
+"smtpd.MailmanProxy.ignore_log_types": [
+0,
+2
+],
+"smtpd.MailmanProxy.listen": [
+0,
+2
+],
+"smtpd.MailmanProxy.log": [
+0,
+2
+],
+"smtpd.MailmanProxy.log_info": [
+0,
+2
+],
+"smtpd.MailmanProxy.process_message": [
+0,
+2
+],
+"smtpd.MailmanProxy.readable": [
+0,
+2
+],
+"smtpd.MailmanProxy.recv": [
+0,
+2
+],
+"smtpd.MailmanProxy.send": [
+0,
+2
+],
+"smtpd.MailmanProxy.set_reuse_addr": [
+0,
+2
+],
+"smtpd.MailmanProxy.set_socket": [
+0,
+2
+],
+"smtpd.MailmanProxy.writable": [
+0,
+2
+],
+"smtplib.SMTPAuthenticationError.add_note": [
+3,
+7
+],
+"smtplib.SMTPConnectError.add_note": [
+3,
+7
+],
+"smtplib.SMTPDataError.add_note": [
+3,
+7
+],
+"smtplib.SMTPException.add_note": [
+3,
+7
+],
+"smtplib.SMTPHeloError.add_note": [
+3,
+7
+],
+"smtplib.SMTPNotSupportedError.add_note": [
+3,
+7
+],
+"smtplib.SMTPRecipientsRefused.add_note": [
+3,
+7
+],
+"smtplib.SMTPResponseException.add_note": [
+3,
+7
+],
+"smtplib.SMTPSenderRefused.add_note": [
+3,
+7
+],
+"smtplib.SMTPServerDisconnected.add_note": [
+3,
+7
+],
+"sndhdr": [
+0,
+4
+],
+"socket.AddressFamily.as_integer_ratio": [
+3,
+7
+],
+"socket.AddressFamily.bit_count": [
+3,
+7
+],
+"socket.AddressFamily.bit_length": [
+3,
+7
+],
+"socket.AddressFamily.conjugate": [
+3,
+7
+],
+"socket.AddressFamily.denominator": [
+3,
+7
+],
+"socket.AddressFamily.from_bytes": [
+3,
+7
+],
+"socket.AddressFamily.imag": [
+3,
+7
+],
+"socket.AddressFamily.is_integer": [
+4,
+7
+],
+"socket.AddressFamily.numerator": [
+3,
+7
+],
+"socket.AddressFamily.real": [
+3,
+7
+],
+"socket.AddressFamily.to_bytes": [
+3,
+7
+],
+"socket.AddressInfo.as_integer_ratio": [
+3,
+7
+],
+"socket.AddressInfo.bit_count": [
+3,
+7
+],
+"socket.AddressInfo.bit_length": [
+3,
+7
+],
+"socket.AddressInfo.conjugate": [
+3,
+7
+],
+"socket.AddressInfo.denominator": [
+3,
+7
+],
+"socket.AddressInfo.from_bytes": [
+3,
+7
+],
+"socket.AddressInfo.imag": [
+3,
+7
+],
+"socket.AddressInfo.is_integer": [
+4,
+7
+],
+"socket.AddressInfo.numerator": [
+3,
+7
+],
+"socket.AddressInfo.real": [
+3,
+7
+],
+"socket.AddressInfo.to_bytes": [
+3,
+7
+],
+"socket.ETHERTYPE_ARP": [
+4,
+7
+],
+"socket.ETHERTYPE_IP": [
+4,
+7
+],
+"socket.ETHERTYPE_IPV6": [
+4,
+7
+],
+"socket.ETHERTYPE_VLAN": [
+4,
+7
+],
+"socket.IPV6_DONTFRAG": [
+3,
+7
+],
+"socket.IPV6_DSTOPTS": [
+3,
+7
+],
+"socket.IPV6_HOPLIMIT": [
+3,
+7
+],
+"socket.IPV6_HOPOPTS": [
+3,
+7
+],
+"socket.IPV6_NEXTHOP": [
+3,
+7
+],
+"socket.IPV6_PATHMTU": [
+3,
+7
+],
+"socket.IPV6_PKTINFO": [
+3,
+7
+],
+"socket.IPV6_RECVDSTOPTS": [
+3,
+7
+],
+"socket.IPV6_RECVHOPLIMIT": [
+3,
+7
+],
+"socket.IPV6_RECVHOPOPTS": [
+3,
+7
+],
+"socket.IPV6_RECVPATHMTU": [
+3,
+7
+],
+"socket.IPV6_RECVPKTINFO": [
+3,
+7
+],
+"socket.IPV6_RECVRTHDR": [
+3,
+7
+],
+"socket.IPV6_RTHDR": [
+3,
+7
+],
+"socket.IPV6_RTHDRDSTOPTS": [
+3,
+7
+],
+"socket.IPV6_USE_MIN_MTU": [
+3,
+7
+],
+"socket.IP_ADD_SOURCE_MEMBERSHIP": [
+4,
+7
+],
+"socket.IP_BLOCK_SOURCE": [
+4,
+7
+],
+"socket.IP_DROP_SOURCE_MEMBERSHIP": [
+4,
+7
+],
+"socket.IP_PKTINFO": [
+4,
+7
+],
+"socket.IP_RECVTOS": [
+2,
+7
+],
+"socket.IP_RECVTTL": [
+6,
+7
+],
+"socket.IP_UNBLOCK_SOURCE": [
+4,
+7
+],
+"socket.MsgFlag.as_integer_ratio": [
+3,
+7
+],
+"socket.MsgFlag.bit_count": [
+3,
+7
+],
+"socket.MsgFlag.bit_length": [
+3,
+7
+],
+"socket.MsgFlag.conjugate": [
+3,
+7
+],
+"socket.MsgFlag.denominator": [
+3,
+7
+],
+"socket.MsgFlag.from_bytes": [
+3,
+7
+],
+"socket.MsgFlag.imag": [
+3,
+7
+],
+"socket.MsgFlag.is_integer": [
+4,
+7
+],
+"socket.MsgFlag.numerator": [
+3,
+7
+],
+"socket.MsgFlag.real": [
+3,
+7
+],
+"socket.MsgFlag.to_bytes": [
+3,
+7
+],
+"socket.SO_BINDTODEVICE": [
+1,
+7
+],
+"socket.SocketKind.as_integer_ratio": [
+3,
+7
+],
+"socket.SocketKind.bit_count": [
+3,
+7
+],
+"socket.SocketKind.bit_length": [
+3,
+7
+],
+"socket.SocketKind.conjugate": [
+3,
+7
+],
+"socket.SocketKind.denominator": [
+3,
+7
+],
+"socket.SocketKind.from_bytes": [
+3,
+7
+],
+"socket.SocketKind.imag": [
+3,
+7
+],
+"socket.SocketKind.is_integer": [
+4,
+7
+],
+"socket.SocketKind.numerator": [
+3,
+7
+],
+"socket.SocketKind.real": [
+3,
+7
+],
+"socket.SocketKind.to_bytes": [
+3,
+7
+],
+"socket.TCP_CONNECTION_INFO": [
+3,
+7
+],
+"socket.TCP_KEEPALIVE": [
+2,
+7
+],
+"socket.gaierror.add_note": [
+3,
+7
+],
+"socket.herror.add_note": [
+3,
+7
+],
+"socket.recv_fds": [
+1,
+7
+],
+"socket.send_fds": [
+1,
+7
+],
+"socket.timeout.args": [
+0,
+1
+],
+"socket.timeout.characters_written": [
+0,
+1
+],
+"socket.timeout.errno": [
+0,
+1
+],
+"socket.timeout.filename": [
+0,
+1
+],
+"socket.timeout.filename2": [
+0,
+1
+],
+"socket.timeout.strerror": [
+0,
+1
+],
+"socket.timeout.with_traceback": [
+0,
+1
+],
+"socketserver.ForkingTCPServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.ForkingUDPServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.ForkingUnixDatagramServer": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.active_children": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.address_family": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.allow_reuse_address": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.allow_reuse_port": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.block_on_close": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.close_request": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.collect_children": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.fileno": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.finish_request": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.get_request": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.handle_error": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.handle_request": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.handle_timeout": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.max_children": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.max_packet_size": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.process_request": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.request_queue_size": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.serve_forever": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.server_activate": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.server_bind": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.server_close": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.service_actions": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.shutdown": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.shutdown_request": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.socket_type": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.timeout": [
+4,
+7
+],
+"socketserver.ForkingUnixDatagramServer.verify_request": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.active_children": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.address_family": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.allow_reuse_address": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.allow_reuse_port": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.block_on_close": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.close_request": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.collect_children": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.fileno": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.finish_request": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.get_request": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.handle_error": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.handle_request": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.handle_timeout": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.max_children": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.process_request": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.request_queue_size": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.serve_forever": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.server_activate": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.server_bind": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.server_close": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.service_actions": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.shutdown": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.shutdown_request": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.socket_type": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.timeout": [
+4,
+7
+],
+"socketserver.ForkingUnixStreamServer.verify_request": [
+4,
+7
+],
+"socketserver.TCPServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.ThreadingTCPServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.ThreadingUDPServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.ThreadingUnixDatagramServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.ThreadingUnixStreamServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.UDPServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.UnixDatagramServer.allow_reuse_port": [
+3,
+7
+],
+"socketserver.UnixStreamServer.allow_reuse_port": [
+3,
+7
+],
+"sre_compile": [
+0,
+6
+],
+"sre_compile.ATOMIC_GROUP": [
+3,
+6
+],
+"sre_compile.CALL": [
+0,
+2
+],
+"sre_compile.CH_NEGATE": [
+6,
+6
+],
+"sre_compile.POSSESSIVE_REPEAT": [
+3,
+6
+],
+"sre_compile.POSSESSIVE_REPEAT_ONE": [
+3,
+6
+],
+"sre_compile.SRE_FLAG_TEMPLATE": [
+0,
+4
+],
+"sre_compile.compile": [
+0,
+2
+],
+"sre_compile.dis": [
+0,
+2
+],
+"sre_compile.isstring": [
+0,
+2
+],
+"sre_constants": [
+0,
+6
+],
+"sre_constants.ATOMIC_GROUP": [
+3,
+6
+],
+"sre_constants.CALL": [
+0,
+2
+],
+"sre_constants.CH_NEGATE": [
+6,
+6
+],
+"sre_constants.POSSESSIVE_REPEAT": [
+3,
+6
+],
+"sre_constants.POSSESSIVE_REPEAT_ONE": [
+3,
+6
+],
+"sre_constants.SRE_FLAG_TEMPLATE": [
+0,
+4
+],
+"sre_parse": [
+0,
+6
+],
+"sre_parse.ATOMIC_GROUP": [
+3,
+6
+],
+"sre_parse.CALL": [
+0,
+2
+],
+"sre_parse.CH_NEGATE": [
+6,
+6
+],
+"sre_parse.MAXWIDTH": [
+3,
+6
+],
+"sre_parse.POSSESSIVE_REPEAT": [
+3,
+6
+],
+"sre_parse.POSSESSIVE_REPEAT_ONE": [
+3,
+6
+],
+"sre_parse.SRE_FLAG_TEMPLATE": [
+0,
+4
+],
+"sre_parse.State": [
+0,
+2
+],
+"sre_parse.State.checkgroup": [
+0,
+2
+],
+"sre_parse.State.checklookbehindgroup": [
+0,
+2
+],
+"sre_parse.State.closegroup": [
+0,
+2
+],
+"sre_parse.State.groups": [
+0,
+2
+],
+"sre_parse.State.opengroup": [
+0,
+2
+],
+"sre_parse.SubPattern": [
+0,
+2
+],
+"sre_parse.SubPattern.append": [
+0,
+2
+],
+"sre_parse.SubPattern.dump": [
+0,
+2
+],
+"sre_parse.SubPattern.getwidth": [
+0,
+2
+],
+"sre_parse.SubPattern.insert": [
+0,
+2
+],
+"sre_parse.Tokenizer": [
+0,
+2
+],
+"sre_parse.Tokenizer.error": [
+0,
+2
+],
+"sre_parse.Tokenizer.get": [
+0,
+2
+],
+"sre_parse.Tokenizer.getuntil": [
+0,
+2
+],
+"sre_parse.Tokenizer.getwhile": [
+0,
+2
+],
+"sre_parse.Tokenizer.match": [
+0,
+2
+],
+"sre_parse.Tokenizer.pos": [
+0,
+2
+],
+"sre_parse.Tokenizer.seek": [
+0,
+2
+],
+"sre_parse.Tokenizer.tell": [
+0,
+2
+],
+"sre_parse.Verbose": [
+0,
+2
+],
+"sre_parse.Verbose.args": [
+0,
+2
+],
+"sre_parse.Verbose.with_traceback": [
+0,
+2
+],
+"sre_parse.expand_template": [
+0,
+2
+],
+"sre_parse.fix_flags": [
+0,
+2
+],
+"sre_parse.parse": [
+0,
+2
+],
+"sre_parse.parse_template": [
+0,
+2
+],
+"stat.SF_DATALESS": [
+5,
+7
+],
+"stat.SF_FIRMLINK": [
+5,
+7
+],
+"stat.SF_RESTRICTED": [
+5,
+7
+],
+"stat.SF_SETTABLE": [
+5,
+7
+],
+"stat.SF_SUPPORTED": [
+5,
+7
+],
+"stat.SF_SYNTHETIC": [
+5,
+7
+],
+"stat.STATX_ATTR_APPEND": [
+7,
+7
+],
+"stat.STATX_ATTR_AUTOMOUNT": [
+7,
+7
+],
+"stat.STATX_ATTR_COMPRESSED": [
+7,
+7
+],
+"stat.STATX_ATTR_DAX": [
+7,
+7
+],
+"stat.STATX_ATTR_ENCRYPTED": [
+7,
+7
+],
+"stat.STATX_ATTR_IMMUTABLE": [
+7,
+7
+],
+"stat.STATX_ATTR_MOUNT_ROOT": [
+7,
+7
+],
+"stat.STATX_ATTR_NODUMP": [
+7,
+7
+],
+"stat.STATX_ATTR_VERITY": [
+7,
+7
+],
+"stat.STATX_ATTR_WRITE_ATOMIC": [
+7,
+7
+],
+"stat.UF_DATAVAULT": [
+5,
+7
+],
+"stat.UF_SETTABLE": [
+5,
+7
+],
+"stat.UF_TRACKED": [
+5,
+7
+],
+"statistics.LinearRegression": [
+2,
+7
+],
+"statistics.LinearRegression.count": [
+2,
+7
+],
+"statistics.LinearRegression.index": [
+2,
+7
+],
+"statistics.LinearRegression.intercept": [
+2,
+7
+],
+"statistics.LinearRegression.slope": [
+2,
+7
+],
+"statistics.NormalDist.zscore": [
+1,
+7
+],
+"statistics.StatisticsError.add_note": [
+3,
+7
+],
+"statistics.acos": [
+5,
+7
+],
+"statistics.asin": [
+5,
+7
+],
+"statistics.atan": [
+5,
+7
+],
+"statistics.correlation": [
+2,
+7
+],
+"statistics.cos": [
+5,
+7
+],
+"statistics.cosh": [
+5,
+7
+],
+"statistics.covariance": [
+2,
+7
+],
+"statistics.erf": [
+0,
+5
+],
+"statistics.erfc": [
+6,
+7
+],
+"statistics.isfinite": [
+5,
+7
+],
+"statistics.isinf": [
+5,
+7
+],
+"statistics.kde": [
+5,
+7
+],
+"statistics.kde_random": [
+5,
+7
+],
+"statistics.linear_regression": [
+2,
+7
+],
+"statistics.mul": [
+3,
+3
+],
+"statistics.pi": [
+5,
+7
+],
+"statistics.reduce": [
+3,
+7
+],
+"statistics.sin": [
+5,
+7
+],
+"statistics.sumprod": [
+4,
+7
+],
+"statistics.tan": [
+5,
+7
+],
+"string.Template.get_identifiers": [
+3,
+7
+],
+"string.Template.is_valid": [
+3,
+7
+],
+"struct.Struct.format": [
+1,
+7
+],
+"struct.Struct.iter_unpack": [
+1,
+7
+],
+"struct.Struct.pack": [
+1,
+7
+],
+"struct.Struct.pack_into": [
+1,
+7
+],
+"struct.Struct.size": [
+1,
+7
+],
+"struct.Struct.unpack": [
+1,
+7
+],
+"struct.Struct.unpack_from": [
+1,
+7
+],
+"struct.error.add_note": [
+3,
+7
+],
+"subprocess.CalledProcessError.add_note": [
+3,
+7
+],
+"subprocess.SubprocessError.add_note": [
+3,
+7
+],
+"subprocess.TimeoutExpired.add_note": [
+3,
+7
+],
+"sunau": [
+0,
+4
+],
+"sunau.Error.add_note": [
+3,
+4
+],
+"sunau.openfp": [
+0,
+0
+],
+"symtable.Class.has_exec": [
+0,
+0
+],
+"symtable.DEF_COMP_CELL": [
+6,
+7
+],
+"symtable.DEF_COMP_ITER": [
+6,
+7
+],
+"symtable.DEF_FREE_CLASS": [
+6,
+7
+],
+"symtable.DEF_TYPE_PARAM": [
+6,
+7
+],
+"symtable.Function.get_cells": [
+7,
+7
+],
+"symtable.Function.has_exec": [
+0,
+0
+],
+"symtable.Symbol.is_cell": [
+7,
+7
+],
+"symtable.Symbol.is_comp_cell": [
+6,
+7
+],
+"symtable.Symbol.is_comp_iter": [
+6,
+7
+],
+"symtable.Symbol.is_free_class": [
+6,
+7
+],
+"symtable.Symbol.is_type_parameter": [
+6,
+7
+],
+"symtable.SymbolTable.has_exec": [
+0,
+0
+],
+"symtable.SymbolTableType": [
+5,
+7
+],
+"symtable.SymbolTableType.ANNOTATION": [
+5,
+7
+],
+"symtable.SymbolTableType.CLASS": [
+5,
+7
+],
+"symtable.SymbolTableType.FUNCTION": [
+5,
+7
+],
+"symtable.SymbolTableType.MODULE": [
+5,
+7
+],
+"symtable.SymbolTableType.TYPE_ALIAS": [
+5,
+7
+],
+"symtable.SymbolTableType.TYPE_PARAMETERS": [
+5,
+7
+],
+"symtable.SymbolTableType.TYPE_VARIABLE": [
+5,
+7
+],
+"symtable.SymbolTableType.capitalize": [
+5,
+7
+],
+"symtable.SymbolTableType.casefold": [
+5,
+7
+],
+"symtable.SymbolTableType.center": [
+5,
+7
+],
+"symtable.SymbolTableType.count": [
+5,
+7
+],
+"symtable.SymbolTableType.encode": [
+5,
+7
+],
+"symtable.SymbolTableType.endswith": [
+5,
+7
+],
+"symtable.SymbolTableType.expandtabs": [
+5,
+7
+],
+"symtable.SymbolTableType.find": [
+5,
+7
+],
+"symtable.SymbolTableType.format": [
+5,
+7
+],
+"symtable.SymbolTableType.format_map": [
+5,
+7
+],
+"symtable.SymbolTableType.index": [
+5,
+7
+],
+"symtable.SymbolTableType.isalnum": [
+5,
+7
+],
+"symtable.SymbolTableType.isalpha": [
+5,
+7
+],
+"symtable.SymbolTableType.isascii": [
+5,
+7
+],
+"symtable.SymbolTableType.isdecimal": [
+5,
+7
+],
+"symtable.SymbolTableType.isdigit": [
+5,
+7
+],
+"symtable.SymbolTableType.isidentifier": [
+5,
+7
+],
+"symtable.SymbolTableType.islower": [
+5,
+7
+],
+"symtable.SymbolTableType.isnumeric": [
+5,
+7
+],
+"symtable.SymbolTableType.isprintable": [
+5,
+7
+],
+"symtable.SymbolTableType.isspace": [
+5,
+7
+],
+"symtable.SymbolTableType.istitle": [
+5,
+7
+],
+"symtable.SymbolTableType.isupper": [
+5,
+7
+],
+"symtable.SymbolTableType.join": [
+5,
+7
+],
+"symtable.SymbolTableType.ljust": [
+5,
+7
+],
+"symtable.SymbolTableType.lower": [
+5,
+7
+],
+"symtable.SymbolTableType.lstrip": [
+5,
+7
+],
+"symtable.SymbolTableType.maketrans": [
+5,
+7
+],
+"symtable.SymbolTableType.partition": [
+5,
+7
+],
+"symtable.SymbolTableType.removeprefix": [
+5,
+7
+],
+"symtable.SymbolTableType.removesuffix": [
+5,
+7
+],
+"symtable.SymbolTableType.replace": [
+5,
+7
+],
+"symtable.SymbolTableType.rfind": [
+5,
+7
+],
+"symtable.SymbolTableType.rindex": [
+5,
+7
+],
+"symtable.SymbolTableType.rjust": [
+5,
+7
+],
+"symtable.SymbolTableType.rpartition": [
+5,
+7
+],
+"symtable.SymbolTableType.rsplit": [
+5,
+7
+],
+"symtable.SymbolTableType.rstrip": [
+5,
+7
+],
+"symtable.SymbolTableType.split": [
+5,
+7
+],
+"symtable.SymbolTableType.splitlines": [
+5,
+7
+],
+"symtable.SymbolTableType.startswith": [
+5,
+7
+],
+"symtable.SymbolTableType.strip": [
+5,
+7
+],
+"symtable.SymbolTableType.swapcase": [
+5,
+7
+],
+"symtable.SymbolTableType.title": [
+5,
+7
+],
+"symtable.SymbolTableType.translate": [
+5,
+7
+],
+"symtable.SymbolTableType.upper": [
+5,
+7
+],
+"symtable.SymbolTableType.zfill": [
+5,
+7
+],
+"symtable.main": [
+5,
+7
+],
+"sys.abi_info": [
+7,
+7
+],
+"sys.activate_stack_trampoline": [
+4,
+7
+],
+"sys.callstats": [
+0,
+0
+],
+"sys.deactivate_stack_trampoline": [
+4,
+7
+],
+"sys.exception": [
+3,
+7
+],
+"sys.get_lazy_imports": [
+7,
+7
+],
+"sys.get_lazy_imports_filter": [
+7,
+7
+],
+"sys.getcheckinterval": [
+0,
+0
+],
+"sys.getunicodeinternedsize": [
+4,
+7
+],
+"sys.is_remote_debug_enabled": [
+6,
+7
+],
+"sys.is_stack_trampoline_active": [
+4,
+7
+],
+"sys.lazy_modules": [
+7,
+7
+],
+"sys.orig_argv": [
+2,
+7
+],
+"sys.platlibdir": [
+1,
+7
+],
+"sys.remote_exec": [
+6,
+7
+],
+"sys.set_lazy_imports": [
+7,
+7
+],
+"sys.set_lazy_imports_filter": [
+7,
+7
+],
+"sys.setcheckinterval": [
+0,
+0
+],
+"sys.stdlib_module_names": [
+2,
+7
+],
+"sysconfig.expand_makefile_vars": [
+2,
+7
+],
+"sysconfig.get_default_scheme": [
+2,
+7
+],
+"sysconfig.get_preferred_scheme": [
+2,
+7
+],
+"sysconfig.pardir": [
+0,
+3
+],
+"syslog.LOG_FTP": [
+5,
+7
+],
+"syslog.LOG_INSTALL": [
+5,
+7
+],
+"syslog.LOG_LAUNCHD": [
+5,
+7
+],
+"syslog.LOG_NETINFO": [
+5,
+7
+],
+"syslog.LOG_RAS": [
+5,
+7
+],
+"syslog.LOG_REMOTEAUTH": [
+5,
+7
+],
+"tabnanny.NannyNag.add_note": [
+3,
+7
+],
+"tarfile.AbsoluteLinkError.add_note": [
+3,
+7
+],
+"tarfile.AbsolutePathError.add_note": [
+3,
+7
+],
+"tarfile.CompressionError.add_note": [
+3,
+7
+],
+"tarfile.EOFHeaderError.add_note": [
+3,
+7
+],
+"tarfile.EmptyHeaderError.add_note": [
+3,
+7
+],
+"tarfile.ExtractError.add_note": [
+3,
+7
+],
+"tarfile.FilterError.add_note": [
+3,
+7
+],
+"tarfile.HeaderError.add_note": [
+3,
+7
+],
+"tarfile.InvalidHeaderError.add_note": [
+3,
+7
+],
+"tarfile.LinkFallbackError": [
+1,
+7
+],
+"tarfile.LinkFallbackError.add_note": [
+3,
+7
+],
+"tarfile.LinkFallbackError.args": [
+1,
+7
+],
+"tarfile.LinkFallbackError.with_traceback": [
+1,
+7
+],
+"tarfile.LinkOutsideDestinationError.add_note": [
+3,
+7
+],
+"tarfile.OutsideDestinationError.add_note": [
+3,
+7
+],
+"tarfile.ReadError.add_note": [
+3,
+7
+],
+"tarfile.SpecialFileError.add_note": [
+3,
+7
+],
+"tarfile.StreamError.add_note": [
+3,
+7
+],
+"tarfile.SubsequentHeaderError.add_note": [
+3,
+7
+],
+"tarfile.TarError.add_note": [
+3,
+7
+],
+"tarfile.TarFile.makelink_with_filter": [
+1,
+7
+],
+"tarfile.TarFile.zstopen": [
+6,
+7
+],
+"tarfile.TruncatedHeaderError.add_note": [
+3,
+7
+],
+"tarfile.version": [
+0,
+6
+],
+"telnetlib": [
+0,
+4
+],
+"telnetlib.Telnet.sock": [
+4,
+4
+],
+"tempfile.SpooledTemporaryFile.detach": [
+3,
+7
+],
+"tempfile.SpooledTemporaryFile.read1": [
+3,
+7
+],
+"tempfile.SpooledTemporaryFile.readable": [
+3,
+7
+],
+"tempfile.SpooledTemporaryFile.readinto": [
+3,
+7
+],
+"tempfile.SpooledTemporaryFile.readinto1": [
+3,
+7
+],
+"tempfile.SpooledTemporaryFile.seekable": [
+3,
+7
+],
+"tempfile.SpooledTemporaryFile.softspace": [
+0,
+0
+],
+"tempfile.SpooledTemporaryFile.writable": [
+3,
+7
+],
+"termios.ALTWERASE": [
+5,
+7
+],
+"termios.B14400": [
+5,
+7
+],
+"termios.B28800": [
+5,
+7
+],
+"termios.B7200": [
+5,
+7
+],
+"termios.B76800": [
+5,
+7
+],
+"termios.CCAR_OFLOW": [
+5,
+7
+],
+"termios.CCTS_OFLOW": [
+5,
+7
+],
+"termios.CDSR_OFLOW": [
+5,
+7
+],
+"termios.CDTR_IFLOW": [
+5,
+7
+],
+"termios.CIGNORE": [
+5,
+7
+],
+"termios.CRTS_IFLOW": [
+5,
+7
+],
+"termios.EXTPROC": [
+5,
+7
+],
+"termios.IUTF8": [
+5,
+7
+],
+"termios.MDMBUF": [
+5,
+7
+],
+"termios.NL2": [
+5,
+7
+],
+"termios.NL3": [
+5,
+7
+],
+"termios.NOKERNINFO": [
+5,
+7
+],
+"termios.ONOEOT": [
+5,
+7
+],
+"termios.OXTABS": [
+5,
+7
+],
+"termios.TIOCGSIZE": [
+3,
+7
+],
+"termios.TIOCSSIZE": [
+3,
+7
+],
+"termios.VDSUSP": [
+5,
+7
+],
+"termios.VSTATUS": [
+5,
+7
+],
+"termios.error.add_note": [
+3,
+7
+],
+"termios.tcgetwinsize": [
+3,
+7
+],
+"termios.tcsetwinsize": [
+3,
+7
+],
+"textwrap.TextWrapper.uspace": [
+0,
+2
+],
+"textwrap.TextWrapper.x": [
+0,
+2
+],
+"threading.BrokenBarrierError.add_note": [
+3,
+7
+],
+"threading.Lock": [
+0,
+4
+],
+"threading.Thread.isAlive": [
+0,
+0
+],
+"threading.Timer.isAlive": [
+0,
+0
+],
+"threading.concurrent_tee": [
+7,
+7
+],
+"threading.getprofile": [
+2,
+7
+],
+"threading.gettrace": [
+2,
+7
+],
+"threading.serialize_iterator": [
+7,
+7
+],
+"threading.serialize_iterator.close": [
+7,
+7
+],
+"threading.serialize_iterator.send": [
+7,
+7
+],
+"threading.serialize_iterator.throw": [
+7,
+7
+],
+"threading.setprofile_all_threads": [
+4,
+7
+],
+"threading.settrace_all_threads": [
+4,
+7
+],
+"threading.synchronized_iterator": [
+7,
+7
+],
+"time.CLOCK_MONOTONIC_RAW_APPROX": [
+5,
+7
+],
+"time.CLOCK_UPTIME_RAW_APPROX": [
+5,
+7
+],
+"timeit.default_target_time": [
+7,
+7
+],
+"token.ASYNC": [
+0,
+4
+],
+"token.AWAIT": [
+0,
+4
+],
+"token.EXCLAMATION": [
+4,
+7
+],
+"token.FSTRING_END": [
+4,
+7
+],
+"token.FSTRING_MIDDLE": [
+4,
+7
+],
+"token.FSTRING_START": [
+4,
+7
+],
+"token.SOFT_KEYWORD": [
+2,
+7
+],
+"token.TSTRING_END": [
+6,
+7
+],
+"token.TSTRING_MIDDLE": [
+6,
+7
+],
+"token.TSTRING_START": [
+6,
+7
+],
+"tokenize.ASYNC": [
+0,
+4
+],
+"tokenize.AWAIT": [
+0,
+4
+],
+"tokenize.EXCLAMATION": [
+4,
+7
+],
+"tokenize.FSTRING_END": [
+4,
+7
+],
+"tokenize.FSTRING_MIDDLE": [
+4,
+7
+],
+"tokenize.FSTRING_START": [
+4,
+7
+],
+"tokenize.SOFT_KEYWORD": [
+2,
+7
+],
+"tokenize.StopTokenizing": [
+0,
+4
+],
+"tokenize.StopTokenizing.add_note": [
+3,
+4
+],
+"tokenize.StopTokenizing.args": [
+0,
+4
+],
+"tokenize.StopTokenizing.with_traceback": [
+0,
+4
+],
+"tokenize.TSTRING_END": [
+6,
+7
+],
+"tokenize.TSTRING_MIDDLE": [
+6,
+7
+],
+"tokenize.TSTRING_START": [
+6,
+7
+],
+"tokenize.TokenError.add_note": [
+3,
+7
+],
+"tokenize.Untokenizer.add_backslash_continuation": [
+4,
+7
+],
+"tokenize.Untokenizer.escape_brackets": [
+4,
+7
+],
+"tokenize.main": [
+0,
+5
+],
+"tokenize.t": [
+0,
+2
+],
+"tokenize.u": [
+0,
+2
+],
+"tomllib": [
+3,
+7
+],
+"traceback.BUILTIN_EXCEPTION_LIMIT": [
+5,
+7
+],
+"traceback.FrameSummary.colno": [
+3,
+7
+],
+"traceback.FrameSummary.end_colno": [
+3,
+7
+],
+"traceback.FrameSummary.end_lineno": [
+3,
+7
+],
+"traceback.StackSummary.format_frame_summary": [
+3,
+7
+],
+"traceback.TracebackException.exc_type": [
+5,
+7
+],
+"traceback.TracebackException.exc_type_str": [
+5,
+7
+],
+"traceback.TracebackException.print": [
+3,
+7
+],
+"tracemalloc.Traceback.total_nframe": [
+1,
+7
+],
+"tracemalloc.reset_peak": [
+1,
+7
+],
+"tty.ALTWERASE": [
+5,
+7
+],
+"tty.B14400": [
+5,
+7
+],
+"tty.B28800": [
+5,
+7
+],
+"tty.B7200": [
+5,
+7
+],
+"tty.B76800": [
+5,
+7
+],
+"tty.CCAR_OFLOW": [
+5,
+7
+],
+"tty.CCTS_OFLOW": [
+5,
+7
+],
+"tty.CDSR_OFLOW": [
+5,
+7
+],
+"tty.CDTR_IFLOW": [
+5,
+7
+],
+"tty.CIGNORE": [
+5,
+7
+],
+"tty.CRTS_IFLOW": [
+5,
+7
+],
+"tty.EXTPROC": [
+5,
+7
+],
+"tty.IUTF8": [
+5,
+7
+],
+"tty.MDMBUF": [
+5,
+7
+],
+"tty.NL2": [
+5,
+7
+],
+"tty.NL3": [
+5,
+7
+],
+"tty.NOKERNINFO": [
+5,
+7
+],
+"tty.ONOEOT": [
+5,
+7
+],
+"tty.OXTABS": [
+5,
+7
+],
+"tty.TIOCGSIZE": [
+3,
+7
+],
+"tty.TIOCSSIZE": [
+3,
+7
+],
+"tty.VDSUSP": [
+5,
+7
+],
+"tty.VSTATUS": [
+5,
+7
+],
+"tty.cfmakecbreak": [
+4,
+7
+],
+"tty.cfmakeraw": [
+4,
+7
+],
+"tty.tcgetwinsize": [
+3,
+7
+],
+"tty.tcsetwinsize": [
+3,
+7
+],
+"types.CapsuleType": [
+5,
+7
+],
+"types.EllipsisType": [
+2,
+7
+],
+"types.FrameLocalsProxyType": [
+7,
+7
+],
+"types.GenericAlias": [
+1,
+7
+],
+"types.LazyImportType": [
+7,
+7
+],
+"types.NoneType": [
+2,
+7
+],
+"types.NotImplementedType": [
+2,
+7
+],
+"types.UnionType": [
+2,
+5
+],
+"types.get_original_bases": [
+4,
+7
+],
+"typing.Annotated": [
+1,
+7
+],
+"typing.ByteString": [
+0,
+6
+],
+"typing.Concatenate": [
+2,
+7
+],
+"typing.ForwardRef": [
+0,
+5
+],
+"typing.LiteralString": [
+3,
+7
+],
+"typing.MethodDescriptorType": [
+0,
+5
+],
+"typing.MethodWrapperType": [
+0,
+5
+],
+"typing.Never": [
+3,
+7
+],
+"typing.NoDefault": [
+5,
+7
+],
+"typing.NoExtraItems": [
+7,
+7
+],
+"typing.NotRequired": [
+3,
+7
+],
+"typing.ParamSpec": [
+2,
+7
+],
+"typing.ParamSpec.args": [
+2,
+7
+],
+"typing.ParamSpec.evaluate_default": [
+6,
+7
+],
+"typing.ParamSpec.has_default": [
+5,
+7
+],
+"typing.ParamSpec.kwargs": [
+2,
+7
+],
+"typing.ParamSpecArgs": [
+2,
+7
+],
+"typing.ParamSpecKwargs": [
+2,
+7
+],
+"typing.ReadOnly": [
+5,
+7
+],
+"typing.Required": [
+3,
+7
+],
+"typing.Self": [
+3,
+7
+],
+"typing.TypeAlias": [
+2,
+7
+],
+"typing.TypeAliasType": [
+4,
+7
+],
+"typing.TypeAliasType.evaluate_value": [
+6,
+7
+],
+"typing.TypeForm": [
+7,
+7
+],
+"typing.TypeGuard": [
+2,
+7
+],
+"typing.TypeIs": [
+5,
+7
+],
+"typing.TypeVar.evaluate_bound": [
+6,
+7
+],
+"typing.TypeVar.evaluate_constraints": [
+6,
+7
+],
+"typing.TypeVar.evaluate_default": [
+6,
+7
+],
+"typing.TypeVar.has_default": [
+5,
+7
+],
+"typing.TypeVarTuple": [
+3,
+7
+],
+"typing.TypeVarTuple.evaluate_default": [
+6,
+7
+],
+"typing.TypeVarTuple.has_default": [
+5,
+7
+],
+"typing.TypedDict.clear": [
+0,
+0
+],
+"typing.TypedDict.copy": [
+0,
+0
+],
+"typing.TypedDict.fromkeys": [
+0,
+0
+],
+"typing.TypedDict.get": [
+0,
+0
+],
+"typing.TypedDict.items": [
+0,
+0
+],
+"typing.TypedDict.keys": [
+0,
+0
+],
+"typing.TypedDict.pop": [
+0,
+0
+],
+"typing.TypedDict.popitem": [
+0,
+0
+],
+"typing.TypedDict.setdefault": [
+0,
+0
+],
+"typing.TypedDict.update": [
+0,
+0
+],
+"typing.TypedDict.values": [
+0,
+0
+],
+"typing.Unpack": [
+3,
+7
+],
+"typing.WrapperDescriptorType": [
+0,
+5
+],
+"typing.assert_never": [
+3,
+7
+],
+"typing.assert_type": [
+3,
+7
+],
+"typing.clear_overloads": [
+3,
+7
+],
+"typing.dataclass_transform": [
+3,
+7
+],
+"typing.disjoint_base": [
+7,
+7
+],
+"typing.evaluate_forward_ref": [
+6,
+7
+],
+"typing.get_overloads": [
+3,
+7
+],
+"typing.get_protocol_members": [
+5,
+7
+],
+"typing.io": [
+0,
+4
+],
+"typing.io.BinaryIO": [
+0,
+4
+],
+"typing.io.IO": [
+0,
+4
+],
+"typing.io.TextIO": [
+0,
+4
+],
+"typing.is_protocol": [
+5,
+7
+],
+"typing.is_typeddict": [
+2,
+7
+],
+"typing.no_type_check_decorator": [
+0,
+6
+],
+"typing.override": [
+4,
+7
+],
+"typing.re": [
+0,
+4
+],
+"typing.re.Match": [
+0,
+4
+],
+"typing.re.Pattern": [
+0,
+4
+],
+"typing.reveal_type": [
+3,
+7
+],
+"unicodedata.block": [
+7,
+7
+],
+"unicodedata.extended_pictographic": [
+7,
+7
+],
+"unicodedata.grapheme_cluster_break": [
+7,
+7
+],
+"unicodedata.indic_conjunct_break": [
+7,
+7
+],
+"unicodedata.isxidcontinue": [
+7,
+7
+],
+"unicodedata.isxidstart": [
+7,
+7
+],
+"unicodedata.iter_graphemes": [
+7,
+7
+],
+"unicodedata.ucnhash_CAPI": [
+0,
+1
+],
+"unittest.FunctionTestCase.assertAlmostEquals": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertDictContainsSubset": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertEndsWith": [
+6,
+7
+],
+"unittest.FunctionTestCase.assertEquals": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertHasAttr": [
+6,
+7
+],
+"unittest.FunctionTestCase.assertIsSubclass": [
+6,
+7
+],
+"unittest.FunctionTestCase.assertNoLogs": [
+2,
+7
+],
+"unittest.FunctionTestCase.assertNotAlmostEquals": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertNotEndsWith": [
+6,
+7
+],
+"unittest.FunctionTestCase.assertNotEquals": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertNotHasAttr": [
+6,
+7
+],
+"unittest.FunctionTestCase.assertNotIsSubclass": [
+6,
+7
+],
+"unittest.FunctionTestCase.assertNotRegexpMatches": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertNotStartsWith": [
+6,
+7
+],
+"unittest.FunctionTestCase.assertRaisesRegexp": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertRegexpMatches": [
+0,
+3
+],
+"unittest.FunctionTestCase.assertStartsWith": [
+6,
+7
+],
+"unittest.FunctionTestCase.assert_": [
+0,
+3
+],
+"unittest.FunctionTestCase.enterClassContext": [
+3,
+7
+],
+"unittest.FunctionTestCase.enterContext": [
+3,
+7
+],
+"unittest.FunctionTestCase.failIf": [
+0,
+3
+],
+"unittest.FunctionTestCase.failIfAlmostEqual": [
+0,
+3
+],
+"unittest.FunctionTestCase.failIfEqual": [
+0,
+3
+],
+"unittest.FunctionTestCase.failUnless": [
+0,
+3
+],
+"unittest.FunctionTestCase.failUnlessAlmostEqual": [
+0,
+3
+],
+"unittest.FunctionTestCase.failUnlessEqual": [
+0,
+3
+],
+"unittest.FunctionTestCase.failUnlessRaises": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertAlmostEquals": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertDictContainsSubset": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertEndsWith": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertEquals": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertHasAttr": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertIsSubclass": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertNoLogs": [
+2,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertNotAlmostEquals": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertNotEndsWith": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertNotEquals": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertNotHasAttr": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertNotIsSubclass": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertNotRegexpMatches": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertNotStartsWith": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assertRaisesRegexp": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertRegexpMatches": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.assertStartsWith": [
+6,
+7
+],
+"unittest.IsolatedAsyncioTestCase.assert_": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.enterAsyncContext": [
+3,
+7
+],
+"unittest.IsolatedAsyncioTestCase.enterClassContext": [
+3,
+7
+],
+"unittest.IsolatedAsyncioTestCase.enterContext": [
+3,
+7
+],
+"unittest.IsolatedAsyncioTestCase.failIf": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.failIfAlmostEqual": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.failIfEqual": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.failUnless": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.failUnlessAlmostEqual": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.failUnlessEqual": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.failUnlessRaises": [
+0,
+3
+],
+"unittest.IsolatedAsyncioTestCase.loop_factory": [
+5,
+7
+],
+"unittest.SkipTest.add_note": [
+3,
+7
+],
+"unittest.TestCase.assertAlmostEquals": [
+0,
+3
+],
+"unittest.TestCase.assertDictContainsSubset": [
+0,
+3
+],
+"unittest.TestCase.assertEndsWith": [
+6,
+7
+],
+"unittest.TestCase.assertEquals": [
+0,
+3
+],
+"unittest.TestCase.assertHasAttr": [
+6,
+7
+],
+"unittest.TestCase.assertIsSubclass": [
+6,
+7
+],
+"unittest.TestCase.assertNoLogs": [
+2,
+7
+],
+"unittest.TestCase.assertNotAlmostEquals": [
+0,
+3
+],
+"unittest.TestCase.assertNotEndsWith": [
+6,
+7
+],
+"unittest.TestCase.assertNotEquals": [
+0,
+3
+],
+"unittest.TestCase.assertNotHasAttr": [
+6,
+7
+],
+"unittest.TestCase.assertNotIsSubclass": [
+6,
+7
+],
+"unittest.TestCase.assertNotRegexpMatches": [
+0,
+3
+],
+"unittest.TestCase.assertNotStartsWith": [
+6,
+7
+],
+"unittest.TestCase.assertRaisesRegexp": [
+0,
+3
+],
+"unittest.TestCase.assertRegexpMatches": [
+0,
+3
+],
+"unittest.TestCase.assertStartsWith": [
+6,
+7
+],
+"unittest.TestCase.assert_": [
+0,
+3
+],
+"unittest.TestCase.enterClassContext": [
+3,
+7
+],
+"unittest.TestCase.enterContext": [
+3,
+7
+],
+"unittest.TestCase.failIf": [
+0,
+3
+],
+"unittest.TestCase.failIfAlmostEqual": [
+0,
+3
+],
+"unittest.TestCase.failIfEqual": [
+0,
+3
+],
+"unittest.TestCase.failUnless": [
+0,
+3
+],
+"unittest.TestCase.failUnlessAlmostEqual": [
+0,
+3
+],
+"unittest.TestCase.failUnlessEqual": [
+0,
+3
+],
+"unittest.TestCase.failUnlessRaises": [
+0,
+3
+],
+"unittest.TestProgram.usageExit": [
+0,
+4
+],
+"unittest.TestResult.addDuration": [
+4,
+7
+],
+"unittest.TextTestResult.addDuration": [
+4,
+7
+],
+"unittest.doModuleCleanups": [
+3,
+7
+],
+"unittest.enterModuleContext": [
+3,
+7
+],
+"unittest.findTestCases": [
+0,
+4
+],
+"unittest.getTestCaseNames": [
+0,
+4
+],
+"unittest.load_tests": [
+0,
+3
+],
+"unittest.main.usageExit": [
+0,
+4
+],
+"unittest.makeSuite": [
+0,
+4
+],
+"uu": [
+0,
+4
+],
+"uu.Error.add_note": [
+3,
+4
+],
+"uuid.MAX": [
+6,
+7
+],
+"uuid.NIL": [
+6,
+7
+],
+"uuid.main": [
+4,
+7
+],
+"uuid.uuid6": [
+6,
+7
+],
+"uuid.uuid7": [
+6,
+7
+],
+"uuid.uuid8": [
+6,
+7
+],
+"warnings.WarningMessage": [
+0,
+5
+],
+"warnings.catch_warnings": [
+0,
+5
+],
+"warnings.deprecated": [
+5,
+5
+],
+"warnings.filterwarnings": [
+0,
+5
+],
+"warnings.formatwarning": [
+0,
+5
+],
+"warnings.resetwarnings": [
+0,
+5
+],
+"warnings.showwarning": [
+0,
+5
+],
+"warnings.simplefilter": [
+0,
+5
+],
+"wave.Error.add_note": [
+3,
+7
+],
+"wave.KSDATAFORMAT_SUBTYPE_PCM": [
+4,
+7
+],
+"wave.WAVE_FORMAT_EXTENSIBLE": [
+4,
+7
+],
+"wave.WAVE_FORMAT_IEEE_FLOAT": [
+7,
+7
+],
+"wave.Wave_read.getformat": [
+7,
+7
+],
+"wave.Wave_read.getmark": [
+0,
+6
+],
+"wave.Wave_read.getmarkers": [
+0,
+6
+],
+"wave.Wave_write.getformat": [
+7,
+7
+],
+"wave.Wave_write.getmark": [
+0,
+6
+],
+"wave.Wave_write.getmarkers": [
+0,
+6
+],
+"wave.Wave_write.setformat": [
+7,
+7
+],
+"wave.Wave_write.setmark": [
+0,
+6
+],
+"wave.openfp": [
+0,
+0
+],
+"webbrowser.Edge": [
+4,
+7
+],
+"webbrowser.Edge.args": [
+4,
+7
+],
+"webbrowser.Edge.background": [
+4,
+7
+],
+"webbrowser.Edge.open": [
+4,
+7
+],
+"webbrowser.Edge.open_new": [
+4,
+7
+],
+"webbrowser.Edge.open_new_tab": [
+4,
+7
+],
+"webbrowser.Edge.raise_opts": [
+4,
+7
+],
+"webbrowser.Edge.redirect_stdout": [
+4,
+7
+],
+"webbrowser.Edge.remote_action": [
+4,
+7
+],
+"webbrowser.Edge.remote_action_newtab": [
+4,
+7
+],
+"webbrowser.Edge.remote_action_newwin": [
+4,
+7
+],
+"webbrowser.Edge.remote_args": [
+4,
+7
+],
+"webbrowser.Epiphany": [
+4,
+7
+],
+"webbrowser.Epiphany.args": [
+4,
+7
+],
+"webbrowser.Epiphany.background": [
+4,
+7
+],
+"webbrowser.Epiphany.open": [
+4,
+7
+],
+"webbrowser.Epiphany.open_new": [
+4,
+7
+],
+"webbrowser.Epiphany.open_new_tab": [
+4,
+7
+],
+"webbrowser.Epiphany.raise_opts": [
+4,
+7
+],
+"webbrowser.Epiphany.redirect_stdout": [
+4,
+7
+],
+"webbrowser.Epiphany.remote_action": [
+4,
+7
+],
+"webbrowser.Epiphany.remote_action_newtab": [
+4,
+7
+],
+"webbrowser.Epiphany.remote_action_newwin": [
+4,
+7
+],
+"webbrowser.Epiphany.remote_args": [
+4,
+7
+],
+"webbrowser.Error.add_note": [
+3,
+7
+],
+"webbrowser.Galeon": [
+0,
+3
+],
+"webbrowser.Galeon.args": [
+0,
+3
+],
+"webbrowser.Galeon.background": [
+0,
+3
+],
+"webbrowser.Galeon.open": [
+0,
+3
+],
+"webbrowser.Galeon.open_new": [
+0,
+3
+],
+"webbrowser.Galeon.open_new_tab": [
+0,
+3
+],
+"webbrowser.Galeon.raise_opts": [
+0,
+3
+],
+"webbrowser.Galeon.redirect_stdout": [
+0,
+3
+],
+"webbrowser.Galeon.remote_action": [
+0,
+3
+],
+"webbrowser.Galeon.remote_action_newtab": [
+0,
+3
+],
+"webbrowser.Galeon.remote_action_newwin": [
+0,
+3
+],
+"webbrowser.Galeon.remote_args": [
+0,
+3
+],
+"webbrowser.Grail": [
+0,
+3
+],
+"webbrowser.Grail.args": [
+0,
+3
+],
+"webbrowser.Grail.open": [
+0,
+3
+],
+"webbrowser.Grail.open_new": [
+0,
+3
+],
+"webbrowser.Grail.open_new_tab": [
+0,
+3
+],
+"webbrowser.MacOS": [
+7,
+7
+],
+"webbrowser.MacOS.args": [
+7,
+7
+],
+"webbrowser.MacOS.open": [
+7,
+7
+],
+"webbrowser.MacOS.open_new": [
+7,
+7
+],
+"webbrowser.MacOS.open_new_tab": [
+7,
+7
+],
+"webbrowser.MacOSX": [
+0,
+4
+],
+"webbrowser.MacOSX.args": [
+0,
+4
+],
+"webbrowser.MacOSX.open": [
+0,
+4
+],
+"webbrowser.MacOSX.open_new": [
+0,
+4
+],
+"webbrowser.MacOSX.open_new_tab": [
+0,
+4
+],
+"webbrowser.Netscape": [
+0,
+3
+],
+"webbrowser.Netscape.args": [
+0,
+3
+],
+"webbrowser.Netscape.background": [
+0,
+3
+],
+"webbrowser.Netscape.open": [
+0,
+3
+],
+"webbrowser.Netscape.open_new": [
+0,
+3
+],
+"webbrowser.Netscape.open_new_tab": [
+0,
+3
+],
+"webbrowser.Netscape.raise_opts": [
+0,
+3
+],
+"webbrowser.Netscape.redirect_stdout": [
+0,
+3
+],
+"webbrowser.Netscape.remote_action": [
+0,
+3
+],
+"webbrowser.Netscape.remote_action_newtab": [
+0,
+3
+],
+"webbrowser.Netscape.remote_action_newwin": [
+0,
+3
+],
+"webbrowser.Netscape.remote_args": [
+0,
+3
+],
+"webbrowser.parse_args": [
+5,
+7
+],
+"xdrlib": [
+0,
+4
+],
+"xdrlib.ConversionError.add_note": [
+3,
+4
+],
+"xdrlib.Error.add_note": [
+3,
+4
+],
+"xml.is_valid_name": [
+7,
+7
+],
+"xml.is_valid_text": [
+7,
+7
+],
+"zipapp.ZipAppError.add_note": [
+3,
+7
+],
+"zipfile.BadZipFile.add_note": [
+3,
+7
+],
+"zipfile.BadZipfile.add_note": [
+3,
+7
+],
+"zipfile.CompleteDirs.inject": [
+5,
+7
+],
+"zipfile.CompleteDirs.mkdir": [
+3,
+7
+],
+"zipfile.FastLookup": [
+0,
+3
+],
+"zipfile.FastLookup.close": [
+0,
+3
+],
+"zipfile.FastLookup.comment": [
+0,
+3
+],
+"zipfile.FastLookup.extract": [
+0,
+3
+],
+"zipfile.FastLookup.extractall": [
+0,
+3
+],
+"zipfile.FastLookup.fp": [
+0,
+3
+],
+"zipfile.FastLookup.getinfo": [
+0,
+3
+],
+"zipfile.FastLookup.infolist": [
+0,
+3
+],
+"zipfile.FastLookup.make": [
+0,
+3
+],
+"zipfile.FastLookup.mkdir": [
+3,
+3
+],
+"zipfile.FastLookup.namelist": [
+0,
+3
+],
+"zipfile.FastLookup.open": [
+0,
+3
+],
+"zipfile.FastLookup.printdir": [
+0,
+3
+],
+"zipfile.FastLookup.read": [
+0,
+3
+],
+"zipfile.FastLookup.resolve_dir": [
+0,
+3
+],
+"zipfile.FastLookup.setpassword": [
+0,
+3
+],
+"zipfile.FastLookup.testzip": [
+0,
+3
+],
+"zipfile.FastLookup.write": [
+0,
+3
+],
+"zipfile.FastLookup.writestr": [
+0,
+3
+],
+"zipfile.LargeZipFile.add_note": [
+3,
+7
+],
+"zipfile.Path.filename": [
+2,
+7
+],
+"zipfile.Path.glob": [
+4,
+7
+],
+"zipfile.Path.is_symlink": [
+4,
+7
+],
+"zipfile.Path.match": [
+4,
+7
+],
+"zipfile.Path.relative_to": [
+4,
+7
+],
+"zipfile.Path.rglob": [
+4,
+7
+],
+"zipfile.Path.stem": [
+3,
+7
+],
+"zipfile.Path.suffix": [
+3,
+7
+],
+"zipfile.Path.suffixes": [
+3,
+7
+],
+"zipfile.PyZipFile.mkdir": [
+3,
+7
+],
+"zipfile.ZIP_ZSTANDARD": [
+6,
+7
+],
+"zipfile.ZSTANDARD_VERSION": [
+6,
+7
+],
+"zipfile.ZipFile.mkdir": [
+3,
+7
+],
+"zipfile.ZipInfo.compress_level": [
+5,
+7
+],
+"zipfile.error.add_note": [
+3,
+7
+],
+"zipimport.END_CENTRAL_DIR_LOCATOR_SIZE_64": [
+5,
+7
+],
+"zipimport.END_CENTRAL_DIR_SIZE_64": [
+5,
+7
+],
+"zipimport.MAX_UINT32": [
+5,
+7
+],
+"zipimport.STRING_END_LOCATOR_64": [
+5,
+7
+],
+"zipimport.STRING_END_ZIP_64": [
+5,
+7
+],
+"zipimport.ZIP64_EXTRA_TAG": [
+5,
+7
+],
+"zipimport.ZipImportError.add_note": [
+3,
+7
+],
+"zipimport.ZipImportError.name_from": [
+4,
+7
+],
+"zipimport.zipimporter.create_module": [
+2,
+7
+],
+"zipimport.zipimporter.exec_module": [
+2,
+7
+],
+"zipimport.zipimporter.find_loader": [
+0,
+3
+],
+"zipimport.zipimporter.find_module": [
+0,
+3
+],
+"zipimport.zipimporter.find_spec": [
+2,
+7
+],
+"zipimport.zipimporter.invalidate_caches": [
+2,
+7
+],
+"zipimport.zipimporter.load_module": [
+0,
+6
+],
+"zlib.adler32_combine": [
+7,
+7
+],
+"zlib.crc32_combine": [
+7,
+7
+],
+"zlib.error.add_note": [
+3,
+7
+],
+"zoneinfo": [
+1,
+7
+],
+"zoneinfo.InvalidTZPathWarning.add_note": [
+3,
+7
+],
+"zoneinfo.ZoneInfoNotFoundError.add_note": [
+3,
+7
+]
+},
+"target": "python",
+"versions": [
+"3.8",
+"3.9",
+"3.10",
+"3.11",
+"3.12",
+"3.13",
+"3.14",
+"3.15"
+]
+}
