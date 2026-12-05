@@ -1,0 +1,186 @@
+"""Walk a script's AST and record everything version-relevant:
+
+* top-level imports (absolute only)
+* fully resolved API paths, e.g. ``np.float`` -> ``numpy.float`` via import aliases
+* calls with their keyword names, e.g. ``pandas.read_csv(error_bad_lines=...)``
+* unresolved method calls / attribute names (``df.iteritems()``), used for medium-confidence rules
+* syntax features that need a minimum Python version (walrus, match, ``type`` aliases, ...)
+"""
+
+from __future__ import annotations
+
+import ast
+from dataclasses import dataclass, field
+
+_BUILTIN_GENERICS = {"list", "dict", "tuple", "set", "frozenset", "type"}
+
+
+@dataclass
+class SyntaxFeature:
+    min_python: str
+    reason: str
+    line: int
+
+
+@dataclass
+class Analysis:
+    imports: dict[str, int] = field(default_factory=dict)  # top-level module -> first line
+    paths: list[tuple[str, int]] = field(default_factory=list)
+    calls: list[tuple[str, frozenset[str], int]] = field(default_factory=list)
+    methods: list[tuple[str, int]] = field(default_factory=list)
+    attrs: list[tuple[str, int]] = field(default_factory=list)
+    features: list[SyntaxFeature] = field(default_factory=list)
+    future_annotations: bool = False
+
+
+class _Visitor(ast.NodeVisitor):
+    def __init__(self, result: Analysis) -> None:
+        self.r = result
+        self.aliases: dict[str, str] = {}
+
+    # ---------- helpers ----------
+    def _dotted(self, node: ast.AST) -> str | None:
+        """Resolve ``a.b.c`` to a full dotted path if its root is an imported name."""
+        parts: list[str] = []
+        while isinstance(node, ast.Attribute):
+            parts.append(node.attr)
+            node = node.value
+        if isinstance(node, ast.Name) and node.id in self.aliases:
+            return ".".join([self.aliases[node.id], *reversed(parts)])
+        return None
+
+    def _feature(self, version: str, reason: str, node: ast.AST) -> None:
+        self.r.features.append(SyntaxFeature(version, reason, getattr(node, "lineno", 0)))
+
+    def _check_annotation(self, ann: ast.AST | None) -> None:
+        if ann is None or self.r.future_annotations:
+            return
+        for sub in ast.walk(ann):
+            if isinstance(sub, ast.BinOp) and isinstance(sub.op, ast.BitOr):
+                self._feature("3.10", "`X | Y` union in an annotation is evaluated at runtime", sub)
+                return
+
+    def _check_type_params(self, node: ast.AST) -> None:
+        params = getattr(node, "type_params", None) or []
+        if params:
+            self._feature("3.12", "generic `[T]` type-parameter syntax", node)
+        if any(getattr(p, "default_value", None) is not None for p in params):
+            self._feature("3.13", "type-parameter defaults `[T = int]`", node)
+
+    # ---------- imports ----------
+    def visit_Import(self, node: ast.Import) -> None:
+        for a in node.names:
+            top = a.name.split(".")[0]
+            self.r.imports.setdefault(top, node.lineno)
+            if a.asname:
+                self.aliases[a.asname] = a.name
+            else:
+                self.aliases[top] = top
+            self.r.paths.append((a.name, node.lineno))
+
+    def visit_ImportFrom(self, node: ast.ImportFrom) -> None:
+        if node.level or not node.module:
+            return  # relative import: local code
+        if node.module == "__future__":
+            return
+        self.r.imports.setdefault(node.module.split(".")[0], node.lineno)
+        self.r.paths.append((node.module, node.lineno))
+        for a in node.names:
+            if a.name == "*":
+                continue
+            full = f"{node.module}.{a.name}"
+            self.aliases[a.asname or a.name] = full
+            self.r.paths.append((full, node.lineno))
+
+    # ---------- usage ----------
+    def visit_Attribute(self, node: ast.Attribute) -> None:
+        path = self._dotted(node)
+        if path:
+            self.r.paths.append((path, node.lineno))
+            return  # the rest of the chain is plain names
+        self.r.attrs.append((node.attr, node.lineno))
+        self.generic_visit(node)
+
+    def visit_Name(self, node: ast.Name) -> None:
+        if node.id in self.aliases and isinstance(node.ctx, ast.Load):
+            self.r.paths.append((self.aliases[node.id], node.lineno))
+
+    def visit_Call(self, node: ast.Call) -> None:
+        path = self._dotted(node.func) if isinstance(node.func, (ast.Attribute, ast.Name)) else None
+        kws = frozenset(k.arg for k in node.keywords if k.arg)
+        if path:
+            self.r.calls.append((path, kws, node.lineno))
+        elif isinstance(node.func, ast.Attribute):
+            self.r.methods.append((node.func.attr, node.lineno))
+        self.generic_visit(node)
+
+    # ---------- syntax features ----------
+    def visit_NamedExpr(self, node: ast.NamedExpr) -> None:
+        self._feature("3.8", "walrus operator `:=`", node)
+        self.generic_visit(node)
+
+    def visit_arguments(self, node: ast.arguments) -> None:
+        if node.posonlyargs:
+            self._feature("3.8", "positional-only parameters `/`", node.posonlyargs[0])
+        for a in [*node.posonlyargs, *node.args, *node.kwonlyargs, node.vararg, node.kwarg]:
+            if a is not None:
+                self._check_annotation(a.annotation)
+        self.generic_visit(node)
+
+    def visit_FunctionDef(self, node: ast.FunctionDef) -> None:
+        self._check_type_params(node)
+        self._check_annotation(node.returns)
+        self.generic_visit(node)
+
+    visit_AsyncFunctionDef = visit_FunctionDef  # type: ignore[assignment]
+
+    def visit_ClassDef(self, node: ast.ClassDef) -> None:
+        self._check_type_params(node)
+        self.generic_visit(node)
+
+    def visit_AnnAssign(self, node: ast.AnnAssign) -> None:
+        self._check_annotation(node.annotation)
+        self.generic_visit(node)
+
+    def visit_Match(self, node: ast.AST) -> None:
+        self._feature("3.10", "`match` statement", node)
+        self.generic_visit(node)
+
+    def visit_TryStar(self, node: ast.AST) -> None:
+        self._feature("3.11", "`except*` exception groups", node)
+        self.generic_visit(node)
+
+    def visit_TypeAlias(self, node: ast.AST) -> None:
+        self._feature("3.12", "`type X = ...` alias statement", node)
+        self._check_type_params(node)
+        self.generic_visit(node)
+
+    def visit_TemplateStr(self, node: ast.AST) -> None:
+        self._feature("3.14", 't-string template literal `t"..."`', node)
+        self.generic_visit(node)
+
+    def visit_Subscript(self, node: ast.Subscript) -> None:
+        if (
+            not self.r.future_annotations
+            and isinstance(node.value, ast.Name)
+            and node.value.id in _BUILTIN_GENERICS
+            and node.value.id not in self.aliases
+        ):
+            self._feature("3.9", f"builtin generic `{node.value.id}[...]`", node)
+        self.generic_visit(node)
+
+
+def analyze_source(source: str, filename: str = "<script>") -> Analysis:
+    """Parse ``source`` with the running interpreter's grammar and analyze it.
+
+    Raises ``SyntaxError`` if the code can't be parsed (e.g. Python 2 code, or syntax
+    newer than the interpreter depsense runs on).
+    """
+    tree = ast.parse(source, filename=filename)
+    result = Analysis()
+    result.future_annotations = any(
+        isinstance(n, ast.ImportFrom) and n.module == "__future__" and any(a.name == "annotations" for a in n.names)
+        for n in tree.body
+    )
+    _Visitor(result).visit(tree)
+    return result
