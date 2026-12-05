@@ -1,7 +1,7 @@
 import textwrap
 
 from depsense.analyzer import analyze_source
-from depsense.generated import all_rules, builtin_names
+from depsense.generated import _rules_from, all_rules, builtin_names
 from depsense.knowledge import RULES
 from depsense.resolve import resolve
 
@@ -43,3 +43,21 @@ def test_shadowed_builtins_are_ignored():
 def test_curated_rule_wins_over_generated_duplicate():
     reasons = [r.reason for r in all_rules() if r.match == "itertools.batched" and r.kind == "path"]
     assert reasons == ["`itertools.batched` was added in Python 3.12"]
+
+
+def test_unsampled_releases_keep_bounds_safe():
+    # 2.0 .. 2.7 didn't install when the data was generated.
+    d = {
+        "target": "pkg",
+        "kind": "package",
+        "versions": ["1.9", "1.10", "2.8", "2.9"],
+        "unsampled": ["2.0", "2.7"],
+        "paths": {"pkg.new_api": [2, 3], "pkg.old_api": [0, 1], "pkg.later": [3, 3]},
+    }
+    rules = {r.match: r for r in _rules_from(d)}
+    assert rules["pkg.new_api"].spec == ">=2.8"
+    assert "not checked" in rules["pkg.new_api"].reason and "added in" not in rules["pkg.new_api"].reason
+    # Might already be gone in 2.0, so cap below the first unchecked release.
+    assert rules["pkg.old_api"].spec == "<2.0"
+    assert rules["pkg.later"].spec == ">=2.9"
+    assert rules["pkg.later"].reason.endswith("was added in pkg 2.9")

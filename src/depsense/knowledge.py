@@ -368,6 +368,22 @@ RULES: list[Rule] = [
     ),
     Rule("pandas", "method", "mad", "<2.0", "`.mad()` was removed in pandas 2.0", gate="pandas"),
     Rule("pandas", "attr", "ix", "<1.0", "`.ix[]` indexing was removed in pandas 1.0 (use .loc/.iloc)", gate="pandas"),
+    Rule(
+        "pandas",
+        "method",
+        "tshift",
+        "<2.0",
+        "`.tshift()` was removed in pandas 2.0 (use .shift(freq=...))",
+        gate="pandas",
+    ),
+    Rule(
+        "pandas",
+        "method",
+        "applymap",
+        "<3.0",
+        "`DataFrame.applymap()` was removed in pandas 3.0 (use .map())",
+        gate="pandas",
+    ),
     # ---------------- scikit-learn ----------------
     *_paths(
         "scikit-learn",
@@ -480,6 +496,16 @@ RULES: list[Rule] = [
         "was removed in Pillow 10.0 (use Image.Resampling)",
     ),
     *_paths("Pillow", ">=9.1", ["PIL.Image.Resampling"], "was added in Pillow 9.1"),
+    Rule(
+        "Pillow",
+        "method",
+        "textsize",
+        "<10.0",
+        "`ImageDraw.textsize()` was removed in Pillow 10 (use textbbox)",
+        gate="PIL",
+    ),
+    # ndarray.itemset still exists after 2.0 but only raises, so the generator thinks it's there.
+    Rule("numpy", "method", "itemset", "<2.0", "`.itemset()` was removed in NumPy 2.0 (use a[i] = v)", gate="numpy"),
 ]
 
 

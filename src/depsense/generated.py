@@ -11,6 +11,8 @@ import json
 from functools import cache
 from importlib import resources
 
+from packaging.version import Version
+
 from .knowledge import IMPORT_TO_PACKAGE, PYTHON, RULES, Rule
 
 _PACKAGE_TO_IMPORT = {v.lower(): k for k, v in IMPORT_TO_PACKAGE.items()}
@@ -40,15 +42,28 @@ def _rules_from(d: dict) -> list[Rule]:
     target = PYTHON if d["kind"] == "python" else d["target"]
     label = _DISPLAY.get(d["target"].lower(), d["target"])
     versions: list[str] = d["versions"]
+    unsampled = [Version(v) for v in d.get("unsampled", [])]
     last = len(versions) - 1
     out: list[Rule] = []
+
+    def gap(lo: str, hi: str) -> list[Version]:
+        return [v for v in unsampled if Version(lo) < v < Version(hi)]
 
     def bounds(first: int, end: int) -> list[tuple[str, str]]:
         specs = []
         if first > 0:
-            specs.append((f">={versions[first]}", f"was added in {label} {versions[first]}"))
+            new, prev = versions[first], versions[first - 1]
+            g = gap(prev, new)
+            # With unchecked releases in between, `>=new` is still safe; just don't claim when.
+            why = f"is in {label} {new} but not {prev} ({_span(g)} not checked)" if g else f"was added in {label} {new}"
+            specs.append((f">={new}", why))
         if end < last:
-            specs.append((f"<{versions[end + 1]}", f"was removed in {label} {versions[end + 1]}"))
+            old, nxt = versions[end], versions[end + 1]
+            g = gap(old, nxt)
+            if g:  # cap below the first unchecked release, which might already lack it
+                specs.append((f"<{g[0]}", f"is gone by {label} {nxt}, last seen in {old} ({_span(g)} not checked)"))
+            else:
+                specs.append((f"<{nxt}", f"was removed in {label} {nxt}"))
         return specs
 
     for path, (a, b) in d.get("paths", {}).items():
@@ -69,6 +84,10 @@ def _rules_from(d: dict) -> list[Rule]:
         for spec, why in bounds(a, b):
             out.append(Rule(target, "method", name, spec, f"`.{name}()` {why}"))
     return out
+
+
+def _span(vs: list[Version]) -> str:
+    return str(vs[0]) if len(vs) == 1 else f"{vs[0]} to {vs[-1]}"
 
 
 @cache

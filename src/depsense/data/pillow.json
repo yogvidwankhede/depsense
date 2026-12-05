@@ -1,0 +1,9351 @@
+{
+"attrs": {
+"getoffset": [
+0,
+10
+],
+"getsize_multiline": [
+0,
+10
+],
+"multiline_textsize": [
+0,
+10
+]
+},
+"import": "PIL",
+"kind": "package",
+"kwargs": {
+"PIL.BlpImagePlugin.AlphaEncoding": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.BlpImagePlugin.Encoding": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.BlpImagePlugin.Format": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.EpsImagePlugin.Ghostscript": {
+"transparency": [
+4,
+24
+]
+},
+"PIL.ExifTags.Base": {
+"boundary": [
+8,
+9
+],
+"module": [
+8,
+9
+],
+"names": [
+8,
+9
+],
+"qualname": [
+8,
+9
+],
+"start": [
+8,
+9
+],
+"type": [
+8,
+9
+],
+"value": [
+8,
+9
+]
+},
+"PIL.ExifTags.GPS": {
+"boundary": [
+8,
+9
+],
+"module": [
+8,
+9
+],
+"names": [
+8,
+9
+],
+"qualname": [
+8,
+9
+],
+"start": [
+8,
+9
+],
+"type": [
+8,
+9
+],
+"value": [
+8,
+9
+]
+},
+"PIL.ExifTags.IFD": {
+"boundary": [
+9,
+9
+],
+"module": [
+9,
+9
+],
+"names": [
+9,
+9
+],
+"qualname": [
+9,
+9
+],
+"start": [
+9,
+9
+],
+"type": [
+9,
+9
+],
+"value": [
+9,
+9
+]
+},
+"PIL.ExifTags.Interop": {
+"boundary": [
+9,
+9
+],
+"module": [
+9,
+9
+],
+"names": [
+9,
+9
+],
+"qualname": [
+9,
+9
+],
+"start": [
+9,
+9
+],
+"type": [
+9,
+9
+],
+"value": [
+9,
+9
+]
+},
+"PIL.ExifTags.LightSource": {
+"boundary": [
+9,
+9
+],
+"module": [
+9,
+9
+],
+"names": [
+9,
+9
+],
+"qualname": [
+9,
+9
+],
+"start": [
+9,
+9
+],
+"type": [
+9,
+9
+],
+"value": [
+9,
+9
+]
+},
+"PIL.FtexImagePlugin.Format": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.GifImagePlugin.LoadingStrategy": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.IcnsImagePlugin.deprecate": {
+"stacklevel": [
+19,
+19
+]
+},
+"PIL.Image.Dither": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.Image.Palette": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.Image.Quantize": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.Image.Resampling": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.Image.Transform": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.Image.Transpose": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.Image.deprecate": {
+"stacklevel": [
+19,
+24
+]
+},
+"PIL.Image.enum": {
+"boundary": [
+9,
+9
+],
+"module": [
+9,
+9
+],
+"names": [
+9,
+9
+],
+"qualname": [
+9,
+9
+],
+"start": [
+9,
+9
+],
+"type": [
+9,
+9
+],
+"value": [
+9,
+9
+]
+},
+"PIL.ImageCms.Direction": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.ImageCms.Intent": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.ImageCms.deprecate": {
+"stacklevel": [
+19,
+23
+]
+},
+"PIL.ImageDraw.deprecate": {
+"stacklevel": [
+19,
+19
+]
+},
+"PIL.ImageDraw.getdraw": {
+"hints": [
+0,
+19
+]
+},
+"PIL.ImageFile.deprecate": {
+"stacklevel": [
+19,
+19
+]
+},
+"PIL.ImageFont.Layout": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.ImageFont.load_default": {
+"size": [
+12,
+24
+]
+},
+"PIL.ImageGrab.grab": {
+"scale_down": [
+23,
+24
+],
+"window": [
+18,
+24
+]
+},
+"PIL.ImageMath.deprecate": {
+"stacklevel": [
+19,
+19
+]
+},
+"PIL.ImageMode.ModeDescriptor": {
+"typestr": [
+6,
+24
+]
+},
+"PIL.ImageMode.deprecate": {
+"stacklevel": [
+19,
+19
+]
+},
+"PIL.ImageOps.autocontrast": {
+"preserve_tone": [
+2,
+24
+]
+},
+"PIL.ImageOps.exif_transpose": {
+"in_place": [
+11,
+24
+]
+},
+"PIL.ImagePalette.ImagePalette": {
+"size": [
+0,
+10
+]
+},
+"PIL.ImageQt.deprecate": {
+"stacklevel": [
+24,
+24
+]
+},
+"PIL.IptcImagePlugin.deprecate": {
+"stacklevel": [
+19,
+19
+]
+},
+"PIL.PngImagePlugin.Blend": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.PngImagePlugin.Disposal": {
+"boundary": [
+7,
+9
+],
+"module": [
+6,
+9
+],
+"names": [
+6,
+9
+],
+"qualname": [
+6,
+9
+],
+"start": [
+6,
+9
+],
+"type": [
+6,
+9
+],
+"value": [
+6,
+9
+]
+},
+"PIL.PngImagePlugin.deprecate": {
+"stacklevel": [
+19,
+23
+]
+},
+"PIL.TiffImagePlugin.ImageFileDirectory_v2": {
+"group": [
+3,
+24
+]
+},
+"PIL.TiffImagePlugin.deprecate": {
+"stacklevel": [
+19,
+19
+]
+},
+"PIL.TiffTags.lookup": {
+"group": [
+3,
+24
+]
+},
+"PIL.features.deprecate": {
+"stacklevel": [
+19,
+19
+]
+}
+},
+"paths": {
+"PIL.AvifImagePlugin": [
+18,
+24
+],
+"PIL.AvifImagePlugin.AvifImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.BdfFontFile.BdfFontFile.to_imagefont": [
+22,
+24
+],
+"PIL.BdfFontFile.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.BdfFontFile.annotations": [
+13,
+24
+],
+"PIL.BdfFontFile.bdf_slant": [
+0,
+17
+],
+"PIL.BdfFontFile.bdf_spacing": [
+0,
+17
+],
+"PIL.BlpImagePlugin.AlphaEncoding": [
+6,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.DXT1": [
+6,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.DXT3": [
+6,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.DXT5": [
+6,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.as_integer_ratio": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.bit_count": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.bit_length": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.conjugate": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.denominator": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.from_bytes": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.imag": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.is_integer": [
+10,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.numerator": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.real": [
+7,
+24
+],
+"PIL.BlpImagePlugin.AlphaEncoding.to_bytes": [
+7,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.cleanup": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.encode": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.encode_to_file": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.encode_to_pyfd": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.init": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.pushes_fd": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.setfd": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPEncoder.setimage": [
+6,
+24
+],
+"PIL.BlpImagePlugin.BLPFormatError.add_note": [
+7,
+24
+],
+"PIL.BlpImagePlugin.BLP_ALPHA_ENCODING_DXT1": [
+0,
+5
+],
+"PIL.BlpImagePlugin.BLP_ALPHA_ENCODING_DXT3": [
+0,
+5
+],
+"PIL.BlpImagePlugin.BLP_ALPHA_ENCODING_DXT5": [
+0,
+5
+],
+"PIL.BlpImagePlugin.BLP_ENCODING_DXT": [
+0,
+5
+],
+"PIL.BlpImagePlugin.BLP_ENCODING_UNCOMPRESSED": [
+0,
+5
+],
+"PIL.BlpImagePlugin.BLP_ENCODING_UNCOMPRESSED_RAW_BGRA": [
+0,
+5
+],
+"PIL.BlpImagePlugin.BLP_FORMAT_JPEG": [
+0,
+5
+],
+"PIL.BlpImagePlugin.BlpImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.BlpImagePlugin.BlpImageFile.get_child_images": [
+9,
+24
+],
+"PIL.BlpImagePlugin.BlpImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.BlpImagePlugin.BlpImageFile.getxmp": [
+15,
+24
+],
+"PIL.BlpImagePlugin.BlpImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.BlpImagePlugin.BlpImageFile.im": [
+16,
+24
+],
+"PIL.BlpImagePlugin.BlpImageFile.mode": [
+12,
+24
+],
+"PIL.BlpImagePlugin.BlpImageFile.readonly": [
+18,
+24
+],
+"PIL.BlpImagePlugin.Encoding": [
+6,
+24
+],
+"PIL.BlpImagePlugin.Encoding.DXT": [
+6,
+24
+],
+"PIL.BlpImagePlugin.Encoding.UNCOMPRESSED": [
+6,
+24
+],
+"PIL.BlpImagePlugin.Encoding.UNCOMPRESSED_RAW_BGRA": [
+6,
+24
+],
+"PIL.BlpImagePlugin.Encoding.as_integer_ratio": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.bit_count": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.bit_length": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.conjugate": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.denominator": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.from_bytes": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.imag": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.is_integer": [
+10,
+24
+],
+"PIL.BlpImagePlugin.Encoding.numerator": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.real": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Encoding.to_bytes": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format": [
+6,
+24
+],
+"PIL.BlpImagePlugin.Format.JPEG": [
+6,
+24
+],
+"PIL.BlpImagePlugin.Format.as_integer_ratio": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.bit_count": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.bit_length": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.conjugate": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.denominator": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.from_bytes": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.imag": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.is_integer": [
+10,
+24
+],
+"PIL.BlpImagePlugin.Format.numerator": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.real": [
+7,
+24
+],
+"PIL.BlpImagePlugin.Format.to_bytes": [
+7,
+24
+],
+"PIL.BlpImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.BlpImagePlugin.annotations": [
+13,
+24
+],
+"PIL.BlpImagePlugin.deprecate": [
+7,
+10
+],
+"PIL.BmpImagePlugin.BmpImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.BmpImagePlugin.BmpImageFile.get_child_images": [
+9,
+24
+],
+"PIL.BmpImagePlugin.BmpImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.BmpImagePlugin.BmpImageFile.getxmp": [
+15,
+24
+],
+"PIL.BmpImagePlugin.BmpImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.BmpImagePlugin.BmpImageFile.im": [
+16,
+24
+],
+"PIL.BmpImagePlugin.BmpImageFile.mode": [
+12,
+24
+],
+"PIL.BmpImagePlugin.BmpImageFile.readonly": [
+18,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder": [
+6,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder.cleanup": [
+6,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder.decode": [
+6,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder.init": [
+6,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder.pulls_fd": [
+6,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder.set_as_raw": [
+6,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder.setfd": [
+6,
+24
+],
+"PIL.BmpImagePlugin.BmpRleDecoder.setimage": [
+6,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.get_child_images": [
+9,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.getxmp": [
+15,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.im": [
+16,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.mode": [
+12,
+24
+],
+"PIL.BmpImagePlugin.DibImageFile.readonly": [
+18,
+24
+],
+"PIL.BmpImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.BmpImagePlugin.USE_RAW_ALPHA": [
+18,
+24
+],
+"PIL.BmpImagePlugin.annotations": [
+13,
+24
+],
+"PIL.BmpImagePlugin.i8": [
+0,
+0
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.get_child_images": [
+9,
+24
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.getxmp": [
+15,
+24
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.im": [
+16,
+24
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.mode": [
+12,
+24
+],
+"PIL.BufrStubImagePlugin.BufrStubImageFile.readonly": [
+18,
+24
+],
+"PIL.BufrStubImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.BufrStubImagePlugin.annotations": [
+13,
+24
+],
+"PIL.ContainerIO.AnyStr": [
+13,
+24
+],
+"PIL.ContainerIO.ContainerIO.close": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.closed": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.fileno": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.flush": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.mode": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.name": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.readable": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.seekable": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.truncate": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.writable": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.write": [
+16,
+24
+],
+"PIL.ContainerIO.ContainerIO.writelines": [
+16,
+24
+],
+"PIL.ContainerIO.Literal": [
+13,
+15
+],
+"PIL.ContainerIO.NoReturn": [
+16,
+23
+],
+"PIL.ContainerIO.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ContainerIO.annotations": [
+13,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.get_child_images": [
+9,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.getxmp": [
+15,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.im": [
+16,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.mode": [
+12,
+24
+],
+"PIL.CurImagePlugin.CurImageFile.readonly": [
+18,
+24
+],
+"PIL.CurImagePlugin.annotations": [
+13,
+24
+],
+"PIL.CurImagePlugin.i8": [
+0,
+0
+],
+"PIL.DcxImagePlugin.DcxImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.DcxImagePlugin.DcxImageFile.get_child_images": [
+9,
+24
+],
+"PIL.DcxImagePlugin.DcxImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.DcxImagePlugin.DcxImageFile.getxmp": [
+15,
+24
+],
+"PIL.DcxImagePlugin.DcxImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.DcxImagePlugin.DcxImageFile.im": [
+16,
+24
+],
+"PIL.DcxImagePlugin.DcxImageFile.mode": [
+12,
+24
+],
+"PIL.DcxImagePlugin.DcxImageFile.readonly": [
+18,
+24
+],
+"PIL.DcxImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.DcxImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.get_child_images": [
+9,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.getxmp": [
+15,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.im": [
+16,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.mode": [
+12,
+24
+],
+"PIL.DcxImagePlugin.PcxImageFile.readonly": [
+18,
+24
+],
+"PIL.DcxImagePlugin.annotations": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A1": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A16B16G16R16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A16B16G16R16F": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A1R5G5B5": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A2B10G10R10": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A2B10G10R10_XR_BIAS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A2R10G10B10": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A2W10V10U10": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A32B32G32R32F": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A4L4": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A4R4G4B4": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A8B8G8R8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A8L8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A8P8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A8R3G3B2": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.A8R8G8B8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.ATI1": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.ATI2": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.BC4S": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.BC4U": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.BC5S": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.BC5U": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.BINARYBUFFER": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.CxV8U8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D15S1": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D16_LOCKABLE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D24FS8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D24S8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D24X4S4": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D24X8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D32": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D32F_LOCKABLE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.D32_LOCKABLE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.DX10": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.DXT1": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.DXT2": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.DXT3": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.DXT4": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.DXT5": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.G16R16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.G16R16F": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.G32R32F": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.G8R8_G8B8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.INDEX16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.INDEX32": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.L16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.L6V5U5": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.L8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.MULTI2_ARGB8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.P8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.Q16W16V16U16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.Q8W8V8U8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.R16F": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.R32F": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.R3G3B2": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.R5G6B5": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.R8G8B8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.R8G8_B8G8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.S8_LOCKABLE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.UNKNOWN": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.UYVY": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.V16U16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.V8U8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.VERTEXDATA": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.X1R5G5B5": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.X4R4G4B4": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.X8B8G8R8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.X8L8V8U8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.X8R8G8B8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.YUY2": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.as_integer_ratio": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.bit_count": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.bit_length": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.conjugate": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.denominator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.from_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.imag": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.is_integer": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.numerator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.real": [
+13,
+24
+],
+"PIL.DdsImagePlugin.D3DFMT.to_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.ALPHA": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.ALPHAPIXELS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.FOURCC": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.LUMINANCE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.PALETTEINDEXED8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.RGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.as_integer_ratio": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.bit_count": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.bit_length": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.conjugate": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.denominator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.from_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.imag": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.is_integer": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.numerator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.real": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDPF.to_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.COMPLEX": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.MIPMAP": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.TEXTURE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.as_integer_ratio": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.bit_count": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.bit_length": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.conjugate": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.denominator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.from_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.imag": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.is_integer": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.numerator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.real": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS.to_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.CUBEMAP": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.CUBEMAP_NEGATIVEX": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.CUBEMAP_NEGATIVEY": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.CUBEMAP_NEGATIVEZ": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.CUBEMAP_POSITIVEX": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.CUBEMAP_POSITIVEY": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.CUBEMAP_POSITIVEZ": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.VOLUME": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.as_integer_ratio": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.bit_count": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.bit_length": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.conjugate": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.denominator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.from_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.imag": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.is_integer": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.numerator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.real": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSCAPS2.to_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.CAPS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.DEPTH": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.HEIGHT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.LINEARSIZE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.MIPMAPCOUNT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.PITCH": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.PIXELFORMAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.WIDTH": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.as_integer_ratio": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.bit_count": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.bit_length": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.conjugate": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.denominator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.from_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.imag": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.is_integer": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.numerator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.real": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DDSD.to_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.A8P8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.A8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.AI44": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.AYUV": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B4G4R4A4_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B5G5R5A1_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B5G6R5_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B8G8R8A8_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B8G8R8A8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B8G8R8A8_UNORM_SRGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B8G8R8X8_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B8G8R8X8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.B8G8R8X8_UNORM_SRGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC1_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC1_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC1_UNORM_SRGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC2_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC2_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC2_UNORM_SRGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC3_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC3_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC3_UNORM_SRGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC4_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC4_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC4_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC5_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC5_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC5_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC6H_SF16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC6H_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC6H_UF16": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC7_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC7_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.BC7_UNORM_SRGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.D16_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.D24_UNORM_S8_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.D32_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.D32_FLOAT_S8X24_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.G8R8_G8B8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.IA44": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.NV11": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.NV12": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.OPAQUE_420": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.P010": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.P016": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.P208": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.P8": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R10G10B10A2_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R10G10B10A2_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R10G10B10A2_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R10G10B10_XR_BIAS_A2_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R11G11B10_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16B16A16_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16B16A16_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16B16A16_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16B16A16_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16B16A16_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16B16A16_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16G16_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R16_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R1_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R24G8_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R24_UNORM_X8_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32A32_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32A32_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32A32_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32A32_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32B32_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G32_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32G8X24_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32_FLOAT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32_FLOAT_X8X24_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R32_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8B8A8_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8B8A8_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8B8A8_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8B8A8_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8B8A8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8B8A8_UNORM_SRGB": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8_B8G8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8G8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8_SINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8_SNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8_TYPELESS": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R8_UNORM": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.R9G9B9E5_SHAREDEXP": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.SAMPLER_FEEDBACK_MIN_MIP_OPAQUE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.SAMPLER_FEEDBACK_MIP_REGION_USED_OPAQUE": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.UNKNOWN": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.V208": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.V408": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.X24_TYPELESS_G8_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.X32_TYPELESS_G8X24_UINT": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.Y210": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.Y216": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.Y410": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.Y416": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.YUY2": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.as_integer_ratio": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.bit_count": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.bit_length": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.conjugate": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.denominator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.from_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.imag": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.is_integer": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.numerator": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.real": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT.to_bytes": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_BC5_SNORM": [
+3,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_BC5_TYPELESS": [
+3,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_BC5_UNORM": [
+3,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_BC6H_SF16": [
+8,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_BC6H_UF16": [
+8,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_R8G8B8A8_TYPELESS": [
+1,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_R8G8B8A8_UNORM": [
+1,
+24
+],
+"PIL.DdsImagePlugin.DXGI_FORMAT_R8G8B8A8_UNORM_SRGB": [
+1,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.get_child_images": [
+9,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.getxmp": [
+15,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.im": [
+16,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.mode": [
+12,
+24
+],
+"PIL.DdsImagePlugin.DdsImageFile.readonly": [
+18,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder.cleanup": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder.decode": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder.init": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder.pulls_fd": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder.set_as_raw": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder.setfd": [
+13,
+24
+],
+"PIL.DdsImagePlugin.DdsRgbDecoder.setimage": [
+13,
+24
+],
+"PIL.DdsImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.DdsImagePlugin.annotations": [
+13,
+24
+],
+"PIL.DdsImagePlugin.i32": [
+13,
+24
+],
+"PIL.DdsImagePlugin.item": [
+13,
+24
+],
+"PIL.DdsImagePlugin.item1": [
+14,
+24
+],
+"PIL.DdsImagePlugin.item2": [
+14,
+24
+],
+"PIL.DdsImagePlugin.item3": [
+14,
+24
+],
+"PIL.DdsImagePlugin.o32": [
+3,
+24
+],
+"PIL.DdsImagePlugin.o8": [
+13,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.get_child_images": [
+9,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.getxmp": [
+15,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.im": [
+16,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.mode": [
+12,
+24
+],
+"PIL.EpsImagePlugin.EpsImageFile.readonly": [
+18,
+24
+],
+"PIL.EpsImagePlugin.PSFile": [
+0,
+15
+],
+"PIL.EpsImagePlugin.PSFile.readline": [
+0,
+15
+],
+"PIL.EpsImagePlugin.PSFile.seek": [
+0,
+15
+],
+"PIL.EpsImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.EpsImagePlugin.annotations": [
+13,
+24
+],
+"PIL.EpsImagePlugin.deprecate": [
+10,
+15
+],
+"PIL.EpsImagePlugin.gs_binary": [
+12,
+24
+],
+"PIL.ExifTags.Base": [
+8,
+24
+],
+"PIL.ExifTags.Base.Acceleration": [
+8,
+24
+],
+"PIL.ExifTags.Base.ActiveArea": [
+8,
+24
+],
+"PIL.ExifTags.Base.AmbientTemperature": [
+8,
+24
+],
+"PIL.ExifTags.Base.AnalogBalance": [
+8,
+24
+],
+"PIL.ExifTags.Base.AntiAliasStrength": [
+8,
+24
+],
+"PIL.ExifTags.Base.ApertureValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.Artist": [
+8,
+24
+],
+"PIL.ExifTags.Base.AsShotICCProfile": [
+8,
+24
+],
+"PIL.ExifTags.Base.AsShotNeutral": [
+8,
+24
+],
+"PIL.ExifTags.Base.AsShotPreProfileMatrix": [
+8,
+24
+],
+"PIL.ExifTags.Base.AsShotProfileName": [
+8,
+24
+],
+"PIL.ExifTags.Base.AsShotWhiteXY": [
+8,
+24
+],
+"PIL.ExifTags.Base.BaselineExposure": [
+8,
+24
+],
+"PIL.ExifTags.Base.BaselineNoise": [
+8,
+24
+],
+"PIL.ExifTags.Base.BaselineSharpness": [
+8,
+24
+],
+"PIL.ExifTags.Base.BatteryLevel": [
+8,
+24
+],
+"PIL.ExifTags.Base.BayerGreenSplit": [
+8,
+24
+],
+"PIL.ExifTags.Base.BestQualityScale": [
+8,
+24
+],
+"PIL.ExifTags.Base.BitsPerSample": [
+8,
+24
+],
+"PIL.ExifTags.Base.BlackLevel": [
+8,
+24
+],
+"PIL.ExifTags.Base.BlackLevelDeltaH": [
+8,
+24
+],
+"PIL.ExifTags.Base.BlackLevelDeltaV": [
+8,
+24
+],
+"PIL.ExifTags.Base.BlackLevelRepeatDim": [
+8,
+24
+],
+"PIL.ExifTags.Base.BodySerialNumber": [
+8,
+24
+],
+"PIL.ExifTags.Base.BrightnessValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.CFALayout": [
+8,
+24
+],
+"PIL.ExifTags.Base.CFAPattern": [
+8,
+24
+],
+"PIL.ExifTags.Base.CFAPlaneColor": [
+8,
+24
+],
+"PIL.ExifTags.Base.CFARepeatPatternDim": [
+8,
+24
+],
+"PIL.ExifTags.Base.CalibrationIlluminant1": [
+8,
+24
+],
+"PIL.ExifTags.Base.CalibrationIlluminant2": [
+8,
+24
+],
+"PIL.ExifTags.Base.CameraCalibration1": [
+8,
+24
+],
+"PIL.ExifTags.Base.CameraCalibration2": [
+8,
+24
+],
+"PIL.ExifTags.Base.CameraCalibrationSignature": [
+8,
+24
+],
+"PIL.ExifTags.Base.CameraElevationAngle": [
+8,
+24
+],
+"PIL.ExifTags.Base.CameraOwnerName": [
+8,
+24
+],
+"PIL.ExifTags.Base.CameraSerialNumber": [
+8,
+24
+],
+"PIL.ExifTags.Base.CellLength": [
+8,
+24
+],
+"PIL.ExifTags.Base.CellWidth": [
+8,
+24
+],
+"PIL.ExifTags.Base.ChromaBlurRadius": [
+8,
+24
+],
+"PIL.ExifTags.Base.ClipPath": [
+8,
+24
+],
+"PIL.ExifTags.Base.ColorMap": [
+8,
+24
+],
+"PIL.ExifTags.Base.ColorMatrix1": [
+8,
+24
+],
+"PIL.ExifTags.Base.ColorMatrix2": [
+8,
+24
+],
+"PIL.ExifTags.Base.ColorSpace": [
+8,
+24
+],
+"PIL.ExifTags.Base.ColorimetricReference": [
+8,
+24
+],
+"PIL.ExifTags.Base.ComponentsConfiguration": [
+8,
+24
+],
+"PIL.ExifTags.Base.CompositeImage": [
+8,
+24
+],
+"PIL.ExifTags.Base.CompositeImageCount": [
+8,
+24
+],
+"PIL.ExifTags.Base.CompositeImageExposureTimes": [
+8,
+24
+],
+"PIL.ExifTags.Base.CompressedBitsPerPixel": [
+8,
+24
+],
+"PIL.ExifTags.Base.Compression": [
+8,
+24
+],
+"PIL.ExifTags.Base.Contrast": [
+8,
+24
+],
+"PIL.ExifTags.Base.Copyright": [
+8,
+24
+],
+"PIL.ExifTags.Base.CurrentICCProfile": [
+8,
+24
+],
+"PIL.ExifTags.Base.CurrentPreProfileMatrix": [
+8,
+24
+],
+"PIL.ExifTags.Base.CustomRendered": [
+8,
+24
+],
+"PIL.ExifTags.Base.DNGBackwardVersion": [
+8,
+24
+],
+"PIL.ExifTags.Base.DNGPrivateData": [
+8,
+24
+],
+"PIL.ExifTags.Base.DNGVersion": [
+8,
+24
+],
+"PIL.ExifTags.Base.DateTime": [
+8,
+24
+],
+"PIL.ExifTags.Base.DateTimeDigitized": [
+8,
+24
+],
+"PIL.ExifTags.Base.DateTimeOriginal": [
+8,
+24
+],
+"PIL.ExifTags.Base.DefaultCropOrigin": [
+8,
+24
+],
+"PIL.ExifTags.Base.DefaultCropSize": [
+8,
+24
+],
+"PIL.ExifTags.Base.DefaultScale": [
+8,
+24
+],
+"PIL.ExifTags.Base.DeviceSettingDescription": [
+8,
+24
+],
+"PIL.ExifTags.Base.DigitalZoomRatio": [
+8,
+24
+],
+"PIL.ExifTags.Base.DocumentName": [
+8,
+24
+],
+"PIL.ExifTags.Base.DotRange": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExifImageHeight": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExifImageWidth": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExifInteroperabilityOffset": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExifOffset": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExifVersion": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExposureBiasValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExposureIndex": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExposureMode": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExposureProgram": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExposureTime": [
+8,
+24
+],
+"PIL.ExifTags.Base.ExtraSamples": [
+8,
+24
+],
+"PIL.ExifTags.Base.FNumber": [
+8,
+24
+],
+"PIL.ExifTags.Base.FileSource": [
+8,
+24
+],
+"PIL.ExifTags.Base.FillOrder": [
+8,
+24
+],
+"PIL.ExifTags.Base.Flash": [
+8,
+24
+],
+"PIL.ExifTags.Base.FlashEnergy": [
+8,
+24
+],
+"PIL.ExifTags.Base.FlashPixVersion": [
+8,
+24
+],
+"PIL.ExifTags.Base.FocalLength": [
+8,
+24
+],
+"PIL.ExifTags.Base.FocalLengthIn35mmFilm": [
+8,
+24
+],
+"PIL.ExifTags.Base.FocalPlaneResolutionUnit": [
+8,
+24
+],
+"PIL.ExifTags.Base.FocalPlaneXResolution": [
+8,
+24
+],
+"PIL.ExifTags.Base.FocalPlaneYResolution": [
+8,
+24
+],
+"PIL.ExifTags.Base.ForwardMatrix1": [
+8,
+24
+],
+"PIL.ExifTags.Base.ForwardMatrix2": [
+8,
+24
+],
+"PIL.ExifTags.Base.FrameRate": [
+22,
+24
+],
+"PIL.ExifTags.Base.FreeByteCounts": [
+8,
+24
+],
+"PIL.ExifTags.Base.FreeOffsets": [
+8,
+24
+],
+"PIL.ExifTags.Base.GPSInfo": [
+8,
+24
+],
+"PIL.ExifTags.Base.GainControl": [
+8,
+24
+],
+"PIL.ExifTags.Base.Gamma": [
+8,
+24
+],
+"PIL.ExifTags.Base.GrayResponseCurve": [
+8,
+24
+],
+"PIL.ExifTags.Base.GrayResponseUnit": [
+8,
+24
+],
+"PIL.ExifTags.Base.HalftoneHints": [
+8,
+24
+],
+"PIL.ExifTags.Base.HostComputer": [
+8,
+24
+],
+"PIL.ExifTags.Base.Humidity": [
+8,
+24
+],
+"PIL.ExifTags.Base.IPTCNAA": [
+8,
+24
+],
+"PIL.ExifTags.Base.ISOSpeed": [
+8,
+24
+],
+"PIL.ExifTags.Base.ISOSpeedLatitudeyyy": [
+8,
+24
+],
+"PIL.ExifTags.Base.ISOSpeedLatitudezzz": [
+8,
+24
+],
+"PIL.ExifTags.Base.ISOSpeedRatings": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageDescription": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageHistory": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageID": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageLength": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageNumber": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageResources": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageUniqueID": [
+8,
+24
+],
+"PIL.ExifTags.Base.ImageWidth": [
+8,
+24
+],
+"PIL.ExifTags.Base.Indexed": [
+8,
+24
+],
+"PIL.ExifTags.Base.InkNames": [
+8,
+24
+],
+"PIL.ExifTags.Base.InkSet": [
+8,
+24
+],
+"PIL.ExifTags.Base.InterColorProfile": [
+8,
+24
+],
+"PIL.ExifTags.Base.Interlace": [
+8,
+24
+],
+"PIL.ExifTags.Base.InteropIndex": [
+8,
+24
+],
+"PIL.ExifTags.Base.JPEGProc": [
+8,
+24
+],
+"PIL.ExifTags.Base.JPEGTables": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegACTables": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegDCTables": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegIFByteCount": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegIFOffset": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegLosslessPredictors": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegPointTransforms": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegQTables": [
+8,
+24
+],
+"PIL.ExifTags.Base.JpegRestartInterval": [
+8,
+24
+],
+"PIL.ExifTags.Base.LensInfo": [
+8,
+24
+],
+"PIL.ExifTags.Base.LensMake": [
+8,
+24
+],
+"PIL.ExifTags.Base.LensModel": [
+8,
+24
+],
+"PIL.ExifTags.Base.LensSerialNumber": [
+8,
+24
+],
+"PIL.ExifTags.Base.LensSpecification": [
+8,
+24
+],
+"PIL.ExifTags.Base.LightSource": [
+8,
+24
+],
+"PIL.ExifTags.Base.LinearResponseLimit": [
+8,
+24
+],
+"PIL.ExifTags.Base.LinearizationTable": [
+8,
+24
+],
+"PIL.ExifTags.Base.LocalizedCameraModel": [
+8,
+24
+],
+"PIL.ExifTags.Base.Make": [
+8,
+24
+],
+"PIL.ExifTags.Base.MakerNote": [
+8,
+24
+],
+"PIL.ExifTags.Base.MakerNoteSafety": [
+8,
+24
+],
+"PIL.ExifTags.Base.MaskedAreas": [
+8,
+24
+],
+"PIL.ExifTags.Base.MaxApertureValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.MaxSampleValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.MeteringMode": [
+8,
+24
+],
+"PIL.ExifTags.Base.MinSampleValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.Model": [
+8,
+24
+],
+"PIL.ExifTags.Base.NewSubfileType": [
+8,
+24
+],
+"PIL.ExifTags.Base.Noise": [
+8,
+24
+],
+"PIL.ExifTags.Base.NoiseProfile": [
+8,
+24
+],
+"PIL.ExifTags.Base.NoiseReductionApplied": [
+8,
+24
+],
+"PIL.ExifTags.Base.NumberOfInks": [
+8,
+24
+],
+"PIL.ExifTags.Base.OECF": [
+8,
+24
+],
+"PIL.ExifTags.Base.OPIProxy": [
+8,
+24
+],
+"PIL.ExifTags.Base.OffsetTime": [
+8,
+24
+],
+"PIL.ExifTags.Base.OffsetTimeDigitized": [
+8,
+24
+],
+"PIL.ExifTags.Base.OffsetTimeOriginal": [
+8,
+24
+],
+"PIL.ExifTags.Base.OpcodeList1": [
+8,
+24
+],
+"PIL.ExifTags.Base.OpcodeList2": [
+8,
+24
+],
+"PIL.ExifTags.Base.OpcodeList3": [
+8,
+24
+],
+"PIL.ExifTags.Base.Orientation": [
+8,
+24
+],
+"PIL.ExifTags.Base.OriginalRawFileData": [
+8,
+24
+],
+"PIL.ExifTags.Base.OriginalRawFileDigest": [
+8,
+24
+],
+"PIL.ExifTags.Base.OriginalRawFileName": [
+8,
+24
+],
+"PIL.ExifTags.Base.PageName": [
+8,
+24
+],
+"PIL.ExifTags.Base.PageNumber": [
+8,
+24
+],
+"PIL.ExifTags.Base.PhotometricInterpretation": [
+8,
+24
+],
+"PIL.ExifTags.Base.PlanarConfiguration": [
+8,
+24
+],
+"PIL.ExifTags.Base.Predictor": [
+8,
+24
+],
+"PIL.ExifTags.Base.Pressure": [
+8,
+24
+],
+"PIL.ExifTags.Base.PreviewApplicationName": [
+8,
+24
+],
+"PIL.ExifTags.Base.PreviewApplicationVersion": [
+8,
+24
+],
+"PIL.ExifTags.Base.PreviewColorSpace": [
+8,
+24
+],
+"PIL.ExifTags.Base.PreviewDateTime": [
+8,
+24
+],
+"PIL.ExifTags.Base.PreviewSettingsDigest": [
+8,
+24
+],
+"PIL.ExifTags.Base.PreviewSettingsName": [
+8,
+24
+],
+"PIL.ExifTags.Base.PrimaryChromaticities": [
+8,
+24
+],
+"PIL.ExifTags.Base.PrintImageMatching": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProcessingSoftware": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileCalibrationSignature": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileCopyright": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileEmbedPolicy": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileHueSatMapData1": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileHueSatMapData2": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileHueSatMapDims": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileLookTableData": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileLookTableDims": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileName": [
+8,
+24
+],
+"PIL.ExifTags.Base.ProfileToneCurve": [
+8,
+24
+],
+"PIL.ExifTags.Base.Rating": [
+8,
+24
+],
+"PIL.ExifTags.Base.RatingPercent": [
+8,
+24
+],
+"PIL.ExifTags.Base.RawDataUniqueID": [
+8,
+24
+],
+"PIL.ExifTags.Base.RawImageDigest": [
+8,
+24
+],
+"PIL.ExifTags.Base.RecommendedExposureIndex": [
+8,
+24
+],
+"PIL.ExifTags.Base.ReductionMatrix1": [
+8,
+24
+],
+"PIL.ExifTags.Base.ReductionMatrix2": [
+8,
+24
+],
+"PIL.ExifTags.Base.ReferenceBlackWhite": [
+8,
+24
+],
+"PIL.ExifTags.Base.RelatedImageFileFormat": [
+8,
+24
+],
+"PIL.ExifTags.Base.RelatedImageLength": [
+8,
+24
+],
+"PIL.ExifTags.Base.RelatedImageWidth": [
+8,
+24
+],
+"PIL.ExifTags.Base.RelatedSoundFile": [
+8,
+24
+],
+"PIL.ExifTags.Base.ResolutionUnit": [
+8,
+24
+],
+"PIL.ExifTags.Base.RowInterleaveFactor": [
+8,
+24
+],
+"PIL.ExifTags.Base.RowsPerStrip": [
+8,
+24
+],
+"PIL.ExifTags.Base.SMaxSampleValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.SMinSampleValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.SampleFormat": [
+8,
+24
+],
+"PIL.ExifTags.Base.SamplesPerPixel": [
+8,
+24
+],
+"PIL.ExifTags.Base.Saturation": [
+8,
+24
+],
+"PIL.ExifTags.Base.SceneCaptureType": [
+8,
+24
+],
+"PIL.ExifTags.Base.SceneType": [
+8,
+24
+],
+"PIL.ExifTags.Base.SecurityClassification": [
+8,
+24
+],
+"PIL.ExifTags.Base.SelfTimerMode": [
+8,
+24
+],
+"PIL.ExifTags.Base.SensingMethod": [
+8,
+24
+],
+"PIL.ExifTags.Base.SensitivityType": [
+8,
+24
+],
+"PIL.ExifTags.Base.ShadowScale": [
+8,
+24
+],
+"PIL.ExifTags.Base.Sharpness": [
+8,
+24
+],
+"PIL.ExifTags.Base.ShutterSpeedValue": [
+8,
+24
+],
+"PIL.ExifTags.Base.Software": [
+8,
+24
+],
+"PIL.ExifTags.Base.SpatialFrequencyResponse": [
+8,
+24
+],
+"PIL.ExifTags.Base.SpectralSensitivity": [
+8,
+24
+],
+"PIL.ExifTags.Base.StandardOutputSensitivity": [
+8,
+24
+],
+"PIL.ExifTags.Base.StripByteCounts": [
+8,
+24
+],
+"PIL.ExifTags.Base.StripOffsets": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubIFDs": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubTileBlockSize": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubfileType": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubjectDistance": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubjectDistanceRange": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubjectLocation": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubsecTime": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubsecTimeDigitized": [
+8,
+24
+],
+"PIL.ExifTags.Base.SubsecTimeOriginal": [
+8,
+24
+],
+"PIL.ExifTags.Base.T4Options": [
+8,
+24
+],
+"PIL.ExifTags.Base.T6Options": [
+8,
+24
+],
+"PIL.ExifTags.Base.TIFFEPStandardID": [
+8,
+24
+],
+"PIL.ExifTags.Base.TargetPrinter": [
+8,
+24
+],
+"PIL.ExifTags.Base.Thresholding": [
+8,
+24
+],
+"PIL.ExifTags.Base.TileByteCounts": [
+8,
+24
+],
+"PIL.ExifTags.Base.TileLength": [
+8,
+24
+],
+"PIL.ExifTags.Base.TileOffsets": [
+8,
+24
+],
+"PIL.ExifTags.Base.TileWidth": [
+8,
+24
+],
+"PIL.ExifTags.Base.TimeZoneOffset": [
+8,
+24
+],
+"PIL.ExifTags.Base.TransferFunction": [
+8,
+24
+],
+"PIL.ExifTags.Base.TransferRange": [
+8,
+24
+],
+"PIL.ExifTags.Base.UniqueCameraModel": [
+8,
+24
+],
+"PIL.ExifTags.Base.UserComment": [
+8,
+24
+],
+"PIL.ExifTags.Base.WaterDepth": [
+8,
+24
+],
+"PIL.ExifTags.Base.WhiteBalance": [
+8,
+24
+],
+"PIL.ExifTags.Base.WhiteLevel": [
+8,
+24
+],
+"PIL.ExifTags.Base.WhitePoint": [
+8,
+24
+],
+"PIL.ExifTags.Base.XClipPathUnits": [
+8,
+24
+],
+"PIL.ExifTags.Base.XMLPacket": [
+8,
+24
+],
+"PIL.ExifTags.Base.XPAuthor": [
+8,
+24
+],
+"PIL.ExifTags.Base.XPComment": [
+8,
+24
+],
+"PIL.ExifTags.Base.XPKeywords": [
+8,
+24
+],
+"PIL.ExifTags.Base.XPSubject": [
+8,
+24
+],
+"PIL.ExifTags.Base.XPTitle": [
+8,
+24
+],
+"PIL.ExifTags.Base.XResolution": [
+8,
+24
+],
+"PIL.ExifTags.Base.YCbCrCoefficients": [
+8,
+24
+],
+"PIL.ExifTags.Base.YCbCrPositioning": [
+8,
+24
+],
+"PIL.ExifTags.Base.YCbCrSubSampling": [
+8,
+24
+],
+"PIL.ExifTags.Base.YClipPathUnits": [
+8,
+24
+],
+"PIL.ExifTags.Base.YResolution": [
+8,
+24
+],
+"PIL.ExifTags.Base.as_integer_ratio": [
+8,
+24
+],
+"PIL.ExifTags.Base.bit_count": [
+8,
+24
+],
+"PIL.ExifTags.Base.bit_length": [
+8,
+24
+],
+"PIL.ExifTags.Base.conjugate": [
+8,
+24
+],
+"PIL.ExifTags.Base.denominator": [
+8,
+24
+],
+"PIL.ExifTags.Base.from_bytes": [
+8,
+24
+],
+"PIL.ExifTags.Base.imag": [
+8,
+24
+],
+"PIL.ExifTags.Base.is_integer": [
+10,
+24
+],
+"PIL.ExifTags.Base.numerator": [
+8,
+24
+],
+"PIL.ExifTags.Base.real": [
+8,
+24
+],
+"PIL.ExifTags.Base.to_bytes": [
+8,
+24
+],
+"PIL.ExifTags.GPS": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSAltitude": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSAltitudeRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSAreaInformation": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDOP": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDateStamp": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestBearing": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestBearingRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestDistance": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestDistanceRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestLatitude": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestLatitudeRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestLongitude": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDestLongitudeRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSDifferential": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSHPositioningError": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSImgDirection": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSImgDirectionRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSLatitude": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSLatitudeRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSLongitude": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSLongitudeRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSMapDatum": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSMeasureMode": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSProcessingMethod": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSSatellites": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSSpeed": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSSpeedRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSStatus": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSTimeStamp": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSTrack": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSTrackRef": [
+8,
+24
+],
+"PIL.ExifTags.GPS.GPSVersionID": [
+8,
+24
+],
+"PIL.ExifTags.GPS.as_integer_ratio": [
+8,
+24
+],
+"PIL.ExifTags.GPS.bit_count": [
+8,
+24
+],
+"PIL.ExifTags.GPS.bit_length": [
+8,
+24
+],
+"PIL.ExifTags.GPS.conjugate": [
+8,
+24
+],
+"PIL.ExifTags.GPS.denominator": [
+8,
+24
+],
+"PIL.ExifTags.GPS.from_bytes": [
+8,
+24
+],
+"PIL.ExifTags.GPS.imag": [
+8,
+24
+],
+"PIL.ExifTags.GPS.is_integer": [
+10,
+24
+],
+"PIL.ExifTags.GPS.numerator": [
+8,
+24
+],
+"PIL.ExifTags.GPS.real": [
+8,
+24
+],
+"PIL.ExifTags.GPS.to_bytes": [
+8,
+24
+],
+"PIL.ExifTags.IFD": [
+9,
+24
+],
+"PIL.ExifTags.IFD.Exif": [
+9,
+24
+],
+"PIL.ExifTags.IFD.GPSInfo": [
+9,
+24
+],
+"PIL.ExifTags.IFD.IFD1": [
+9,
+24
+],
+"PIL.ExifTags.IFD.Interop": [
+9,
+24
+],
+"PIL.ExifTags.IFD.MakerNote": [
+17,
+24
+],
+"PIL.ExifTags.IFD.Makernote": [
+9,
+16
+],
+"PIL.ExifTags.IFD.as_integer_ratio": [
+9,
+24
+],
+"PIL.ExifTags.IFD.bit_count": [
+9,
+24
+],
+"PIL.ExifTags.IFD.bit_length": [
+9,
+24
+],
+"PIL.ExifTags.IFD.conjugate": [
+9,
+24
+],
+"PIL.ExifTags.IFD.denominator": [
+9,
+24
+],
+"PIL.ExifTags.IFD.from_bytes": [
+9,
+24
+],
+"PIL.ExifTags.IFD.imag": [
+9,
+24
+],
+"PIL.ExifTags.IFD.is_integer": [
+10,
+24
+],
+"PIL.ExifTags.IFD.numerator": [
+9,
+24
+],
+"PIL.ExifTags.IFD.real": [
+9,
+24
+],
+"PIL.ExifTags.IFD.to_bytes": [
+9,
+24
+],
+"PIL.ExifTags.Interop": [
+9,
+24
+],
+"PIL.ExifTags.Interop.InteropIndex": [
+9,
+24
+],
+"PIL.ExifTags.Interop.InteropVersion": [
+9,
+24
+],
+"PIL.ExifTags.Interop.RelatedImageFileFormat": [
+9,
+24
+],
+"PIL.ExifTags.Interop.RelatedImageHeight": [
+15,
+24
+],
+"PIL.ExifTags.Interop.RelatedImageWidth": [
+9,
+24
+],
+"PIL.ExifTags.Interop.RleatedImageHeight": [
+9,
+14
+],
+"PIL.ExifTags.Interop.as_integer_ratio": [
+9,
+24
+],
+"PIL.ExifTags.Interop.bit_count": [
+9,
+24
+],
+"PIL.ExifTags.Interop.bit_length": [
+9,
+24
+],
+"PIL.ExifTags.Interop.conjugate": [
+9,
+24
+],
+"PIL.ExifTags.Interop.denominator": [
+9,
+24
+],
+"PIL.ExifTags.Interop.from_bytes": [
+9,
+24
+],
+"PIL.ExifTags.Interop.imag": [
+9,
+24
+],
+"PIL.ExifTags.Interop.is_integer": [
+10,
+24
+],
+"PIL.ExifTags.Interop.numerator": [
+9,
+24
+],
+"PIL.ExifTags.Interop.real": [
+9,
+24
+],
+"PIL.ExifTags.Interop.to_bytes": [
+9,
+24
+],
+"PIL.ExifTags.LightSource": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Cloudy": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.CoolWhiteFluorescent": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.D50": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.D55": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.D65": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.D75": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.DayWhiteFluorescent": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Daylight": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.DaylightFluorescent": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Fine": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Flash": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Fluorescent": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.ISO": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Other": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Shade": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.StandardLightA": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.StandardLightB": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.StandardLightC": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Tungsten": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.Unknown": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.WhiteFluorescent": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.as_integer_ratio": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.bit_count": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.bit_length": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.conjugate": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.denominator": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.from_bytes": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.imag": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.is_integer": [
+10,
+24
+],
+"PIL.ExifTags.LightSource.numerator": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.real": [
+9,
+24
+],
+"PIL.ExifTags.LightSource.to_bytes": [
+9,
+24
+],
+"PIL.ExifTags.annotations": [
+13,
+24
+],
+"PIL.FitsImagePlugin": [
+6,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder.cleanup": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder.decode": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder.init": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder.pulls_fd": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder.set_as_raw": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder.setfd": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsGzipDecoder.setimage": [
+14,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.get_child_images": [
+9,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.getxmp": [
+15,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.im": [
+16,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.mode": [
+12,
+24
+],
+"PIL.FitsImagePlugin.FitsImageFile.readonly": [
+18,
+24
+],
+"PIL.FitsImagePlugin.annotations": [
+13,
+24
+],
+"PIL.FitsStubImagePlugin": [
+0,
+10
+],
+"PIL.FitsStubImagePlugin.FITSStubImageFile.apply_transparency": [
+7,
+10
+],
+"PIL.FitsStubImagePlugin.FITSStubImageFile.get_child_images": [
+9,
+10
+],
+"PIL.FitsStubImagePlugin.deprecate": [
+7,
+10
+],
+"PIL.FliImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.FliImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.get_child_images": [
+9,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.getxmp": [
+15,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.im": [
+16,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.mode": [
+12,
+24
+],
+"PIL.FliImagePlugin.FliImageFile.readonly": [
+18,
+24
+],
+"PIL.FliImagePlugin.annotations": [
+13,
+24
+],
+"PIL.FliImagePlugin.i8": [
+0,
+0
+],
+"PIL.FliImagePlugin.o8": [
+0,
+23
+],
+"PIL.FontFile.FontFile.to_imagefont": [
+22,
+24
+],
+"PIL.FontFile.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.FontFile.annotations": [
+13,
+24
+],
+"PIL.FtexImagePlugin.FORMAT_DXT1": [
+0,
+5
+],
+"PIL.FtexImagePlugin.FORMAT_UNCOMPRESSED": [
+0,
+5
+],
+"PIL.FtexImagePlugin.Format": [
+6,
+24
+],
+"PIL.FtexImagePlugin.Format.DXT1": [
+6,
+24
+],
+"PIL.FtexImagePlugin.Format.UNCOMPRESSED": [
+6,
+24
+],
+"PIL.FtexImagePlugin.Format.as_integer_ratio": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.bit_count": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.bit_length": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.conjugate": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.denominator": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.from_bytes": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.imag": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.is_integer": [
+10,
+24
+],
+"PIL.FtexImagePlugin.Format.numerator": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.real": [
+7,
+24
+],
+"PIL.FtexImagePlugin.Format.to_bytes": [
+7,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.get_child_images": [
+9,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.getxmp": [
+15,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.im": [
+16,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.mode": [
+12,
+24
+],
+"PIL.FtexImagePlugin.FtexImageFile.readonly": [
+18,
+24
+],
+"PIL.FtexImagePlugin.annotations": [
+13,
+24
+],
+"PIL.FtexImagePlugin.deprecate": [
+7,
+10
+],
+"PIL.GbrImagePlugin.GbrImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.GbrImagePlugin.GbrImageFile.get_child_images": [
+9,
+24
+],
+"PIL.GbrImagePlugin.GbrImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.GbrImagePlugin.GbrImageFile.getxmp": [
+15,
+24
+],
+"PIL.GbrImagePlugin.GbrImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.GbrImagePlugin.GbrImageFile.im": [
+16,
+24
+],
+"PIL.GbrImagePlugin.GbrImageFile.mode": [
+12,
+24
+],
+"PIL.GbrImagePlugin.GbrImageFile.readonly": [
+18,
+24
+],
+"PIL.GbrImagePlugin.annotations": [
+13,
+24
+],
+"PIL.GdImageFile.GdImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.GdImageFile.GdImageFile.get_child_images": [
+9,
+24
+],
+"PIL.GdImageFile.GdImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.GdImageFile.GdImageFile.getxmp": [
+15,
+24
+],
+"PIL.GdImageFile.GdImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.GdImageFile.GdImageFile.im": [
+16,
+24
+],
+"PIL.GdImageFile.GdImageFile.mode": [
+12,
+24
+],
+"PIL.GdImageFile.GdImageFile.readonly": [
+18,
+24
+],
+"PIL.GdImageFile.StrOrBytesPath": [
+14,
+23
+],
+"PIL.GdImageFile.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.GdImageFile.UnidentifiedImageError.add_note": [
+7,
+24
+],
+"PIL.GdImageFile.annotations": [
+13,
+24
+],
+"PIL.GdImageFile.i8": [
+0,
+0
+],
+"PIL.GifImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.GifImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.get_child_images": [
+9,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.getxmp": [
+15,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.im": [
+16,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.mode": [
+12,
+24
+],
+"PIL.GifImagePlugin.GifImageFile.readonly": [
+18,
+24
+],
+"PIL.GifImagePlugin.LOADING_STRATEGY": [
+6,
+24
+],
+"PIL.GifImagePlugin.List": [
+15,
+15
+],
+"PIL.GifImagePlugin.Literal": [
+15,
+19
+],
+"PIL.GifImagePlugin.LoadingStrategy": [
+6,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.RGB_AFTER_DIFFERENT_PALETTE_ONLY": [
+6,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.RGB_AFTER_FIRST": [
+6,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.RGB_ALWAYS": [
+6,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.as_integer_ratio": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.bit_count": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.bit_length": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.conjugate": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.denominator": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.from_bytes": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.imag": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.is_integer": [
+10,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.numerator": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.real": [
+7,
+24
+],
+"PIL.GifImagePlugin.LoadingStrategy.to_bytes": [
+7,
+24
+],
+"PIL.GifImagePlugin.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.GifImagePlugin.Union": [
+15,
+18
+],
+"PIL.GifImagePlugin.annotations": [
+13,
+24
+],
+"PIL.GifImagePlugin.i8": [
+0,
+0
+],
+"PIL.GimpGradientFile.Callable": [
+15,
+19
+],
+"PIL.GimpGradientFile.TYPE_CHECKING": [
+20,
+24
+],
+"PIL.GimpGradientFile.annotations": [
+13,
+24
+],
+"PIL.GimpPaletteFile.GimpPaletteFile.frombytes": [
+18,
+24
+],
+"PIL.GimpPaletteFile.TYPE_CHECKING": [
+20,
+24
+],
+"PIL.GimpPaletteFile.annotations": [
+13,
+24
+],
+"PIL.GimpPaletteFile.o8": [
+0,
+17
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.get_child_images": [
+9,
+24
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.getxmp": [
+15,
+24
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.im": [
+16,
+24
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.mode": [
+12,
+24
+],
+"PIL.GribStubImagePlugin.GribStubImageFile.readonly": [
+18,
+24
+],
+"PIL.GribStubImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.GribStubImagePlugin.annotations": [
+13,
+24
+],
+"PIL.GribStubImagePlugin.i8": [
+0,
+0
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.get_child_images": [
+9,
+24
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.getxmp": [
+15,
+24
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.im": [
+16,
+24
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.mode": [
+12,
+24
+],
+"PIL.Hdf5StubImagePlugin.HDF5StubImageFile.readonly": [
+18,
+24
+],
+"PIL.Hdf5StubImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.Hdf5StubImagePlugin.annotations": [
+13,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.get_child_images": [
+9,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.getxmp": [
+15,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.im": [
+16,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.mode": [
+12,
+24
+],
+"PIL.IcnsImagePlugin.IcnsImageFile.readonly": [
+18,
+24
+],
+"PIL.IcnsImagePlugin.MAGIC": [
+3,
+24
+],
+"PIL.IcnsImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.IcnsImagePlugin.annotations": [
+13,
+24
+],
+"PIL.IcnsImagePlugin.deprecate": [
+16,
+19
+],
+"PIL.IcnsImagePlugin.i8": [
+0,
+0
+],
+"PIL.IcoImagePlugin.IcoImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.IcoImagePlugin.IcoImageFile.get_child_images": [
+9,
+24
+],
+"PIL.IcoImagePlugin.IcoImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.IcoImagePlugin.IcoImageFile.getxmp": [
+15,
+24
+],
+"PIL.IcoImagePlugin.IcoImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.IcoImagePlugin.IcoImageFile.im": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IcoImageFile.mode": [
+12,
+24
+],
+"PIL.IcoImagePlugin.IcoImageFile.readonly": [
+18,
+24
+],
+"PIL.IcoImagePlugin.IconHeader": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.bpp": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.color_depth": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.count": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.dim": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.height": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.index": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.nb_color": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.offset": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.planes": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.reserved": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.size": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.square": [
+16,
+24
+],
+"PIL.IcoImagePlugin.IconHeader.width": [
+16,
+24
+],
+"PIL.IcoImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.IcoImagePlugin.annotations": [
+13,
+24
+],
+"PIL.IcoImagePlugin.i8": [
+0,
+0
+],
+"PIL.IcoImagePlugin.o16": [
+6,
+24
+],
+"PIL.IcoImagePlugin.o32": [
+3,
+24
+],
+"PIL.IcoImagePlugin.o8": [
+6,
+24
+],
+"PIL.ImImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.ImImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.get_child_images": [
+9,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.getxmp": [
+15,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.im": [
+16,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.mode": [
+12,
+24
+],
+"PIL.ImImagePlugin.ImImageFile.readonly": [
+18,
+24
+],
+"PIL.ImImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ImImagePlugin.annotations": [
+13,
+24
+],
+"PIL.ImImagePlugin.deprecate": [
+24,
+24
+],
+"PIL.ImImagePlugin.i8": [
+0,
+0
+],
+"PIL.ImImagePlugin.j": [
+14,
+24
+],
+"PIL.Image.ANTIALIAS": [
+0,
+5
+],
+"PIL.Image.CONTAINER": [
+0,
+1
+],
+"PIL.Image.CUBIC": [
+0,
+5
+],
+"PIL.Image.DecoderInput": [
+23,
+24
+],
+"PIL.Image.DecompressionBombError.add_note": [
+7,
+24
+],
+"PIL.Image.DecompressionBombWarning.add_note": [
+7,
+24
+],
+"PIL.Image.DeferredError": [
+7,
+24
+],
+"PIL.Image.DeferredError.new": [
+13,
+24
+],
+"PIL.Image.Dither": [
+6,
+24
+],
+"PIL.Image.Dither.FLOYDSTEINBERG": [
+6,
+24
+],
+"PIL.Image.Dither.NONE": [
+6,
+24
+],
+"PIL.Image.Dither.ORDERED": [
+6,
+24
+],
+"PIL.Image.Dither.RASTERIZE": [
+6,
+24
+],
+"PIL.Image.Dither.as_integer_ratio": [
+7,
+24
+],
+"PIL.Image.Dither.bit_count": [
+7,
+24
+],
+"PIL.Image.Dither.bit_length": [
+7,
+24
+],
+"PIL.Image.Dither.conjugate": [
+7,
+24
+],
+"PIL.Image.Dither.denominator": [
+7,
+24
+],
+"PIL.Image.Dither.from_bytes": [
+7,
+24
+],
+"PIL.Image.Dither.imag": [
+7,
+24
+],
+"PIL.Image.Dither.is_integer": [
+10,
+24
+],
+"PIL.Image.Dither.numerator": [
+7,
+24
+],
+"PIL.Image.Dither.real": [
+7,
+24
+],
+"PIL.Image.Dither.to_bytes": [
+7,
+24
+],
+"PIL.Image.ElementTree": [
+3,
+23
+],
+"PIL.Image.Exif.bigtiff": [
+6,
+24
+],
+"PIL.Image.Exif.hide_offsets": [
+9,
+24
+],
+"PIL.Image.Exif.load_from_fp": [
+3,
+24
+],
+"PIL.Image.Image.apply_transparency": [
+7,
+24
+],
+"PIL.Image.Image.get_child_images": [
+9,
+23
+],
+"PIL.Image.Image.get_flattened_data": [
+21,
+24
+],
+"PIL.Image.Image.getxmp": [
+15,
+24
+],
+"PIL.Image.Image.has_transparency_data": [
+12,
+24
+],
+"PIL.Image.Image.im": [
+16,
+24
+],
+"PIL.Image.Image.mode": [
+12,
+24
+],
+"PIL.Image.Image.readonly": [
+18,
+24
+],
+"PIL.Image.ImagePointHandler.point": [
+14,
+24
+],
+"PIL.Image.ImagePointTransform": [
+16,
+24
+],
+"PIL.Image.ImageTransformHandler.transform": [
+14,
+24
+],
+"PIL.Image.LINEAR": [
+0,
+5
+],
+"PIL.Image.Literal": [
+15,
+19
+],
+"PIL.Image.MKS2013": [
+24,
+24
+],
+"PIL.Image.MKS2021": [
+24,
+24
+],
+"PIL.Image.ModuleType": [
+14,
+19
+],
+"PIL.Image.NORMAL": [
+0,
+1
+],
+"PIL.Image.Palette": [
+6,
+24
+],
+"PIL.Image.Palette.ADAPTIVE": [
+6,
+24
+],
+"PIL.Image.Palette.WEB": [
+6,
+24
+],
+"PIL.Image.Palette.as_integer_ratio": [
+7,
+24
+],
+"PIL.Image.Palette.bit_count": [
+7,
+24
+],
+"PIL.Image.Palette.bit_length": [
+7,
+24
+],
+"PIL.Image.Palette.conjugate": [
+7,
+24
+],
+"PIL.Image.Palette.denominator": [
+7,
+24
+],
+"PIL.Image.Palette.from_bytes": [
+7,
+24
+],
+"PIL.Image.Palette.imag": [
+7,
+24
+],
+"PIL.Image.Palette.is_integer": [
+10,
+24
+],
+"PIL.Image.Palette.numerator": [
+7,
+24
+],
+"PIL.Image.Palette.real": [
+7,
+24
+],
+"PIL.Image.Palette.to_bytes": [
+7,
+24
+],
+"PIL.Image.Quantize": [
+6,
+24
+],
+"PIL.Image.Quantize.FASTOCTREE": [
+6,
+24
+],
+"PIL.Image.Quantize.LIBIMAGEQUANT": [
+6,
+24
+],
+"PIL.Image.Quantize.MAXCOVERAGE": [
+6,
+24
+],
+"PIL.Image.Quantize.MEDIANCUT": [
+6,
+24
+],
+"PIL.Image.Quantize.as_integer_ratio": [
+7,
+24
+],
+"PIL.Image.Quantize.bit_count": [
+7,
+24
+],
+"PIL.Image.Quantize.bit_length": [
+7,
+24
+],
+"PIL.Image.Quantize.conjugate": [
+7,
+24
+],
+"PIL.Image.Quantize.denominator": [
+7,
+24
+],
+"PIL.Image.Quantize.from_bytes": [
+7,
+24
+],
+"PIL.Image.Quantize.imag": [
+7,
+24
+],
+"PIL.Image.Quantize.is_integer": [
+10,
+24
+],
+"PIL.Image.Quantize.numerator": [
+7,
+24
+],
+"PIL.Image.Quantize.real": [
+7,
+24
+],
+"PIL.Image.Quantize.to_bytes": [
+7,
+24
+],
+"PIL.Image.Resampling": [
+6,
+24
+],
+"PIL.Image.Resampling.BICUBIC": [
+6,
+24
+],
+"PIL.Image.Resampling.BILINEAR": [
+6,
+24
+],
+"PIL.Image.Resampling.BOX": [
+6,
+24
+],
+"PIL.Image.Resampling.HAMMING": [
+6,
+24
+],
+"PIL.Image.Resampling.LANCZOS": [
+6,
+24
+],
+"PIL.Image.Resampling.MKS2013": [
+24,
+24
+],
+"PIL.Image.Resampling.MKS2021": [
+24,
+24
+],
+"PIL.Image.Resampling.NEAREST": [
+6,
+24
+],
+"PIL.Image.Resampling.as_integer_ratio": [
+7,
+24
+],
+"PIL.Image.Resampling.bit_count": [
+7,
+24
+],
+"PIL.Image.Resampling.bit_length": [
+7,
+24
+],
+"PIL.Image.Resampling.conjugate": [
+7,
+24
+],
+"PIL.Image.Resampling.denominator": [
+7,
+24
+],
+"PIL.Image.Resampling.from_bytes": [
+7,
+24
+],
+"PIL.Image.Resampling.imag": [
+7,
+24
+],
+"PIL.Image.Resampling.is_integer": [
+10,
+24
+],
+"PIL.Image.Resampling.numerator": [
+7,
+24
+],
+"PIL.Image.Resampling.real": [
+7,
+24
+],
+"PIL.Image.Resampling.to_bytes": [
+7,
+24
+],
+"PIL.Image.SEQUENCE": [
+0,
+1
+],
+"PIL.Image.Sequence": [
+15,
+15
+],
+"PIL.Image.StrOrBytesPath": [
+15,
+15
+],
+"PIL.Image.SupportsArrayInterface": [
+15,
+24
+],
+"PIL.Image.SupportsArrowArrayInterface": [
+18,
+24
+],
+"PIL.Image.SupportsGetData": [
+15,
+24
+],
+"PIL.Image.SupportsGetData.getdata": [
+15,
+24
+],
+"PIL.Image.TYPE_CHECKING": [
+14,
+24
+],
+"PIL.Image.Transform": [
+6,
+24
+],
+"PIL.Image.Transform.AFFINE": [
+6,
+24
+],
+"PIL.Image.Transform.EXTENT": [
+6,
+24
+],
+"PIL.Image.Transform.MESH": [
+6,
+24
+],
+"PIL.Image.Transform.PERSPECTIVE": [
+6,
+24
+],
+"PIL.Image.Transform.QUAD": [
+6,
+24
+],
+"PIL.Image.Transform.as_integer_ratio": [
+7,
+24
+],
+"PIL.Image.Transform.bit_count": [
+7,
+24
+],
+"PIL.Image.Transform.bit_length": [
+7,
+24
+],
+"PIL.Image.Transform.conjugate": [
+7,
+24
+],
+"PIL.Image.Transform.denominator": [
+7,
+24
+],
+"PIL.Image.Transform.from_bytes": [
+7,
+24
+],
+"PIL.Image.Transform.imag": [
+7,
+24
+],
+"PIL.Image.Transform.is_integer": [
+10,
+24
+],
+"PIL.Image.Transform.numerator": [
+7,
+24
+],
+"PIL.Image.Transform.real": [
+7,
+24
+],
+"PIL.Image.Transform.to_bytes": [
+7,
+24
+],
+"PIL.Image.Transpose": [
+6,
+24
+],
+"PIL.Image.Transpose.FLIP_LEFT_RIGHT": [
+6,
+24
+],
+"PIL.Image.Transpose.FLIP_TOP_BOTTOM": [
+6,
+24
+],
+"PIL.Image.Transpose.ROTATE_180": [
+6,
+24
+],
+"PIL.Image.Transpose.ROTATE_270": [
+6,
+24
+],
+"PIL.Image.Transpose.ROTATE_90": [
+6,
+24
+],
+"PIL.Image.Transpose.TRANSPOSE": [
+6,
+24
+],
+"PIL.Image.Transpose.TRANSVERSE": [
+6,
+24
+],
+"PIL.Image.Transpose.as_integer_ratio": [
+7,
+24
+],
+"PIL.Image.Transpose.bit_count": [
+7,
+24
+],
+"PIL.Image.Transpose.bit_length": [
+7,
+24
+],
+"PIL.Image.Transpose.conjugate": [
+7,
+24
+],
+"PIL.Image.Transpose.denominator": [
+7,
+24
+],
+"PIL.Image.Transpose.from_bytes": [
+7,
+24
+],
+"PIL.Image.Transpose.imag": [
+7,
+24
+],
+"PIL.Image.Transpose.is_integer": [
+10,
+24
+],
+"PIL.Image.Transpose.numerator": [
+7,
+24
+],
+"PIL.Image.Transpose.real": [
+7,
+24
+],
+"PIL.Image.Transpose.to_bytes": [
+7,
+24
+],
+"PIL.Image.Tuple": [
+15,
+15
+],
+"PIL.Image.TypeGuard": [
+14,
+15
+],
+"PIL.Image.USE_CFFI_ACCESS": [
+0,
+15
+],
+"PIL.Image.UnidentifiedImageError.add_note": [
+7,
+24
+],
+"PIL.Image.WARN_POSSIBLE_FORMATS": [
+15,
+24
+],
+"PIL.Image.annotations": [
+13,
+24
+],
+"PIL.Image.cffi": [
+0,
+15
+],
+"PIL.Image.coerce_e": [
+0,
+10
+],
+"PIL.Image.deferred_error": [
+0,
+6
+],
+"PIL.Image.enum": [
+9,
+24
+],
+"PIL.Image.enum.FASTOCTREE": [
+9,
+24
+],
+"PIL.Image.enum.LIBIMAGEQUANT": [
+9,
+24
+],
+"PIL.Image.enum.MAXCOVERAGE": [
+9,
+24
+],
+"PIL.Image.enum.MEDIANCUT": [
+9,
+24
+],
+"PIL.Image.enum.as_integer_ratio": [
+9,
+24
+],
+"PIL.Image.enum.bit_count": [
+9,
+24
+],
+"PIL.Image.enum.bit_length": [
+9,
+24
+],
+"PIL.Image.enum.conjugate": [
+9,
+24
+],
+"PIL.Image.enum.denominator": [
+9,
+24
+],
+"PIL.Image.enum.from_bytes": [
+9,
+24
+],
+"PIL.Image.enum.imag": [
+9,
+24
+],
+"PIL.Image.enum.is_integer": [
+10,
+24
+],
+"PIL.Image.enum.numerator": [
+9,
+24
+],
+"PIL.Image.enum.real": [
+9,
+24
+],
+"PIL.Image.enum.to_bytes": [
+9,
+24
+],
+"PIL.Image.fromarrow": [
+18,
+24
+],
+"PIL.Image.i8": [
+0,
+0
+],
+"PIL.Image.isImageType": [
+0,
+19
+],
+"PIL.Image.isPath": [
+0,
+6
+],
+"PIL.Image.is_path": [
+7,
+24
+],
+"PIL.Image.item": [
+9,
+24
+],
+"PIL.Image.logger": [
+0,
+23
+],
+"PIL.Image.o32be": [
+6,
+24
+],
+"PIL.Image.o32le": [
+6,
+24
+],
+"PIL.ImageChops.annotations": [
+13,
+24
+],
+"PIL.ImageCms.DESCRIPTION": [
+0,
+13
+],
+"PIL.ImageCms.DIRECTION_INPUT": [
+0,
+5
+],
+"PIL.ImageCms.DIRECTION_OUTPUT": [
+0,
+5
+],
+"PIL.ImageCms.DIRECTION_PROOF": [
+0,
+5
+],
+"PIL.ImageCms.Direction": [
+6,
+24
+],
+"PIL.ImageCms.Direction.INPUT": [
+6,
+24
+],
+"PIL.ImageCms.Direction.OUTPUT": [
+6,
+24
+],
+"PIL.ImageCms.Direction.PROOF": [
+6,
+24
+],
+"PIL.ImageCms.Direction.as_integer_ratio": [
+7,
+24
+],
+"PIL.ImageCms.Direction.bit_count": [
+7,
+24
+],
+"PIL.ImageCms.Direction.bit_length": [
+7,
+24
+],
+"PIL.ImageCms.Direction.conjugate": [
+7,
+24
+],
+"PIL.ImageCms.Direction.denominator": [
+7,
+24
+],
+"PIL.ImageCms.Direction.from_bytes": [
+7,
+24
+],
+"PIL.ImageCms.Direction.imag": [
+7,
+24
+],
+"PIL.ImageCms.Direction.is_integer": [
+10,
+24
+],
+"PIL.ImageCms.Direction.numerator": [
+7,
+24
+],
+"PIL.ImageCms.Direction.real": [
+7,
+24
+],
+"PIL.ImageCms.Direction.to_bytes": [
+7,
+24
+],
+"PIL.ImageCms.FLAGS": [
+0,
+13
+],
+"PIL.ImageCms.Flags": [
+14,
+24
+],
+"PIL.ImageCms.Flags.BLACKPOINTCOMPENSATION": [
+14,
+24
+],
+"PIL.ImageCms.Flags.CLUT_POST_LINEARIZATION": [
+14,
+24
+],
+"PIL.ImageCms.Flags.CLUT_PRE_LINEARIZATION": [
+14,
+24
+],
+"PIL.ImageCms.Flags.COPY_ALPHA": [
+14,
+24
+],
+"PIL.ImageCms.Flags.FORCE_CLUT": [
+14,
+24
+],
+"PIL.ImageCms.Flags.GAMUTCHECK": [
+14,
+24
+],
+"PIL.ImageCms.Flags.GUESSDEVICECLASS": [
+14,
+24
+],
+"PIL.ImageCms.Flags.HIGHRESPRECALC": [
+14,
+24
+],
+"PIL.ImageCms.Flags.KEEP_SEQUENCE": [
+14,
+24
+],
+"PIL.ImageCms.Flags.LOWRESPRECALC": [
+14,
+24
+],
+"PIL.ImageCms.Flags.NOCACHE": [
+14,
+24
+],
+"PIL.ImageCms.Flags.NODEFAULTRESOURCEDEF": [
+14,
+24
+],
+"PIL.ImageCms.Flags.NONE": [
+23,
+24
+],
+"PIL.ImageCms.Flags.NONEGATIVES": [
+14,
+24
+],
+"PIL.ImageCms.Flags.NOOPTIMIZE": [
+14,
+24
+],
+"PIL.ImageCms.Flags.NOWHITEONWHITEFIXUP": [
+14,
+24
+],
+"PIL.ImageCms.Flags.NULLTRANSFORM": [
+14,
+24
+],
+"PIL.ImageCms.Flags.SOFTPROOFING": [
+14,
+24
+],
+"PIL.ImageCms.Flags.USE_8BITS_DEVICELINK": [
+14,
+24
+],
+"PIL.ImageCms.Flags.as_integer_ratio": [
+14,
+24
+],
+"PIL.ImageCms.Flags.bit_count": [
+14,
+24
+],
+"PIL.ImageCms.Flags.bit_length": [
+14,
+24
+],
+"PIL.ImageCms.Flags.conjugate": [
+14,
+24
+],
+"PIL.ImageCms.Flags.denominator": [
+14,
+24
+],
+"PIL.ImageCms.Flags.from_bytes": [
+14,
+24
+],
+"PIL.ImageCms.Flags.imag": [
+14,
+24
+],
+"PIL.ImageCms.Flags.is_integer": [
+14,
+24
+],
+"PIL.ImageCms.Flags.numerator": [
+14,
+24
+],
+"PIL.ImageCms.Flags.real": [
+14,
+24
+],
+"PIL.ImageCms.Flags.to_bytes": [
+14,
+24
+],
+"PIL.ImageCms.INTENT_ABSOLUTE_COLORIMETRIC": [
+0,
+5
+],
+"PIL.ImageCms.INTENT_PERCEPTUAL": [
+0,
+5
+],
+"PIL.ImageCms.INTENT_RELATIVE_COLORIMETRIC": [
+0,
+5
+],
+"PIL.ImageCms.INTENT_SATURATION": [
+0,
+5
+],
+"PIL.ImageCms.Intent": [
+6,
+24
+],
+"PIL.ImageCms.Intent.ABSOLUTE_COLORIMETRIC": [
+6,
+24
+],
+"PIL.ImageCms.Intent.PERCEPTUAL": [
+6,
+24
+],
+"PIL.ImageCms.Intent.RELATIVE_COLORIMETRIC": [
+6,
+24
+],
+"PIL.ImageCms.Intent.SATURATION": [
+6,
+24
+],
+"PIL.ImageCms.Intent.as_integer_ratio": [
+7,
+24
+],
+"PIL.ImageCms.Intent.bit_count": [
+7,
+24
+],
+"PIL.ImageCms.Intent.bit_length": [
+7,
+24
+],
+"PIL.ImageCms.Intent.conjugate": [
+7,
+24
+],
+"PIL.ImageCms.Intent.denominator": [
+7,
+24
+],
+"PIL.ImageCms.Intent.from_bytes": [
+7,
+24
+],
+"PIL.ImageCms.Intent.imag": [
+7,
+24
+],
+"PIL.ImageCms.Intent.is_integer": [
+10,
+24
+],
+"PIL.ImageCms.Intent.numerator": [
+7,
+24
+],
+"PIL.ImageCms.Intent.real": [
+7,
+24
+],
+"PIL.ImageCms.Intent.to_bytes": [
+7,
+24
+],
+"PIL.ImageCms.Literal": [
+14,
+23
+],
+"PIL.ImageCms.PyCMSError.add_note": [
+7,
+24
+],
+"PIL.ImageCms.SupportsRead": [
+14,
+23
+],
+"PIL.ImageCms.SupportsRead.read": [
+14,
+23
+],
+"PIL.ImageCms.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ImageCms.Union": [
+14,
+18
+],
+"PIL.ImageCms.VERSION": [
+0,
+13
+],
+"PIL.ImageCms.annotations": [
+13,
+24
+],
+"PIL.ImageCms.flag": [
+0,
+13
+],
+"PIL.ImageCms.reduce": [
+14,
+24
+],
+"PIL.ImageCms.versions": [
+0,
+19
+],
+"PIL.ImageColor.annotations": [
+13,
+24
+],
+"PIL.ImageDraw.AnyStr": [
+15,
+19
+],
+"PIL.ImageDraw.Callable": [
+15,
+19
+],
+"PIL.ImageDraw.Coords": [
+14,
+19
+],
+"PIL.ImageDraw.ImageDraw.circle": [
+15,
+24
+],
+"PIL.ImageDraw.ImageDraw.font": [
+8,
+24
+],
+"PIL.ImageDraw.ImageDraw.multiline_textsize": [
+0,
+10
+],
+"PIL.ImageDraw.ImageDraw.rounded_rectangle": [
+2,
+24
+],
+"PIL.ImageDraw.ImageDraw.textsize": [
+0,
+10
+],
+"PIL.ImageDraw.List": [
+15,
+15
+],
+"PIL.ImageDraw.ModuleType": [
+15,
+19
+],
+"PIL.ImageDraw.Sequence": [
+14,
+15
+],
+"PIL.ImageDraw.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.ImageDraw.Tuple": [
+15,
+15
+],
+"PIL.ImageDraw.Union": [
+15,
+18
+],
+"PIL.ImageDraw.annotations": [
+13,
+24
+],
+"PIL.ImageDraw2.AnyStr": [
+16,
+23
+],
+"PIL.ImageDraw2.Coords": [
+16,
+23
+],
+"PIL.ImageDraw2.Draw.textbbox": [
+7,
+24
+],
+"PIL.ImageDraw2.Draw.textlength": [
+7,
+24
+],
+"PIL.ImageDraw2.Draw.textsize": [
+0,
+10
+],
+"PIL.ImageDraw2.StrOrBytesPath": [
+15,
+23
+],
+"PIL.ImageDraw2.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ImageDraw2.annotations": [
+13,
+24
+],
+"PIL.ImageDraw2.deprecate": [
+7,
+10
+],
+"PIL.ImageEnhance.annotations": [
+13,
+24
+],
+"PIL.ImageFile.DeferredError": [
+18,
+24
+],
+"PIL.ImageFile.DeferredError.new": [
+18,
+24
+],
+"PIL.ImageFile.ImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.ImageFile.ImageFile.get_child_images": [
+9,
+24
+],
+"PIL.ImageFile.ImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.ImageFile.ImageFile.getxmp": [
+15,
+24
+],
+"PIL.ImageFile.ImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.ImageFile.ImageFile.im": [
+16,
+24
+],
+"PIL.ImageFile.ImageFile.mode": [
+12,
+24
+],
+"PIL.ImageFile.ImageFile.readonly": [
+18,
+24
+],
+"PIL.ImageFile.PyCodec": [
+6,
+24
+],
+"PIL.ImageFile.PyCodec.cleanup": [
+6,
+24
+],
+"PIL.ImageFile.PyCodec.init": [
+6,
+24
+],
+"PIL.ImageFile.PyCodec.setfd": [
+6,
+24
+],
+"PIL.ImageFile.PyCodec.setimage": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.cleanup": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.encode": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.encode_to_file": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.encode_to_pyfd": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.init": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.pushes_fd": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.setfd": [
+6,
+24
+],
+"PIL.ImageFile.PyEncoder.setimage": [
+6,
+24
+],
+"PIL.ImageFile.StubHandler": [
+15,
+24
+],
+"PIL.ImageFile.StubHandler.load": [
+15,
+24
+],
+"PIL.ImageFile.StubHandler.open": [
+15,
+24
+],
+"PIL.ImageFile.StubImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.ImageFile.StubImageFile.get_child_images": [
+9,
+24
+],
+"PIL.ImageFile.StubImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.ImageFile.StubImageFile.getxmp": [
+15,
+24
+],
+"PIL.ImageFile.StubImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.ImageFile.StubImageFile.im": [
+16,
+24
+],
+"PIL.ImageFile.StubImageFile.mode": [
+12,
+24
+],
+"PIL.ImageFile.StubImageFile.readonly": [
+18,
+24
+],
+"PIL.ImageFile.TYPE_CHECKING": [
+16,
+24
+],
+"PIL.ImageFile.annotations": [
+13,
+24
+],
+"PIL.ImageFile.deprecate": [
+13,
+19
+],
+"PIL.ImageFile.isPath": [
+0,
+6
+],
+"PIL.ImageFile.is_path": [
+7,
+24
+],
+"PIL.ImageFile.logger": [
+18,
+24
+],
+"PIL.ImageFile.raise_ioerror": [
+0,
+4
+],
+"PIL.ImageFile.raise_oserror": [
+0,
+19
+],
+"PIL.ImageFilter.Callable": [
+15,
+19
+],
+"PIL.ImageFilter.Filter.filter": [
+15,
+24
+],
+"PIL.ImageFilter.ModuleType": [
+15,
+19
+],
+"PIL.ImageFilter.MultibandFilter.filter": [
+15,
+24
+],
+"PIL.ImageFilter.Sequence": [
+15,
+15
+],
+"PIL.ImageFilter.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.ImageFilter.annotations": [
+13,
+24
+],
+"PIL.ImageFilter.numpy": [
+0,
+1
+],
+"PIL.ImageFont.Axis": [
+16,
+24
+],
+"PIL.ImageFont.Axis.clear": [
+16,
+24
+],
+"PIL.ImageFont.Axis.copy": [
+16,
+24
+],
+"PIL.ImageFont.Axis.fromkeys": [
+16,
+24
+],
+"PIL.ImageFont.Axis.get": [
+16,
+24
+],
+"PIL.ImageFont.Axis.items": [
+16,
+24
+],
+"PIL.ImageFont.Axis.keys": [
+16,
+24
+],
+"PIL.ImageFont.Axis.pop": [
+16,
+24
+],
+"PIL.ImageFont.Axis.popitem": [
+16,
+24
+],
+"PIL.ImageFont.Axis.setdefault": [
+16,
+24
+],
+"PIL.ImageFont.Axis.update": [
+16,
+24
+],
+"PIL.ImageFont.Axis.values": [
+16,
+24
+],
+"PIL.ImageFont.BaseImageFont": [
+23,
+24
+],
+"PIL.ImageFont.BaseImageFont.getbbox": [
+23,
+24
+],
+"PIL.ImageFont.BaseImageFont.getlength": [
+23,
+24
+],
+"PIL.ImageFont.BaseImageFont.getmask": [
+23,
+24
+],
+"PIL.ImageFont.DeferredError": [
+15,
+24
+],
+"PIL.ImageFont.DeferredError.new": [
+15,
+24
+],
+"PIL.ImageFont.FreeTypeFont.getoffset": [
+0,
+10
+],
+"PIL.ImageFont.FreeTypeFont.getsize": [
+0,
+10
+],
+"PIL.ImageFont.FreeTypeFont.getsize_multiline": [
+0,
+10
+],
+"PIL.ImageFont.ImageFont.getbbox": [
+7,
+24
+],
+"PIL.ImageFont.ImageFont.getlength": [
+7,
+24
+],
+"PIL.ImageFont.ImageFont.getsize": [
+0,
+10
+],
+"PIL.ImageFont.LAYOUT_BASIC": [
+0,
+5
+],
+"PIL.ImageFont.LAYOUT_RAQM": [
+0,
+5
+],
+"PIL.ImageFont.Layout": [
+6,
+24
+],
+"PIL.ImageFont.Layout.BASIC": [
+6,
+24
+],
+"PIL.ImageFont.Layout.RAQM": [
+6,
+24
+],
+"PIL.ImageFont.Layout.as_integer_ratio": [
+7,
+24
+],
+"PIL.ImageFont.Layout.bit_count": [
+7,
+24
+],
+"PIL.ImageFont.Layout.bit_length": [
+7,
+24
+],
+"PIL.ImageFont.Layout.conjugate": [
+7,
+24
+],
+"PIL.ImageFont.Layout.denominator": [
+7,
+24
+],
+"PIL.ImageFont.Layout.from_bytes": [
+7,
+24
+],
+"PIL.ImageFont.Layout.imag": [
+7,
+24
+],
+"PIL.ImageFont.Layout.is_integer": [
+10,
+24
+],
+"PIL.ImageFont.Layout.numerator": [
+7,
+24
+],
+"PIL.ImageFont.Layout.real": [
+7,
+24
+],
+"PIL.ImageFont.Layout.to_bytes": [
+7,
+24
+],
+"PIL.ImageFont.MAX_STRING_LENGTH": [
+11,
+24
+],
+"PIL.ImageFont.ModuleType": [
+15,
+24
+],
+"PIL.ImageFont.StrOrBytesPath": [
+14,
+23
+],
+"PIL.ImageFont.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.ImageFont.TransposedFont.getbbox": [
+7,
+24
+],
+"PIL.ImageFont.TransposedFont.getlength": [
+7,
+24
+],
+"PIL.ImageFont.TransposedFont.getsize": [
+0,
+10
+],
+"PIL.ImageFont.annotations": [
+13,
+24
+],
+"PIL.ImageFont.deprecate": [
+7,
+10
+],
+"PIL.ImageFont.isDirectory": [
+0,
+6
+],
+"PIL.ImageFont.isPath": [
+0,
+6
+],
+"PIL.ImageFont.is_directory": [
+7,
+14
+],
+"PIL.ImageFont.is_path": [
+7,
+24
+],
+"PIL.ImageFont.load_default_imagefont": [
+15,
+24
+],
+"PIL.ImageGrab.TYPE_CHECKING": [
+18,
+24
+],
+"PIL.ImageGrab.annotations": [
+13,
+24
+],
+"PIL.ImageMath.Callable": [
+14,
+19
+],
+"PIL.ImageMath.CodeType": [
+14,
+19
+],
+"PIL.ImageMath.TYPE_CHECKING": [
+20,
+24
+],
+"PIL.ImageMath.VERBOSE": [
+0,
+5
+],
+"PIL.ImageMath.annotations": [
+13,
+24
+],
+"PIL.ImageMath.deprecate": [
+14,
+19
+],
+"PIL.ImageMath.eval": [
+0,
+19
+],
+"PIL.ImageMath.k": [
+0,
+13
+],
+"PIL.ImageMath.lambda_eval": [
+14,
+24
+],
+"PIL.ImageMath.unsafe_eval": [
+14,
+24
+],
+"PIL.ImageMath.v": [
+0,
+13
+],
+"PIL.ImageMode.ModeDescriptor.bands": [
+15,
+24
+],
+"PIL.ImageMode.ModeDescriptor.basemode": [
+15,
+24
+],
+"PIL.ImageMode.ModeDescriptor.basetype": [
+15,
+24
+],
+"PIL.ImageMode.ModeDescriptor.count": [
+15,
+24
+],
+"PIL.ImageMode.ModeDescriptor.index": [
+15,
+24
+],
+"PIL.ImageMode.ModeDescriptor.mode": [
+15,
+24
+],
+"PIL.ImageMode.ModeDescriptor.typestr": [
+15,
+24
+],
+"PIL.ImageMode.annotations": [
+13,
+24
+],
+"PIL.ImageMode.deprecate": [
+15,
+19
+],
+"PIL.ImageMorph.annotations": [
+13,
+24
+],
+"PIL.ImageOps.Literal": [
+18,
+23
+],
+"PIL.ImageOps.Sequence": [
+14,
+15
+],
+"PIL.ImageOps.SupportsGetMesh": [
+14,
+24
+],
+"PIL.ImageOps.SupportsGetMesh.getmesh": [
+14,
+24
+],
+"PIL.ImageOps.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ImageOps.annotations": [
+13,
+24
+],
+"PIL.ImageOps.contain": [
+3,
+24
+],
+"PIL.ImageOps.cover": [
+12,
+24
+],
+"PIL.ImagePalette.ImagePalette.colors": [
+8,
+24
+],
+"PIL.ImagePalette.ImagePalette.palette": [
+3,
+24
+],
+"PIL.ImagePalette.Sequence": [
+14,
+15
+],
+"PIL.ImagePalette.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.ImagePalette.annotations": [
+13,
+24
+],
+"PIL.ImagePalette.deprecate": [
+7,
+10
+],
+"PIL.ImagePath.annotations": [
+13,
+24
+],
+"PIL.ImageQt.Callable": [
+14,
+19
+],
+"PIL.ImageQt.TYPE_CHECKING": [
+16,
+24
+],
+"PIL.ImageQt.Union": [
+16,
+18
+],
+"PIL.ImageQt.annotations": [
+13,
+24
+],
+"PIL.ImageQt.isPath": [
+0,
+6
+],
+"PIL.ImageQt.is_path": [
+7,
+24
+],
+"PIL.ImageQt.version": [
+14,
+24
+],
+"PIL.ImageSequence.Callable": [
+13,
+19
+],
+"PIL.ImageSequence.TYPE_CHECKING": [
+20,
+24
+],
+"PIL.ImageSequence.annotations": [
+13,
+24
+],
+"PIL.ImageShow.GmDisplayViewer": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.format": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.get_command": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.get_command_ex": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.get_format": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.options": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.save_image": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.show": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.show_file": [
+2,
+24
+],
+"PIL.ImageShow.GmDisplayViewer.show_image": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.format": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.get_command": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.get_format": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.options": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.save_image": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.show": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.show_file": [
+2,
+24
+],
+"PIL.ImageShow.IPythonViewer.show_image": [
+2,
+24
+],
+"PIL.ImageShow.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ImageShow.UnixViewer.get_command_ex": [
+14,
+24
+],
+"PIL.ImageShow.XDGViewer": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.format": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.get_command": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.get_command_ex": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.get_format": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.options": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.save_image": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.show": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.show_file": [
+5,
+24
+],
+"PIL.ImageShow.XDGViewer.show_image": [
+5,
+24
+],
+"PIL.ImageShow.annotations": [
+13,
+24
+],
+"PIL.ImageShow.deprecate": [
+7,
+10
+],
+"PIL.ImageStat.Global.count": [
+15,
+24
+],
+"PIL.ImageStat.Global.extrema": [
+15,
+24
+],
+"PIL.ImageStat.Global.mean": [
+15,
+24
+],
+"PIL.ImageStat.Global.median": [
+15,
+24
+],
+"PIL.ImageStat.Global.rms": [
+15,
+24
+],
+"PIL.ImageStat.Global.stddev": [
+15,
+24
+],
+"PIL.ImageStat.Global.sum": [
+15,
+24
+],
+"PIL.ImageStat.Global.sum2": [
+15,
+24
+],
+"PIL.ImageStat.Global.var": [
+15,
+24
+],
+"PIL.ImageStat.Stat.count": [
+15,
+24
+],
+"PIL.ImageStat.Stat.extrema": [
+15,
+24
+],
+"PIL.ImageStat.Stat.mean": [
+15,
+24
+],
+"PIL.ImageStat.Stat.median": [
+15,
+24
+],
+"PIL.ImageStat.Stat.rms": [
+15,
+24
+],
+"PIL.ImageStat.Stat.stddev": [
+15,
+24
+],
+"PIL.ImageStat.Stat.sum": [
+15,
+24
+],
+"PIL.ImageStat.Stat.sum2": [
+15,
+24
+],
+"PIL.ImageStat.Stat.var": [
+15,
+24
+],
+"PIL.ImageStat.annotations": [
+13,
+24
+],
+"PIL.ImageText": [
+20,
+24
+],
+"PIL.ImageText.AnyStr": [
+22,
+24
+],
+"PIL.ImageText.Font": [
+22,
+22
+],
+"PIL.ImageText.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ImageText.Text.wrap": [
+22,
+24
+],
+"PIL.ImageTransform.PerspectiveTransform": [
+14,
+24
+],
+"PIL.ImageTransform.PerspectiveTransform.getdata": [
+14,
+24
+],
+"PIL.ImageTransform.PerspectiveTransform.method": [
+14,
+24
+],
+"PIL.ImageTransform.PerspectiveTransform.transform": [
+14,
+24
+],
+"PIL.ImageTransform.Sequence": [
+13,
+15
+],
+"PIL.ImageTransform.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.ImageTransform.annotations": [
+13,
+24
+],
+"PIL.ImageWin.annotations": [
+13,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.get_child_images": [
+9,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.getxmp": [
+15,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.im": [
+16,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.mode": [
+12,
+24
+],
+"PIL.ImtImagePlugin.ImtImageFile.readonly": [
+18,
+24
+],
+"PIL.ImtImagePlugin.annotations": [
+13,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.get_child_images": [
+9,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.getxmp": [
+15,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.im": [
+16,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.mode": [
+12,
+24
+],
+"PIL.IptcImagePlugin.IptcImageFile.readonly": [
+18,
+24
+],
+"PIL.IptcImagePlugin.PAD": [
+0,
+12
+],
+"PIL.IptcImagePlugin.Sequence": [
+13,
+15
+],
+"PIL.IptcImagePlugin.annotations": [
+13,
+24
+],
+"PIL.IptcImagePlugin.deprecate": [
+13,
+19
+],
+"PIL.IptcImagePlugin.dump": [
+0,
+19
+],
+"PIL.IptcImagePlugin.i": [
+0,
+19
+],
+"PIL.IptcImagePlugin.i8": [
+0,
+12
+],
+"PIL.IptcImagePlugin.o8": [
+0,
+12
+],
+"PIL.Jpeg2KImagePlugin.BoxReader": [
+4,
+24
+],
+"PIL.Jpeg2KImagePlugin.BoxReader.has_next_box": [
+4,
+24
+],
+"PIL.Jpeg2KImagePlugin.BoxReader.next_box_type": [
+4,
+24
+],
+"PIL.Jpeg2KImagePlugin.BoxReader.read_boxes": [
+4,
+24
+],
+"PIL.Jpeg2KImagePlugin.BoxReader.read_fields": [
+4,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.get_child_images": [
+9,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.getxmp": [
+15,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.im": [
+16,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.mode": [
+12,
+24
+],
+"PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.readonly": [
+18,
+24
+],
+"PIL.Jpeg2KImagePlugin.TYPE_CHECKING": [
+20,
+24
+],
+"PIL.Jpeg2KImagePlugin.Tuple": [
+15,
+15
+],
+"PIL.Jpeg2KImagePlugin.annotations": [
+13,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.get_child_images": [
+9,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.getxmp": [
+2,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.im": [
+16,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.mode": [
+12,
+24
+],
+"PIL.JpegImagePlugin.JpegImageFile.readonly": [
+18,
+24
+],
+"PIL.JpegImagePlugin.TYPE_CHECKING": [
+16,
+24
+],
+"PIL.JpegImagePlugin.annotations": [
+13,
+24
+],
+"PIL.JpegImagePlugin.convert_dict_qtables": [
+0,
+10
+],
+"PIL.JpegImagePlugin.i8": [
+0,
+0
+],
+"PIL.JpegImagePlugin.o16": [
+9,
+24
+],
+"PIL.JpegPresets.annotations": [
+13,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.get_child_images": [
+9,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.getxmp": [
+15,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.im": [
+16,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.mode": [
+12,
+24
+],
+"PIL.McIdasImagePlugin.McIdasImageFile.readonly": [
+18,
+24
+],
+"PIL.McIdasImagePlugin.annotations": [
+13,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.get_child_images": [
+9,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.getxmp": [
+15,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.im": [
+16,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.mode": [
+12,
+24
+],
+"PIL.MpegImagePlugin.MpegImageFile.readonly": [
+18,
+24
+],
+"PIL.MpegImagePlugin.SupportsRead": [
+14,
+23
+],
+"PIL.MpegImagePlugin.SupportsRead.read": [
+14,
+23
+],
+"PIL.MpegImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.MpegImagePlugin.annotations": [
+13,
+24
+],
+"PIL.MpoImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.MpoImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.get_child_images": [
+9,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.getxmp": [
+2,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.im": [
+16,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.mode": [
+12,
+24
+],
+"PIL.MpoImagePlugin.MpoImageFile.readonly": [
+18,
+24
+],
+"PIL.MpoImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.MpoImagePlugin.annotations": [
+13,
+24
+],
+"PIL.MpoImagePlugin.i16": [
+0,
+13
+],
+"PIL.MpoImagePlugin.o32le": [
+8,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.get_child_images": [
+9,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.getxmp": [
+15,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.im": [
+16,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.mode": [
+12,
+24
+],
+"PIL.MspImagePlugin.MspImageFile.readonly": [
+18,
+24
+],
+"PIL.MspImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.MspImagePlugin.annotations": [
+13,
+24
+],
+"PIL.MspImagePlugin.i8": [
+0,
+0
+],
+"PIL.PSDraw.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.PSDraw.annotations": [
+13,
+24
+],
+"PIL.PaletteFile.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.PaletteFile.annotations": [
+13,
+24
+],
+"PIL.PalmImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.PalmImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.get_child_images": [
+9,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.getxmp": [
+15,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.im": [
+16,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.mode": [
+12,
+24
+],
+"PIL.PcdImagePlugin.PcdImageFile.readonly": [
+18,
+24
+],
+"PIL.PcdImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PcdImagePlugin.i8": [
+0,
+0
+],
+"PIL.PcfFontFile.Callable": [
+13,
+19
+],
+"PIL.PcfFontFile.PcfFontFile.to_imagefont": [
+22,
+24
+],
+"PIL.PcfFontFile.TYPE_CHECKING": [
+20,
+24
+],
+"PIL.PcfFontFile.annotations": [
+13,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.get_child_images": [
+9,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.getxmp": [
+15,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.im": [
+16,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.mode": [
+12,
+24
+],
+"PIL.PcxImagePlugin.PcxImageFile.readonly": [
+18,
+24
+],
+"PIL.PcxImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.PcxImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PcxImagePlugin.i8": [
+0,
+0
+],
+"PIL.PdfImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.PdfImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PdfParser.IndirectReferenceTuple": [
+14,
+24
+],
+"PIL.PdfParser.IndirectReferenceTuple.count": [
+14,
+24
+],
+"PIL.PdfParser.IndirectReferenceTuple.generation": [
+14,
+24
+],
+"PIL.PdfParser.IndirectReferenceTuple.index": [
+14,
+24
+],
+"PIL.PdfParser.IndirectReferenceTuple.object_id": [
+14,
+24
+],
+"PIL.PdfParser.List": [
+14,
+15
+],
+"PIL.PdfParser.PdfFormatError.add_note": [
+7,
+24
+],
+"PIL.PdfParser.PdfParser.whitespace_optional_no_nl": [
+1,
+24
+],
+"PIL.PdfParser.TYPE_CHECKING": [
+14,
+24
+],
+"PIL.PdfParser.Union": [
+14,
+18
+],
+"PIL.PdfParser.annotations": [
+13,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.get_child_images": [
+9,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.getxmp": [
+15,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.im": [
+16,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.mode": [
+12,
+24
+],
+"PIL.PixarImagePlugin.PixarImageFile.readonly": [
+18,
+24
+],
+"PIL.PixarImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PngImagePlugin.APNG_BLEND_OP_OVER": [
+0,
+5
+],
+"PIL.PngImagePlugin.APNG_BLEND_OP_SOURCE": [
+0,
+5
+],
+"PIL.PngImagePlugin.APNG_DISPOSE_OP_BACKGROUND": [
+0,
+5
+],
+"PIL.PngImagePlugin.APNG_DISPOSE_OP_NONE": [
+0,
+5
+],
+"PIL.PngImagePlugin.APNG_DISPOSE_OP_PREVIOUS": [
+0,
+5
+],
+"PIL.PngImagePlugin.Blend": [
+6,
+24
+],
+"PIL.PngImagePlugin.Blend.OP_OVER": [
+6,
+24
+],
+"PIL.PngImagePlugin.Blend.OP_SOURCE": [
+6,
+24
+],
+"PIL.PngImagePlugin.Blend.as_integer_ratio": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.bit_count": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.bit_length": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.conjugate": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.denominator": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.from_bytes": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.imag": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.is_integer": [
+10,
+24
+],
+"PIL.PngImagePlugin.Blend.numerator": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.real": [
+7,
+24
+],
+"PIL.PngImagePlugin.Blend.to_bytes": [
+7,
+24
+],
+"PIL.PngImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.PngImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.PngImagePlugin.Disposal": [
+6,
+24
+],
+"PIL.PngImagePlugin.Disposal.OP_BACKGROUND": [
+6,
+24
+],
+"PIL.PngImagePlugin.Disposal.OP_NONE": [
+6,
+24
+],
+"PIL.PngImagePlugin.Disposal.OP_PREVIOUS": [
+6,
+24
+],
+"PIL.PngImagePlugin.Disposal.as_integer_ratio": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.bit_count": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.bit_length": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.conjugate": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.denominator": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.from_bytes": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.imag": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.is_integer": [
+10,
+24
+],
+"PIL.PngImagePlugin.Disposal.numerator": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.real": [
+7,
+24
+],
+"PIL.PngImagePlugin.Disposal.to_bytes": [
+7,
+24
+],
+"PIL.PngImagePlugin.NoReturn": [
+15,
+19
+],
+"PIL.PngImagePlugin.PngImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.PngImagePlugin.PngImageFile.get_child_images": [
+9,
+24
+],
+"PIL.PngImagePlugin.PngImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.PngImagePlugin.PngImageFile.getxmp": [
+3,
+24
+],
+"PIL.PngImagePlugin.PngImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.PngImagePlugin.PngImageFile.im": [
+16,
+24
+],
+"PIL.PngImagePlugin.PngImageFile.mode": [
+12,
+24
+],
+"PIL.PngImagePlugin.PngImageFile.readonly": [
+18,
+24
+],
+"PIL.PngImagePlugin.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.PngImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PngImagePlugin.i8": [
+0,
+0
+],
+"PIL.PpmImagePlugin.PpmDecoder": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmDecoder.cleanup": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmDecoder.decode": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmDecoder.init": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmDecoder.pulls_fd": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmDecoder.set_as_raw": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmDecoder.setfd": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmDecoder.setimage": [
+6,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.get_child_images": [
+9,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.getxmp": [
+15,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.im": [
+16,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.mode": [
+12,
+24
+],
+"PIL.PpmImagePlugin.PpmImageFile.readonly": [
+18,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder.cleanup": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder.decode": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder.init": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder.pulls_fd": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder.set_as_raw": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder.setfd": [
+7,
+24
+],
+"PIL.PpmImagePlugin.PpmPlainDecoder.setimage": [
+7,
+24
+],
+"PIL.PpmImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.PpmImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PpmImagePlugin.i16": [
+6,
+24
+],
+"PIL.PpmImagePlugin.o32": [
+6,
+24
+],
+"PIL.PpmImagePlugin.o8": [
+6,
+24
+],
+"PIL.PsdImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.PsdImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.get_child_images": [
+9,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.getxmp": [
+15,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.im": [
+16,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.is_animated": [
+15,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.layers": [
+15,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.mode": [
+12,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.n_frames": [
+15,
+24
+],
+"PIL.PsdImagePlugin.PsdImageFile.readonly": [
+18,
+24
+],
+"PIL.PsdImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.PsdImagePlugin.annotations": [
+13,
+24
+],
+"PIL.PsdImagePlugin.si16": [
+4,
+24
+],
+"PIL.PsdImagePlugin.si32": [
+14,
+24
+],
+"PIL.PyAccess": [
+0,
+15
+],
+"PIL.PyAccess.DeferredError": [
+7,
+15
+],
+"PIL.PyAccess.DeferredError.new": [
+13,
+15
+],
+"PIL.PyAccess.PyAccess.get_pixel": [
+15,
+15
+],
+"PIL.PyAccess.PyAccess.set_pixel": [
+15,
+15
+],
+"PIL.PyAccess.TYPE_CHECKING": [
+15,
+15
+],
+"PIL.PyAccess.annotations": [
+13,
+15
+],
+"PIL.PyAccess.deferred_error": [
+0,
+6
+],
+"PIL.PyAccess.deprecate": [
+11,
+15
+],
+"PIL.QoiImagePlugin": [
+10,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.cleanup": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.encode": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.encode_to_file": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.encode_to_pyfd": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.init": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.pushes_fd": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.setfd": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiEncoder.setimage": [
+19,
+24
+],
+"PIL.QoiImagePlugin.QoiImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.QoiImagePlugin.QoiImageFile.getxmp": [
+15,
+24
+],
+"PIL.QoiImagePlugin.QoiImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.QoiImagePlugin.QoiImageFile.im": [
+16,
+24
+],
+"PIL.QoiImagePlugin.QoiImageFile.mode": [
+12,
+24
+],
+"PIL.QoiImagePlugin.QoiImageFile.readonly": [
+18,
+24
+],
+"PIL.QoiImagePlugin.annotations": [
+13,
+24
+],
+"PIL.QoiImagePlugin.o32": [
+19,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.get_child_images": [
+9,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.getxmp": [
+15,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.im": [
+16,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.mode": [
+12,
+24
+],
+"PIL.SgiImagePlugin.SgiImageFile.readonly": [
+18,
+24
+],
+"PIL.SgiImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.SgiImagePlugin.annotations": [
+13,
+24
+],
+"PIL.SgiImagePlugin.i8": [
+0,
+0
+],
+"PIL.SpiderImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.SpiderImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.get_child_images": [
+9,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.getxmp": [
+15,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.im": [
+16,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.is_animated": [
+0,
+23
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.mode": [
+12,
+24
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.n_frames": [
+0,
+23
+],
+"PIL.SpiderImagePlugin.SpiderImageFile.readonly": [
+18,
+24
+],
+"PIL.SpiderImagePlugin.TYPE_CHECKING": [
+15,
+24
+],
+"PIL.SpiderImagePlugin.Tuple": [
+15,
+15
+],
+"PIL.SpiderImagePlugin.annotations": [
+13,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.get_child_images": [
+9,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.getxmp": [
+15,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.im": [
+16,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.mode": [
+12,
+24
+],
+"PIL.SunImagePlugin.SunImageFile.readonly": [
+18,
+24
+],
+"PIL.SunImagePlugin.annotations": [
+13,
+24
+],
+"PIL.TarIO.TarIO.closed": [
+16,
+24
+],
+"PIL.TarIO.TarIO.fileno": [
+16,
+24
+],
+"PIL.TarIO.TarIO.flush": [
+16,
+24
+],
+"PIL.TarIO.TarIO.mode": [
+16,
+24
+],
+"PIL.TarIO.TarIO.name": [
+16,
+24
+],
+"PIL.TarIO.TarIO.readable": [
+16,
+24
+],
+"PIL.TarIO.TarIO.seekable": [
+16,
+24
+],
+"PIL.TarIO.TarIO.truncate": [
+16,
+24
+],
+"PIL.TarIO.TarIO.writable": [
+16,
+24
+],
+"PIL.TarIO.TarIO.write": [
+16,
+24
+],
+"PIL.TarIO.TarIO.writelines": [
+16,
+24
+],
+"PIL.TarIO.TracebackType": [
+13,
+14
+],
+"PIL.TarIO.annotations": [
+13,
+24
+],
+"PIL.TgaImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.get_child_images": [
+9,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.getxmp": [
+15,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.im": [
+16,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.mode": [
+12,
+24
+],
+"PIL.TgaImagePlugin.TgaImageFile.readonly": [
+18,
+24
+],
+"PIL.TgaImagePlugin.annotations": [
+13,
+24
+],
+"PIL.TgaImagePlugin.i32": [
+22,
+24
+],
+"PIL.TgaImagePlugin.i8": [
+0,
+0
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.closed": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.detach": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.fileno": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.flush": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.getbuffer": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.getvalue": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.isatty": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.read": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.read1": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.readable": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.readinto": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.readinto1": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.readline": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.readlines": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.seekable": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.truncate": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.writable": [
+16,
+24
+],
+"PIL.TiffImagePlugin.AppendingTiffWriter.writelines": [
+16,
+24
+],
+"PIL.TiffImagePlugin.Callable": [
+14,
+19
+],
+"PIL.TiffImagePlugin.DeferredError": [
+18,
+24
+],
+"PIL.TiffImagePlugin.DeferredError.new": [
+18,
+24
+],
+"PIL.TiffImagePlugin.IFD_LEGACY_API": [
+0,
+15
+],
+"PIL.TiffImagePlugin.ImageFileDirectory.load_long8": [
+6,
+24
+],
+"PIL.TiffImagePlugin.ImageFileDirectory.write_long8": [
+6,
+24
+],
+"PIL.TiffImagePlugin.ImageFileDirectory_v1.load_long8": [
+6,
+24
+],
+"PIL.TiffImagePlugin.ImageFileDirectory_v1.write_long8": [
+6,
+24
+],
+"PIL.TiffImagePlugin.ImageFileDirectory_v2.load_long8": [
+6,
+24
+],
+"PIL.TiffImagePlugin.ImageFileDirectory_v2.write_long8": [
+6,
+24
+],
+"PIL.TiffImagePlugin.MAX_SAMPLESPERPIXEL": [
+8,
+24
+],
+"PIL.TiffImagePlugin.NoReturn": [
+15,
+19
+],
+"PIL.TiffImagePlugin.OSUBFILETYPE": [
+14,
+24
+],
+"PIL.TiffImagePlugin.STRIP_SIZE": [
+4,
+24
+],
+"PIL.TiffImagePlugin.SUBIFD": [
+1,
+24
+],
+"PIL.TiffImagePlugin.StrOrBytesPath": [
+16,
+19
+],
+"PIL.TiffImagePlugin.TILEBYTECOUNTS": [
+5,
+24
+],
+"PIL.TiffImagePlugin.TILELENGTH": [
+5,
+24
+],
+"PIL.TiffImagePlugin.TILEWIDTH": [
+5,
+24
+],
+"PIL.TiffImagePlugin.TYPE_CHECKING": [
+14,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.get_child_images": [
+8,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.get_photoshop_blocks": [
+6,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.getxmp": [
+3,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.im": [
+16,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.mode": [
+12,
+24
+],
+"PIL.TiffImagePlugin.TiffImageFile.readonly": [
+18,
+24
+],
+"PIL.TiffImagePlugin.YCBCRSUBSAMPLING": [
+4,
+24
+],
+"PIL.TiffImagePlugin.annotations": [
+13,
+24
+],
+"PIL.TiffImagePlugin.deprecate": [
+15,
+19
+],
+"PIL.TiffImagePlugin.i16": [
+6,
+24
+],
+"PIL.TiffImagePlugin.i32": [
+6,
+24
+],
+"PIL.TiffImagePlugin.i8": [
+0,
+0
+],
+"PIL.TiffImagePlugin.is_path": [
+16,
+24
+],
+"PIL.TiffImagePlugin.o8": [
+0,
+23
+],
+"PIL.TiffTags.LONG8": [
+6,
+24
+],
+"PIL.TiffTags.TAGS_V2_GROUPS": [
+3,
+24
+],
+"PIL.TiffTags.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.TiffTags.annotations": [
+13,
+24
+],
+"PIL.UnidentifiedImageError.add_note": [
+7,
+24
+],
+"PIL.WalImageFile.StrOrBytesPath": [
+16,
+23
+],
+"PIL.WalImageFile.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.WalImageFile.WalImageFile": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.alpha_composite": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.WalImageFile.WalImageFile.close": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.convert": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.copy": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.crop": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.draft": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.effect_spread": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.entropy": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.filter": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.format": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.format_description": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.frombytes": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.get_child_images": [
+9,
+24
+],
+"PIL.WalImageFile.WalImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.WalImageFile.WalImageFile.get_format_mimetype": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getbands": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getbbox": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getchannel": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getcolors": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getdata": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getexif": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getextrema": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getim": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getpalette": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getpixel": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getprojection": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.getxmp": [
+15,
+24
+],
+"PIL.WalImageFile.WalImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.WalImageFile.WalImageFile.height": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.histogram": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.im": [
+16,
+24
+],
+"PIL.WalImageFile.WalImageFile.load": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.load_end": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.load_prepare": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.mode": [
+12,
+24
+],
+"PIL.WalImageFile.WalImageFile.paste": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.point": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.putalpha": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.putdata": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.putpalette": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.putpixel": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.quantize": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.readonly": [
+18,
+24
+],
+"PIL.WalImageFile.WalImageFile.reduce": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.remap_palette": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.resize": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.rotate": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.save": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.seek": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.show": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.size": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.split": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.tell": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.thumbnail": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.tobitmap": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.tobytes": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.toqimage": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.toqpixmap": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.transform": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.transpose": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.verify": [
+4,
+24
+],
+"PIL.WalImageFile.WalImageFile.width": [
+4,
+24
+],
+"PIL.WalImageFile.annotations": [
+13,
+24
+],
+"PIL.WebPImagePlugin.TYPE_CHECKING": [
+20,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.get_child_images": [
+9,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.getxmp": [
+9,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.im": [
+16,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.load_seek": [
+13,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.mode": [
+12,
+24
+],
+"PIL.WebPImagePlugin.WebPImageFile.readonly": [
+18,
+24
+],
+"PIL.WebPImagePlugin.annotations": [
+13,
+24
+],
+"PIL.WebPImagePlugin.i16": [
+24,
+24
+],
+"PIL.WebPImagePlugin.i32": [
+24,
+24
+],
+"PIL.WmfImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.get_child_images": [
+9,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.getxmp": [
+15,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.im": [
+16,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.mode": [
+12,
+24
+],
+"PIL.WmfImagePlugin.WmfStubImageFile.readonly": [
+18,
+24
+],
+"PIL.WmfImagePlugin.annotations": [
+13,
+24
+],
+"PIL.WmfImagePlugin.dword": [
+0,
+5
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.get_child_images": [
+9,
+24
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.getxmp": [
+15,
+24
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.im": [
+16,
+24
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.mode": [
+12,
+24
+],
+"PIL.XVThumbImagePlugin.XVThumbImageFile.readonly": [
+18,
+24
+],
+"PIL.XVThumbImagePlugin.annotations": [
+13,
+24
+],
+"PIL.XVThumbImagePlugin.i8": [
+0,
+0
+],
+"PIL.XbmImagePlugin.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.get_child_images": [
+9,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.getxmp": [
+15,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.im": [
+16,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.mode": [
+12,
+24
+],
+"PIL.XbmImagePlugin.XbmImageFile.readonly": [
+18,
+24
+],
+"PIL.XbmImagePlugin.annotations": [
+13,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder.cleanup": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder.decode": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder.init": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder.pulls_fd": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder.set_as_raw": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder.setfd": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmDecoder.setimage": [
+19,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.apply_transparency": [
+7,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.get_child_images": [
+9,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.get_flattened_data": [
+21,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.getxmp": [
+15,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.has_transparency_data": [
+12,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.im": [
+16,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.mode": [
+12,
+24
+],
+"PIL.XpmImagePlugin.XpmImageFile.readonly": [
+18,
+24
+],
+"PIL.XpmImagePlugin.annotations": [
+13,
+24
+],
+"PIL.XpmImagePlugin.i8": [
+0,
+0
+],
+"PIL.annotations": [
+13,
+24
+],
+"PIL.features.TYPE_CHECKING": [
+24,
+24
+],
+"PIL.features.annotations": [
+13,
+24
+],
+"PIL.features.deprecate": [
+16,
+19
+],
+"PIL.report": [
+14,
+24
+]
+},
+"target": "Pillow",
+"unsampled": [],
+"versions": [
+"8.0",
+"8.1",
+"8.2",
+"8.3",
+"8.4",
+"9.0",
+"9.1",
+"9.2",
+"9.3",
+"9.4",
+"9.5",
+"10.0",
+"10.1",
+"10.2",
+"10.3",
+"10.4",
+"11.0",
+"11.1",
+"11.2",
+"11.3",
+"12.0",
+"12.1",
+"12.2",
+"12.3",
+"13.0"
+]
+}

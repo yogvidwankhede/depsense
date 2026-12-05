@@ -64,3 +64,11 @@ uv run python tools/evaluate.py path/to/corpus --out report.md
 ```
 
 The corpus is one folder per source (`sklearn-0.22.2/`, ...) holding scripts written for that release. Scripts are parsed, never executed.
+
+## Releasing
+
+1. Move the `CHANGELOG.md` entry from "unreleased" to a date, and bump `version` in `pyproject.toml` and `__version__` in `src/depsense/__init__.py`.
+2. Commit, then tag and push: `git tag v0.1.0 && git push origin v0.1.0`.
+3. `.github/workflows/release.yml` runs the tests, builds, and publishes to PyPI with trusted publishing (no token in the repo).
+
+One-time setup before the first release: on PyPI, add a pending trusted publisher for project `depsense` with owner `yogvidwankhede`, repository `depsense`, workflow `release.yml` and environment `pypi`; and on GitHub, create an environment named `pypi` (Settings → Environments).

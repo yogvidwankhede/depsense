@@ -1,13 +1,5 @@
 {
 "attrs": {
-"itemset": [
-0,
-9
-],
-"ndincr": [
-0,
-9
-],
 "updateifcopy": [
 0,
 1
@@ -25134,6 +25126,7 @@
 ]
 },
 "target": "numpy",
+"unsampled": [],
 "versions": [
 "1.21",
 "1.22",

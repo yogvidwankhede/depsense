@@ -79,7 +79,8 @@ def _run(cmd: list[str], stdin: str | None = None, timeout: int = 900) -> dict |
 
 
 def uv_python(version: str, extra: list[str] | None = None) -> list[str]:
-    cmd = ["uv", "run", "--no-project", "--isolated", "--managed-python", "--quiet", "--python", version]
+    # --no-build: a release without wheels for this platform fails fast instead of compiling.
+    cmd = ["uv", "run", "--no-project", "--isolated", "--managed-python", "--no-build", "--quiet", "--python", version]
     for e in extra or []:
         cmd += ["--with", e]
     return cmd
@@ -132,12 +133,20 @@ def pythons_for(client: PyPIClient, name: str, version: Version) -> list[str]:
     return list(reversed(ok))
 
 
+def tries(pythons: list[str]) -> list[str]:
+    """Newest two, then a few older ones: a pure-python release (pydantic 2.0) can still pin a
+    compiled dependency (pydantic-core) that only has wheels for the Pythons of its day."""
+    out = pythons[:2]
+    out += [p for p in ("3.12", "3.10", "3.8") if p in pythons and p not in out]
+    return out
+
+
 def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tuple[str, dict | None]:
     key = f"{version.major}.{version.minor}"
     cached = CACHE / name / f"{key}.json"
     if cached.exists():
         return key, json.loads(cached.read_text())
-    for py in pythons_for(client, name, version)[:3]:
+    for py in tries(pythons_for(client, name, version)):
         # Releases from before numpy 2 break when uv picks numpy 2, so retry with numpy<2.
         for extra in ([], ["numpy<2"]):
             if name == "numpy" and extra:
@@ -156,13 +165,14 @@ def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tu
     return key, None
 
 
-def collect_package(client: PyPIClient, name: str) -> dict[str, dict]:
+def collect_package(client: PyPIClient, name: str) -> tuple[dict[str, dict], list[str]]:
+    """Snapshots by minor version, plus the minor versions that couldn't be installed here."""
     imp, oldest = PACKAGES[name]
     versions = minor_releases(client, name, oldest)
     print(f"{name}: {len(versions)} minor releases ({versions[0]} .. {versions[-1]})", file=sys.stderr)
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(lambda v: collect_one(client, name, imp, v), versions))
-    return {k: d for k, d in results if d is not None}
+    return {k: d for k, d in results if d is not None}, [k for k, d in results if d is None]
 
 
 # ---------------------------------------------------------------- diffing
@@ -249,9 +259,20 @@ def diff(snapshots: dict[str, dict], builtin_members: set[str] | None = None) ->
             if cls in classes:
                 m.setdefault(name, set()).add(cls)
         owners.append(m)
+    # Names the newest release still uses anywhere: `.n_components_` dropped from one class
+    # is still a fitted attribute on dozens of others, so its removal proves nothing.
+    still_used = {p.rsplit(".", 1)[-1] for p in snaps[-1]["paths"]}
     attrs: dict[str, list[int]] = {}
     for name in sorted(set().union(*owners)):
         if len(name) < MIN_ATTR_LEN or (builtin_members and name in builtin_members):
+            continue
+        # Trailing underscore = fitted/instance attribute (sklearn convention). dir(cls) can't
+        # see those on other classes, so a removal from one class looks global when it isn't.
+        if name.endswith("_") or name in still_used:
+            continue
+        # `.state`, `.delta`, `.column`: plain words show up on unrelated objects. Keep only
+        # names distinctive enough to point at this library (snake_case, camelCase or long).
+        if "_" not in name and name.islower() and len(name) < 9:
             continue
         b = _block([name in o for o in owners])
         if b is None or b[0] != 0 or b[1] == n - 1:
@@ -325,8 +346,13 @@ def main() -> None:
             data["methods_added"] = stdlib_added_methods(stdlib)
             write("python", "python", data)
         else:
-            data = diff(collect_package(client, t), builtins_members)
+            snapshots, failed = collect_package(client, t)
+            data = diff(snapshots, builtins_members)
             data["import"] = PACKAGES[t][0]
+            # Releases between sampled ones that didn't install (no wheels for this machine).
+            # The loader uses them to keep bounds safe and messages honest around the gap.
+            first, last = Version(data["versions"][0]), Version(data["versions"][-1])
+            data["unsampled"] = sorted((v for v in failed if first < Version(v) < last), key=Version)
             write(t, "package", data)
 
 
