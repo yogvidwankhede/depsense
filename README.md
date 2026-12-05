@@ -32,6 +32,17 @@ depsense suggest script.py         # faster libraries and patterns for this code
 depsense suggest script.py --verify  # ...and measure the drop-in swaps on your script
 ```
 
+It also takes notebooks and whole folders:
+
+```
+depsense scan analysis.ipynb       # code cells only; %magics and !shell lines are ignored
+depsense run  analysis.ipynb       # open it in JupyterLab with matching versions
+depsense scan myproject/ --exclude tests --exclude "legacy/*"
+depsense pin  myproject/           # writes myproject/requirements.txt
+```
+
+Locations in reports point to `src/app/util.py:12` or `analysis.ipynb cell 3, line 2`. Folder scans skip virtualenvs, build output and hidden directories, treat the project's own modules (flat or `src/` layout) as local, and list files that don't parse as warnings instead of stopping.
+
 Options go anywhere; arguments meant for your script go after `--`:
 `depsense run script.py -- --input data.csv`.
 

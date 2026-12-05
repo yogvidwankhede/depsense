@@ -4,8 +4,10 @@ per-package version ranges, each with the evidence (file line + reason) behind i
 
 from __future__ import annotations
 
+import fnmatch
 import re
 import sys
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -14,6 +16,7 @@ from packaging.version import Version
 from .analyzer import Analysis, analyze_source
 from .knowledge import IMPORT_TO_PACKAGE, NEW_STDLIB, PYTHON, PYTHON_CAPS, REMOVED_STDLIB, REMOVED_STDLIB_NOTES, RULES
 from .pypi import PyPIClient, PyPIError
+from .sources import Source, iter_project_files, load_file, local_module_names
 
 _STDLIB = set(sys.stdlib_module_names) | NEW_STDLIB | {"__future__"}
 
@@ -29,6 +32,11 @@ class Evidence:
     reason: str
     line: int
     confidence: str  # "high" | "medium"
+    where: str = ""  # human location; set for notebooks and project files
+
+    @property
+    def loc(self) -> str:
+        return self.where or f"line {self.line}"
 
 
 @dataclass
@@ -67,6 +75,11 @@ class Package:
     line: int
     guessed: bool  # True when we assumed PyPI name == import name
     bounds: Bounds = field(default_factory=Bounds)
+    where: str = ""
+
+    @property
+    def loc(self) -> str:
+        return self.where or f"line {self.line}"
 
     @property
     def requirement(self) -> str:
@@ -87,13 +100,15 @@ class Requirements:
             if b.conflict:
                 assert b.lower and b.upper
                 out.append(
-                    f"{label}: needs >={b.lower[0]} (line {b.lower[1].line}: {b.lower[1].reason}) "
-                    f"but also <{b.upper[0]} (line {b.upper[1].line}: {b.upper[1].reason})"
+                    f"{label}: needs >={b.lower[0]} ({b.lower[1].loc}: {b.lower[1].reason}) "
+                    f"but also <{b.upper[0]} ({b.upper[1].loc}: {b.upper[1].reason})"
                 )
         return out
 
 
-def _is_local(module: str, script_dir: Path | None) -> bool:
+def _is_local(module: str, script_dir: Path | None, local_names: set[str]) -> bool:
+    if module in local_names:
+        return True
     if script_dir is None:
         return False
     return (script_dir / f"{module}.py").exists() or (script_dir / module).is_dir()
@@ -109,28 +124,42 @@ def resolve(
     min_confidence: str = "medium",
     pypi: PyPIClient | None = None,
 ) -> Requirements:
+    return finish(collect(analysis, script_dir, min_confidence), pypi)
+
+
+def collect(
+    analysis: Analysis,
+    script_dir: Path | None = None,
+    min_confidence: str = "medium",
+    locate: Callable[[int], str] | None = None,
+    local_names: set[str] | None = None,
+) -> Requirements:
+    """Everything the code itself tells us. PyPI-derived Python caps come later in :func:`finish`."""
+    local_names = local_names or set()
+    loc = locate or (lambda _line: "")
     python = Bounds()
     packages: dict[str, Package] = {}
     local: list[str] = []
 
     for f in analysis.features:
-        python.add(Evidence(f">={f.min_python}", f"uses {f.reason}", f.line, "high"))
+        python.add(Evidence(f">={f.min_python}", f"uses {f.reason}", f.line, "high", loc(f.line)))
 
     for mod, line in sorted(analysis.imports.items(), key=lambda kv: kv[1]):
         if mod in REMOVED_STDLIB:
             note = REMOVED_STDLIB_NOTES.get(mod)
             reason = f"imports `{mod}`, removed from the stdlib in Python {REMOVED_STDLIB[mod]}"
-            python.add(Evidence(f"<{REMOVED_STDLIB[mod]}", reason + (f"; {note}" if note else ""), line, "high"))
+            reason += f"; {note}" if note else ""
+            python.add(Evidence(f"<{REMOVED_STDLIB[mod]}", reason, line, "high", loc(line)))
             continue
         if mod in _STDLIB:
             continue
-        if _is_local(mod, script_dir):
+        if _is_local(mod, script_dir, local_names):
             local.append(mod)
             continue
         dist = IMPORT_TO_PACKAGE.get(mod, mod)
         key = normalize(dist)
         if key not in packages:
-            packages[key] = Package(dist, mod, line, guessed=mod not in IMPORT_TO_PACKAGE)
+            packages[key] = Package(dist, mod, line, guessed=mod not in IMPORT_TO_PACKAGE, where=loc(line))
 
     allowed = {"high"} if min_confidence == "high" else {"high", "medium"}
     seen: set[tuple[int, int]] = set()  # (rule index, line) dedupe
@@ -139,7 +168,7 @@ def resolve(
         if rule.confidence not in allowed or (i, line) in seen:
             return
         seen.add((i, line))
-        ev = Evidence(rule.spec, rule.reason, line, rule.confidence)
+        ev = Evidence(rule.spec, rule.reason, line, rule.confidence, loc(line))
         if rule.target == PYTHON:
             python.add(ev)
             return
@@ -164,10 +193,33 @@ def resolve(
                 if name == rule.match:
                     hit(i, rule, line)
 
-    warnings: list[str] = []
-    for pkg in packages.values():
-        _python_caps(pkg, python, pypi, warnings)
+    return Requirements(python, list(packages.values()), local)
 
+
+def finish(reqs: Requirements, pypi: PyPIClient | None = None) -> Requirements:
+    """Apply library -> Python caps (from PyPI, or the built-in table)."""
+    for pkg in reqs.packages:
+        _python_caps(pkg, reqs.python, pypi, reqs.warnings)
+    return reqs
+
+
+def merge(parts: list[Requirements]) -> Requirements:
+    """Combine requirements from several files into one set."""
+    python = Bounds()
+    packages: dict[str, Package] = {}
+    local: list[str] = []
+    warnings: list[str] = []
+    for r in parts:
+        for ev in r.python.evidence:
+            python.add(ev)
+        for p in r.packages:
+            key = normalize(p.name)
+            if key not in packages:
+                packages[key] = Package(p.name, p.import_name, p.line, p.guessed, where=p.where)
+            for ev in p.bounds.evidence:
+                packages[key].bounds.add(ev)
+        local += [m for m in r.local_modules if m not in local]
+        warnings += r.warnings
     return Requirements(python, list(packages.values()), local, warnings)
 
 
@@ -178,6 +230,7 @@ def _python_caps(pkg: Package, python: Bounds, pypi: PyPIClient | None, warnings
     """
     anchor = pkg.bounds.upper[1] if pkg.bounds.upper else None
     line = anchor.line if anchor else pkg.line
+    where = anchor.where if anchor else pkg.where
     conf = anchor.confidence if anchor else "high"
     if pypi is not None:
         try:
@@ -186,19 +239,59 @@ def _python_caps(pkg: Package, python: Bounds, pypi: PyPIClient | None, warnings
             warnings.append(f"{e}; using built-in table")
         else:
             if support.upper:
-                python.add(Evidence(f"<{support.upper}", support.upper_reason or "", line, conf))
+                python.add(Evidence(f"<{support.upper}", support.upper_reason or "", line, conf, where))
             if support.lower:
-                python.add(Evidence(f">={support.lower}", support.lower_reason or "", pkg.line, conf))
+                python.add(Evidence(f">={support.lower}", support.lower_reason or "", pkg.line, conf, pkg.where))
             return
     if pkg.bounds.upper is None:
         return
     for before, py_upper in {normalize(k): v for k, v in PYTHON_CAPS.items()}.get(normalize(pkg.name), []):
         if pkg.bounds.upper[0] <= Version(before):
             reason = f"{pkg.name}{pkg.bounds.specifier} has no wheels for Python {py_upper}+ (built-in table)"
-            python.add(Evidence(f"<{py_upper}", reason, line, conf))
+            python.add(Evidence(f"<{py_upper}", reason, line, conf, where))
             return
 
 
-def resolve_file(path: Path, min_confidence: str = "medium", pypi: PyPIClient | None = None) -> Requirements:
-    source = path.read_text(encoding="utf-8")
-    return resolve(analyze_source(source, str(path)), path.resolve().parent, min_confidence, pypi)
+def resolve_file(
+    path: Path, min_confidence: str = "medium", pypi: PyPIClient | None = None, exclude: list[str] | None = None
+) -> Requirements:
+    """A script, a notebook, or a whole project folder."""
+    if path.is_dir():
+        return resolve_project(path, min_confidence, pypi, exclude)
+    src = load_file(path)
+    a = analyze_source(src.code, str(path))
+    locate = src.locate if path.suffix == ".ipynb" else None
+    return finish(collect(a, path.resolve().parent, min_confidence, locate), pypi)
+
+
+def _excluded(rel: str, patterns: list[str]) -> bool:
+    """Match a relative path against globs; a bare folder name excludes everything under it."""
+    parts = rel.split("/")
+    for pat in patterns:
+        pat = pat.strip("/")
+        if fnmatch.fnmatch(rel, pat) or fnmatch.fnmatch(rel, f"{pat}/*") or pat in parts[:-1]:
+            return True
+    return False
+
+
+def resolve_project(
+    root: Path, min_confidence: str = "medium", pypi: PyPIClient | None = None, exclude: list[str] | None = None
+) -> Requirements:
+    root = root.resolve()
+    names = local_module_names(root)
+    parts: list[Requirements] = []
+    skipped: list[str] = []
+    for f in iter_project_files(root):
+        rel = f.relative_to(root).as_posix()
+        if _excluded(rel, exclude or []):
+            continue
+        try:
+            src: Source = load_file(f, rel)
+            a = analyze_source(src.code, rel)
+        except (SyntaxError, UnicodeDecodeError, ValueError) as e:
+            skipped.append(f"{rel}: {getattr(e, 'msg', None) or e}")
+            continue
+        parts.append(collect(a, f.parent, min_confidence, src.locate, names))
+    reqs = merge(parts)
+    reqs.warnings += [f"skipped {s}" for s in skipped]
+    return finish(reqs, pypi)
