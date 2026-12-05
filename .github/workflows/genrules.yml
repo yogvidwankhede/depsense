@@ -1,0 +1,82 @@
+name: Generate rules
+
+# Regenerate src/depsense/data/ on Linux. Old releases (numpy < 1.21, pandas < 1.3,
+# scikit-learn < 1.0, ...) only have x86-64 Linux/Windows wheels, so they can't be
+# sampled on an Apple Silicon laptop. Runs on demand and pushes the result to a
+# `rules/linux-<run id>` branch to review and open a PR from.
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: "Space-separated names from PACKAGES in tools/genrules.py"
+        default: "numpy pandas scikit-learn scipy matplotlib pydantic sqlalchemy networkx Pillow"
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      packages: ${{ steps.p.outputs.packages }}
+    steps:
+      - id: p
+        env:
+          PACKAGES: ${{ inputs.packages }}
+        run: echo "packages=$(jq -cn --arg s "$PACKAGES" '$s | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
+
+  generate:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        package: ${{ fromJSON(needs.plan.outputs.packages) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - name: Generate
+        env:
+          PACKAGE: ${{ matrix.package }}
+        run: |
+          set -o pipefail
+          uv run python tools/genrules.py "$PACKAGE" 2>&1 | tee genrules.log
+          echo "FILE=$(echo "$PACKAGE" | tr '[:upper:]' '[:lower:]').json" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rules-${{ env.FILE }}
+          path: |
+            src/depsense/data/${{ env.FILE }}
+            genrules.log
+
+  collect:
+    needs: generate
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rules-*
+          path: artifacts
+      - name: Copy data and summarize
+        run: |
+          for d in artifacts/rules-*; do
+            cp "$d"/src/depsense/data/*.json src/depsense/data/ 2>/dev/null || true
+            echo "### ${d#artifacts/rules-}" >> "$GITHUB_STEP_SUMMARY"
+            grep -E "minor releases|FAILED|^wrote" "$d/genrules.log" | sed 's/^/    /' >> "$GITHUB_STEP_SUMMARY" || true
+          done
+          git status --short
+      - name: Push branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "rules/linux-${{ github.run_id }}"
+          git add src/depsense/data
+          git diff --cached --quiet && { echo "No changes."; exit 0; }
+          git commit -m "Regenerate rules on Linux"
+          git push origin "rules/linux-${{ github.run_id }}"

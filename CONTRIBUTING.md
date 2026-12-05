@@ -55,7 +55,7 @@ uv run python tools/genrules.py numpy pandas    # libraries listed in PACKAGES
 uv run python tools/genrules.py all
 ```
 
-It installs the latest patch of every minor release in throwaway uv environments, dumps the public API with `tools/introspect.py`, and keeps only the names that changed. Raw dumps are cached in `tools/.cache/` (git-ignored). To add a library, add it to `PACKAGES` in `tools/genrules.py` with its import name and the oldest minor version worth sampling.
+It installs the latest patch of every minor release in throwaway uv environments, dumps the public API with `tools/introspect.py`, and keeps only the names that changed. Raw dumps are cached in `tools/.cache/` (git-ignored). Old releases without arm64 macOS wheels can only be sampled on Linux: run the **Generate rules** workflow from the Actions tab (it pushes a `rules/linux-<run id>` branch to open a PR from). To add a library, add it to `PACKAGES` in `tools/genrules.py` with its import name and the oldest minor version worth sampling.
 
 ## Measuring accuracy
 
