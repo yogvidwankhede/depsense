@@ -127,10 +127,7 @@ def releases_from_files(files: list[dict]) -> list[Release]:
             if m and t.abi != "abi3":
                 minor = int(m.group(1))
                 entry["max"] = minor if entry["max"] is None else max(entry["max"], minor)
-    return [
-        Release(v, e["max"], e["universal"], not e["wheels"], e["rp"])
-        for v, e in sorted(by_version.items())
-    ]
+    return [Release(v, e["max"], e["universal"], not e["wheels"], e["rp"]) for v, e in sorted(by_version.items())]
 
 
 def _lower_from_requires_python(rp: str | None) -> Version | None:
@@ -172,5 +169,7 @@ def python_support(name: str, releases: list[Release], specifier: str = "") -> P
     if all(lo is not None for lo, _ in lows):
         lo, r = min(lows, key=lambda x: x[0])
         lower = f"{lo.major}.{lo.minor}"
-        lower_reason = f"{name}{specifier}: every allowed release needs Python >={lower} ({name} {r.version}, from PyPI)"
+        lower_reason = (
+            f"{name}{specifier}: every allowed release needs Python >={lower} ({name} {r.version}, from PyPI)"
+        )
     return PythonSupport(upper, upper_reason, lower, lower_reason)

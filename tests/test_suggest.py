@@ -41,8 +41,15 @@ def test_detects_each_pattern():
     np.vectorize(abs)
     """
     assert ids(code) == [
-        "json-orjson", "asyncio-uvloop", "read-csv-pyarrow", "pandas-iterrows", "requests-session",
-        "deque-popleft", "str-join", "difflib-rapidfuzz", "numpy-vectorize",
+        "json-orjson",
+        "asyncio-uvloop",
+        "read-csv-pyarrow",
+        "pandas-iterrows",
+        "requests-session",
+        "deque-popleft",
+        "str-join",
+        "difflib-rapidfuzz",
+        "numpy-vectorize",
     ]
 
 
@@ -108,7 +115,7 @@ def test_build_variant_keeps_local_imports_and_file(tmp_path):
     s = suggest.find_suggestions(a)[0]
     out = suggest.build_variant(src, ast.parse(src.read_text()), a, s, tmp_path / "work")
     text = out.read_text()
-    assert str(src.parent) in text and f"__file__ = {str(src)!r}" in text
+    assert repr(str(src.parent)) in text and f"__file__ = {str(src)!r}" in text
     assert (tmp_path / "work" / "_depsense_json_shim.py").exists()
 
 
@@ -119,6 +126,7 @@ def fake_runner(times_by_script, hashes):
         t = times_by_script[key]
         payload = {"python": "3.12.1", "times": [t] * 4, "versions": {}, "output": hashes[key]}
         return 0, bench.MARKER + json.dumps(payload), ""
+
     return run
 
 
@@ -128,7 +136,11 @@ def test_verify_reports_speedup_and_output_change(tmp_path):
     r = resolve(analyze_source(script.read_text()))
     items = suggest.find_suggestions(analyze_source(script.read_text()))
     base, verified = suggest.verify(
-        script, r, items, "3.12", tmp_path / "work",
+        script,
+        r,
+        items,
+        "3.12",
+        tmp_path / "work",
         runner=fake_runner({"original": 0.4, "variant": 0.1}, {"original": "aaa", "variant": "bbb"}),
     )
     assert base.ok
@@ -147,7 +159,9 @@ def test_cli_suggest_without_verify(tmp_path, capsys):
 @pytest.mark.skipif(shutil.which("uv") is None, reason="needs uv (and network or a warm uv cache for orjson)")
 def test_real_verify_json(tmp_path):
     script = tmp_path / "s.py"
-    script.write_text("import json\ndata = json.loads(json.dumps([{'k': i} for i in range(20000)]))\nprint(len(data))\n")
+    script.write_text(
+        "import json\ndata = json.loads(json.dumps([{'k': i} for i in range(20000)]))\nprint(len(data))\n"
+    )
     r = resolve(analyze_source(script.read_text()))
     items = suggest.find_suggestions(analyze_source(script.read_text()))
     py = bench.installed_pythons()[-1]

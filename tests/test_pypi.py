@@ -69,10 +69,14 @@ class FakeClient(PyPIClient):
 
 
 def test_resolver_uses_pypi_caps():
-    data = {"numpy": json.loads(json.dumps(
-        files("numpy-1.23.5-cp311-cp311-win_amd64.whl", "numpy-1.23.5-cp38-cp38-win_amd64.whl", rp=">=3.8")
-        + files("numpy-2.2.0-cp313-cp313-win_amd64.whl", rp=">=3.10")
-    ))}
+    data = {
+        "numpy": json.loads(
+            json.dumps(
+                files("numpy-1.23.5-cp311-cp311-win_amd64.whl", "numpy-1.23.5-cp38-cp38-win_amd64.whl", rp=">=3.8")
+                + files("numpy-2.2.0-cp313-cp313-win_amd64.whl", rp=">=3.10")
+            )
+        )
+    }
     r = resolve(analyze_source("import numpy as np\nnp.float(1)\n"), pypi=FakeClient(data))
     assert r.python.specifier == ">=3.8,<3.12"
     assert r.warnings == []

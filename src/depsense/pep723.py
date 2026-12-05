@@ -33,7 +33,7 @@ def write_block(source: str, block: str) -> str:
     """Replace an existing ``script`` block, or insert one after any shebang/encoding lines."""
     for m in BLOCK_RE.finditer(source):
         if m.group("type") == "script":
-            return source[: m.start()] + block.rstrip("\n") + source[m.end():]
+            return source[: m.start()] + block.rstrip("\n") + source[m.end() :]
     lines = source.splitlines(keepends=True)
     idx = 0
     if lines and lines[0].startswith("#!"):

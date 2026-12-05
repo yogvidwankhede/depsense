@@ -1,3 +1,4 @@
+import sys
 import textwrap
 from pathlib import Path
 
@@ -7,6 +8,11 @@ from depsense.analyzer import analyze_source
 from depsense.cli import main, uv_command
 from depsense.pep723 import has_block, render, write_block
 from depsense.resolve import resolve
+
+
+def needs(minor):
+    """Mark a case whose syntax the running interpreter must be able to parse."""
+    return pytest.mark.skipif(sys.version_info < (3, minor), reason=f"parsing needs Python 3.{minor}+")
 
 
 @pytest.fixture(autouse=True)
@@ -24,6 +30,7 @@ def pkg(reqs, name):
 
 
 # ---------- package detection ----------
+
 
 def test_stdlib_is_not_a_package():
     r = reqs_for("import os, sys, json\nfrom pathlib import Path\n")
@@ -43,6 +50,7 @@ def test_relative_and_local_imports_are_skipped(tmp_path):
 
 
 # ---------- library versions from API usage ----------
+
 
 def test_alias_resolution_pins_upper_bound():
     r = reqs_for("import numpy as np\nx = np.float(1)\n")
@@ -88,6 +96,7 @@ def test_similar_names_do_not_match():
 
 # ---------- Python version ----------
 
+
 @pytest.mark.parametrize(
     "code, expected",
     [
@@ -96,11 +105,11 @@ def test_similar_names_do_not_match():
         ("x: list[int] = []\n", ">=3.9"),
         ("def f(x: int | None): ...\n", ">=3.10"),
         ("match 1:\n    case 1:\n        pass\n", ">=3.10"),
-        ("try:\n    pass\nexcept* ValueError:\n    pass\n", ">=3.11"),
+        pytest.param("try:\n    pass\nexcept* ValueError:\n    pass\n", ">=3.11", marks=needs(11)),
         ("import tomllib\n", ">=3.11"),
-        ("type X = int\n", ">=3.12"),
-        ("def f[T](x: T) -> T: ...\n", ">=3.12"),
-        ("class Box[T = int]: ...\n", ">=3.13"),
+        pytest.param("type X = int\n", ">=3.12", marks=needs(12)),
+        pytest.param("def f[T](x: T) -> T: ...\n", ">=3.12", marks=needs(12)),
+        pytest.param("class Box[T = int]: ...\n", ">=3.13", marks=needs(13)),
         ("import distutils\n", "<3.12"),
         ("import collections\ncollections.Mapping\n", "<3.10"),
     ],
@@ -115,6 +124,7 @@ def test_future_annotations_relaxes_union_check():
 
 
 # ---------- PEP 723 + CLI ----------
+
 
 def test_render_and_insert_after_shebang():
     r = reqs_for("import tomllib\nimport numpy as np\nnp.trapezoid\n")

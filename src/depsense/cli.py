@@ -1,10 +1,10 @@
 """depsense command line.
 
-    depsense scan script.py         # explain what Python + library versions it needs
-    depsense pin  script.py         # write a PEP 723 block into the script
-    depsense run  script.py [args]  # run it with uv in an environment that fits
-    depsense bench script.py        # time it across Python/library versions, pick the fastest
-    depsense suggest script.py      # faster libraries/patterns; --verify measures them on your script
+depsense scan script.py         # explain what Python + library versions it needs
+depsense pin  script.py         # write a PEP 723 block into the script
+depsense run  script.py [args]  # run it with uv in an environment that fits
+depsense bench script.py        # time it across Python/library versions, pick the fastest
+depsense suggest script.py      # faster libraries/patterns; --verify measures them on your script
 """
 
 from __future__ import annotations
@@ -20,8 +20,7 @@ from pathlib import Path
 
 from packaging.version import Version
 
-from . import __version__
-from . import bench, suggest
+from . import __version__, bench, suggest
 from .analyzer import analyze_source
 from .pep723 import has_block, render, write_block
 from .pypi import PyPIClient
@@ -33,6 +32,7 @@ def _evidence_lines(b: Bounds, indent: str) -> list[str]:
     for ev in b.evidence:
         grouped[(ev.spec, ev.reason, ev.confidence)].append(ev.line)
     out = []
+
     def order(item):
         (spec, _, _), lines = item
         return (Version(spec.lstrip(">=<")), min(lines))
@@ -74,8 +74,13 @@ def to_json(reqs: Requirements) -> dict:
         "requires_python": reqs.python.specifier or None,
         "python_evidence": ev(reqs.python),
         "packages": [
-            {"name": p.name, "import": p.import_name, "requirement": p.requirement, "guessed_name": p.guessed,
-             "evidence": ev(p.bounds)}
+            {
+                "name": p.name,
+                "import": p.import_name,
+                "requirement": p.requirement,
+                "guessed_name": p.guessed,
+                "evidence": ev(p.bounds),
+            }
             for p in reqs.packages
         ],
         "local_modules": reqs.local_modules,
@@ -106,7 +111,9 @@ def _load(path: Path, min_conf: str, offline: bool = False) -> Requirements:
 
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(prog="depsense", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        prog="depsense", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("--version", action="version", version=f"depsense {__version__}")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
@@ -128,9 +135,17 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("args", nargs="*", help="arguments for the script (put them after --)")
     b = sub.add_parser("bench", help="time the script across Python and library versions")
     common(b)
-    b.add_argument("--python", metavar="X.Y,X.Y", help="comma-separated Python versions (default: installed ones that fit)")
-    b.add_argument("--try", dest="tries", action="append", default=[], metavar="REQ",
-                   help='extra library variant to try, e.g. --try "numpy==1.26.4" (repeatable)')
+    b.add_argument(
+        "--python", metavar="X.Y,X.Y", help="comma-separated Python versions (default: installed ones that fit)"
+    )
+    b.add_argument(
+        "--try",
+        dest="tries",
+        action="append",
+        default=[],
+        metavar="REQ",
+        help='extra library variant to try, e.g. --try "numpy==1.26.4" (repeatable)',
+    )
     b.add_argument("--repeat", type=int, default=5, help="warm runs per combination (default 5)")
     b.add_argument("--timeout", type=float, default=600, help="seconds per combination (default 600)")
     b.add_argument("--pin", action="store_true", help="write the fastest combination into the script as PEP 723")
@@ -203,10 +218,16 @@ def _bench(ns: argparse.Namespace, path: Path, min_conf: str) -> int:
     if reqs.conflicts and not ns.tries:
         print(format_report(path, reqs), file=sys.stderr)
         return 1
-    pythons = [v.strip() for v in ns.python.split(",") if v.strip()] if ns.python else bench.candidate_pythons(reqs, bench.installed_pythons())
+    pythons = (
+        [v.strip() for v in ns.python.split(",") if v.strip()]
+        if ns.python
+        else bench.candidate_pythons(reqs, bench.installed_pythons())
+    )
     if not pythons:
-        print(f"depsense: no installed Python fits {reqs.python.specifier!r}; pass --python X.Y to download one.",
-              file=sys.stderr)
+        print(
+            f"depsense: no installed Python fits {reqs.python.specifier!r}; pass --python X.Y to download one.",
+            file=sys.stderr,
+        )
         return 1
     combos, skipped = bench.split_installable(
         bench.build_matrix(reqs, pythons, ns.tries), PyPIClient(offline=ns.offline)
@@ -247,8 +268,10 @@ def format_suggestions(path: Path, items: list[suggest.Suggestion]) -> str:
 def format_verified(base: bench.Result, verified: list[suggest.Verified], repeat: int) -> str:
     if not base.ok:
         return f"Couldn't run the original script: {base.error}"
-    out = [f"Verified on Python {base.python_full}, median of {repeat} warm runs:",
-           f"  {'original':<20} {bench._fmt(base.warm):>10}"]
+    out = [
+        f"Verified on Python {base.python_full}, median of {repeat} warm runs:",
+        f"  {'original':<20} {bench._fmt(base.warm):>10}",
+    ]
     for v in verified:
         name = v.suggestion.id
         if v.speedup is None:

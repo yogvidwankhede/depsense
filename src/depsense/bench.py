@@ -26,7 +26,7 @@ MARKER = "DEPSENSE_RESULT "
 NOISE = 0.05  # differences under 5% are reported as noise
 
 # Runs inside the target environment, so it must work on old Pythons too (no new syntax).
-TIMER_SOURCE = r'''
+TIMER_SOURCE = r"""
 import contextlib, hashlib, io, json, os, runpy, sys, time
 target, repeat, pkgs = sys.argv[1], int(sys.argv[2]), [p for p in sys.argv[3].split(",") if p]
 sys.argv = [target] + sys.argv[4:]
@@ -56,7 +56,7 @@ except ImportError:
     pass
 print("DEPSENSE_RESULT " + json.dumps({"python": sys.version.split()[0], "times": times, "versions": versions,
                                        "output": output_hash}))
-'''
+"""
 
 
 @dataclass
@@ -83,7 +83,9 @@ def installed_pythons() -> list[str]:
     """CPython minor versions uv can use without downloading, e.g. ["3.11", "3.12"]."""
     out = subprocess.run(
         ["uv", "python", "list", "--only-installed", "--output-format", "json"],
-        capture_output=True, text=True, check=True,
+        capture_output=True,
+        text=True,
+        check=True,
     ).stdout
     minors = {
         f"{p['version_parts']['major']}.{p['version_parts']['minor']}"
@@ -147,11 +149,18 @@ def uv_bench_command(combo: Combo, timer: Path, script: Path, repeat: int, args:
 def parse_output(combo: Combo, returncode: int, stdout: str, stderr: str) -> Result:
     for line in reversed(stdout.splitlines()):
         if line.startswith(MARKER):
-            data = json.loads(line[len(MARKER):])
+            data = json.loads(line[len(MARKER) :])
             times = data["times"]
             warm = statistics.median(times[1:]) if len(times) > 1 else times[0]
-            return Result(combo, True, data["python"], times[0], warm, data.get("versions", {}),
-                          output_hash=data.get("output", ""))
+            return Result(
+                combo,
+                True,
+                data["python"],
+                times[0],
+                warm,
+                data.get("versions", {}),
+                output_hash=data.get("output", ""),
+            )
     tail = (stderr.strip().splitlines() or ["(no output)"])[-3:]
     return Result(combo, False, error=f"exit {returncode}: " + " | ".join(tail))
 
@@ -198,7 +207,9 @@ def format_results(results: list[Result]) -> str:
     out = []
     if good:
         fastest = good[0].warm
-        out.append(f"{'#':>2}  {'python':<9} {'variant':<22} {'warm (median)':>14} {'cold':>9} {'vs best':>8}  packages")
+        out.append(
+            f"{'#':>2}  {'python':<9} {'variant':<22} {'warm (median)':>14} {'cold':>9} {'vs best':>8}  packages"
+        )
         for i, r in enumerate(good, 1):
             pk = ", ".join(f"{k}=={v}" for k, v in r.versions.items()) or "-"
             out.append(

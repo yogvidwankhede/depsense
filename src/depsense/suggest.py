@@ -28,13 +28,25 @@ from .resolve import Requirements, normalize
 
 # read_csv options the pyarrow engine doesn't support.
 _PYARROW_UNSUPPORTED = {
-    "chunksize", "iterator", "nrows", "skipfooter", "low_memory", "converters", "memory_map",
-    "float_precision", "thousands", "comment", "dialect", "quoting", "lineterminator", "skip_blank_lines",
+    "chunksize",
+    "iterator",
+    "nrows",
+    "skipfooter",
+    "low_memory",
+    "converters",
+    "memory_map",
+    "float_precision",
+    "thousands",
+    "comment",
+    "dialect",
+    "quoting",
+    "lineterminator",
+    "skip_blank_lines",
 }
 
 JSON_SHIM_NAME = "_depsense_json_shim"
 # orjson behind the json module's API, for benchmarking only.
-JSON_SHIM_SOURCE = '''
+JSON_SHIM_SOURCE = """
 import json as _json
 import orjson as _orjson
 
@@ -66,7 +78,7 @@ def load(fp, **kw):
 
 def __getattr__(name):
     return getattr(_json, name)
-'''
+"""
 
 
 @dataclass
@@ -104,8 +116,12 @@ def _insert_top(tree: ast.Module, stmts: list[ast.stmt]) -> None:
     """Insert after the docstring and any ``from __future__`` imports."""
     i = 0
     body = tree.body
-    if body and isinstance(body[0], ast.Expr) and isinstance(getattr(body[0], "value", None), ast.Constant) \
-            and isinstance(body[0].value.value, str):
+    if (
+        body
+        and isinstance(body[0], ast.Expr)
+        and isinstance(getattr(body[0], "value", None), ast.Constant)
+        and isinstance(body[0].value.value, str)
+    ):
         i = 1
     while i < len(body) and isinstance(body[i], ast.ImportFrom) and body[i].module == "__future__":
         i += 1
@@ -113,6 +129,7 @@ def _insert_top(tree: ast.Module, stmts: list[ast.stmt]) -> None:
 
 
 # ---------------- rewrites ----------------
+
 
 def _rewrite_json(tree: ast.Module, a: Analysis) -> tuple[ast.Module, dict[str, str]]:
     tree = copy.deepcopy(tree)
@@ -139,108 +156,160 @@ def _rewrite_uvloop(tree: ast.Module, a: Analysis) -> tuple[ast.Module, dict[str
 def _rewrite_read_csv(tree: ast.Module, a: Analysis) -> tuple[ast.Module, dict[str, str]]:
     tree = copy.deepcopy(tree)
     for node in ast.walk(tree):
-        if isinstance(node, ast.Call) and _resolved(node.func, a.aliases) == "pandas.read_csv":
-            if not any(k.arg == "engine" for k in node.keywords):
-                node.keywords.append(ast.keyword("engine", ast.Constant("pyarrow")))
+        if (
+            isinstance(node, ast.Call)
+            and _resolved(node.func, a.aliases) == "pandas.read_csv"
+            and not any(k.arg == "engine" for k in node.keywords)
+        ):
+            node.keywords.append(ast.keyword("engine", ast.Constant("pyarrow")))
     return tree, {}
 
 
 # ---------------- detection ----------------
+
 
 def find_suggestions(a: Analysis) -> list[Suggestion]:
     out: list[Suggestion] = []
 
     lines = _calls_to(a, "json.dumps", "json.loads", "json.dump", "json.load")
     if lines:
-        out.append(Suggestion(
-            "json-orjson", "Use orjson instead of json", lines,
-            "orjson is a Rust JSON library. It is usually several times faster than the stdlib "
-            "json module for both encoding and decoding, especially on large payloads.",
-            "small edit", ["orjson"],
-            caveat="orjson.dumps returns bytes (add .decode()), writes compact JSON without spaces, "
-                   "and only supports indent=2.",
-            rewrite=_rewrite_json,
-        ))
+        out.append(
+            Suggestion(
+                "json-orjson",
+                "Use orjson instead of json",
+                lines,
+                "orjson is a Rust JSON library. It is usually several times faster than the stdlib "
+                "json module for both encoding and decoding, especially on large payloads.",
+                "small edit",
+                ["orjson"],
+                caveat="orjson.dumps returns bytes (add .decode()), writes compact JSON without spaces, "
+                "and only supports indent=2.",
+                rewrite=_rewrite_json,
+            )
+        )
 
     lines = _calls_to(a, "asyncio.run")
     if lines:
-        out.append(Suggestion(
-            "asyncio-uvloop", "Run the event loop on uvloop", lines,
-            "uvloop replaces asyncio's event loop with one built on libuv. Network-heavy async code "
-            "often gets noticeably faster with no other changes.",
-            "drop-in", ["uvloop>=0.18"],
-            caveat="uvloop doesn't support Windows.",
-            rewrite=_rewrite_uvloop,
-        ))
+        out.append(
+            Suggestion(
+                "asyncio-uvloop",
+                "Run the event loop on uvloop",
+                lines,
+                "uvloop replaces asyncio's event loop with one built on libuv. Network-heavy async code "
+                "often gets noticeably faster with no other changes.",
+                "drop-in",
+                ["uvloop>=0.18"],
+                caveat="uvloop doesn't support Windows.",
+                rewrite=_rewrite_uvloop,
+            )
+        )
 
     csv_calls = [(kws, line) for p, kws, line in a.calls if p == "pandas.read_csv" and "engine" not in kws]
     if csv_calls:
         blocked = sorted({k for kws, _ in csv_calls for k in kws & _PYARROW_UNSUPPORTED})
-        out.append(Suggestion(
-            "read-csv-pyarrow", 'Read CSVs with engine="pyarrow"', sorted({ln for _, ln in csv_calls}),
-            "pandas can parse CSVs with Arrow's multithreaded reader instead of its own C parser. "
-            "On large files this is often much faster.",
-            "drop-in", ["pyarrow"],
-            caveat=("needs pandas>=1.4. Not usable here as-is: the pyarrow engine doesn't support "
-                    f"{', '.join(blocked)}." if blocked else "needs pandas>=1.4. A few read_csv options "
-                    "aren't supported by the pyarrow engine."),
-            rewrite=None if blocked else _rewrite_read_csv,
-        ))
+        out.append(
+            Suggestion(
+                "read-csv-pyarrow",
+                'Read CSVs with engine="pyarrow"',
+                sorted({ln for _, ln in csv_calls}),
+                "pandas can parse CSVs with Arrow's multithreaded reader instead of its own C parser. "
+                "On large files this is often much faster.",
+                "drop-in",
+                ["pyarrow"],
+                caveat=(
+                    "needs pandas>=1.4. Not usable here as-is: the pyarrow engine doesn't support "
+                    f"{', '.join(blocked)}."
+                    if blocked
+                    else "needs pandas>=1.4. A few read_csv options aren't supported by the pyarrow engine."
+                ),
+                rewrite=None if blocked else _rewrite_read_csv,
+            )
+        )
 
     if "pandas" in a.imports:
         lines = sorted({ln for name, ln in a.methods if name == "iterrows"})
         if lines:
-            out.append(Suggestion(
-                "pandas-iterrows", "Avoid DataFrame.iterrows()", lines,
-                "iterrows builds a Series for every row, which is slow. Use vectorized column "
-                "operations where possible, or itertuples() (rows become namedtuples, often 10x+ "
-                "faster). For heavy row-wise work, polars is worth a look.",
-                "small edit",
-            ))
+            out.append(
+                Suggestion(
+                    "pandas-iterrows",
+                    "Avoid DataFrame.iterrows()",
+                    lines,
+                    "iterrows builds a Series for every row, which is slow. Use vectorized column "
+                    "operations where possible, or itertuples() (rows become namedtuples, often 10x+ "
+                    "faster). For heavy row-wise work, polars is worth a look.",
+                    "small edit",
+                )
+            )
 
-    lines = sorted({ln for name, ln in a.loop_calls if name.startswith("requests.")
-                    and name.rsplit(".", 1)[-1] in {"get", "post", "put", "patch", "delete", "head", "request"}})
+    lines = sorted(
+        {
+            ln
+            for name, ln in a.loop_calls
+            if name.startswith("requests.")
+            and name.rsplit(".", 1)[-1] in {"get", "post", "put", "patch", "delete", "head", "request"}
+        }
+    )
     if lines:
-        out.append(Suggestion(
-            "requests-session", "Reuse one requests.Session() in loops", lines,
-            "Each requests.get() opens a new connection. A Session keeps connections alive, which "
-            "saves a TCP/TLS handshake per request to the same host.",
-            "small edit",
-        ))
+        out.append(
+            Suggestion(
+                "requests-session",
+                "Reuse one requests.Session() in loops",
+                lines,
+                "Each requests.get() opens a new connection. A Session keeps connections alive, which "
+                "saves a TCP/TLS handshake per request to the same host.",
+                "small edit",
+            )
+        )
 
     if a.loop_pop0:
-        out.append(Suggestion(
-            "deque-popleft", "Use collections.deque for queues", sorted(set(a.loop_pop0)),
-            "list.pop(0) shifts every remaining element, so a loop of them is O(n^2). "
-            "deque.popleft() is O(1).",
-            "small edit",
-        ))
+        out.append(
+            Suggestion(
+                "deque-popleft",
+                "Use collections.deque for queues",
+                sorted(set(a.loop_pop0)),
+                "list.pop(0) shifts every remaining element, so a loop of them is O(n^2). deque.popleft() is O(1).",
+                "small edit",
+            )
+        )
 
     if a.loop_str_concat:
-        out.append(Suggestion(
-            "str-join", "Build strings with ''.join()", sorted(set(a.loop_str_concat)),
-            "Growing a string with += in a loop can copy it every time. Collect the parts in a "
-            "list and ''.join() them once.",
-            "small edit",
-        ))
+        out.append(
+            Suggestion(
+                "str-join",
+                "Build strings with ''.join()",
+                sorted(set(a.loop_str_concat)),
+                "Growing a string with += in a loop can copy it every time. Collect the parts in a "
+                "list and ''.join() them once.",
+                "small edit",
+            )
+        )
 
     lines = _calls_to(a, "difflib.SequenceMatcher", "difflib.get_close_matches")
     if lines:
-        out.append(Suggestion(
-            "difflib-rapidfuzz", "Use rapidfuzz for fuzzy matching", lines,
-            "rapidfuzz implements string similarity in C++ and is typically far faster than difflib.",
-            "rewrite", ["rapidfuzz"],
-            caveat="scores aren't identical to difflib's ratio(), so check thresholds.",
-        ))
+        out.append(
+            Suggestion(
+                "difflib-rapidfuzz",
+                "Use rapidfuzz for fuzzy matching",
+                lines,
+                "rapidfuzz implements string similarity in C++ and is typically far faster than difflib.",
+                "rewrite",
+                ["rapidfuzz"],
+                caveat="scores aren't identical to difflib's ratio(), so check thresholds.",
+            )
+        )
 
     lines = _calls_to(a, "numpy.vectorize")
     if lines:
-        out.append(Suggestion(
-            "numpy-vectorize", "np.vectorize is a Python loop", lines,
-            "np.vectorize is for convenience, not speed: it calls your function once per element. "
-            "Rewrite with array operations (np.where, broadcasting) to get real numpy speed.",
-            "rewrite",
-        ))
+        out.append(
+            Suggestion(
+                "numpy-vectorize",
+                "np.vectorize is a Python loop",
+                lines,
+                "np.vectorize is for convenience, not speed: it calls your function once per element. "
+                "Rewrite with array operations (np.where, broadcasting) to get real numpy speed.",
+                "rewrite",
+            )
+        )
 
     return out
 
@@ -266,6 +335,7 @@ def build_variant(source_path: Path, tree: ast.Module, a: Analysis, s: Suggestio
 
 
 # ---------------- verification ----------------
+
 
 @dataclass
 class Verified:

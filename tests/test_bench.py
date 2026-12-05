@@ -46,8 +46,9 @@ class FakeClient(PyPIClient):
 
 
 def test_split_installable_skips_wheel_less_combos():
-    data = {"numpy": [{"filename": "numpy-1.26.4-cp312-cp312-win_amd64.whl", "requires-python": ">=3.9",
-                       "yanked": False}]}
+    data = {
+        "numpy": [{"filename": "numpy-1.26.4-cp312-cp312-win_amd64.whl", "requires-python": ">=3.9", "yanked": False}]
+    }
     combos = [bench.Combo(py, ["numpy==1.26.4"], "x") for py in ("3.8", "3.12", "3.13")]
     ok, skipped = bench.split_installable(combos, FakeClient(data))
     assert [c.python for c in ok] == ["3.12"]
@@ -57,6 +58,7 @@ def test_split_installable_skips_wheel_less_combos():
 
 def fake_runner(timings):
     """Pretend each Python version takes a fixed time."""
+
     def run(cmd, timeout):
         py = cmd[cmd.index("--python") + 1]
         if py == "3.9":
@@ -64,6 +66,7 @@ def fake_runner(timings):
         t = timings[py]
         payload = {"python": py + ".1", "times": [t * 3, t, t * 1.1, t * 0.9], "versions": {"numpy": "2.0.0"}}
         return 0, "script noise\n" + bench.MARKER + json.dumps(payload), ""
+
     return run
 
 

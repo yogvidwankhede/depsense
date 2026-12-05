@@ -12,10 +12,10 @@ from pathlib import Path
 from packaging.version import Version
 
 from .analyzer import Analysis, analyze_source
+from .knowledge import IMPORT_TO_PACKAGE, NEW_STDLIB, PYTHON, PYTHON_CAPS, REMOVED_STDLIB, REMOVED_STDLIB_NOTES, RULES
 from .pypi import PyPIClient, PyPIError
-from .knowledge import IMPORT_TO_PACKAGE, PYTHON, PYTHON_CAPS, REMOVED_STDLIB, REMOVED_STDLIB_NOTES, RULES
 
-_STDLIB = set(sys.stdlib_module_names) | {"__future__"}
+_STDLIB = set(sys.stdlib_module_names) | NEW_STDLIB | {"__future__"}
 
 
 def normalize(name: str) -> str:

@@ -147,8 +147,11 @@ class _Visitor(ast.NodeVisitor):
             and (
                 (isinstance(node.value, ast.Constant) and isinstance(node.value.value, str))
                 or isinstance(node.value, ast.JoinedStr)
-                or (isinstance(node.value, ast.Call) and isinstance(node.value.func, ast.Name)
-                    and node.value.func.id == "str")
+                or (
+                    isinstance(node.value, ast.Call)
+                    and isinstance(node.value.func, ast.Name)
+                    and node.value.func.id == "str"
+                )
             )
         ):
             self.r.loop_str_concat.append(node.lineno)
