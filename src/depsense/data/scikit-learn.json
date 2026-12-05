@@ -2272,59 +2272,7 @@
 12,
 12
 ],
-"sklearn.base.AttrsDict.clear": [
-12,
-12
-],
-"sklearn.base.AttrsDict.copy": [
-12,
-12
-],
-"sklearn.base.AttrsDict.fromkeys": [
-12,
-12
-],
-"sklearn.base.AttrsDict.get": [
-12,
-12
-],
-"sklearn.base.AttrsDict.items": [
-12,
-12
-],
-"sklearn.base.AttrsDict.keys": [
-12,
-12
-],
-"sklearn.base.AttrsDict.pop": [
-12,
-12
-],
-"sklearn.base.AttrsDict.popitem": [
-12,
-12
-],
-"sklearn.base.AttrsDict.setdefault": [
-12,
-12
-],
-"sklearn.base.AttrsDict.update": [
-12,
-12
-],
-"sklearn.base.AttrsDict.values": [
-12,
-12
-],
-"sklearn.base.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.base.ClassNamePrefixFeaturesOutMixin": [
-5,
-12
-],
-"sklearn.base.ClassNamePrefixFeaturesOutMixin.get_feature_names_out": [
 5,
 12
 ],
@@ -2332,31 +2280,7 @@
 9,
 12
 ],
-"sklearn.base.ClassifierTags.multi_class": [
-9,
-12
-],
-"sklearn.base.ClassifierTags.multi_label": [
-9,
-12
-],
-"sklearn.base.ClassifierTags.poor_score": [
-9,
-12
-],
 "sklearn.base.InconsistentVersionWarning": [
-6,
-12
-],
-"sklearn.base.InconsistentVersionWarning.add_note": [
-6,
-12
-],
-"sklearn.base.InconsistentVersionWarning.args": [
-6,
-12
-],
-"sklearn.base.InconsistentVersionWarning.with_traceback": [
 6,
 12
 ],
@@ -2364,63 +2288,11 @@
 5,
 12
 ],
-"sklearn.base.OneToOneFeatureMixin.get_feature_names_out": [
-5,
-12
-],
 "sklearn.base.ParamsDict": [
 10,
 12
 ],
-"sklearn.base.ParamsDict.clear": [
-10,
-12
-],
-"sklearn.base.ParamsDict.copy": [
-10,
-12
-],
-"sklearn.base.ParamsDict.fromkeys": [
-10,
-12
-],
-"sklearn.base.ParamsDict.get": [
-10,
-12
-],
-"sklearn.base.ParamsDict.items": [
-10,
-12
-],
-"sklearn.base.ParamsDict.keys": [
-10,
-12
-],
-"sklearn.base.ParamsDict.pop": [
-10,
-12
-],
-"sklearn.base.ParamsDict.popitem": [
-10,
-12
-],
-"sklearn.base.ParamsDict.setdefault": [
-10,
-12
-],
-"sklearn.base.ParamsDict.update": [
-10,
-12
-],
-"sklearn.base.ParamsDict.values": [
-10,
-12
-],
 "sklearn.base.RegressorTags": [
-9,
-12
-],
-"sklearn.base.RegressorTags.poor_score": [
 9,
 12
 ],
@@ -2432,83 +2304,11 @@
 9,
 12
 ],
-"sklearn.base.Tags.array_api_support": [
-9,
-12
-],
-"sklearn.base.Tags.classifier_tags": [
-9,
-12
-],
-"sklearn.base.Tags.estimator_type": [
-9,
-12
-],
-"sklearn.base.Tags.input_tags": [
-9,
-12
-],
-"sklearn.base.Tags.no_validation": [
-9,
-12
-],
-"sklearn.base.Tags.non_deterministic": [
-9,
-12
-],
-"sklearn.base.Tags.regressor_tags": [
-9,
-12
-],
-"sklearn.base.Tags.requires_fit": [
-9,
-12
-],
-"sklearn.base.Tags.target_tags": [
-9,
-12
-],
-"sklearn.base.Tags.transformer_tags": [
-9,
-12
-],
 "sklearn.base.TargetTags": [
 9,
 12
 ],
-"sklearn.base.TargetTags.multi_output": [
-9,
-12
-],
-"sklearn.base.TargetTags.one_d_labels": [
-9,
-12
-],
-"sklearn.base.TargetTags.positive_only": [
-9,
-12
-],
-"sklearn.base.TargetTags.required": [
-9,
-12
-],
-"sklearn.base.TargetTags.single_output": [
-9,
-12
-],
-"sklearn.base.TargetTags.two_d_labels": [
-9,
-12
-],
-"sklearn.base.TransformerMixin.set_output": [
-5,
-12
-],
 "sklearn.base.TransformerTags": [
-9,
-12
-],
-"sklearn.base.TransformerTags.preserves_dtype": [
 9,
 12
 ],
@@ -2560,83 +2360,11 @@
 5,
 12
 ],
-"sklearn.calibration.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.calibration.Bunch": [
 6,
 11
 ],
-"sklearn.calibration.Bunch.clear": [
-6,
-11
-],
-"sklearn.calibration.Bunch.copy": [
-6,
-11
-],
-"sklearn.calibration.Bunch.fromkeys": [
-6,
-11
-],
-"sklearn.calibration.Bunch.get": [
-6,
-11
-],
-"sklearn.calibration.Bunch.items": [
-6,
-11
-],
-"sklearn.calibration.Bunch.keys": [
-6,
-11
-],
-"sklearn.calibration.Bunch.pop": [
-6,
-11
-],
-"sklearn.calibration.Bunch.popitem": [
-6,
-11
-],
-"sklearn.calibration.Bunch.setdefault": [
-6,
-11
-],
-"sklearn.calibration.Bunch.update": [
-6,
-11
-],
-"sklearn.calibration.Bunch.values": [
-6,
-11
-],
-"sklearn.calibration.CalibratedClassifierCV.get_metadata_routing": [
-6,
-12
-],
-"sklearn.calibration.CalibratedClassifierCV.set_fit_request": [
-6,
-12
-],
-"sklearn.calibration.CalibratedClassifierCV.set_score_request": [
-6,
-12
-],
 "sklearn.calibration.CalibrationDisplay": [
-3,
-12
-],
-"sklearn.calibration.CalibrationDisplay.from_estimator": [
-3,
-12
-],
-"sklearn.calibration.CalibrationDisplay.from_predictions": [
-3,
-12
-],
-"sklearn.calibration.CalibrationDisplay.plot": [
 3,
 12
 ],
@@ -2644,67 +2372,7 @@
 9,
 12
 ],
-"sklearn.calibration.FrozenEstimator.fit": [
-9,
-12
-],
-"sklearn.calibration.FrozenEstimator.get_metadata_routing": [
-9,
-12
-],
-"sklearn.calibration.FrozenEstimator.get_params": [
-9,
-12
-],
-"sklearn.calibration.FrozenEstimator.set_params": [
-9,
-12
-],
 "sklearn.calibration.HalfBinomialLoss": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.constant_to_optimal_zero": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.differentiable": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.fit_intercept_only": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.gradient": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.gradient_hessian": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.in_y_pred_range": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.in_y_true_range": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.init_gradient_and_hessian": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.is_multiclass": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.loss": [
-7,
-12
-],
-"sklearn.calibration.HalfBinomialLoss.loss_gradient": [
 7,
 12
 ],
@@ -2712,59 +2380,7 @@
 7,
 11
 ],
-"sklearn.calibration.HalfBinomialLoss.predict_proba": [
-7,
-12
-],
 "sklearn.calibration.HalfMultinomialLoss": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.constant_to_optimal_zero": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.differentiable": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.fit_intercept_only": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.gradient": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.gradient_hessian": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.gradient_proba": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.in_y_pred_range": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.in_y_true_range": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.init_gradient_and_hessian": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.is_multiclass": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.loss": [
-11,
-12
-],
-"sklearn.calibration.HalfMultinomialLoss.loss_gradient": [
 11,
 12
 ],
@@ -2772,71 +2388,11 @@
 11,
 11
 ],
-"sklearn.calibration.HalfMultinomialLoss.predict_proba": [
-11,
-12
-],
 "sklearn.calibration.HalfMultinomialLossArrayAPI": [
 12,
 12
 ],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.constant_to_optimal_zero": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.differentiable": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.fit_intercept_only": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.gradient": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.gradient_hessian": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.gradient_proba": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.in_y_pred_range": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.in_y_true_range": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.init_gradient_and_hessian": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.is_multiclass": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.loss": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.loss_gradient": [
-12,
-12
-],
-"sklearn.calibration.HalfMultinomialLossArrayAPI.predict_proba": [
-12,
-12
-],
 "sklearn.calibration.HasMethods": [
-5,
-12
-],
-"sklearn.calibration.HasMethods.is_satisfied_by": [
 5,
 12
 ],
@@ -2848,33 +2404,9 @@
 6,
 12
 ],
-"sklearn.calibration.Interval.is_satisfied_by": [
-6,
-12
-],
-"sklearn.calibration.IsotonicRegression.get_feature_names_out": [
-4,
-12
-],
-"sklearn.calibration.IsotonicRegression.get_metadata_routing": [
-6,
-12
-],
-"sklearn.calibration.IsotonicRegression.set_fit_request": [
-6,
-12
-],
-"sklearn.calibration.IsotonicRegression.set_output": [
-5,
-12
-],
 "sklearn.calibration.IsotonicRegression.set_predict_request": [
 6,
 8
-],
-"sklearn.calibration.IsotonicRegression.set_score_request": [
-6,
-12
 ],
 "sklearn.calibration.IsotonicRegression.set_transform_request": [
 6,
@@ -2884,75 +2416,11 @@
 0,
 1
 ],
-"sklearn.calibration.LabelBinarizer.fit": [
-0,
-1
-],
-"sklearn.calibration.LabelBinarizer.fit_transform": [
-0,
-1
-],
-"sklearn.calibration.LabelBinarizer.get_params": [
-0,
-1
-],
-"sklearn.calibration.LabelBinarizer.inverse_transform": [
-0,
-1
-],
-"sklearn.calibration.LabelBinarizer.set_params": [
-0,
-1
-],
-"sklearn.calibration.LabelBinarizer.transform": [
-0,
-1
-],
-"sklearn.calibration.LabelEncoder.get_metadata_routing": [
-6,
-12
-],
-"sklearn.calibration.LabelEncoder.set_output": [
-5,
-12
-],
 "sklearn.calibration.LeaveOneOut": [
 8,
 12
 ],
-"sklearn.calibration.LeaveOneOut.get_metadata_routing": [
-8,
-12
-],
-"sklearn.calibration.LeaveOneOut.get_n_splits": [
-8,
-12
-],
-"sklearn.calibration.LeaveOneOut.split": [
-8,
-12
-],
-"sklearn.calibration.LinearSVC.get_metadata_routing": [
-6,
-12
-],
-"sklearn.calibration.LinearSVC.set_fit_request": [
-6,
-12
-],
-"sklearn.calibration.LinearSVC.set_score_request": [
-6,
-12
-],
 "sklearn.calibration.MetadataRouter": [
-6,
-12
-],
-"sklearn.calibration.MetadataRouter.add": [
-6,
-12
-],
-"sklearn.calibration.MetadataRouter.add_self_request": [
 6,
 12
 ],
@@ -2960,19 +2428,7 @@
 7,
 12
 ],
-"sklearn.calibration.MetadataRouter.route_params": [
-6,
-12
-],
-"sklearn.calibration.MetadataRouter.validate_metadata": [
-6,
-12
-],
 "sklearn.calibration.MethodMapping": [
-6,
-12
-],
-"sklearn.calibration.MethodMapping.add": [
 6,
 12
 ],
@@ -3020,79 +2476,11 @@
 2,
 2
 ],
-"sklearn.calibration.Pipeline.classes_": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.decision_function": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.fit": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.fit_predict": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.fit_transform": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.get_params": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.inverse_transform": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.n_features_in_": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.named_steps": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.predict": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.predict_log_proba": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.predict_proba": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.score": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.score_samples": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.set_params": [
-2,
-2
-],
-"sklearn.calibration.Pipeline.transform": [
-2,
-2
-],
 "sklearn.calibration.Real": [
 6,
 12
 ],
 "sklearn.calibration.StrOptions": [
-5,
-12
-],
-"sklearn.calibration.StrOptions.is_satisfied_by": [
 5,
 12
 ],
@@ -3176,14 +2564,6 @@
 12,
 12
 ],
-"sklearn.cluster.AffinityPropagation.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.AgglomerativeClustering.get_metadata_routing": [
-6,
-12
-],
 "sklearn.cluster.AgglomerativeClustering.n_components_": [
 0,
 0
@@ -3192,67 +2572,11 @@
 3,
 4
 ],
-"sklearn.cluster.Birch.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cluster.Birch.get_metadata_routing": [
-6,
-12
-],
 "sklearn.cluster.Birch.partial_fit_": [
 3,
 4
 ],
-"sklearn.cluster.Birch.set_output": [
-5,
-12
-],
 "sklearn.cluster.BisectingKMeans": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.fit": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.fit_predict": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.fit_transform": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.BisectingKMeans.get_params": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.predict": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.score": [
-4,
-12
-],
-"sklearn.cluster.BisectingKMeans.set_fit_request": [
-6,
-12
-],
-"sklearn.cluster.BisectingKMeans.set_output": [
-5,
-12
-],
-"sklearn.cluster.BisectingKMeans.set_params": [
 4,
 12
 ],
@@ -3260,105 +2584,21 @@
 6,
 7
 ],
-"sklearn.cluster.BisectingKMeans.set_score_request": [
-6,
-12
-],
-"sklearn.cluster.BisectingKMeans.transform": [
-4,
-12
-],
-"sklearn.cluster.DBSCAN.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.DBSCAN.set_fit_request": [
-6,
-12
-],
-"sklearn.cluster.FeatureAgglomeration.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cluster.FeatureAgglomeration.get_metadata_routing": [
-6,
-12
-],
 "sklearn.cluster.FeatureAgglomeration.n_components_": [
 0,
 0
 ],
-"sklearn.cluster.FeatureAgglomeration.set_output": [
-5,
-12
-],
 "sklearn.cluster.HDBSCAN": [
 6,
-12
-],
-"sklearn.cluster.HDBSCAN.dbscan_clustering": [
-6,
-12
-],
-"sklearn.cluster.HDBSCAN.fit": [
-6,
-12
-],
-"sklearn.cluster.HDBSCAN.fit_predict": [
-6,
-12
-],
-"sklearn.cluster.HDBSCAN.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.HDBSCAN.get_params": [
-6,
-12
-],
-"sklearn.cluster.HDBSCAN.set_params": [
-6,
-12
-],
-"sklearn.cluster.KMeans.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cluster.KMeans.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.KMeans.set_fit_request": [
-6,
-12
-],
-"sklearn.cluster.KMeans.set_output": [
-5,
 12
 ],
 "sklearn.cluster.KMeans.set_predict_request": [
 6,
 7
 ],
-"sklearn.cluster.KMeans.set_score_request": [
-6,
-12
-],
-"sklearn.cluster.MeanShift.get_metadata_routing": [
-6,
-12
-],
 "sklearn.cluster.MiniBatchKMeans.counts_": [
 2,
 3
-],
-"sklearn.cluster.MiniBatchKMeans.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cluster.MiniBatchKMeans.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.cluster.MiniBatchKMeans.init_size_": [
 2,
@@ -3368,14 +2608,6 @@
 2,
 3
 ],
-"sklearn.cluster.MiniBatchKMeans.set_fit_request": [
-6,
-12
-],
-"sklearn.cluster.MiniBatchKMeans.set_output": [
-5,
-12
-],
 "sklearn.cluster.MiniBatchKMeans.set_partial_fit_request": [
 6,
 12
@@ -3383,26 +2615,6 @@
 "sklearn.cluster.MiniBatchKMeans.set_predict_request": [
 6,
 7
-],
-"sklearn.cluster.MiniBatchKMeans.set_score_request": [
-6,
-12
-],
-"sklearn.cluster.OPTICS.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.SpectralBiclustering.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.SpectralClustering.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cluster.SpectralCoclustering.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.cluster.kmeans_plusplus": [
 2,
@@ -3412,49 +2624,17 @@
 0,
 4
 ],
-"sklearn.compose.ColumnTransformer.get_feature_names_out": [
-3,
-12
-],
-"sklearn.compose.ColumnTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.compose.ColumnTransformer.set_output": [
-5,
-12
-],
-"sklearn.compose.TransformedTargetRegressor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.compose.TransformedTargetRegressor.n_features_in_": [
 1,
-12
-],
-"sklearn.compose.TransformedTargetRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.covariance.EllipticEnvelope.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.covariance.EllipticEnvelope.set_score_request": [
 6,
 8
 ],
-"sklearn.covariance.EmpiricalCovariance.get_metadata_routing": [
-6,
-12
-],
 "sklearn.covariance.EmpiricalCovariance.set_score_request": [
 6,
 8
-],
-"sklearn.covariance.GraphicalLasso.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.covariance.GraphicalLasso.set_score_request": [
 6,
@@ -3464,10 +2644,6 @@
 2,
 3
 ],
-"sklearn.covariance.GraphicalLassoCV.get_metadata_routing": [
-6,
-12
-],
 "sklearn.covariance.GraphicalLassoCV.grid_scores_": [
 2,
 3
@@ -3476,33 +2652,17 @@
 6,
 8
 ],
-"sklearn.covariance.LedoitWolf.get_metadata_routing": [
-6,
-12
-],
 "sklearn.covariance.LedoitWolf.set_score_request": [
 6,
 8
-],
-"sklearn.covariance.MinCovDet.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.covariance.MinCovDet.set_score_request": [
 6,
 8
 ],
-"sklearn.covariance.OAS.get_metadata_routing": [
-6,
-12
-],
 "sklearn.covariance.OAS.set_score_request": [
 6,
 8
-],
-"sklearn.covariance.ShrunkCovariance.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.covariance.ShrunkCovariance.set_score_request": [
 6,
@@ -3512,14 +2672,6 @@
 4,
 5
 ],
-"sklearn.cross_decomposition.CCA.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cross_decomposition.CCA.get_metadata_routing": [
-6,
-12
-],
 "sklearn.cross_decomposition.CCA.norm_y_weights": [
 2,
 3
@@ -3528,15 +2680,7 @@
 5,
 12
 ],
-"sklearn.cross_decomposition.CCA.set_output": [
-5,
-12
-],
 "sklearn.cross_decomposition.CCA.set_predict_request": [
-6,
-12
-],
-"sklearn.cross_decomposition.CCA.set_score_request": [
 6,
 12
 ],
@@ -3572,14 +2716,6 @@
 4,
 5
 ],
-"sklearn.cross_decomposition.PLSCanonical.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cross_decomposition.PLSCanonical.get_metadata_routing": [
-6,
-12
-],
 "sklearn.cross_decomposition.PLSCanonical.norm_y_weights": [
 2,
 3
@@ -3588,15 +2724,7 @@
 5,
 12
 ],
-"sklearn.cross_decomposition.PLSCanonical.set_output": [
-5,
-12
-],
 "sklearn.cross_decomposition.PLSCanonical.set_predict_request": [
-6,
-12
-],
-"sklearn.cross_decomposition.PLSCanonical.set_score_request": [
 6,
 12
 ],
@@ -3632,14 +2760,6 @@
 4,
 5
 ],
-"sklearn.cross_decomposition.PLSRegression.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cross_decomposition.PLSRegression.get_metadata_routing": [
-6,
-12
-],
 "sklearn.cross_decomposition.PLSRegression.norm_y_weights": [
 2,
 3
@@ -3648,15 +2768,7 @@
 5,
 12
 ],
-"sklearn.cross_decomposition.PLSRegression.set_output": [
-5,
-12
-],
 "sklearn.cross_decomposition.PLSRegression.set_predict_request": [
-6,
-12
-],
-"sklearn.cross_decomposition.PLSRegression.set_score_request": [
 6,
 12
 ],
@@ -3687,18 +2799,6 @@
 "sklearn.cross_decomposition.PLSRegression.y_std_": [
 2,
 3
-],
-"sklearn.cross_decomposition.PLSSVD.get_feature_names_out": [
-4,
-12
-],
-"sklearn.cross_decomposition.PLSSVD.get_metadata_routing": [
-6,
-12
-],
-"sklearn.cross_decomposition.PLSSVD.set_output": [
-5,
-12
 ],
 "sklearn.cross_decomposition.PLSSVD.x_mean_": [
 2,
@@ -3732,64 +2832,16 @@
 0,
 4
 ],
-"sklearn.decomposition.DictionaryLearning.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.DictionaryLearning.get_metadata_routing": [
-6,
-12
-],
 "sklearn.decomposition.DictionaryLearning.inverse_transform": [
 10,
-12
-],
-"sklearn.decomposition.DictionaryLearning.set_output": [
-5,
-12
-],
-"sklearn.decomposition.FactorAnalysis.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.FactorAnalysis.get_metadata_routing": [
-6,
-12
-],
-"sklearn.decomposition.FactorAnalysis.set_output": [
-5,
-12
-],
-"sklearn.decomposition.FastICA.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.FastICA.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.decomposition.FastICA.set_inverse_transform_request": [
 6,
 12
 ],
-"sklearn.decomposition.FastICA.set_output": [
-5,
-12
-],
 "sklearn.decomposition.FastICA.set_transform_request": [
 6,
-12
-],
-"sklearn.decomposition.IncrementalPCA.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.IncrementalPCA.get_metadata_routing": [
-6,
-12
-],
-"sklearn.decomposition.IncrementalPCA.set_output": [
-5,
 12
 ],
 "sklearn.decomposition.IncrementalPCA.set_partial_fit_request": [
@@ -3800,44 +2852,12 @@
 3,
 4
 ],
-"sklearn.decomposition.KernelPCA.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.KernelPCA.get_metadata_routing": [
-6,
-12
-],
 "sklearn.decomposition.KernelPCA.lambdas_": [
 3,
 4
 ],
-"sklearn.decomposition.KernelPCA.set_output": [
-5,
-12
-],
-"sklearn.decomposition.LatentDirichletAllocation.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.LatentDirichletAllocation.get_metadata_routing": [
-6,
-12
-],
-"sklearn.decomposition.LatentDirichletAllocation.set_output": [
-5,
-12
-],
 "sklearn.decomposition.LatentDirichletAllocation.set_transform_request": [
 9,
-12
-],
-"sklearn.decomposition.MiniBatchDictionaryLearning.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchDictionaryLearning.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.decomposition.MiniBatchDictionaryLearning.inner_stats_": [
@@ -3856,109 +2876,21 @@
 4,
 5
 ],
-"sklearn.decomposition.MiniBatchDictionaryLearning.set_output": [
-5,
-12
-],
 "sklearn.decomposition.MiniBatchNMF": [
 4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.fit": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.fit_transform": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.get_metadata_routing": [
-6,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.get_params": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.inverse_transform": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.partial_fit": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.set_output": [
-5,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.set_params": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchNMF.transform": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchSparsePCA.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.MiniBatchSparsePCA.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.decomposition.MiniBatchSparsePCA.inverse_transform": [
 5,
 12
 ],
-"sklearn.decomposition.MiniBatchSparsePCA.set_output": [
-5,
-12
-],
-"sklearn.decomposition.NMF.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.NMF.get_metadata_routing": [
-6,
-12
-],
-"sklearn.decomposition.NMF.set_output": [
-5,
-12
-],
-"sklearn.decomposition.PCA.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.PCA.get_metadata_routing": [
-6,
-12
-],
 "sklearn.decomposition.PCA.n_features_": [
 5,
 6
 ],
-"sklearn.decomposition.PCA.set_output": [
-5,
-12
-],
 "sklearn.decomposition.SparseCoder.components_": [
 2,
 3
-],
-"sklearn.decomposition.SparseCoder.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.SparseCoder.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.decomposition.SparseCoder.inverse_transform": [
 10,
@@ -3972,51 +2904,11 @@
 1,
 10
 ],
-"sklearn.decomposition.SparseCoder.set_output": [
-5,
-12
-],
-"sklearn.decomposition.SparsePCA.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.SparsePCA.get_metadata_routing": [
-6,
-12
-],
 "sklearn.decomposition.SparsePCA.inverse_transform": [
 5,
 12
 ],
-"sklearn.decomposition.SparsePCA.set_output": [
-5,
-12
-],
-"sklearn.decomposition.TruncatedSVD.get_feature_names_out": [
-4,
-12
-],
-"sklearn.decomposition.TruncatedSVD.get_metadata_routing": [
-6,
-12
-],
-"sklearn.decomposition.TruncatedSVD.set_output": [
-5,
-12
-],
-"sklearn.discriminant_analysis.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.discriminant_analysis.ChangedBehaviorWarning": [
-0,
-0
-],
-"sklearn.discriminant_analysis.ChangedBehaviorWarning.args": [
-0,
-0
-],
-"sklearn.discriminant_analysis.ChangedBehaviorWarning.with_traceback": [
 0,
 0
 ],
@@ -4024,35 +2916,11 @@
 5,
 12
 ],
-"sklearn.discriminant_analysis.ClassNamePrefixFeaturesOutMixin.get_feature_names_out": [
-5,
-12
-],
 "sklearn.discriminant_analysis.DiscriminantAnalysisPredictionMixin": [
 9,
 12
 ],
-"sklearn.discriminant_analysis.DiscriminantAnalysisPredictionMixin.decision_function": [
-9,
-12
-],
-"sklearn.discriminant_analysis.DiscriminantAnalysisPredictionMixin.predict": [
-9,
-12
-],
-"sklearn.discriminant_analysis.DiscriminantAnalysisPredictionMixin.predict_log_proba": [
-9,
-12
-],
-"sklearn.discriminant_analysis.DiscriminantAnalysisPredictionMixin.predict_proba": [
-9,
-12
-],
 "sklearn.discriminant_analysis.HasMethods": [
-5,
-12
-],
-"sklearn.discriminant_analysis.HasMethods.is_satisfied_by": [
 5,
 12
 ],
@@ -4064,60 +2932,16 @@
 5,
 12
 ],
-"sklearn.discriminant_analysis.Interval.is_satisfied_by": [
-5,
-12
-],
-"sklearn.discriminant_analysis.LinearDiscriminantAnalysis.get_feature_names_out": [
-4,
-12
-],
-"sklearn.discriminant_analysis.LinearDiscriminantAnalysis.get_metadata_routing": [
-6,
-12
-],
-"sklearn.discriminant_analysis.LinearDiscriminantAnalysis.set_output": [
-5,
-12
-],
-"sklearn.discriminant_analysis.LinearDiscriminantAnalysis.set_score_request": [
-6,
-12
-],
-"sklearn.discriminant_analysis.QuadraticDiscriminantAnalysis.get_metadata_routing": [
-6,
-12
-],
-"sklearn.discriminant_analysis.QuadraticDiscriminantAnalysis.set_score_request": [
-6,
-12
-],
 "sklearn.discriminant_analysis.Real": [
 4,
-12
-],
-"sklearn.discriminant_analysis.StandardScaler.get_feature_names_out": [
-3,
-12
-],
-"sklearn.discriminant_analysis.StandardScaler.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.discriminant_analysis.StandardScaler.set_callbacks": [
 12,
 12
 ],
-"sklearn.discriminant_analysis.StandardScaler.set_fit_request": [
-6,
-12
-],
 "sklearn.discriminant_analysis.StandardScaler.set_inverse_transform_request": [
 6,
-12
-],
-"sklearn.discriminant_analysis.StandardScaler.set_output": [
-5,
 12
 ],
 "sklearn.discriminant_analysis.StandardScaler.set_partial_fit_request": [
@@ -4129,14 +2953,6 @@
 12
 ],
 "sklearn.discriminant_analysis.StrOptions": [
-5,
-12
-],
-"sklearn.discriminant_analysis.StrOptions.is_satisfied_by": [
-5,
-12
-],
-"sklearn.discriminant_analysis.TransformerMixin.set_output": [
 5,
 12
 ],
@@ -4172,14 +2988,6 @@
 9,
 12
 ],
-"sklearn.dummy.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
-"sklearn.dummy.DummyClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.dummy.DummyClassifier.n_features_in_": [
 3,
 4
@@ -4187,18 +2995,6 @@
 "sklearn.dummy.DummyClassifier.outputs_2d_": [
 0,
 1
-],
-"sklearn.dummy.DummyClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.dummy.DummyClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.dummy.DummyRegressor.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.dummy.DummyRegressor.n_features_in_": [
 3,
@@ -4208,15 +3004,7 @@
 0,
 1
 ],
-"sklearn.dummy.DummyRegressor.set_fit_request": [
-6,
-12
-],
 "sklearn.dummy.DummyRegressor.set_predict_request": [
-6,
-12
-],
-"sklearn.dummy.DummyRegressor.set_score_request": [
 6,
 12
 ],
@@ -4228,19 +3016,11 @@
 5,
 12
 ],
-"sklearn.dummy.Interval.is_satisfied_by": [
-5,
-12
-],
 "sklearn.dummy.Real": [
 5,
 12
 ],
 "sklearn.dummy.StrOptions": [
-5,
-12
-],
-"sklearn.dummy.StrOptions.is_satisfied_by": [
 5,
 12
 ],
@@ -4252,81 +3032,29 @@
 5,
 6
 ],
-"sklearn.ensemble.AdaBoostClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.ensemble.AdaBoostClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.AdaBoostClassifier.set_score_request": [
-6,
-12
-],
 "sklearn.ensemble.AdaBoostRegressor.base_estimator_": [
 5,
 6
-],
-"sklearn.ensemble.AdaBoostRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.ensemble.AdaBoostRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.AdaBoostRegressor.set_score_request": [
-6,
-12
 ],
 "sklearn.ensemble.BaggingClassifier.base_estimator_": [
 5,
 6
 ],
-"sklearn.ensemble.BaggingClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.BaggingClassifier.n_features_": [
 3,
 4
-],
-"sklearn.ensemble.BaggingClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.BaggingClassifier.set_score_request": [
-6,
-12
 ],
 "sklearn.ensemble.BaggingRegressor.base_estimator_": [
 5,
 6
 ],
-"sklearn.ensemble.BaggingRegressor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.BaggingRegressor.n_features_": [
 3,
 4
 ],
-"sklearn.ensemble.BaggingRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.BaggingRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.ensemble.BaseEnsemble.base_estimator_": [
 5,
 6
-],
-"sklearn.ensemble.BaseEnsemble.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.ensemble.ExtraTreesClassifier.base_estimator_": [
 5,
@@ -4336,21 +3064,9 @@
 7,
 12
 ],
-"sklearn.ensemble.ExtraTreesClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.ExtraTreesClassifier.n_features_": [
 3,
 4
-],
-"sklearn.ensemble.ExtraTreesClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.ExtraTreesClassifier.set_score_request": [
-6,
-12
 ],
 "sklearn.ensemble.ExtraTreesRegressor.base_estimator_": [
 5,
@@ -4360,29 +3076,13 @@
 7,
 12
 ],
-"sklearn.ensemble.ExtraTreesRegressor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.ExtraTreesRegressor.n_features_": [
 3,
 4
 ],
-"sklearn.ensemble.ExtraTreesRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.ExtraTreesRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.ensemble.GradientBoostingClassifier.base_estimator_": [
 5,
 6
-],
-"sklearn.ensemble.GradientBoostingClassifier.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.ensemble.GradientBoostingClassifier.loss_": [
 4,
@@ -4392,21 +3092,9 @@
 3,
 4
 ],
-"sklearn.ensemble.GradientBoostingClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.GradientBoostingClassifier.set_score_request": [
-6,
-12
-],
 "sklearn.ensemble.GradientBoostingRegressor.base_estimator_": [
 5,
 6
-],
-"sklearn.ensemble.GradientBoostingRegressor.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.ensemble.GradientBoostingRegressor.loss_": [
 4,
@@ -4420,71 +3108,7 @@
 3,
 4
 ],
-"sklearn.ensemble.GradientBoostingRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.GradientBoostingRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.ensemble.HistGradientBoostingClassifier": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.decision_function": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.fit": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.get_params": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.n_iter_": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.predict": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.predict_proba": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.score": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.set_params": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.staged_decision_function": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.staged_predict": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingClassifier.staged_predict_proba": [
 3,
 12
 ],
@@ -4492,61 +3116,13 @@
 3,
 12
 ],
-"sklearn.ensemble.HistGradientBoostingRegressor.fit": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.get_params": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.n_iter_": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.predict": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.score": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.set_params": [
-3,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.ensemble.HistGradientBoostingRegressor.staged_predict": [
-3,
-12
-],
 "sklearn.ensemble.IsolationForest.base_estimator_": [
 5,
 6
 ],
-"sklearn.ensemble.IsolationForest.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.IsolationForest.n_features_": [
 3,
 4
-],
-"sklearn.ensemble.IsolationForest.set_fit_request": [
-6,
-12
 ],
 "sklearn.ensemble.RandomForestClassifier.base_estimator_": [
 5,
@@ -4556,21 +3132,9 @@
 7,
 12
 ],
-"sklearn.ensemble.RandomForestClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.RandomForestClassifier.n_features_": [
 3,
 4
-],
-"sklearn.ensemble.RandomForestClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.RandomForestClassifier.set_score_request": [
-6,
-12
 ],
 "sklearn.ensemble.RandomForestRegressor.base_estimator_": [
 5,
@@ -4580,21 +3144,9 @@
 7,
 12
 ],
-"sklearn.ensemble.RandomForestRegressor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.RandomForestRegressor.n_features_": [
 3,
 4
-],
-"sklearn.ensemble.RandomForestRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.RandomForestRegressor.set_score_request": [
-6,
-12
 ],
 "sklearn.ensemble.RandomTreesEmbedding.base_estimator_": [
 5,
@@ -4602,14 +3154,6 @@
 ],
 "sklearn.ensemble.RandomTreesEmbedding.estimators_samples_": [
 7,
-12
-],
-"sklearn.ensemble.RandomTreesEmbedding.get_feature_names_out": [
-4,
-12
-],
-"sklearn.ensemble.RandomTreesEmbedding.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.ensemble.RandomTreesEmbedding.n_features_": [
@@ -4620,22 +3164,6 @@
 5,
 12
 ],
-"sklearn.ensemble.RandomTreesEmbedding.set_fit_request": [
-6,
-12
-],
-"sklearn.ensemble.RandomTreesEmbedding.set_output": [
-5,
-12
-],
-"sklearn.ensemble.StackingClassifier.get_feature_names_out": [
-4,
-12
-],
-"sklearn.ensemble.StackingClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.StackingClassifier.n_features_in_": [
 1,
 12
@@ -4643,22 +3171,6 @@
 "sklearn.ensemble.StackingClassifier.set_fit_request": [
 6,
 9
-],
-"sklearn.ensemble.StackingClassifier.set_output": [
-5,
-12
-],
-"sklearn.ensemble.StackingClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.ensemble.StackingRegressor.get_feature_names_out": [
-4,
-12
-],
-"sklearn.ensemble.StackingRegressor.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.ensemble.StackingRegressor.n_features_in_": [
 1,
@@ -4668,22 +3180,6 @@
 6,
 9
 ],
-"sklearn.ensemble.StackingRegressor.set_output": [
-5,
-12
-],
-"sklearn.ensemble.StackingRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.ensemble.VotingClassifier.get_feature_names_out": [
-4,
-12
-],
-"sklearn.ensemble.VotingClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.ensemble.VotingClassifier.n_features_in_": [
 1,
 12
@@ -4691,22 +3187,6 @@
 "sklearn.ensemble.VotingClassifier.set_fit_request": [
 6,
 9
-],
-"sklearn.ensemble.VotingClassifier.set_output": [
-5,
-12
-],
-"sklearn.ensemble.VotingClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.ensemble.VotingRegressor.get_feature_names_out": [
-4,
-12
-],
-"sklearn.ensemble.VotingRegressor.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.ensemble.VotingRegressor.n_features_in_": [
 1,
@@ -4716,23 +3196,7 @@
 6,
 9
 ],
-"sklearn.ensemble.VotingRegressor.set_output": [
-5,
-12
-],
-"sklearn.ensemble.VotingRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.exceptions.ChangedBehaviorWarning": [
-0,
-3
-],
-"sklearn.exceptions.ChangedBehaviorWarning.args": [
-0,
-3
-],
-"sklearn.exceptions.ChangedBehaviorWarning.with_traceback": [
 0,
 3
 ],
@@ -4756,18 +3220,6 @@
 9,
 12
 ],
-"sklearn.exceptions.EstimatorCheckFailedWarning.add_note": [
-9,
-12
-],
-"sklearn.exceptions.EstimatorCheckFailedWarning.args": [
-9,
-12
-],
-"sklearn.exceptions.EstimatorCheckFailedWarning.with_traceback": [
-9,
-12
-],
 "sklearn.exceptions.FitFailedWarning.add_note": [
 4,
 12
@@ -4776,27 +3228,7 @@
 6,
 12
 ],
-"sklearn.exceptions.InconsistentVersionWarning.add_note": [
-6,
-12
-],
-"sklearn.exceptions.InconsistentVersionWarning.args": [
-6,
-12
-],
-"sklearn.exceptions.InconsistentVersionWarning.with_traceback": [
-6,
-12
-],
 "sklearn.exceptions.NonBLASDotWarning": [
-0,
-3
-],
-"sklearn.exceptions.NonBLASDotWarning.args": [
-0,
-3
-],
-"sklearn.exceptions.NonBLASDotWarning.with_traceback": [
 0,
 3
 ],
@@ -4828,18 +3260,6 @@
 6,
 12
 ],
-"sklearn.exceptions.UnsetMetadataPassedError.add_note": [
-6,
-12
-],
-"sklearn.exceptions.UnsetMetadataPassedError.args": [
-6,
-12
-],
-"sklearn.exceptions.UnsetMetadataPassedError.with_traceback": [
-6,
-12
-],
 "sklearn.exceptions.deprecated": [
 2,
 3
@@ -4848,65 +3268,13 @@
 0,
 4
 ],
-"sklearn.feature_extraction.DictVectorizer.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_extraction.DictVectorizer.get_metadata_routing": [
-6,
-12
-],
 "sklearn.feature_extraction.DictVectorizer.set_inverse_transform_request": [
 6,
 8
 ],
-"sklearn.feature_extraction.DictVectorizer.set_output": [
-5,
-12
-],
-"sklearn.feature_extraction.FeatureHasher.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_extraction.FeatureHasher.set_output": [
-5,
-12
-],
 "sklearn.feature_extraction.FeatureHasher.set_transform_request": [
 6,
 8
-],
-"sklearn.feature_selection.GenericUnivariateSelect.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.GenericUnivariateSelect.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.GenericUnivariateSelect.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.RFE.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.RFE.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.RFE.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.RFECV.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.RFECV.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.feature_selection.RFECV.grid_scores_": [
 3,
@@ -4916,168 +3284,16 @@
 6,
 8
 ],
-"sklearn.feature_selection.RFECV.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SelectFdr.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SelectFdr.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.SelectFdr.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SelectFpr.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SelectFpr.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.SelectFpr.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SelectFromModel.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SelectFromModel.get_metadata_routing": [
-6,
-12
-],
 "sklearn.feature_selection.SelectFromModel.n_features_in_": [
 1,
-12
-],
-"sklearn.feature_selection.SelectFromModel.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SelectFwe.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SelectFwe.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.SelectFwe.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SelectKBest.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SelectKBest.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.SelectKBest.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SelectPercentile.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SelectPercentile.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.SelectPercentile.set_output": [
-5,
 12
 ],
 "sklearn.feature_selection.SelectorMixin": [
 1,
 12
 ],
-"sklearn.feature_selection.SelectorMixin.fit_transform": [
-1,
-12
-],
-"sklearn.feature_selection.SelectorMixin.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SelectorMixin.get_support": [
-1,
-12
-],
-"sklearn.feature_selection.SelectorMixin.inverse_transform": [
-1,
-12
-],
-"sklearn.feature_selection.SelectorMixin.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SelectorMixin.transform": [
-1,
-12
-],
 "sklearn.feature_selection.SequentialFeatureSelector": [
 2,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.fit": [
-2,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.fit_transform": [
-2,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.get_params": [
-2,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.get_support": [
-2,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.inverse_transform": [
-2,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.set_output": [
-5,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.set_params": [
-2,
-12
-],
-"sklearn.feature_selection.SequentialFeatureSelector.transform": [
-2,
-12
-],
-"sklearn.feature_selection.VarianceThreshold.get_feature_names_out": [
-3,
-12
-],
-"sklearn.feature_selection.VarianceThreshold.get_metadata_routing": [
-6,
-12
-],
-"sklearn.feature_selection.VarianceThreshold.set_output": [
-5,
 12
 ],
 "sklearn.feature_selection.r_regression": [
@@ -5088,59 +3304,11 @@
 9,
 12
 ],
-"sklearn.gaussian_process.GaussianProcessClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.gaussian_process.GaussianProcessClassifier.latent_mean_and_variance": [
 10,
 12
 ],
-"sklearn.gaussian_process.GaussianProcessClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.gaussian_process.GaussianProcessRegressor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.gaussian_process.GaussianProcessRegressor.set_predict_request": [
-6,
-12
-],
-"sklearn.gaussian_process.GaussianProcessRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.impute.KNNImputer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.impute.KNNImputer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.impute.KNNImputer.set_output": [
-5,
-12
-],
-"sklearn.impute.MissingIndicator.get_feature_names_out": [
-4,
-12
-],
-"sklearn.impute.MissingIndicator.get_metadata_routing": [
-6,
-12
-],
-"sklearn.impute.MissingIndicator.set_output": [
-5,
-12
-],
-"sklearn.impute.SimpleImputer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.impute.SimpleImputer.get_metadata_routing": [
 6,
 12
 ],
@@ -5148,19 +3316,7 @@
 2,
 12
 ],
-"sklearn.impute.SimpleImputer.set_output": [
-5,
-12
-],
 "sklearn.inspection.DecisionBoundaryDisplay": [
-4,
-12
-],
-"sklearn.inspection.DecisionBoundaryDisplay.from_estimator": [
-4,
-12
-],
-"sklearn.inspection.DecisionBoundaryDisplay.plot": [
 4,
 12
 ],
@@ -5172,41 +3328,13 @@
 0,
 4
 ],
-"sklearn.isotonic.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.isotonic.Interval": [
-5,
-12
-],
-"sklearn.isotonic.Interval.is_satisfied_by": [
-5,
-12
-],
-"sklearn.isotonic.IsotonicRegression.get_feature_names_out": [
-4,
-12
-],
-"sklearn.isotonic.IsotonicRegression.get_metadata_routing": [
-6,
-12
-],
-"sklearn.isotonic.IsotonicRegression.set_fit_request": [
-6,
-12
-],
-"sklearn.isotonic.IsotonicRegression.set_output": [
 5,
 12
 ],
 "sklearn.isotonic.IsotonicRegression.set_predict_request": [
 6,
 8
-],
-"sklearn.isotonic.IsotonicRegression.set_score_request": [
-6,
-12
 ],
 "sklearn.isotonic.IsotonicRegression.set_transform_request": [
 6,
@@ -5217,14 +3345,6 @@
 12
 ],
 "sklearn.isotonic.StrOptions": [
-5,
-12
-],
-"sklearn.isotonic.StrOptions.is_satisfied_by": [
-5,
-12
-],
-"sklearn.isotonic.TransformerMixin.set_output": [
 5,
 12
 ],
@@ -5244,31 +3364,11 @@
 7,
 12
 ],
-"sklearn.kernel_approximation.AdditiveChi2Sampler.get_feature_names_out": [
-4,
-12
-],
-"sklearn.kernel_approximation.AdditiveChi2Sampler.get_metadata_routing": [
-6,
-12
-],
 "sklearn.kernel_approximation.AdditiveChi2Sampler.sample_interval_": [
 6,
 7
 ],
-"sklearn.kernel_approximation.AdditiveChi2Sampler.set_output": [
-5,
-12
-],
-"sklearn.kernel_approximation.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.kernel_approximation.ClassNamePrefixFeaturesOutMixin": [
-5,
-12
-],
-"sklearn.kernel_approximation.ClassNamePrefixFeaturesOutMixin.get_feature_names_out": [
 5,
 12
 ],
@@ -5280,22 +3380,6 @@
 5,
 12
 ],
-"sklearn.kernel_approximation.Interval.is_satisfied_by": [
-5,
-12
-],
-"sklearn.kernel_approximation.Nystroem.get_feature_names_out": [
-4,
-12
-],
-"sklearn.kernel_approximation.Nystroem.get_metadata_routing": [
-6,
-12
-],
-"sklearn.kernel_approximation.Nystroem.set_output": [
-5,
-12
-],
 "sklearn.kernel_approximation.PAIRWISE_KERNEL_FUNCTIONS": [
 5,
 12
@@ -5304,75 +3388,11 @@
 2,
 12
 ],
-"sklearn.kernel_approximation.PolynomialCountSketch.fit": [
-2,
-12
-],
-"sklearn.kernel_approximation.PolynomialCountSketch.fit_transform": [
-2,
-12
-],
-"sklearn.kernel_approximation.PolynomialCountSketch.get_feature_names_out": [
-4,
-12
-],
-"sklearn.kernel_approximation.PolynomialCountSketch.get_metadata_routing": [
-6,
-12
-],
-"sklearn.kernel_approximation.PolynomialCountSketch.get_params": [
-2,
-12
-],
-"sklearn.kernel_approximation.PolynomialCountSketch.set_output": [
-5,
-12
-],
-"sklearn.kernel_approximation.PolynomialCountSketch.set_params": [
-2,
-12
-],
-"sklearn.kernel_approximation.PolynomialCountSketch.transform": [
-2,
-12
-],
-"sklearn.kernel_approximation.RBFSampler.get_feature_names_out": [
-4,
-12
-],
-"sklearn.kernel_approximation.RBFSampler.get_metadata_routing": [
-6,
-12
-],
-"sklearn.kernel_approximation.RBFSampler.set_output": [
-5,
-12
-],
 "sklearn.kernel_approximation.Real": [
 5,
 12
 ],
-"sklearn.kernel_approximation.SkewedChi2Sampler.get_feature_names_out": [
-4,
-12
-],
-"sklearn.kernel_approximation.SkewedChi2Sampler.get_metadata_routing": [
-6,
-12
-],
-"sklearn.kernel_approximation.SkewedChi2Sampler.set_output": [
-5,
-12
-],
 "sklearn.kernel_approximation.StrOptions": [
-5,
-12
-],
-"sklearn.kernel_approximation.StrOptions.is_satisfied_by": [
-5,
-12
-],
-"sklearn.kernel_approximation.TransformerMixin.set_output": [
 5,
 12
 ],
@@ -5412,32 +3432,12 @@
 9,
 12
 ],
-"sklearn.kernel_ridge.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.kernel_ridge.Integral": [
 5,
 6
 ],
 "sklearn.kernel_ridge.Interval": [
 5,
-12
-],
-"sklearn.kernel_ridge.Interval.is_satisfied_by": [
-5,
-12
-],
-"sklearn.kernel_ridge.KernelRidge.get_metadata_routing": [
-6,
-12
-],
-"sklearn.kernel_ridge.KernelRidge.set_fit_request": [
-6,
-12
-],
-"sklearn.kernel_ridge.KernelRidge.set_score_request": [
-6,
 12
 ],
 "sklearn.kernel_ridge.PAIRWISE_KERNEL_FUNCTIONS": [
@@ -5449,10 +3449,6 @@
 12
 ],
 "sklearn.kernel_ridge.StrOptions": [
-5,
-12
-],
-"sklearn.kernel_ridge.StrOptions.is_satisfied_by": [
 5,
 12
 ],
@@ -5472,55 +3468,11 @@
 9,
 12
 ],
-"sklearn.linear_model.ARDRegression.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.ARDRegression.set_predict_request": [
 6,
 12
 ],
-"sklearn.linear_model.ARDRegression.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.BayesianRidge.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.BayesianRidge.set_fit_request": [
-6,
-12
-],
 "sklearn.linear_model.BayesianRidge.set_predict_request": [
-6,
-12
-],
-"sklearn.linear_model.BayesianRidge.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.ElasticNet.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.ElasticNet.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.ElasticNet.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.ElasticNetCV.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.ElasticNetCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.ElasticNetCV.set_score_request": [
 6,
 12
 ],
@@ -5531,38 +3483,6 @@
 "sklearn.linear_model.GammaRegressor.family": [
 1,
 5
-],
-"sklearn.linear_model.GammaRegressor.fit": [
-1,
-12
-],
-"sklearn.linear_model.GammaRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.GammaRegressor.get_params": [
-1,
-12
-],
-"sklearn.linear_model.GammaRegressor.predict": [
-1,
-12
-],
-"sklearn.linear_model.GammaRegressor.score": [
-1,
-12
-],
-"sklearn.linear_model.GammaRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.GammaRegressor.set_params": [
-1,
-12
-],
-"sklearn.linear_model.GammaRegressor.set_score_request": [
-6,
-12
 ],
 "sklearn.linear_model.Hinge": [
 0,
@@ -5596,124 +3516,16 @@
 3,
 8
 ],
-"sklearn.linear_model.HuberRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.HuberRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.HuberRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.Lars.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.Lars.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.Lars.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.LarsCV.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.LarsCV.parameter": [
 5,
-12
-],
-"sklearn.linear_model.LarsCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LarsCV.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.Lasso.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.Lasso.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.Lasso.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoCV.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.LassoCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoCV.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoLars.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.LassoLars.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoLars.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoLarsCV.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.linear_model.LassoLarsCV.parameter": [
 5,
 12
 ],
-"sklearn.linear_model.LassoLarsCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoLarsCV.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoLarsIC.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.LassoLarsIC.parameter": [
 5,
-12
-],
-"sklearn.linear_model.LassoLarsIC.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LassoLarsIC.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.LinearRegression.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.LinearRegression.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LinearRegression.set_score_request": [
-6,
 12
 ],
 "sklearn.linear_model.Log": [
@@ -5732,24 +3544,8 @@
 3,
 8
 ],
-"sklearn.linear_model.LogisticRegression.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.LogisticRegression.set_callbacks": [
 12,
-12
-],
-"sklearn.linear_model.LogisticRegression.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LogisticRegression.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.LogisticRegressionCV.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.linear_model.LogisticRegressionCV.param": [
@@ -5758,14 +3554,6 @@
 ],
 "sklearn.linear_model.LogisticRegressionCV.set_callbacks": [
 12,
-12
-],
-"sklearn.linear_model.LogisticRegressionCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.LogisticRegressionCV.set_score_request": [
-6,
 12
 ],
 "sklearn.linear_model.ModifiedHuber": [
@@ -5784,76 +3572,12 @@
 3,
 8
 ],
-"sklearn.linear_model.MultiTaskElasticNet.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.MultiTaskElasticNet.param": [
 5,
 12
 ],
-"sklearn.linear_model.MultiTaskElasticNet.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskElasticNet.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskElasticNetCV.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskElasticNetCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskElasticNetCV.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskLasso.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.MultiTaskLasso.param": [
 5,
-12
-],
-"sklearn.linear_model.MultiTaskLasso.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskLasso.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskLassoCV.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskLassoCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.MultiTaskLassoCV.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.OrthogonalMatchingPursuit.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.OrthogonalMatchingPursuit.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.OrthogonalMatchingPursuitCV.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.OrthogonalMatchingPursuitCV.set_score_request": [
-6,
 12
 ],
 "sklearn.linear_model.PassiveAggressiveClassifier.average_coef_": [
@@ -5864,23 +3588,11 @@
 1,
 2
 ],
-"sklearn.linear_model.PassiveAggressiveClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.PassiveAggressiveClassifier.loss_function_": [
 7,
 8
 ],
-"sklearn.linear_model.PassiveAggressiveClassifier.set_fit_request": [
-6,
-12
-],
 "sklearn.linear_model.PassiveAggressiveClassifier.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.PassiveAggressiveClassifier.set_score_request": [
 6,
 12
 ],
@@ -5900,23 +3612,11 @@
 1,
 2
 ],
-"sklearn.linear_model.PassiveAggressiveRegressor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.PassiveAggressiveRegressor.loss_function_": [
 7,
 8
 ],
-"sklearn.linear_model.PassiveAggressiveRegressor.set_fit_request": [
-6,
-12
-],
 "sklearn.linear_model.PassiveAggressiveRegressor.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.PassiveAggressiveRegressor.set_score_request": [
 6,
 12
 ],
@@ -5936,23 +3636,11 @@
 1,
 2
 ],
-"sklearn.linear_model.Perceptron.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.Perceptron.loss_function_": [
 7,
 8
 ],
-"sklearn.linear_model.Perceptron.set_fit_request": [
-6,
-12
-],
 "sklearn.linear_model.Perceptron.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.Perceptron.set_score_request": [
 6,
 12
 ],
@@ -5972,125 +3660,17 @@
 1,
 5
 ],
-"sklearn.linear_model.PoissonRegressor.fit": [
-1,
-12
-],
-"sklearn.linear_model.PoissonRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.PoissonRegressor.get_params": [
-1,
-12
-],
-"sklearn.linear_model.PoissonRegressor.predict": [
-1,
-12
-],
-"sklearn.linear_model.PoissonRegressor.score": [
-1,
-12
-],
-"sklearn.linear_model.PoissonRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.PoissonRegressor.set_params": [
-1,
-12
-],
-"sklearn.linear_model.PoissonRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.linear_model.QuantileRegressor": [
 3,
-12
-],
-"sklearn.linear_model.QuantileRegressor.fit": [
-3,
-12
-],
-"sklearn.linear_model.QuantileRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.QuantileRegressor.get_params": [
-3,
-12
-],
-"sklearn.linear_model.QuantileRegressor.predict": [
-3,
-12
-],
-"sklearn.linear_model.QuantileRegressor.score": [
-3,
-12
-],
-"sklearn.linear_model.QuantileRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.QuantileRegressor.set_params": [
-3,
-12
-],
-"sklearn.linear_model.QuantileRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.linear_model.RANSACRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.RANSACRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.Ridge.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.Ridge.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.Ridge.set_score_request": [
-6,
 12
 ],
 "sklearn.linear_model.RidgeCV.cv_values_": [
 8,
 9
 ],
-"sklearn.linear_model.RidgeCV.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.RidgeCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.RidgeCV.set_score_request": [
-6,
-12
-],
 "sklearn.linear_model.RidgeClassifier.classes_": [
 0,
 10
-],
-"sklearn.linear_model.RidgeClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.RidgeClassifier.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.RidgeClassifier.set_score_request": [
-6,
-12
 ],
 "sklearn.linear_model.RidgeClassifierCV.classes_": [
 0,
@@ -6100,20 +3680,8 @@
 8,
 9
 ],
-"sklearn.linear_model.RidgeClassifierCV.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.RidgeClassifierCV.param": [
 5,
-12
-],
-"sklearn.linear_model.RidgeClassifierCV.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.RidgeClassifierCV.set_score_request": [
-6,
 12
 ],
 "sklearn.linear_model.SGDClassifier.average_coef_": [
@@ -6124,23 +3692,11 @@
 1,
 2
 ],
-"sklearn.linear_model.SGDClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.SGDClassifier.loss_function_": [
 7,
 8
 ],
-"sklearn.linear_model.SGDClassifier.set_fit_request": [
-6,
-12
-],
 "sklearn.linear_model.SGDClassifier.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.SGDClassifier.set_score_request": [
 6,
 12
 ],
@@ -6156,64 +3712,12 @@
 3,
 12
 ],
-"sklearn.linear_model.SGDOneClassSVM.decision_function": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.densify": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.fit": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.fit_predict": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.get_params": [
-3,
-12
-],
 "sklearn.linear_model.SGDOneClassSVM.loss_function_": [
 7,
 8
 ],
-"sklearn.linear_model.SGDOneClassSVM.loss_functions": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.partial_fit": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.predict": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.score_samples": [
-3,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.set_params": [
-3,
-12
-],
 "sklearn.linear_model.SGDOneClassSVM.set_partial_fit_request": [
 6,
-12
-],
-"sklearn.linear_model.SGDOneClassSVM.sparsify": [
-3,
 12
 ],
 "sklearn.linear_model.SGDRegressor.average_coef_": [
@@ -6224,23 +3728,11 @@
 1,
 2
 ],
-"sklearn.linear_model.SGDRegressor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.linear_model.SGDRegressor.loss_function_": [
 7,
 8
 ],
-"sklearn.linear_model.SGDRegressor.set_fit_request": [
-6,
-12
-],
 "sklearn.linear_model.SGDRegressor.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.SGDRegressor.set_score_request": [
 6,
 12
 ],
@@ -6268,14 +3760,6 @@
 3,
 8
 ],
-"sklearn.linear_model.TheilSenRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.TheilSenRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.linear_model.TweedieRegressor": [
 1,
 12
@@ -6283,38 +3767,6 @@
 "sklearn.linear_model.TweedieRegressor.family": [
 1,
 5
-],
-"sklearn.linear_model.TweedieRegressor.fit": [
-1,
-12
-],
-"sklearn.linear_model.TweedieRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.linear_model.TweedieRegressor.get_params": [
-1,
-12
-],
-"sklearn.linear_model.TweedieRegressor.predict": [
-1,
-12
-],
-"sklearn.linear_model.TweedieRegressor.score": [
-1,
-12
-],
-"sklearn.linear_model.TweedieRegressor.set_fit_request": [
-6,
-12
-],
-"sklearn.linear_model.TweedieRegressor.set_params": [
-1,
-12
-],
-"sklearn.linear_model.TweedieRegressor.set_score_request": [
-6,
-12
 ],
 "sklearn.linear_model.logistic_regression_path": [
 0,
@@ -6328,71 +3780,11 @@
 11,
 12
 ],
-"sklearn.manifold.ClassicalMDS.fit": [
-11,
-12
-],
-"sklearn.manifold.ClassicalMDS.fit_transform": [
-11,
-12
-],
-"sklearn.manifold.ClassicalMDS.get_metadata_routing": [
-11,
-12
-],
-"sklearn.manifold.ClassicalMDS.get_params": [
-11,
-12
-],
-"sklearn.manifold.ClassicalMDS.set_params": [
-11,
-12
-],
-"sklearn.manifold.Isomap.get_feature_names_out": [
-4,
-12
-],
-"sklearn.manifold.Isomap.get_metadata_routing": [
-6,
-12
-],
-"sklearn.manifold.Isomap.set_output": [
-5,
-12
-],
 "sklearn.manifold.Isomap.training_data_": [
 0,
 1
 ],
-"sklearn.manifold.LocallyLinearEmbedding.get_feature_names_out": [
-4,
-12
-],
-"sklearn.manifold.LocallyLinearEmbedding.get_metadata_routing": [
-6,
-12
-],
-"sklearn.manifold.LocallyLinearEmbedding.set_output": [
-5,
-12
-],
-"sklearn.manifold.MDS.get_metadata_routing": [
-6,
-12
-],
-"sklearn.manifold.MDS.set_fit_request": [
-6,
-12
-],
-"sklearn.manifold.SpectralEmbedding.get_metadata_routing": [
-6,
-12
-],
 "sklearn.manifold.TSNE.get_feature_names_out": [
-6,
-12
-],
-"sklearn.manifold.TSNE.get_metadata_routing": [
 6,
 12
 ],
@@ -6420,10 +3812,6 @@
 3,
 12
 ],
-"sklearn.metrics.DetCurveDisplay.plot": [
-2,
-12
-],
 "sklearn.metrics.DistanceMetric": [
 3,
 12
@@ -6431,10 +3819,6 @@
 "sklearn.metrics.DistanceMetric.dist_to_rdist": [
 3,
 5
-],
-"sklearn.metrics.DistanceMetric.get_metric": [
-3,
-12
 ],
 "sklearn.metrics.DistanceMetric.pairwise": [
 3,
@@ -6457,18 +3841,6 @@
 12
 ],
 "sklearn.metrics.PredictionErrorDisplay": [
-5,
-12
-],
-"sklearn.metrics.PredictionErrorDisplay.from_estimator": [
-5,
-12
-],
-"sklearn.metrics.PredictionErrorDisplay.from_predictions": [
-5,
-12
-],
-"sklearn.metrics.PredictionErrorDisplay.plot": [
 5,
 12
 ],
@@ -6580,84 +3952,12 @@
 2,
 12
 ],
-"sklearn.mixture.BayesianGaussianMixture.get_metadata_routing": [
-6,
-12
-],
-"sklearn.mixture.GaussianMixture.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.BaseCrossValidator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.model_selection.BaseShuffleSplit": [
-3,
-12
-],
-"sklearn.model_selection.BaseShuffleSplit.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.BaseShuffleSplit.get_n_splits": [
-3,
-12
-],
-"sklearn.model_selection.BaseShuffleSplit.split": [
 3,
 12
 ],
 "sklearn.model_selection.FixedThresholdClassifier": [
 8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.classes_": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.decision_function": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.fit": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.get_metadata_routing": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.get_params": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.predict": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.predict_log_proba": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.predict_proba": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.score": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.set_params": [
-8,
-12
-],
-"sklearn.model_selection.FixedThresholdClassifier.set_score_request": [
-8,
-12
-],
-"sklearn.model_selection.GridSearchCV.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.model_selection.GridSearchCV.n_features_in_": [
@@ -6676,15 +3976,7 @@
 6,
 6
 ],
-"sklearn.model_selection.GroupKFold.get_metadata_routing": [
-6,
-12
-],
 "sklearn.model_selection.GroupKFold.set_split_request": [
-6,
-12
-],
-"sklearn.model_selection.GroupShuffleSplit.get_metadata_routing": [
 6,
 12
 ],
@@ -6692,51 +3984,15 @@
 6,
 12
 ],
-"sklearn.model_selection.KFold.get_metadata_routing": [
-6,
-12
-],
 "sklearn.model_selection.LearningCurveDisplay": [
 5,
-12
-],
-"sklearn.model_selection.LearningCurveDisplay.from_estimator": [
-5,
-12
-],
-"sklearn.model_selection.LearningCurveDisplay.plot": [
-5,
-12
-],
-"sklearn.model_selection.LeaveOneGroupOut.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.model_selection.LeaveOneGroupOut.set_split_request": [
 6,
 12
 ],
-"sklearn.model_selection.LeaveOneOut.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.LeavePGroupsOut.get_metadata_routing": [
-6,
-12
-],
 "sklearn.model_selection.LeavePGroupsOut.set_split_request": [
-6,
-12
-],
-"sklearn.model_selection.LeavePOut.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.PredefinedSplit.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.RandomizedSearchCV.get_metadata_routing": [
 6,
 12
 ],
@@ -6756,27 +4012,7 @@
 6,
 6
 ],
-"sklearn.model_selection.RepeatedKFold.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.RepeatedStratifiedKFold.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.ShuffleSplit.get_metadata_routing": [
-6,
-12
-],
 "sklearn.model_selection.StratifiedGroupKFold": [
-3,
-12
-],
-"sklearn.model_selection.StratifiedGroupKFold.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.StratifiedGroupKFold.get_n_splits": [
 3,
 12
 ],
@@ -6784,67 +4020,7 @@
 6,
 12
 ],
-"sklearn.model_selection.StratifiedGroupKFold.split": [
-3,
-12
-],
-"sklearn.model_selection.StratifiedKFold.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.StratifiedShuffleSplit.get_metadata_routing": [
-6,
-12
-],
-"sklearn.model_selection.TimeSeriesSplit.get_metadata_routing": [
-6,
-12
-],
 "sklearn.model_selection.TunedThresholdClassifierCV": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.classes_": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.decision_function": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.fit": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.get_metadata_routing": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.get_params": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.predict": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.predict_log_proba": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.predict_proba": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.score": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.set_params": [
-8,
-12
-],
-"sklearn.model_selection.TunedThresholdClassifierCV.set_score_request": [
 8,
 12
 ],
@@ -6852,27 +4028,11 @@
 6,
 12
 ],
-"sklearn.model_selection.ValidationCurveDisplay.from_estimator": [
-6,
-12
-],
-"sklearn.model_selection.ValidationCurveDisplay.plot": [
-6,
-12
-],
 "sklearn.model_selection.fit_grid_point": [
 0,
 2
 ],
-"sklearn.multiclass.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.multiclass.HasMethods": [
-5,
-12
-],
-"sklearn.multiclass.HasMethods.is_satisfied_by": [
 5,
 12
 ],
@@ -6884,51 +4044,15 @@
 5,
 12
 ],
-"sklearn.multiclass.Interval.is_satisfied_by": [
-5,
-12
-],
-"sklearn.multiclass.LabelBinarizer.get_metadata_routing": [
-6,
-12
-],
 "sklearn.multiclass.LabelBinarizer.set_inverse_transform_request": [
 6,
-12
-],
-"sklearn.multiclass.LabelBinarizer.set_output": [
-5,
 12
 ],
 "sklearn.multiclass.MetadataRouter": [
 7,
 12
 ],
-"sklearn.multiclass.MetadataRouter.add": [
-7,
-12
-],
-"sklearn.multiclass.MetadataRouter.add_self_request": [
-7,
-12
-],
-"sklearn.multiclass.MetadataRouter.consumes": [
-7,
-12
-],
-"sklearn.multiclass.MetadataRouter.route_params": [
-7,
-12
-],
-"sklearn.multiclass.MetadataRouter.validate_metadata": [
-7,
-12
-],
 "sklearn.multiclass.MethodMapping": [
-7,
-12
-],
-"sklearn.multiclass.MethodMapping.add": [
 7,
 12
 ],
@@ -6940,33 +4064,13 @@
 1,
 2
 ],
-"sklearn.multiclass.NotFittedError.args": [
-1,
-2
-],
-"sklearn.multiclass.NotFittedError.with_traceback": [
-1,
-2
-],
-"sklearn.multiclass.OneVsOneClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.multiclass.OneVsOneClassifier.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.multiclass.OneVsOneClassifier.set_score_request": [
 6,
 12
 ],
 "sklearn.multiclass.OneVsRestClassifier.coef_": [
 0,
 3
-],
-"sklearn.multiclass.OneVsRestClassifier.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.multiclass.OneVsRestClassifier.intercept_": [
 0,
@@ -6977,18 +4081,6 @@
 2
 ],
 "sklearn.multiclass.OneVsRestClassifier.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.multiclass.OneVsRestClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.multiclass.OutputCodeClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.multiclass.OutputCodeClassifier.set_score_request": [
 6,
 12
 ],
@@ -7068,75 +4160,15 @@
 9,
 12
 ],
-"sklearn.multioutput.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.multioutput.Bunch": [
 6,
 11
-],
-"sklearn.multioutput.Bunch.clear": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.copy": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.fromkeys": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.get": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.items": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.keys": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.pop": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.popitem": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.setdefault": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.update": [
-6,
-11
-],
-"sklearn.multioutput.Bunch.values": [
-6,
-11
-],
-"sklearn.multioutput.ClassifierChain.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.multioutput.ClassifierChain.predict_log_proba": [
 7,
 12
 ],
-"sklearn.multioutput.ClassifierChain.set_score_request": [
-6,
-12
-],
 "sklearn.multioutput.HasMethods": [
-5,
-12
-],
-"sklearn.multioutput.HasMethods.is_satisfied_by": [
 5,
 12
 ],
@@ -7152,45 +4184,17 @@
 6,
 12
 ],
-"sklearn.multioutput.MetadataRouter.add": [
-6,
-12
-],
-"sklearn.multioutput.MetadataRouter.add_self_request": [
-6,
-12
-],
 "sklearn.multioutput.MetadataRouter.consumes": [
 7,
-12
-],
-"sklearn.multioutput.MetadataRouter.route_params": [
-6,
-12
-],
-"sklearn.multioutput.MetadataRouter.validate_metadata": [
-6,
 12
 ],
 "sklearn.multioutput.MethodMapping": [
 6,
 12
 ],
-"sklearn.multioutput.MethodMapping.add": [
-6,
-12
-],
 "sklearn.multioutput.MethodMapping.from_str": [
 6,
 7
-],
-"sklearn.multioutput.MultiOutputClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.multioutput.MultiOutputClassifier.set_fit_request": [
-6,
-12
 ],
 "sklearn.multioutput.MultiOutputClassifier.set_partial_fit_request": [
 6,
@@ -7200,39 +4204,7 @@
 0,
 1
 ],
-"sklearn.multioutput.MultiOutputEstimator.fit": [
-0,
-1
-],
-"sklearn.multioutput.MultiOutputEstimator.get_params": [
-0,
-1
-],
-"sklearn.multioutput.MultiOutputEstimator.partial_fit": [
-0,
-1
-],
-"sklearn.multioutput.MultiOutputEstimator.predict": [
-0,
-1
-],
-"sklearn.multioutput.MultiOutputEstimator.set_params": [
-0,
-1
-],
-"sklearn.multioutput.MultiOutputRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.multioutput.MultiOutputRegressor.set_fit_request": [
-6,
-12
-],
 "sklearn.multioutput.MultiOutputRegressor.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.multioutput.MultiOutputRegressor.set_score_request": [
 6,
 12
 ],
@@ -7268,19 +4240,7 @@
 5,
 12
 ],
-"sklearn.multioutput.RegressorChain.get_metadata_routing": [
-6,
-12
-],
-"sklearn.multioutput.RegressorChain.set_score_request": [
-6,
-12
-],
 "sklearn.multioutput.StrOptions": [
-5,
-12
-],
-"sklearn.multioutput.StrOptions.is_satisfied_by": [
 5,
 12
 ],
@@ -7320,85 +4280,13 @@
 0,
 1
 ],
-"sklearn.naive_bayes.BaseDiscreteNB.coef_": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.fit": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.get_params": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.intercept_": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.partial_fit": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.predict": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.predict_log_proba": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.predict_proba": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.score": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseDiscreteNB.set_params": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
 "sklearn.naive_bayes.BaseNB": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseNB.get_params": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseNB.predict": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseNB.predict_log_proba": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseNB.predict_proba": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseNB.score": [
-0,
-1
-],
-"sklearn.naive_bayes.BaseNB.set_params": [
 0,
 1
 ],
 "sklearn.naive_bayes.BernoulliNB.coef_": [
 0,
 3
-],
-"sklearn.naive_bayes.BernoulliNB.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.naive_bayes.BernoulliNB.intercept_": [
 0,
@@ -7412,25 +4300,13 @@
 5,
 12
 ],
-"sklearn.naive_bayes.BernoulliNB.set_fit_request": [
-6,
-12
-],
 "sklearn.naive_bayes.BernoulliNB.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.naive_bayes.BernoulliNB.set_score_request": [
 6,
 12
 ],
 "sklearn.naive_bayes.CategoricalNB.coef_": [
 0,
 3
-],
-"sklearn.naive_bayes.CategoricalNB.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.naive_bayes.CategoricalNB.intercept_": [
 0,
@@ -7444,25 +4320,13 @@
 5,
 12
 ],
-"sklearn.naive_bayes.CategoricalNB.set_fit_request": [
-6,
-12
-],
 "sklearn.naive_bayes.CategoricalNB.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.naive_bayes.CategoricalNB.set_score_request": [
 6,
 12
 ],
 "sklearn.naive_bayes.ComplementNB.coef_": [
 0,
 3
-],
-"sklearn.naive_bayes.ComplementNB.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.naive_bayes.ComplementNB.intercept_": [
 0,
@@ -7476,19 +4340,7 @@
 5,
 12
 ],
-"sklearn.naive_bayes.ComplementNB.set_fit_request": [
-6,
-12
-],
 "sklearn.naive_bayes.ComplementNB.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.naive_bayes.ComplementNB.set_score_request": [
-6,
-12
-],
-"sklearn.naive_bayes.GaussianNB.get_metadata_routing": [
 6,
 12
 ],
@@ -7496,15 +4348,7 @@
 5,
 12
 ],
-"sklearn.naive_bayes.GaussianNB.set_fit_request": [
-6,
-12
-],
 "sklearn.naive_bayes.GaussianNB.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.naive_bayes.GaussianNB.set_score_request": [
 6,
 12
 ],
@@ -7524,29 +4368,13 @@
 5,
 12
 ],
-"sklearn.naive_bayes.Interval.is_satisfied_by": [
-5,
-12
-],
-"sklearn.naive_bayes.LabelBinarizer.get_metadata_routing": [
-6,
-12
-],
 "sklearn.naive_bayes.LabelBinarizer.set_inverse_transform_request": [
 6,
-12
-],
-"sklearn.naive_bayes.LabelBinarizer.set_output": [
-5,
 12
 ],
 "sklearn.naive_bayes.MultinomialNB.coef_": [
 0,
 3
-],
-"sklearn.naive_bayes.MultinomialNB.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.naive_bayes.MultinomialNB.intercept_": [
 0,
@@ -7560,15 +4388,7 @@
 5,
 12
 ],
-"sklearn.naive_bayes.MultinomialNB.set_fit_request": [
-6,
-12
-],
 "sklearn.naive_bayes.MultinomialNB.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.naive_bayes.MultinomialNB.set_score_request": [
 6,
 12
 ],
@@ -7577,10 +4397,6 @@
 12
 ],
 "sklearn.naive_bayes.StrOptions": [
-5,
-6
-],
-"sklearn.naive_bayes.StrOptions.is_satisfied_by": [
 5,
 6
 ],
@@ -7628,68 +4444,8 @@
 0,
 5
 ],
-"sklearn.neighbors.DistanceMetric.dist_to_rdist": [
-0,
-5
-],
-"sklearn.neighbors.DistanceMetric.get_metric": [
-0,
-5
-],
-"sklearn.neighbors.DistanceMetric.pairwise": [
-0,
-5
-],
-"sklearn.neighbors.DistanceMetric.rdist_to_dist": [
-0,
-5
-],
-"sklearn.neighbors.KNeighborsClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.KNeighborsClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.neighbors.KNeighborsRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.KNeighborsRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.neighbors.KNeighborsTransformer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.neighbors.KNeighborsTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.KNeighborsTransformer.set_output": [
-5,
-12
-],
-"sklearn.neighbors.KernelDensity.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.KernelDensity.set_fit_request": [
-6,
-12
-],
-"sklearn.neighbors.LocalOutlierFactor.get_metadata_routing": [
-6,
-12
-],
 "sklearn.neighbors.NearestCentroid.decision_function": [
 9,
-12
-],
-"sklearn.neighbors.NearestCentroid.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.neighbors.NearestCentroid.predict_log_proba": [
@@ -7700,72 +4456,8 @@
 9,
 12
 ],
-"sklearn.neighbors.NearestCentroid.set_score_request": [
-6,
-12
-],
-"sklearn.neighbors.NearestNeighbors.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.NeighborhoodComponentsAnalysis.get_feature_names_out": [
-4,
-12
-],
-"sklearn.neighbors.NeighborhoodComponentsAnalysis.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.NeighborhoodComponentsAnalysis.set_output": [
-5,
-12
-],
-"sklearn.neighbors.RadiusNeighborsClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.RadiusNeighborsClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.neighbors.RadiusNeighborsRegressor.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.RadiusNeighborsRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.neighbors.RadiusNeighborsTransformer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.neighbors.RadiusNeighborsTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neighbors.RadiusNeighborsTransformer.set_output": [
-5,
-12
-],
 "sklearn.neighbors.sort_graph_by_row_values": [
 5,
-12
-],
-"sklearn.neural_network.BernoulliRBM.get_feature_names_out": [
-4,
-12
-],
-"sklearn.neural_network.BernoulliRBM.get_metadata_routing": [
-6,
-12
-],
-"sklearn.neural_network.BernoulliRBM.set_output": [
-5,
-12
-],
-"sklearn.neural_network.MLPClassifier.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.neural_network.MLPClassifier.set_fit_request": [
@@ -7773,14 +4465,6 @@
 12
 ],
 "sklearn.neural_network.MLPClassifier.set_partial_fit_request": [
-6,
-12
-],
-"sklearn.neural_network.MLPClassifier.set_score_request": [
-6,
-12
-],
-"sklearn.neural_network.MLPRegressor.get_metadata_routing": [
 6,
 12
 ],
@@ -7792,15 +4476,7 @@
 10,
 12
 ],
-"sklearn.neural_network.MLPRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.pipeline.CallbackSupportMixin": [
-12,
-12
-],
-"sklearn.pipeline.CallbackSupportMixin.set_callbacks": [
 12,
 12
 ],
@@ -7816,14 +4492,6 @@
 0,
 4
 ],
-"sklearn.pipeline.FeatureUnion.get_feature_names_out": [
-3,
-12
-],
-"sklearn.pipeline.FeatureUnion.get_metadata_routing": [
-6,
-12
-],
 "sklearn.pipeline.FeatureUnion.n_features_in_": [
 1,
 12
@@ -7832,55 +4500,11 @@
 5,
 12
 ],
-"sklearn.pipeline.FeatureUnion.set_output": [
-5,
-12
-],
 "sklearn.pipeline.FunctionTransformer": [
 4,
 12
 ],
-"sklearn.pipeline.FunctionTransformer.fit": [
-4,
-12
-],
-"sklearn.pipeline.FunctionTransformer.fit_transform": [
-4,
-12
-],
-"sklearn.pipeline.FunctionTransformer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.pipeline.FunctionTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.pipeline.FunctionTransformer.get_params": [
-4,
-12
-],
-"sklearn.pipeline.FunctionTransformer.inverse_transform": [
-4,
-12
-],
-"sklearn.pipeline.FunctionTransformer.set_output": [
-5,
-12
-],
-"sklearn.pipeline.FunctionTransformer.set_params": [
-4,
-12
-],
-"sklearn.pipeline.FunctionTransformer.transform": [
-4,
-12
-],
 "sklearn.pipeline.HasMethods": [
-6,
-12
-],
-"sklearn.pipeline.HasMethods.is_satisfied_by": [
 6,
 12
 ],
@@ -7896,31 +4520,7 @@
 7,
 12
 ],
-"sklearn.pipeline.MetadataRouter.add": [
-7,
-12
-],
-"sklearn.pipeline.MetadataRouter.add_self_request": [
-7,
-12
-],
-"sklearn.pipeline.MetadataRouter.consumes": [
-7,
-12
-],
-"sklearn.pipeline.MetadataRouter.route_params": [
-7,
-12
-],
-"sklearn.pipeline.MetadataRouter.validate_metadata": [
-7,
-12
-],
 "sklearn.pipeline.MethodMapping": [
-7,
-12
-],
-"sklearn.pipeline.MethodMapping.add": [
 7,
 12
 ],
@@ -7934,22 +4534,6 @@
 ],
 "sklearn.pipeline.NotFittedError.add_note": [
 4,
-12
-],
-"sklearn.pipeline.NotFittedError.args": [
-3,
-12
-],
-"sklearn.pipeline.NotFittedError.name": [
-3,
-12
-],
-"sklearn.pipeline.NotFittedError.obj": [
-3,
-12
-],
-"sklearn.pipeline.NotFittedError.with_traceback": [
-3,
 12
 ],
 "sklearn.pipeline.Parallel.debug": [
@@ -7988,32 +4572,12 @@
 3,
 12
 ],
-"sklearn.pipeline.Pipeline.get_feature_names_out": [
-3,
-12
-],
-"sklearn.pipeline.Pipeline.get_metadata_routing": [
-6,
-12
-],
 "sklearn.pipeline.Pipeline.n_features_in_": [
 1,
 12
 ],
 "sklearn.pipeline.Pipeline.set_callbacks": [
 12,
-12
-],
-"sklearn.pipeline.Pipeline.set_output": [
-5,
-12
-],
-"sklearn.pipeline.Pipeline.set_score_request": [
-6,
-12
-],
-"sklearn.pipeline.TransformerMixin.set_output": [
-5,
 12
 ],
 "sklearn.pipeline.available_if": [
@@ -8072,55 +4636,7 @@
 7,
 12
 ],
-"sklearn.preprocessing.Binarizer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.preprocessing.Binarizer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.Binarizer.set_output": [
-5,
-12
-],
 "sklearn.preprocessing.Binarizer.set_transform_request": [
-6,
-12
-],
-"sklearn.preprocessing.FunctionTransformer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.preprocessing.FunctionTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.FunctionTransformer.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.KBinsDiscretizer.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.KBinsDiscretizer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.KBinsDiscretizer.set_fit_request": [
-6,
-12
-],
-"sklearn.preprocessing.KBinsDiscretizer.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.KernelCenterer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.preprocessing.KernelCenterer.get_metadata_routing": [
 6,
 12
 ],
@@ -8128,76 +4644,12 @@
 6,
 8
 ],
-"sklearn.preprocessing.KernelCenterer.set_output": [
-5,
-12
-],
 "sklearn.preprocessing.KernelCenterer.set_transform_request": [
-6,
-12
-],
-"sklearn.preprocessing.LabelBinarizer.get_metadata_routing": [
 6,
 12
 ],
 "sklearn.preprocessing.LabelBinarizer.set_inverse_transform_request": [
 6,
-12
-],
-"sklearn.preprocessing.LabelBinarizer.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.LabelEncoder.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.LabelEncoder.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.MaxAbsScaler.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.MaxAbsScaler.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.MaxAbsScaler.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.MinMaxScaler.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.MinMaxScaler.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.MinMaxScaler.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.MultiLabelBinarizer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.MultiLabelBinarizer.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.Normalizer.get_feature_names_out": [
-4,
-12
-],
-"sklearn.preprocessing.Normalizer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.Normalizer.set_output": [
-5,
 12
 ],
 "sklearn.preprocessing.Normalizer.set_transform_request": [
@@ -8208,103 +4660,23 @@
 0,
 4
 ],
-"sklearn.preprocessing.OneHotEncoder.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.OneHotEncoder.get_metadata_routing": [
-6,
-12
-],
 "sklearn.preprocessing.OneHotEncoder.infrequent_categories_": [
 4,
-12
-],
-"sklearn.preprocessing.OneHotEncoder.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.OrdinalEncoder.get_feature_names_out": [
-4,
-12
-],
-"sklearn.preprocessing.OrdinalEncoder.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.preprocessing.OrdinalEncoder.infrequent_categories_": [
 6,
 12
 ],
-"sklearn.preprocessing.OrdinalEncoder.set_output": [
-5,
-12
-],
 "sklearn.preprocessing.PolynomialFeatures.get_feature_names": [
 0,
 4
-],
-"sklearn.preprocessing.PolynomialFeatures.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.PolynomialFeatures.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.preprocessing.PolynomialFeatures.n_input_features_": [
 3,
 4
 ],
-"sklearn.preprocessing.PolynomialFeatures.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.PowerTransformer.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.PowerTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.PowerTransformer.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.QuantileTransformer.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.QuantileTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.QuantileTransformer.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.RobustScaler.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.RobustScaler.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.RobustScaler.set_output": [
-5,
-12
-],
 "sklearn.preprocessing.SplineTransformer": [
-3,
-12
-],
-"sklearn.preprocessing.SplineTransformer.fit": [
-3,
-12
-],
-"sklearn.preprocessing.SplineTransformer.fit_transform": [
 3,
 12
 ],
@@ -8312,56 +4684,12 @@
 3,
 4
 ],
-"sklearn.preprocessing.SplineTransformer.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.SplineTransformer.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.SplineTransformer.get_params": [
-3,
-12
-],
-"sklearn.preprocessing.SplineTransformer.set_fit_request": [
-6,
-12
-],
-"sklearn.preprocessing.SplineTransformer.set_output": [
-5,
-12
-],
-"sklearn.preprocessing.SplineTransformer.set_params": [
-3,
-12
-],
-"sklearn.preprocessing.SplineTransformer.transform": [
-3,
-12
-],
-"sklearn.preprocessing.StandardScaler.get_feature_names_out": [
-3,
-12
-],
-"sklearn.preprocessing.StandardScaler.get_metadata_routing": [
-6,
-12
-],
 "sklearn.preprocessing.StandardScaler.set_callbacks": [
 12,
 12
 ],
-"sklearn.preprocessing.StandardScaler.set_fit_request": [
-6,
-12
-],
 "sklearn.preprocessing.StandardScaler.set_inverse_transform_request": [
 6,
-12
-],
-"sklearn.preprocessing.StandardScaler.set_output": [
-5,
 12
 ],
 "sklearn.preprocessing.StandardScaler.set_partial_fit_request": [
@@ -8376,60 +4704,8 @@
 6,
 12
 ],
-"sklearn.preprocessing.TargetEncoder.fit": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.fit_transform": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.get_feature_names_out": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.get_metadata_routing": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.get_params": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.infrequent_categories_": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.set_output": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.set_params": [
-6,
-12
-],
-"sklearn.preprocessing.TargetEncoder.transform": [
-6,
-12
-],
-"sklearn.random_projection.BaseEstimator.get_metadata_routing": [
-6,
-12
-],
-"sklearn.random_projection.BaseRandomProjection.get_feature_names_out": [
-4,
-12
-],
-"sklearn.random_projection.BaseRandomProjection.get_metadata_routing": [
-6,
-12
-],
 "sklearn.random_projection.BaseRandomProjection.inverse_transform": [
 4,
-12
-],
-"sklearn.random_projection.BaseRandomProjection.set_output": [
-5,
 12
 ],
 "sklearn.random_projection.BaseRandomProjection.transform": [
@@ -8440,28 +4716,12 @@
 5,
 12
 ],
-"sklearn.random_projection.ClassNamePrefixFeaturesOutMixin.get_feature_names_out": [
-5,
-12
-],
 "sklearn.random_projection.DataDimensionalityWarning.add_note": [
 4,
 12
 ],
-"sklearn.random_projection.GaussianRandomProjection.get_feature_names_out": [
-4,
-12
-],
-"sklearn.random_projection.GaussianRandomProjection.get_metadata_routing": [
-6,
-12
-],
 "sklearn.random_projection.GaussianRandomProjection.inverse_transform": [
 4,
-12
-],
-"sklearn.random_projection.GaussianRandomProjection.set_output": [
-5,
 12
 ],
 "sklearn.random_projection.Integral": [
@@ -8472,39 +4732,15 @@
 5,
 12
 ],
-"sklearn.random_projection.Interval.is_satisfied_by": [
-5,
-12
-],
 "sklearn.random_projection.Real": [
 5,
-12
-],
-"sklearn.random_projection.SparseRandomProjection.get_feature_names_out": [
-4,
-12
-],
-"sklearn.random_projection.SparseRandomProjection.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.random_projection.SparseRandomProjection.inverse_transform": [
 4,
 12
 ],
-"sklearn.random_projection.SparseRandomProjection.set_output": [
-5,
-12
-],
 "sklearn.random_projection.StrOptions": [
-5,
-12
-],
-"sklearn.random_projection.StrOptions.is_satisfied_by": [
-5,
-12
-],
-"sklearn.random_projection.TransformerMixin.set_output": [
 5,
 12
 ],
@@ -8528,59 +4764,7 @@
 6,
 12
 ],
-"sklearn.semi_supervised.LabelPropagation.get_metadata_routing": [
-6,
-12
-],
-"sklearn.semi_supervised.LabelPropagation.set_score_request": [
-6,
-12
-],
-"sklearn.semi_supervised.LabelSpreading.get_metadata_routing": [
-6,
-12
-],
-"sklearn.semi_supervised.LabelSpreading.set_score_request": [
-6,
-12
-],
 "sklearn.semi_supervised.SelfTrainingClassifier": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.decision_function": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.fit": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.get_metadata_routing": [
-6,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.get_params": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.predict": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.predict_log_proba": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.predict_proba": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.score": [
-2,
-12
-],
-"sklearn.semi_supervised.SelfTrainingClassifier.set_params": [
 2,
 12
 ],
@@ -8588,48 +4772,12 @@
 0,
 8
 ],
-"sklearn.svm.LinearSVC.get_metadata_routing": [
-6,
-12
-],
-"sklearn.svm.LinearSVC.set_fit_request": [
-6,
-12
-],
-"sklearn.svm.LinearSVC.set_score_request": [
-6,
-12
-],
-"sklearn.svm.LinearSVR.get_metadata_routing": [
-6,
-12
-],
-"sklearn.svm.LinearSVR.set_fit_request": [
-6,
-12
-],
-"sklearn.svm.LinearSVR.set_score_request": [
-6,
-12
-],
-"sklearn.svm.NuSVC.get_metadata_routing": [
-6,
-12
-],
 "sklearn.svm.NuSVC.probA_": [
 1,
 12
 ],
 "sklearn.svm.NuSVC.probB_": [
 1,
-12
-],
-"sklearn.svm.NuSVC.set_fit_request": [
-6,
-12
-],
-"sklearn.svm.NuSVC.set_score_request": [
-6,
 12
 ],
 "sklearn.svm.NuSVC.unused_param": [
@@ -8640,18 +4788,6 @@
 5,
 6
 ],
-"sklearn.svm.NuSVR.get_metadata_routing": [
-6,
-12
-],
-"sklearn.svm.NuSVR.set_fit_request": [
-6,
-12
-],
-"sklearn.svm.NuSVR.set_score_request": [
-6,
-12
-],
 "sklearn.svm.NuSVR.unused_param": [
 5,
 12
@@ -8659,10 +4795,6 @@
 "sklearn.svm.OneClassSVM.class_weight_": [
 5,
 6
-],
-"sklearn.svm.OneClassSVM.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.svm.OneClassSVM.probA_": [
 1,
@@ -8672,16 +4804,8 @@
 1,
 2
 ],
-"sklearn.svm.OneClassSVM.set_fit_request": [
-6,
-12
-],
 "sklearn.svm.OneClassSVM.unused_param": [
 5,
-12
-],
-"sklearn.svm.SVC.get_metadata_routing": [
-6,
 12
 ],
 "sklearn.svm.SVC.probA_": [
@@ -8692,14 +4816,6 @@
 1,
 12
 ],
-"sklearn.svm.SVC.set_fit_request": [
-6,
-12
-],
-"sklearn.svm.SVC.set_score_request": [
-6,
-12
-],
 "sklearn.svm.SVC.unused_param": [
 5,
 12
@@ -8707,10 +4823,6 @@
 "sklearn.svm.SVR.class_weight_": [
 5,
 6
-],
-"sklearn.svm.SVR.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.svm.SVR.probA_": [
 1,
@@ -8720,14 +4832,6 @@
 1,
 2
 ],
-"sklearn.svm.SVR.set_fit_request": [
-6,
-12
-],
-"sklearn.svm.SVR.set_score_request": [
-6,
-12
-],
 "sklearn.svm.SVR.unused_param": [
 5,
 12
@@ -8736,25 +4840,13 @@
 0,
 5
 ],
-"sklearn.tree.BaseDecisionTree.get_metadata_routing": [
-6,
-12
-],
 "sklearn.tree.BaseDecisionTree.set_predict_request": [
 6,
 8
 ],
-"sklearn.tree.DecisionTreeClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.tree.DecisionTreeClassifier.n_features_": [
 3,
 4
-],
-"sklearn.tree.DecisionTreeClassifier.set_fit_request": [
-6,
-12
 ],
 "sklearn.tree.DecisionTreeClassifier.set_predict_proba_request": [
 6,
@@ -8764,17 +4856,9 @@
 6,
 8
 ],
-"sklearn.tree.DecisionTreeClassifier.set_score_request": [
-6,
-12
-],
 "sklearn.tree.DecisionTreeRegressor.classes_": [
 0,
 1
-],
-"sklearn.tree.DecisionTreeRegressor.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.tree.DecisionTreeRegressor.n_classes_": [
 0,
@@ -8784,29 +4868,13 @@
 3,
 4
 ],
-"sklearn.tree.DecisionTreeRegressor.set_fit_request": [
-6,
-12
-],
 "sklearn.tree.DecisionTreeRegressor.set_predict_request": [
 6,
 8
 ],
-"sklearn.tree.DecisionTreeRegressor.set_score_request": [
-6,
-12
-],
-"sklearn.tree.ExtraTreeClassifier.get_metadata_routing": [
-6,
-12
-],
 "sklearn.tree.ExtraTreeClassifier.n_features_": [
 3,
 4
-],
-"sklearn.tree.ExtraTreeClassifier.set_fit_request": [
-6,
-12
 ],
 "sklearn.tree.ExtraTreeClassifier.set_predict_proba_request": [
 6,
@@ -8816,17 +4884,9 @@
 6,
 8
 ],
-"sklearn.tree.ExtraTreeClassifier.set_score_request": [
-6,
-12
-],
 "sklearn.tree.ExtraTreeRegressor.classes_": [
 0,
 1
-],
-"sklearn.tree.ExtraTreeRegressor.get_metadata_routing": [
-6,
-12
 ],
 "sklearn.tree.ExtraTreeRegressor.n_classes_": [
 0,
@@ -8836,31 +4896,11 @@
 3,
 4
 ],
-"sklearn.tree.ExtraTreeRegressor.set_fit_request": [
-6,
-12
-],
 "sklearn.tree.ExtraTreeRegressor.set_predict_request": [
 6,
 8
 ],
-"sklearn.tree.ExtraTreeRegressor.set_score_request": [
-6,
-12
-],
 "sklearn.utils.ClassifierTags": [
-9,
-12
-],
-"sklearn.utils.ClassifierTags.multi_class": [
-9,
-12
-],
-"sklearn.utils.ClassifierTags.multi_label": [
-9,
-12
-],
-"sklearn.utils.ClassifierTags.poor_score": [
 9,
 12
 ],
@@ -8876,46 +4916,6 @@
 9,
 12
 ],
-"sklearn.utils.InputTags.allow_nan": [
-9,
-12
-],
-"sklearn.utils.InputTags.categorical": [
-9,
-12
-],
-"sklearn.utils.InputTags.dict": [
-9,
-12
-],
-"sklearn.utils.InputTags.one_d_array": [
-9,
-12
-],
-"sklearn.utils.InputTags.pairwise": [
-9,
-12
-],
-"sklearn.utils.InputTags.positive_only": [
-9,
-12
-],
-"sklearn.utils.InputTags.sparse": [
-9,
-12
-],
-"sklearn.utils.InputTags.string": [
-9,
-12
-],
-"sklearn.utils.InputTags.three_d_array": [
-9,
-12
-],
-"sklearn.utils.InputTags.two_d_array": [
-9,
-12
-],
 "sklearn.utils.Integral": [
 7,
 7
@@ -8924,75 +4924,11 @@
 6,
 7
 ],
-"sklearn.utils.Interval.is_satisfied_by": [
-6,
-7
-],
 "sklearn.utils.Memory": [
 0,
 0
 ],
-"sklearn.utils.Memory.cache": [
-0,
-0
-],
-"sklearn.utils.Memory.cachedir": [
-0,
-0
-],
-"sklearn.utils.Memory.clear": [
-0,
-0
-],
-"sklearn.utils.Memory.debug": [
-0,
-0
-],
-"sklearn.utils.Memory.eval": [
-0,
-0
-],
-"sklearn.utils.Memory.format": [
-0,
-0
-],
-"sklearn.utils.Memory.reduce_size": [
-0,
-0
-],
-"sklearn.utils.Memory.warn": [
-0,
-0
-],
 "sklearn.utils.Parallel": [
-0,
-0
-],
-"sklearn.utils.Parallel.debug": [
-0,
-0
-],
-"sklearn.utils.Parallel.dispatch_next": [
-0,
-0
-],
-"sklearn.utils.Parallel.dispatch_one_batch": [
-0,
-0
-],
-"sklearn.utils.Parallel.format": [
-0,
-0
-],
-"sklearn.utils.Parallel.print_progress": [
-0,
-0
-],
-"sklearn.utils.Parallel.retrieve": [
-0,
-0
-],
-"sklearn.utils.Parallel.warn": [
 0,
 0
 ],
@@ -9004,10 +4940,6 @@
 9,
 12
 ],
-"sklearn.utils.RegressorTags.poor_score": [
-9,
-12
-],
 "sklearn.utils.Sequence": [
 0,
 9
@@ -9016,79 +4948,11 @@
 9,
 12
 ],
-"sklearn.utils.Tags.array_api_support": [
-9,
-12
-],
-"sklearn.utils.Tags.classifier_tags": [
-9,
-12
-],
-"sklearn.utils.Tags.estimator_type": [
-9,
-12
-],
-"sklearn.utils.Tags.input_tags": [
-9,
-12
-],
-"sklearn.utils.Tags.no_validation": [
-9,
-12
-],
-"sklearn.utils.Tags.non_deterministic": [
-9,
-12
-],
-"sklearn.utils.Tags.regressor_tags": [
-9,
-12
-],
-"sklearn.utils.Tags.requires_fit": [
-9,
-12
-],
-"sklearn.utils.Tags.target_tags": [
-9,
-12
-],
-"sklearn.utils.Tags.transformer_tags": [
-9,
-12
-],
 "sklearn.utils.TargetTags": [
 9,
 12
 ],
-"sklearn.utils.TargetTags.multi_output": [
-9,
-12
-],
-"sklearn.utils.TargetTags.one_d_labels": [
-9,
-12
-],
-"sklearn.utils.TargetTags.positive_only": [
-9,
-12
-],
-"sklearn.utils.TargetTags.required": [
-9,
-12
-],
-"sklearn.utils.TargetTags.single_output": [
-9,
-12
-],
-"sklearn.utils.TargetTags.two_d_labels": [
-9,
-12
-],
 "sklearn.utils.TransformerTags": [
-9,
-12
-],
-"sklearn.utils.TransformerTags.preserves_dtype": [
 9,
 12
 ],

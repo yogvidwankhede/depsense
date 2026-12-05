@@ -1,0 +1,6097 @@
+{
+"attrs": {
+"getLayersShapes": [
+0,
+13
+],
+"setHalideScheduler": [
+0,
+13
+]
+},
+"import": "cv2",
+"kind": "package",
+"kwargs": {},
+"paths": {
+"cv2.AGAST_FEATURE_DETECTOR_AGAST_5_8": [
+0,
+13
+],
+"cv2.AGAST_FEATURE_DETECTOR_AGAST_7_12D": [
+0,
+13
+],
+"cv2.AGAST_FEATURE_DETECTOR_AGAST_7_12S": [
+0,
+13
+],
+"cv2.AGAST_FEATURE_DETECTOR_NONMAX_SUPPRESSION": [
+0,
+13
+],
+"cv2.AGAST_FEATURE_DETECTOR_OAST_9_16": [
+0,
+13
+],
+"cv2.AGAST_FEATURE_DETECTOR_THRESHOLD": [
+0,
+13
+],
+"cv2.AKAZE": [
+0,
+13
+],
+"cv2.AKAZE.clear": [
+11,
+13
+],
+"cv2.AKAZE.getMaxPoints": [
+8,
+13
+],
+"cv2.AKAZE.save": [
+11,
+13
+],
+"cv2.AKAZE.setMaxPoints": [
+8,
+13
+],
+"cv2.AKAZE_DESCRIPTOR_KAZE": [
+0,
+13
+],
+"cv2.AKAZE_DESCRIPTOR_KAZE_UPRIGHT": [
+0,
+13
+],
+"cv2.AKAZE_DESCRIPTOR_MLDB": [
+0,
+13
+],
+"cv2.AKAZE_DESCRIPTOR_MLDB_UPRIGHT": [
+0,
+13
+],
+"cv2.AKAZE_create": [
+0,
+13
+],
+"cv2.ALGO_HINT_ACCURATE": [
+10,
+15
+],
+"cv2.ALGO_HINT_APPROX": [
+10,
+15
+],
+"cv2.ALGO_HINT_DEFAULT": [
+10,
+15
+],
+"cv2.ALIKED": [
+14,
+15
+],
+"cv2.ALIKED_Params": [
+14,
+15
+],
+"cv2.ALIKED_create": [
+14,
+15
+],
+"cv2.ALPHA_COMPOSITE_ATOP": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_CLEAR": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_DEST": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_DEST_ATOP": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_DEST_IN": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_DEST_OUT": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_DEST_OVER": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_IN": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_OUT": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_OVER": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_PLUS": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_SOURCE": [
+15,
+15
+],
+"cv2.ALPHA_COMPOSITE_XOR": [
+15,
+15
+],
+"cv2.ANNINDEX_DIST_ANGULAR": [
+14,
+15
+],
+"cv2.ANNINDEX_DIST_DOTPRODUCT": [
+14,
+15
+],
+"cv2.ANNINDEX_DIST_EUCLIDEAN": [
+14,
+15
+],
+"cv2.ANNINDEX_DIST_HAMMING": [
+14,
+15
+],
+"cv2.ANNINDEX_DIST_MANHATTAN": [
+14,
+15
+],
+"cv2.ANNIndex": [
+14,
+15
+],
+"cv2.ANNIndex_DIST_ANGULAR": [
+14,
+15
+],
+"cv2.ANNIndex_DIST_DOTPRODUCT": [
+14,
+15
+],
+"cv2.ANNIndex_DIST_EUCLIDEAN": [
+14,
+15
+],
+"cv2.ANNIndex_DIST_HAMMING": [
+14,
+15
+],
+"cv2.ANNIndex_DIST_MANHATTAN": [
+14,
+15
+],
+"cv2.ANNIndex_create": [
+14,
+15
+],
+"cv2.AffineFeature": [
+4,
+15
+],
+"cv2.AffineFeature.clear": [
+11,
+15
+],
+"cv2.AffineFeature.save": [
+11,
+15
+],
+"cv2.AffineFeature_create": [
+4,
+15
+],
+"cv2.AgastFeatureDetector": [
+0,
+13
+],
+"cv2.AgastFeatureDetector.clear": [
+11,
+13
+],
+"cv2.AgastFeatureDetector.save": [
+11,
+13
+],
+"cv2.AgastFeatureDetector_AGAST_5_8": [
+0,
+13
+],
+"cv2.AgastFeatureDetector_AGAST_7_12d": [
+0,
+13
+],
+"cv2.AgastFeatureDetector_AGAST_7_12s": [
+0,
+13
+],
+"cv2.AgastFeatureDetector_NONMAX_SUPPRESSION": [
+0,
+13
+],
+"cv2.AgastFeatureDetector_OAST_9_16": [
+0,
+13
+],
+"cv2.AgastFeatureDetector_THRESHOLD": [
+0,
+13
+],
+"cv2.AgastFeatureDetector_create": [
+0,
+13
+],
+"cv2.Animation": [
+10,
+15
+],
+"cv2.Animation.still_image": [
+11,
+15
+],
+"cv2.BFMatcher.setImagePairInfo": [
+15,
+15
+],
+"cv2.BOWImgDescriptorExtractor": [
+0,
+13
+],
+"cv2.BOWKMeansTrainer": [
+0,
+13
+],
+"cv2.BOWTrainer": [
+0,
+13
+],
+"cv2.BRISK": [
+0,
+13
+],
+"cv2.BRISK.clear": [
+11,
+13
+],
+"cv2.BRISK.getPatternScale": [
+6,
+13
+],
+"cv2.BRISK.save": [
+11,
+13
+],
+"cv2.BRISK.setPatternScale": [
+6,
+13
+],
+"cv2.BRISK_create": [
+0,
+13
+],
+"cv2.BaseCascadeClassifier": [
+0,
+13
+],
+"cv2.CALIB_CB_LARGER": [
+2,
+15
+],
+"cv2.CALIB_CB_MARKER": [
+2,
+15
+],
+"cv2.CALIB_CB_PLAIN": [
+8,
+15
+],
+"cv2.CALIB_CHECK_COND": [
+14,
+15
+],
+"cv2.CALIB_DISABLE_SCHUR_COMPLEMENT": [
+13,
+15
+],
+"cv2.CALIB_FIX_SKEW": [
+14,
+15
+],
+"cv2.CALIB_MODEL_FISHEYE": [
+14,
+15
+],
+"cv2.CALIB_MODEL_PINHOLE": [
+14,
+15
+],
+"cv2.CALIB_NINTRINSIC": [
+0,
+13
+],
+"cv2.CALIB_RECOMPUTE_EXTRINSIC": [
+14,
+15
+],
+"cv2.CALIB_ROBOT_WORLD_HAND_EYE_LI": [
+4,
+15
+],
+"cv2.CALIB_ROBOT_WORLD_HAND_EYE_SHAH": [
+4,
+15
+],
+"cv2.CALIB_STEREO_REGISTRATION": [
+14,
+15
+],
+"cv2.CAP_GIGANETIX": [
+0,
+13
+],
+"cv2.CAP_OBSENSOR": [
+6,
+15
+],
+"cv2.CAP_OBSENSOR_BGR_IMAGE": [
+6,
+15
+],
+"cv2.CAP_OBSENSOR_DEPTH_GENERATOR": [
+6,
+15
+],
+"cv2.CAP_OBSENSOR_DEPTH_MAP": [
+6,
+15
+],
+"cv2.CAP_OBSENSOR_GENERATORS_MASK": [
+6,
+15
+],
+"cv2.CAP_OBSENSOR_IMAGE_GENERATOR": [
+6,
+15
+],
+"cv2.CAP_OBSENSOR_IR_GENERATOR": [
+6,
+15
+],
+"cv2.CAP_OBSENSOR_IR_IMAGE": [
+6,
+15
+],
+"cv2.CAP_OPENNI": [
+0,
+13
+],
+"cv2.CAP_OPENNI2_ASTRA": [
+4,
+15
+],
+"cv2.CAP_OPENNI_ASUS": [
+0,
+13
+],
+"cv2.CAP_PROP_ANDROID_DEVICE_TORCH": [
+10,
+15
+],
+"cv2.CAP_PROP_ARAVIS_AUTOTRIGGER": [
+2,
+15
+],
+"cv2.CAP_PROP_AUDIO_BASE_INDEX": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_DATA_DEPTH": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_POS": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_SAMPLES_PER_SECOND": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_SHIFT_NSEC": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_STREAM": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_SYNCHRONIZE": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_TOTAL_CHANNELS": [
+4,
+15
+],
+"cv2.CAP_PROP_AUDIO_TOTAL_STREAMS": [
+4,
+15
+],
+"cv2.CAP_PROP_BITRATE": [
+2,
+15
+],
+"cv2.CAP_PROP_CODEC_EXTRADATA_INDEX": [
+4,
+15
+],
+"cv2.CAP_PROP_CODEC_PIXEL_FORMAT": [
+1,
+15
+],
+"cv2.CAP_PROP_DTS_DELAY": [
+10,
+15
+],
+"cv2.CAP_PROP_FRAME_TYPE": [
+6,
+15
+],
+"cv2.CAP_PROP_GIGA_FRAME_HEIGHT_MAX": [
+13,
+15
+],
+"cv2.CAP_PROP_GIGA_FRAME_HEIGH_MAX": [
+0,
+13
+],
+"cv2.CAP_PROP_GIGA_FRAME_SENS_HEIGH": [
+0,
+13
+],
+"cv2.CAP_PROP_GIGA_FRAME_SENS_HEIGHT": [
+13,
+15
+],
+"cv2.CAP_PROP_HW_ACCELERATION": [
+4,
+15
+],
+"cv2.CAP_PROP_HW_ACCELERATION_USE_OPENCL": [
+4,
+15
+],
+"cv2.CAP_PROP_HW_DEVICE": [
+4,
+15
+],
+"cv2.CAP_PROP_IMAGE_SEQ_START": [
+13,
+15
+],
+"cv2.CAP_PROP_LRF_HAS_KEY_FRAME": [
+4,
+15
+],
+"cv2.CAP_PROP_N_THREADS": [
+6,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_K1": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_K2": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_K3": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_K4": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_K5": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_K6": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_P1": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_COLOR_DISTORTION_P2": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_DEPTH_FPS": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_DEPTH_HEIGHT": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_DEPTH_POS_MSEC": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_DEPTH_WIDTH": [
+12,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_INTRINSIC_CX": [
+6,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_INTRINSIC_CY": [
+6,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_INTRINSIC_FX": [
+6,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_INTRINSIC_FY": [
+6,
+15
+],
+"cv2.CAP_PROP_OBSENSOR_RGB_POS_MSEC": [
+12,
+15
+],
+"cv2.CAP_PROP_OPEN_TIMEOUT_MSEC": [
+4,
+15
+],
+"cv2.CAP_PROP_ORIENTATION_AUTO": [
+4,
+15
+],
+"cv2.CAP_PROP_ORIENTATION_META": [
+4,
+15
+],
+"cv2.CAP_PROP_PTS": [
+10,
+15
+],
+"cv2.CAP_PROP_READ_TIMEOUT_MSEC": [
+4,
+15
+],
+"cv2.CAP_PROP_STREAM_OPEN_TIME_USEC": [
+4,
+15
+],
+"cv2.CAP_PROP_UNKNOWN": [
+14,
+15
+],
+"cv2.CAP_PROP_VIDEO_STREAM": [
+4,
+15
+],
+"cv2.CAP_PROP_VIDEO_TOTAL_CHANNELS": [
+4,
+15
+],
+"cv2.CAP_QT": [
+0,
+13
+],
+"cv2.CAP_UEYE": [
+4,
+15
+],
+"cv2.CAP_UNICAP": [
+0,
+13
+],
+"cv2.CAP_VFW": [
+0,
+13
+],
+"cv2.CASCADE_DO_CANNY_PRUNING": [
+0,
+13
+],
+"cv2.CASCADE_DO_ROUGH_SEARCH": [
+0,
+13
+],
+"cv2.CASCADE_FIND_BIGGEST_OBJECT": [
+0,
+13
+],
+"cv2.CASCADE_SCALE_IMAGE": [
+0,
+13
+],
+"cv2.CCL_BBDT": [
+4,
+15
+],
+"cv2.CCL_BOLELLI": [
+4,
+15
+],
+"cv2.CCL_SAUF": [
+4,
+15
+],
+"cv2.CCL_SPAGHETTI": [
+4,
+15
+],
+"cv2.CHAIN_CODE": [
+14,
+15
+],
+"cv2.CLAHE.getBitShift": [
+12,
+15
+],
+"cv2.CLAHE.setBitShift": [
+12,
+15
+],
+"cv2.COLORMAP_DEEPGREEN": [
+3,
+15
+],
+"cv2.COLOR_BAYER_BGGR2BGR": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2RGB": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_BGGR2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2BGR": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2RGB": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GBRG2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2BGR": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2RGB": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_GRBG2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2BGR": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2RGB": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BAYER_RGGB2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_BGR2OKLAB": [
+15,
+15
+],
+"cv2.COLOR_BGR2Oklab": [
+15,
+15
+],
+"cv2.COLOR_BGR2YUV_UYNV": [
+8,
+15
+],
+"cv2.COLOR_BGR2YUV_UYVY": [
+8,
+15
+],
+"cv2.COLOR_BGR2YUV_Y422": [
+8,
+15
+],
+"cv2.COLOR_BGR2YUV_YUNV": [
+8,
+15
+],
+"cv2.COLOR_BGR2YUV_YUY2": [
+8,
+15
+],
+"cv2.COLOR_BGR2YUV_YUYV": [
+8,
+15
+],
+"cv2.COLOR_BGR2YUV_YVYU": [
+8,
+15
+],
+"cv2.COLOR_BGRA2YUV_UYNV": [
+8,
+15
+],
+"cv2.COLOR_BGRA2YUV_UYVY": [
+8,
+15
+],
+"cv2.COLOR_BGRA2YUV_Y422": [
+8,
+15
+],
+"cv2.COLOR_BGRA2YUV_YUNV": [
+8,
+15
+],
+"cv2.COLOR_BGRA2YUV_YUY2": [
+8,
+15
+],
+"cv2.COLOR_BGRA2YUV_YUYV": [
+8,
+15
+],
+"cv2.COLOR_BGRA2YUV_YVYU": [
+8,
+15
+],
+"cv2.COLOR_BayerBGGR2BGR": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2RGB": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerBGGR2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2BGR": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2RGB": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerGBRG2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2BGR": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2RGB": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerGRBG2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2BGR": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2BGRA": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2BGR_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2BGR_VNG": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2GRAY": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2RGB": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2RGBA": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2RGB_EA": [
+4,
+15
+],
+"cv2.COLOR_BayerRGGB2RGB_VNG": [
+4,
+15
+],
+"cv2.COLOR_OKLAB2BGR": [
+15,
+15
+],
+"cv2.COLOR_OKLAB2RGB": [
+15,
+15
+],
+"cv2.COLOR_Oklab2BGR": [
+15,
+15
+],
+"cv2.COLOR_Oklab2RGB": [
+15,
+15
+],
+"cv2.COLOR_RGB2OKLAB": [
+15,
+15
+],
+"cv2.COLOR_RGB2Oklab": [
+15,
+15
+],
+"cv2.COLOR_RGB2YUV_UYNV": [
+8,
+15
+],
+"cv2.COLOR_RGB2YUV_UYVY": [
+8,
+15
+],
+"cv2.COLOR_RGB2YUV_Y422": [
+8,
+15
+],
+"cv2.COLOR_RGB2YUV_YUNV": [
+8,
+15
+],
+"cv2.COLOR_RGB2YUV_YUY2": [
+8,
+15
+],
+"cv2.COLOR_RGB2YUV_YUYV": [
+8,
+15
+],
+"cv2.COLOR_RGB2YUV_YVYU": [
+8,
+15
+],
+"cv2.COLOR_RGBA2YUV_UYNV": [
+8,
+15
+],
+"cv2.COLOR_RGBA2YUV_UYVY": [
+8,
+15
+],
+"cv2.COLOR_RGBA2YUV_Y422": [
+8,
+15
+],
+"cv2.COLOR_RGBA2YUV_YUNV": [
+8,
+15
+],
+"cv2.COLOR_RGBA2YUV_YUY2": [
+8,
+15
+],
+"cv2.COLOR_RGBA2YUV_YUYV": [
+8,
+15
+],
+"cv2.COLOR_RGBA2YUV_YVYU": [
+8,
+15
+],
+"cv2.COV_POLISHER": [
+7,
+15
+],
+"cv2.CV_16BF": [
+15,
+15
+],
+"cv2.CV_16BFC": [
+14,
+15
+],
+"cv2.CV_16BFC1": [
+15,
+15
+],
+"cv2.CV_16BFC2": [
+15,
+15
+],
+"cv2.CV_16BFC3": [
+15,
+15
+],
+"cv2.CV_16BFC4": [
+15,
+15
+],
+"cv2.CV_16F": [
+7,
+15
+],
+"cv2.CV_16FC": [
+7,
+15
+],
+"cv2.CV_16FC1": [
+7,
+15
+],
+"cv2.CV_16FC2": [
+7,
+15
+],
+"cv2.CV_16FC3": [
+7,
+15
+],
+"cv2.CV_16FC4": [
+7,
+15
+],
+"cv2.CV_16SC": [
+7,
+15
+],
+"cv2.CV_16UC": [
+7,
+15
+],
+"cv2.CV_32FC": [
+7,
+15
+],
+"cv2.CV_32SC": [
+7,
+15
+],
+"cv2.CV_32U": [
+14,
+15
+],
+"cv2.CV_32UC": [
+14,
+15
+],
+"cv2.CV_32UC1": [
+14,
+15
+],
+"cv2.CV_32UC2": [
+14,
+15
+],
+"cv2.CV_32UC3": [
+14,
+15
+],
+"cv2.CV_32UC4": [
+14,
+15
+],
+"cv2.CV_64FC": [
+7,
+15
+],
+"cv2.CV_64S": [
+14,
+15
+],
+"cv2.CV_64SC": [
+14,
+15
+],
+"cv2.CV_64SC1": [
+14,
+15
+],
+"cv2.CV_64SC2": [
+14,
+15
+],
+"cv2.CV_64SC3": [
+14,
+15
+],
+"cv2.CV_64SC4": [
+14,
+15
+],
+"cv2.CV_64U": [
+14,
+15
+],
+"cv2.CV_64UC": [
+14,
+15
+],
+"cv2.CV_64UC1": [
+14,
+15
+],
+"cv2.CV_64UC2": [
+14,
+15
+],
+"cv2.CV_64UC3": [
+14,
+15
+],
+"cv2.CV_64UC4": [
+14,
+15
+],
+"cv2.CV_8F_E4M3FN": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNC": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNC1": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNC2": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNC3": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNC4": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNUZ": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNUZC": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNUZC1": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNUZC2": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNUZC3": [
+15,
+15
+],
+"cv2.CV_8F_E4M3FNUZC4": [
+15,
+15
+],
+"cv2.CV_8SC": [
+7,
+15
+],
+"cv2.CV_8UC": [
+7,
+15
+],
+"cv2.CV_Bool": [
+14,
+15
+],
+"cv2.CV_BoolC": [
+14,
+15
+],
+"cv2.CV_BoolC1": [
+14,
+15
+],
+"cv2.CV_BoolC2": [
+14,
+15
+],
+"cv2.CV_BoolC3": [
+14,
+15
+],
+"cv2.CV_BoolC4": [
+14,
+15
+],
+"cv2.CV_MAKETYPE": [
+7,
+15
+],
+"cv2.CascadeClassifier": [
+0,
+13
+],
+"cv2.CascadeClassifier_convert": [
+0,
+13
+],
+"cv2.CirclesGridFinderParameters.gridType": [
+12,
+15
+],
+"cv2.DATA_LAYOUT_BLOCK": [
+14,
+15
+],
+"cv2.DATA_LAYOUT_NCDHW": [
+14,
+15
+],
+"cv2.DATA_LAYOUT_NCHW": [
+14,
+15
+],
+"cv2.DATA_LAYOUT_ND": [
+14,
+15
+],
+"cv2.DATA_LAYOUT_NDHWC": [
+14,
+15
+],
+"cv2.DATA_LAYOUT_NHWC": [
+14,
+15
+],
+"cv2.DATA_LAYOUT_PLANAR": [
+14,
+15
+],
+"cv2.DATA_LAYOUT_UNKNOWN": [
+14,
+15
+],
+"cv2.DISK": [
+14,
+15
+],
+"cv2.DISK_create": [
+14,
+15
+],
+"cv2.DISK_createFromMemory": [
+14,
+15
+],
+"cv2.DISOpticalFlow.getCoarsestScale": [
+12,
+15
+],
+"cv2.DISOpticalFlow.getVariationalRefinementEpsilon": [
+9,
+15
+],
+"cv2.DISOpticalFlow.setCoarsestScale": [
+12,
+15
+],
+"cv2.DISOpticalFlow.setVariationalRefinementEpsilon": [
+9,
+15
+],
+"cv2.DNN_LAYOUT_BLOCK": [
+14,
+15
+],
+"cv2.DNN_LAYOUT_NCDHW": [
+14,
+15
+],
+"cv2.DNN_LAYOUT_NCHW": [
+14,
+15
+],
+"cv2.DNN_LAYOUT_ND": [
+14,
+15
+],
+"cv2.DNN_LAYOUT_NDHWC": [
+14,
+15
+],
+"cv2.DNN_LAYOUT_NHWC": [
+14,
+15
+],
+"cv2.DNN_LAYOUT_PLANAR": [
+14,
+15
+],
+"cv2.DNN_LAYOUT_UNKNOWN": [
+14,
+15
+],
+"cv2.DescriptorMatcher.setImagePairInfo": [
+15,
+15
+],
+"cv2.ECCParameters": [
+13,
+15
+],
+"cv2.FACE_RECOGNIZER_SF_FR_COSINE": [
+4,
+15
+],
+"cv2.FACE_RECOGNIZER_SF_FR_NORM_L2": [
+4,
+15
+],
+"cv2.FILE_STORAGE_FORMAT_YAML_1_0": [
+14,
+15
+],
+"cv2.FaceDetectorYN": [
+4,
+15
+],
+"cv2.FaceDetectorYN_create": [
+4,
+15
+],
+"cv2.FaceRecognizerSF": [
+4,
+15
+],
+"cv2.FaceRecognizerSF_FR_COSINE": [
+4,
+15
+],
+"cv2.FaceRecognizerSF_FR_NORM_L2": [
+4,
+15
+],
+"cv2.FaceRecognizerSF_create": [
+4,
+15
+],
+"cv2.FastFeatureDetector.clear": [
+11,
+15
+],
+"cv2.FastFeatureDetector.save": [
+11,
+15
+],
+"cv2.Feature2D.clear": [
+11,
+15
+],
+"cv2.Feature2D.save": [
+11,
+15
+],
+"cv2.FileStorage.endWriteStruct": [
+3,
+15
+],
+"cv2.FileStorage.startWriteStruct": [
+3,
+15
+],
+"cv2.FileStorage_FORMAT_YAML_1_0": [
+14,
+15
+],
+"cv2.FlannBasedMatcher.setImagePairInfo": [
+15,
+15
+],
+"cv2.FontFace": [
+14,
+15
+],
+"cv2.FontFace.setBuiltinFont": [
+15,
+15
+],
+"cv2.FontFace_setBuiltinFont": [
+15,
+15
+],
+"cv2.GAUSSIAN_SPLAT_ALPHA": [
+15,
+15
+],
+"cv2.GAUSSIAN_SPLAT_COV": [
+15,
+15
+],
+"cv2.GAUSSIAN_SPLAT_POS": [
+15,
+15
+],
+"cv2.GAUSSIAN_SPLAT_RGB": [
+15,
+15
+],
+"cv2.GAUSSIAN_SPLAT_STRIDE": [
+15,
+15
+],
+"cv2.GArray": [
+4,
+13
+],
+"cv2.GArray.Int64": [
+8,
+13
+],
+"cv2.GArray.Point3f": [
+6,
+13
+],
+"cv2.GArray.UInt64": [
+8,
+13
+],
+"cv2.GArrayDesc": [
+4,
+13
+],
+"cv2.GArrayT": [
+4,
+13
+],
+"cv2.GCompileArg": [
+4,
+13
+],
+"cv2.GComputation": [
+4,
+13
+],
+"cv2.GFLUID_KERNEL_KIND_FILTER": [
+4,
+13
+],
+"cv2.GFLUID_KERNEL_KIND_RESIZE": [
+4,
+13
+],
+"cv2.GFLUID_KERNEL_KIND_YUV420TO_RGB": [
+4,
+13
+],
+"cv2.GFTTDetector.clear": [
+11,
+15
+],
+"cv2.GFTTDetector.getGradientSize": [
+6,
+15
+],
+"cv2.GFTTDetector.save": [
+11,
+15
+],
+"cv2.GFTTDetector.setGradientSize": [
+6,
+15
+],
+"cv2.GFluidKernel_Kind_Filter": [
+4,
+13
+],
+"cv2.GFluidKernel_Kind_Resize": [
+4,
+13
+],
+"cv2.GFluidKernel_Kind_YUV420toRGB": [
+4,
+13
+],
+"cv2.GFrame": [
+4,
+13
+],
+"cv2.GIn": [
+4,
+13
+],
+"cv2.GInferInputs": [
+4,
+13
+],
+"cv2.GInferListInputs": [
+4,
+13
+],
+"cv2.GInferListOutputs": [
+4,
+13
+],
+"cv2.GInferOutputs": [
+4,
+13
+],
+"cv2.GKernelPackage": [
+5,
+13
+],
+"cv2.GKernelPackage.size": [
+7,
+13
+],
+"cv2.GMat": [
+4,
+13
+],
+"cv2.GMatDesc": [
+4,
+13
+],
+"cv2.GOpaque": [
+4,
+13
+],
+"cv2.GOpaque.Int64": [
+8,
+13
+],
+"cv2.GOpaque.Point3f": [
+6,
+13
+],
+"cv2.GOpaque.UInt64": [
+8,
+13
+],
+"cv2.GOpaqueDesc": [
+4,
+13
+],
+"cv2.GOpaqueT": [
+4,
+13
+],
+"cv2.GOut": [
+4,
+13
+],
+"cv2.GSHAPE_GARRAY": [
+4,
+13
+],
+"cv2.GSHAPE_GFRAME": [
+4,
+13
+],
+"cv2.GSHAPE_GMAT": [
+4,
+13
+],
+"cv2.GSHAPE_GOPAQUE": [
+4,
+13
+],
+"cv2.GSHAPE_GSCALAR": [
+4,
+13
+],
+"cv2.GScalar": [
+4,
+13
+],
+"cv2.GScalarDesc": [
+4,
+13
+],
+"cv2.GShape_GARRAY": [
+4,
+13
+],
+"cv2.GShape_GFRAME": [
+4,
+13
+],
+"cv2.GShape_GMAT": [
+4,
+13
+],
+"cv2.GShape_GOPAQUE": [
+4,
+13
+],
+"cv2.GShape_GSCALAR": [
+4,
+13
+],
+"cv2.GStreamingCompiled": [
+4,
+13
+],
+"cv2.GraphicalCodeDetector": [
+7,
+15
+],
+"cv2.GraphicalCodeDetector.decodeBytes": [
+11,
+15
+],
+"cv2.GraphicalCodeDetector.decodeBytesMulti": [
+11,
+15
+],
+"cv2.GraphicalCodeDetector.detectAndDecodeBytes": [
+11,
+15
+],
+"cv2.GraphicalCodeDetector.detectAndDecodeBytesMulti": [
+11,
+15
+],
+"cv2.HOGDESCRIPTOR_DEFAULT_NLEVELS": [
+0,
+13
+],
+"cv2.HOGDESCRIPTOR_DESCR_FORMAT_COL_BY_COL": [
+0,
+13
+],
+"cv2.HOGDESCRIPTOR_DESCR_FORMAT_ROW_BY_ROW": [
+0,
+13
+],
+"cv2.HOGDESCRIPTOR_L2HYS": [
+0,
+13
+],
+"cv2.HOGDescriptor": [
+0,
+13
+],
+"cv2.HOGDescriptor_DEFAULT_NLEVELS": [
+0,
+13
+],
+"cv2.HOGDescriptor_DESCR_FORMAT_COL_BY_COL": [
+0,
+13
+],
+"cv2.HOGDescriptor_DESCR_FORMAT_ROW_BY_ROW": [
+0,
+13
+],
+"cv2.HOGDescriptor_L2Hys": [
+0,
+13
+],
+"cv2.HOGDescriptor_getDaimlerPeopleDetector": [
+0,
+13
+],
+"cv2.HOGDescriptor_getDefaultPeopleDetector": [
+0,
+13
+],
+"cv2.HOUGH_GRADIENT_ALT": [
+2,
+15
+],
+"cv2.HoughCirclesWithAccumulator": [
+11,
+15
+],
+"cv2.HoughLinesWithAccumulator": [
+4,
+15
+],
+"cv2.IMAGE_METADATA_CICP": [
+12,
+15
+],
+"cv2.IMAGE_METADATA_EXIF": [
+11,
+15
+],
+"cv2.IMAGE_METADATA_ICCP": [
+11,
+15
+],
+"cv2.IMAGE_METADATA_MAX": [
+11,
+15
+],
+"cv2.IMAGE_METADATA_UNKNOWN": [
+11,
+15
+],
+"cv2.IMAGE_METADATA_XMP": [
+11,
+15
+],
+"cv2.IMREAD_COLOR_BGR": [
+10,
+15
+],
+"cv2.IMREAD_COLOR_RGB": [
+10,
+15
+],
+"cv2.IMWRITE_AVIF_ALPHA_QUALITY": [
+15,
+15
+],
+"cv2.IMWRITE_AVIF_DEPTH": [
+7,
+15
+],
+"cv2.IMWRITE_AVIF_QUALITY": [
+7,
+15
+],
+"cv2.IMWRITE_AVIF_SPEED": [
+7,
+15
+],
+"cv2.IMWRITE_BMP_COMPRESSION": [
+12,
+15
+],
+"cv2.IMWRITE_BMP_COMPRESSION_BITFIELDS": [
+12,
+15
+],
+"cv2.IMWRITE_BMP_COMPRESSION_RGB": [
+12,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_B44": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_B44A": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_DWAA": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_DWAB": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_NO": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_PIZ": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_PXR24": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_RLE": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_ZIP": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_COMPRESSION_ZIPS": [
+4,
+15
+],
+"cv2.IMWRITE_EXR_DWA_COMPRESSION_LEVEL": [
+6,
+15
+],
+"cv2.IMWRITE_GIF_COLORTABLE": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_COLORTABLE_SIZE_128": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_COLORTABLE_SIZE_16": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_COLORTABLE_SIZE_256": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_COLORTABLE_SIZE_32": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_COLORTABLE_SIZE_64": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_COLORTABLE_SIZE_8": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_DITHER": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_FAST_FLOYD_DITHER": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_FAST_NO_DITHER": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_LOOP": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_QUALITY": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_SPEED": [
+10,
+15
+],
+"cv2.IMWRITE_GIF_TRANSPARENCY": [
+10,
+15
+],
+"cv2.IMWRITE_HDR_COMPRESSION": [
+6,
+15
+],
+"cv2.IMWRITE_HDR_COMPRESSION_NONE": [
+6,
+15
+],
+"cv2.IMWRITE_HDR_COMPRESSION_RLE": [
+6,
+15
+],
+"cv2.IMWRITE_JPEGXL_DECODING_SPEED": [
+10,
+15
+],
+"cv2.IMWRITE_JPEGXL_DISTANCE": [
+10,
+15
+],
+"cv2.IMWRITE_JPEGXL_EFFORT": [
+10,
+15
+],
+"cv2.IMWRITE_JPEGXL_QUALITY": [
+10,
+15
+],
+"cv2.IMWRITE_JPEG_SAMPLING_FACTOR": [
+6,
+15
+],
+"cv2.IMWRITE_JPEG_SAMPLING_FACTOR_411": [
+6,
+15
+],
+"cv2.IMWRITE_JPEG_SAMPLING_FACTOR_420": [
+6,
+15
+],
+"cv2.IMWRITE_JPEG_SAMPLING_FACTOR_422": [
+6,
+15
+],
+"cv2.IMWRITE_JPEG_SAMPLING_FACTOR_440": [
+6,
+15
+],
+"cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444": [
+6,
+15
+],
+"cv2.IMWRITE_PNG_ALL_FILTERS": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_FAST_FILTERS": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_FILTER": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_FILTER_AVG": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_FILTER_NONE": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_FILTER_PAETH": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_FILTER_SUB": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_FILTER_UP": [
+11,
+15
+],
+"cv2.IMWRITE_PNG_ZLIBBUFFER_SIZE": [
+12,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_ADOBE_DEFLATE": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_CCITTFAX3": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_CCITTFAX4": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_CCITTRLE": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_CCITTRLEW": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_CCITT_T4": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_CCITT_T6": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_DCS": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_DEFLATE": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_IT8BL": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_IT8CTPAD": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_IT8LW": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_IT8MP": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_JBIG": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_JP2000": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_JPEG": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_JXL": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_LERC": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_LEVEL": [
+15,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_LZMA": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_LZW": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_NEXT": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_NONE": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_OJPEG": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_PACKBITS": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_PIXARFILM": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_PIXARLOG": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_SGILOG": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_SGILOG24": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_T43": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_T85": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_THUNDERSCAN": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_WEBP": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_COMPRESSION_ZSTD": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_PREDICTOR": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_PREDICTOR_FLOATINGPOINT": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_PREDICTOR_HORIZONTAL": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_PREDICTOR_NONE": [
+9,
+15
+],
+"cv2.IMWRITE_TIFF_RESOLUTION_UNIT_CENTIMETER": [
+12,
+15
+],
+"cv2.IMWRITE_TIFF_RESOLUTION_UNIT_INCH": [
+12,
+15
+],
+"cv2.IMWRITE_TIFF_RESOLUTION_UNIT_NONE": [
+12,
+15
+],
+"cv2.IMWRITE_TIFF_ROWSPERSTRIP": [
+9,
+15
+],
+"cv2.IMWRITE_WEBP_LOSSLESS_MODE": [
+13,
+15
+],
+"cv2.IMWRITE_WEBP_LOSSLESS_OFF": [
+13,
+15
+],
+"cv2.IMWRITE_WEBP_LOSSLESS_ON": [
+13,
+15
+],
+"cv2.IMWRITE_WEBP_LOSSLESS_PRESERVE_COLOR": [
+13,
+15
+],
+"cv2.INTER_NEAREST_EXACT": [
+4,
+15
+],
+"cv2.IStreamReader": [
+10,
+15
+],
+"cv2.IStreamReader.read": [
+11,
+15
+],
+"cv2.IStreamReader.seek": [
+11,
+15
+],
+"cv2.KAZE": [
+0,
+13
+],
+"cv2.KAZE.clear": [
+11,
+13
+],
+"cv2.KAZE.save": [
+11,
+13
+],
+"cv2.KAZE_DIFF_CHARBONNIER": [
+0,
+13
+],
+"cv2.KAZE_DIFF_PM_G1": [
+0,
+13
+],
+"cv2.KAZE_DIFF_PM_G2": [
+0,
+13
+],
+"cv2.KAZE_DIFF_WEICKERT": [
+0,
+13
+],
+"cv2.KAZE_create": [
+0,
+13
+],
+"cv2.LG_ALIKED": [
+15,
+15
+],
+"cv2.LG_DISK": [
+15,
+15
+],
+"cv2.LG_NORM_MAX_SIDE": [
+15,
+15
+],
+"cv2.LG_NORM_MODEL": [
+15,
+15
+],
+"cv2.LINK_RUNS": [
+14,
+15
+],
+"cv2.LOCAL_OPTIM_GC": [
+4,
+15
+],
+"cv2.LOCAL_OPTIM_INNER_AND_ITER_LO": [
+4,
+15
+],
+"cv2.LOCAL_OPTIM_INNER_LO": [
+4,
+15
+],
+"cv2.LOCAL_OPTIM_NULL": [
+4,
+15
+],
+"cv2.LOCAL_OPTIM_SIGMA": [
+4,
+15
+],
+"cv2.LSQ_POLISHER": [
+7,
+15
+],
+"cv2.LightGlueMatcher": [
+14,
+15
+],
+"cv2.LightGlueMatcher.getKeypointNormalization": [
+15,
+15
+],
+"cv2.LightGlueMatcher.setImagePairInfo": [
+15,
+15
+],
+"cv2.LightGlueMatcher.setKeypointNormalization": [
+15,
+15
+],
+"cv2.LightGlueMatcher_create": [
+14,
+15
+],
+"cv2.LightGlueMatcher_createFromMemory": [
+14,
+15
+],
+"cv2.MAGSAC": [
+7,
+15
+],
+"cv2.MATRIX_TYPE_AUTO": [
+14,
+15
+],
+"cv2.MATRIX_TYPE_DENSE": [
+14,
+15
+],
+"cv2.MATRIX_TYPE_SPARSE": [
+14,
+15
+],
+"cv2.MAT_SHAPE_MAX_DIMS": [
+14,
+15
+],
+"cv2.MEDIA_FORMAT_BGR": [
+4,
+13
+],
+"cv2.MEDIA_FORMAT_GRAY": [
+5,
+13
+],
+"cv2.MEDIA_FORMAT_NV12": [
+4,
+13
+],
+"cv2.MEDIA_FRAME_ACCESS_R": [
+4,
+13
+],
+"cv2.MEDIA_FRAME_ACCESS_W": [
+4,
+13
+],
+"cv2.MIXED_CLONE_WIDE": [
+10,
+15
+],
+"cv2.MONOCHROME_TRANSFER_WIDE": [
+10,
+15
+],
+"cv2.MORPH_DIAMOND": [
+11,
+15
+],
+"cv2.MSER.clear": [
+11,
+15
+],
+"cv2.MSER.getAreaThreshold": [
+6,
+15
+],
+"cv2.MSER.getEdgeBlurSize": [
+6,
+15
+],
+"cv2.MSER.getMaxEvolution": [
+6,
+15
+],
+"cv2.MSER.getMaxVariation": [
+6,
+15
+],
+"cv2.MSER.getMinDiversity": [
+6,
+15
+],
+"cv2.MSER.getMinMargin": [
+6,
+15
+],
+"cv2.MSER.save": [
+11,
+15
+],
+"cv2.MSER.setAreaThreshold": [
+6,
+15
+],
+"cv2.MSER.setEdgeBlurSize": [
+6,
+15
+],
+"cv2.MSER.setMaxEvolution": [
+6,
+15
+],
+"cv2.MSER.setMaxVariation": [
+6,
+15
+],
+"cv2.MSER.setMinDiversity": [
+6,
+15
+],
+"cv2.MSER.setMinMargin": [
+6,
+15
+],
+"cv2.MSTEdge": [
+14,
+15
+],
+"cv2.MST_KRUSKAL": [
+14,
+15
+],
+"cv2.MST_PRIM": [
+14,
+15
+],
+"cv2.Mat": [
+4,
+15
+],
+"cv2.Mat.device": [
+9,
+15
+],
+"cv2.Mat.mT": [
+9,
+15
+],
+"cv2.Mat.to_device": [
+9,
+15
+],
+"cv2.MatShape": [
+14,
+15
+],
+"cv2.MatShape.flatten": [
+15,
+15
+],
+"cv2.MatShape.reshape": [
+15,
+15
+],
+"cv2.MatShape.squeeze": [
+15,
+15
+],
+"cv2.MatShape.unsqueeze": [
+15,
+15
+],
+"cv2.MatShape_MAX_DIMS": [
+14,
+15
+],
+"cv2.MatrixType_AUTO": [
+14,
+15
+],
+"cv2.MatrixType_DENSE": [
+14,
+15
+],
+"cv2.MatrixType_SPARSE": [
+14,
+15
+],
+"cv2.MediaFormat_BGR": [
+4,
+13
+],
+"cv2.MediaFormat_GRAY": [
+5,
+13
+],
+"cv2.MediaFormat_NV12": [
+4,
+13
+],
+"cv2.MediaFrame_Access_R": [
+4,
+13
+],
+"cv2.MediaFrame_Access_W": [
+4,
+13
+],
+"cv2.NEIGH_FLANN_KNN": [
+4,
+15
+],
+"cv2.NEIGH_FLANN_RADIUS": [
+4,
+15
+],
+"cv2.NEIGH_GRID": [
+4,
+15
+],
+"cv2.NONE_POLISHER": [
+7,
+15
+],
+"cv2.NORMAL_CLONE_WIDE": [
+10,
+15
+],
+"cv2.N_PYRAMIDS": [
+14,
+15
+],
+"cv2.ODOMETRY_ALGO_TYPE_COMMON": [
+14,
+15
+],
+"cv2.ODOMETRY_ALGO_TYPE_FAST": [
+14,
+15
+],
+"cv2.ODOMETRY_TYPE_DEPTH": [
+14,
+15
+],
+"cv2.ODOMETRY_TYPE_RGB": [
+14,
+15
+],
+"cv2.ODOMETRY_TYPE_RGB_DEPTH": [
+14,
+15
+],
+"cv2.ORB.clear": [
+11,
+15
+],
+"cv2.ORB.save": [
+11,
+15
+],
+"cv2.Octree": [
+14,
+15
+],
+"cv2.Octree_createWithDepth": [
+14,
+15
+],
+"cv2.Octree_createWithResolution": [
+14,
+15
+],
+"cv2.Odometry": [
+14,
+15
+],
+"cv2.OdometryAlgoType_COMMON": [
+14,
+15
+],
+"cv2.OdometryAlgoType_FAST": [
+14,
+15
+],
+"cv2.OdometryFrame": [
+14,
+15
+],
+"cv2.OdometrySettings": [
+14,
+15
+],
+"cv2.OdometryType_DEPTH": [
+14,
+15
+],
+"cv2.OdometryType_RGB": [
+14,
+15
+],
+"cv2.OdometryType_RGB_DEPTH": [
+14,
+15
+],
+"cv2.PUT_TEXT_ALIGN_CENTER": [
+14,
+15
+],
+"cv2.PUT_TEXT_ALIGN_LEFT": [
+14,
+15
+],
+"cv2.PUT_TEXT_ALIGN_MASK": [
+14,
+15
+],
+"cv2.PUT_TEXT_ALIGN_RIGHT": [
+14,
+15
+],
+"cv2.PUT_TEXT_ORIGIN_BL": [
+14,
+15
+],
+"cv2.PUT_TEXT_ORIGIN_TL": [
+14,
+15
+],
+"cv2.PUT_TEXT_WRAP": [
+14,
+15
+],
+"cv2.PYR_CLOUD": [
+14,
+15
+],
+"cv2.PYR_DEPTH": [
+14,
+15
+],
+"cv2.PYR_DIX": [
+14,
+15
+],
+"cv2.PYR_DIY": [
+14,
+15
+],
+"cv2.PYR_IMAGE": [
+14,
+15
+],
+"cv2.PYR_MASK": [
+14,
+15
+],
+"cv2.PYR_NORM": [
+14,
+15
+],
+"cv2.PYR_NORMMASK": [
+14,
+15
+],
+"cv2.PYR_TEXMASK": [
+14,
+15
+],
+"cv2.PyRotationWarper.warpPointBackward": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_CORRECT_LEVEL_H": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_CORRECT_LEVEL_L": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_CORRECT_LEVEL_M": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_CORRECT_LEVEL_Q": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_ECI_SHIFT_JIS": [
+11,
+15
+],
+"cv2.QRCODE_ENCODER_ECI_UTF8": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_MODE_ALPHANUMERIC": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_MODE_AUTO": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_MODE_BYTE": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_MODE_ECI": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_MODE_KANJI": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_MODE_NUMERIC": [
+4,
+15
+],
+"cv2.QRCODE_ENCODER_MODE_STRUCTURED_APPEND": [
+4,
+15
+],
+"cv2.QRCodeDetector.decodeBytes": [
+11,
+15
+],
+"cv2.QRCodeDetector.decodeBytesMulti": [
+11,
+15
+],
+"cv2.QRCodeDetector.decodeCurved": [
+4,
+15
+],
+"cv2.QRCodeDetector.decodeMulti": [
+2,
+15
+],
+"cv2.QRCodeDetector.detectAndDecodeBytes": [
+11,
+15
+],
+"cv2.QRCodeDetector.detectAndDecodeBytesMulti": [
+11,
+15
+],
+"cv2.QRCodeDetector.detectAndDecodeCurved": [
+4,
+15
+],
+"cv2.QRCodeDetector.detectAndDecodeMulti": [
+2,
+15
+],
+"cv2.QRCodeDetector.detectMulti": [
+2,
+15
+],
+"cv2.QRCodeDetector.getEncoding": [
+11,
+15
+],
+"cv2.QRCodeDetector.setUseAlignmentMarkers": [
+6,
+15
+],
+"cv2.QRCodeDetectorAruco": [
+7,
+15
+],
+"cv2.QRCodeDetectorAruco.decodeBytes": [
+11,
+15
+],
+"cv2.QRCodeDetectorAruco.decodeBytesMulti": [
+11,
+15
+],
+"cv2.QRCodeDetectorAruco.detectAndDecodeBytes": [
+11,
+15
+],
+"cv2.QRCodeDetectorAruco.detectAndDecodeBytesMulti": [
+11,
+15
+],
+"cv2.QRCodeDetectorAruco_Params": [
+7,
+15
+],
+"cv2.QRCodeEncoder": [
+4,
+15
+],
+"cv2.QRCodeEncoder.Params": [
+5,
+15
+],
+"cv2.QRCodeEncoder_CORRECT_LEVEL_H": [
+4,
+15
+],
+"cv2.QRCodeEncoder_CORRECT_LEVEL_L": [
+4,
+15
+],
+"cv2.QRCodeEncoder_CORRECT_LEVEL_M": [
+4,
+15
+],
+"cv2.QRCodeEncoder_CORRECT_LEVEL_Q": [
+4,
+15
+],
+"cv2.QRCodeEncoder_ECI_SHIFT_JIS": [
+11,
+15
+],
+"cv2.QRCodeEncoder_ECI_UTF8": [
+4,
+15
+],
+"cv2.QRCodeEncoder_MODE_ALPHANUMERIC": [
+4,
+15
+],
+"cv2.QRCodeEncoder_MODE_AUTO": [
+4,
+15
+],
+"cv2.QRCodeEncoder_MODE_BYTE": [
+4,
+15
+],
+"cv2.QRCodeEncoder_MODE_ECI": [
+4,
+15
+],
+"cv2.QRCodeEncoder_MODE_KANJI": [
+4,
+15
+],
+"cv2.QRCodeEncoder_MODE_NUMERIC": [
+4,
+15
+],
+"cv2.QRCodeEncoder_MODE_STRUCTURED_APPEND": [
+4,
+15
+],
+"cv2.QRCodeEncoder_Params": [
+4,
+15
+],
+"cv2.QRCodeEncoder_create": [
+4,
+15
+],
+"cv2.QUAT_ASSUME_NOT_UNIT": [
+4,
+15
+],
+"cv2.QUAT_ASSUME_UNIT": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EULER_ANGLES_MAX_VALUE": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_XYX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_XYZ": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_XZX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_XZY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_YXY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_YXZ": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_YZX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_YZY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_ZXY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_ZXZ": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_ZYX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_EXT_ZYZ": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_XYX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_XYZ": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_XZX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_XZY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_YXY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_YXZ": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_YZX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_YZY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_ZXY": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_ZXZ": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_ZYX": [
+4,
+15
+],
+"cv2.QUAT_ENUM_INT_ZYZ": [
+4,
+15
+],
+"cv2.QuatEnum_EULER_ANGLES_MAX_VALUE": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_XYX": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_XYZ": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_XZX": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_XZY": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_YXY": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_YXZ": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_YZX": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_YZY": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_ZXY": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_ZXZ": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_ZYX": [
+4,
+15
+],
+"cv2.QuatEnum_EXT_ZYZ": [
+4,
+15
+],
+"cv2.QuatEnum_INT_XYX": [
+4,
+15
+],
+"cv2.QuatEnum_INT_XYZ": [
+4,
+15
+],
+"cv2.QuatEnum_INT_XZX": [
+4,
+15
+],
+"cv2.QuatEnum_INT_XZY": [
+4,
+15
+],
+"cv2.QuatEnum_INT_YXY": [
+4,
+15
+],
+"cv2.QuatEnum_INT_YXZ": [
+4,
+15
+],
+"cv2.QuatEnum_INT_YZX": [
+4,
+15
+],
+"cv2.QuatEnum_INT_YZY": [
+4,
+15
+],
+"cv2.QuatEnum_INT_ZXY": [
+4,
+15
+],
+"cv2.QuatEnum_INT_ZXZ": [
+4,
+15
+],
+"cv2.QuatEnum_INT_ZYX": [
+4,
+15
+],
+"cv2.QuatEnum_INT_ZYZ": [
+4,
+15
+],
+"cv2.RASTERIZE_COMPAT_DISABLED": [
+14,
+15
+],
+"cv2.RASTERIZE_COMPAT_INVDEPTH": [
+14,
+15
+],
+"cv2.RASTERIZE_CULLING_CCW": [
+14,
+15
+],
+"cv2.RASTERIZE_CULLING_CW": [
+14,
+15
+],
+"cv2.RASTERIZE_CULLING_NONE": [
+14,
+15
+],
+"cv2.RASTERIZE_SHADING_FLAT": [
+14,
+15
+],
+"cv2.RASTERIZE_SHADING_SHADED": [
+14,
+15
+],
+"cv2.RASTERIZE_SHADING_WHITE": [
+14,
+15
+],
+"cv2.REDUCE_L1": [
+15,
+15
+],
+"cv2.REDUCE_L2": [
+15,
+15
+],
+"cv2.REDUCE_LOG_SUM": [
+15,
+15
+],
+"cv2.REDUCE_LOG_SUM_EXP": [
+15,
+15
+],
+"cv2.REDUCE_PROD": [
+15,
+15
+],
+"cv2.REDUCE_SUM2": [
+7,
+15
+],
+"cv2.RGBD_NORMALS_RGBD_NORMALS_METHOD_CROSS_PRODUCT": [
+14,
+15
+],
+"cv2.RGBD_NORMALS_RGBD_NORMALS_METHOD_FALS": [
+14,
+15
+],
+"cv2.RGBD_NORMALS_RGBD_NORMALS_METHOD_LINEMOD": [
+14,
+15
+],
+"cv2.RGBD_NORMALS_RGBD_NORMALS_METHOD_SRI": [
+14,
+15
+],
+"cv2.RGBD_PLANE_METHOD_DEFAULT": [
+14,
+15
+],
+"cv2.RMAT_ACCESS_R": [
+4,
+13
+],
+"cv2.RMAT_ACCESS_W": [
+4,
+13
+],
+"cv2.RMat_Access_R": [
+4,
+13
+],
+"cv2.RMat_Access_W": [
+4,
+13
+],
+"cv2.ReduceParams": [
+15,
+15
+],
+"cv2.RgbdNormals": [
+14,
+15
+],
+"cv2.RgbdNormals_RGBD_NORMALS_METHOD_CROSS_PRODUCT": [
+14,
+15
+],
+"cv2.RgbdNormals_RGBD_NORMALS_METHOD_FALS": [
+14,
+15
+],
+"cv2.RgbdNormals_RGBD_NORMALS_METHOD_LINEMOD": [
+14,
+15
+],
+"cv2.RgbdNormals_RGBD_NORMALS_METHOD_SRI": [
+14,
+15
+],
+"cv2.RgbdNormals_create": [
+14,
+15
+],
+"cv2.RotatedRect": [
+7,
+15
+],
+"cv2.RotatedRect.boundingRect2f": [
+9,
+15
+],
+"cv2.SAC_METHOD_RANSAC": [
+14,
+15
+],
+"cv2.SAC_MODEL_PLANE": [
+14,
+15
+],
+"cv2.SAC_MODEL_SPHERE": [
+14,
+15
+],
+"cv2.SAMPLING_NAPSAC": [
+4,
+15
+],
+"cv2.SAMPLING_PROGRESSIVE_NAPSAC": [
+4,
+15
+],
+"cv2.SAMPLING_PROSAC": [
+4,
+15
+],
+"cv2.SAMPLING_UNIFORM": [
+4,
+15
+],
+"cv2.SCORE_METHOD_LMEDS": [
+4,
+15
+],
+"cv2.SCORE_METHOD_MAGSAC": [
+4,
+15
+],
+"cv2.SCORE_METHOD_MSAC": [
+4,
+15
+],
+"cv2.SCORE_METHOD_RANSAC": [
+4,
+15
+],
+"cv2.SIFT": [
+3,
+15
+],
+"cv2.SIFT.clear": [
+11,
+15
+],
+"cv2.SIFT.getContrastThreshold": [
+6,
+15
+],
+"cv2.SIFT.getEdgeThreshold": [
+6,
+15
+],
+"cv2.SIFT.getNFeatures": [
+6,
+15
+],
+"cv2.SIFT.getNOctaveLayers": [
+6,
+15
+],
+"cv2.SIFT.getSigma": [
+6,
+15
+],
+"cv2.SIFT.save": [
+11,
+15
+],
+"cv2.SIFT.setContrastThreshold": [
+6,
+15
+],
+"cv2.SIFT.setEdgeThreshold": [
+6,
+15
+],
+"cv2.SIFT.setNFeatures": [
+6,
+15
+],
+"cv2.SIFT.setNOctaveLayers": [
+6,
+15
+],
+"cv2.SIFT.setSigma": [
+6,
+15
+],
+"cv2.SIFT_create": [
+3,
+15
+],
+"cv2.SOLVELP_LOST": [
+7,
+15
+],
+"cv2.SOLVEPNP_DLS": [
+0,
+13
+],
+"cv2.SOLVEPNP_SQPNP": [
+4,
+15
+],
+"cv2.SOLVEPNP_UPNP": [
+0,
+13
+],
+"cv2.STEREO_ZERO_DISPARITY": [
+14,
+15
+],
+"cv2.SimpleBlobDetector.Params": [
+5,
+15
+],
+"cv2.SimpleBlobDetector.clear": [
+11,
+15
+],
+"cv2.SimpleBlobDetector.getBlobContours": [
+6,
+15
+],
+"cv2.SimpleBlobDetector.getParams": [
+6,
+15
+],
+"cv2.SimpleBlobDetector.save": [
+11,
+15
+],
+"cv2.SimpleBlobDetector.setParams": [
+6,
+15
+],
+"cv2.SimpleBlobDetector_Params.collectContours": [
+6,
+15
+],
+"cv2.Stitcher.cameras": [
+10,
+15
+],
+"cv2.Stitcher.component": [
+10,
+15
+],
+"cv2.Subdiv2D.initDelaunay2f": [
+12,
+15
+],
+"cv2.THRESH_DRYRUN": [
+11,
+15
+],
+"cv2.TickMeter.getAvgTimeMilli": [
+3,
+15
+],
+"cv2.TickMeter.getAvgTimeSec": [
+3,
+15
+],
+"cv2.TickMeter.getFPS": [
+3,
+15
+],
+"cv2.TickMeter.getLastTimeMicro": [
+10,
+15
+],
+"cv2.TickMeter.getLastTimeMilli": [
+10,
+15
+],
+"cv2.TickMeter.getLastTimeSec": [
+10,
+15
+],
+"cv2.TickMeter.getLastTimeTicks": [
+10,
+15
+],
+"cv2.Tracker": [
+4,
+15
+],
+"cv2.Tracker.getTrackingScore": [
+14,
+15
+],
+"cv2.TrackerDaSiamRPN": [
+4,
+15
+],
+"cv2.TrackerDaSiamRPN.Params": [
+5,
+15
+],
+"cv2.TrackerDaSiamRPN_Params": [
+4,
+15
+],
+"cv2.TrackerDaSiamRPN_create": [
+4,
+15
+],
+"cv2.TrackerGOTURN": [
+4,
+13
+],
+"cv2.TrackerGOTURN.Params": [
+5,
+13
+],
+"cv2.TrackerGOTURN_Params": [
+4,
+13
+],
+"cv2.TrackerGOTURN_create": [
+4,
+13
+],
+"cv2.TrackerMIL": [
+4,
+15
+],
+"cv2.TrackerMIL.Params": [
+5,
+15
+],
+"cv2.TrackerMIL.getTrackingScore": [
+14,
+15
+],
+"cv2.TrackerMIL_Params": [
+4,
+15
+],
+"cv2.TrackerMIL_create": [
+4,
+15
+],
+"cv2.TrackerNano": [
+6,
+15
+],
+"cv2.TrackerNano_Params": [
+6,
+15
+],
+"cv2.TrackerNano_create": [
+6,
+15
+],
+"cv2.TrackerVit": [
+8,
+15
+],
+"cv2.TrackerVit_Params": [
+8,
+15
+],
+"cv2.TrackerVit_Params.tracking_score_threshold": [
+10,
+15
+],
+"cv2.TrackerVit_create": [
+8,
+15
+],
+"cv2.TriangleRasterizeSettings": [
+14,
+15
+],
+"cv2.USAC_ACCURATE": [
+4,
+15
+],
+"cv2.USAC_DEFAULT": [
+4,
+15
+],
+"cv2.USAC_FAST": [
+4,
+15
+],
+"cv2.USAC_FM_8PTS": [
+4,
+15
+],
+"cv2.USAC_MAGSAC": [
+4,
+15
+],
+"cv2.USAC_PARALLEL": [
+4,
+15
+],
+"cv2.USAC_PROSAC": [
+4,
+15
+],
+"cv2.UsacParams": [
+4,
+15
+],
+"cv2.UsacParams.final_polisher": [
+7,
+15
+],
+"cv2.UsacParams.final_polisher_iterations": [
+7,
+15
+],
+"cv2.VARIABLE_TYPE_LINEAR": [
+14,
+15
+],
+"cv2.VARIABLE_TYPE_SE3": [
+14,
+15
+],
+"cv2.VARIABLE_TYPE_SO3": [
+14,
+15
+],
+"cv2.VIDEOWRITER_PRESET_FAST": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_FASTER": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_MEDIUM": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_PLACEBO": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_SLOW": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_SLOWER": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_SUPERFAST": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_ULTRAFAST": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_VERYFAST": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PRESET_VERYSLOW": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PROP_BITRATE": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PROP_COLOR_SPACE": [
+13,
+15
+],
+"cv2.VIDEOWRITER_PROP_CRF": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PROP_DEPTH": [
+4,
+15
+],
+"cv2.VIDEOWRITER_PROP_DTS_DELAY": [
+10,
+15
+],
+"cv2.VIDEOWRITER_PROP_ENABLE_ALPHA": [
+13,
+15
+],
+"cv2.VIDEOWRITER_PROP_GOP_SIZE": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PROP_HW_ACCELERATION": [
+4,
+15
+],
+"cv2.VIDEOWRITER_PROP_HW_ACCELERATION_USE_OPENCL": [
+4,
+15
+],
+"cv2.VIDEOWRITER_PROP_HW_DEVICE": [
+4,
+15
+],
+"cv2.VIDEOWRITER_PROP_IS_COLOR": [
+3,
+15
+],
+"cv2.VIDEOWRITER_PROP_KEY_FLAG": [
+8,
+15
+],
+"cv2.VIDEOWRITER_PROP_KEY_INTERVAL": [
+8,
+15
+],
+"cv2.VIDEOWRITER_PROP_PRESET": [
+15,
+15
+],
+"cv2.VIDEOWRITER_PROP_PTS": [
+10,
+15
+],
+"cv2.VIDEOWRITER_PROP_RAW_VIDEO": [
+8,
+15
+],
+"cv2.VIDEOWRITER_PROP_UNKNOWN": [
+14,
+15
+],
+"cv2.VIDEO_ACCELERATION_ANY": [
+4,
+15
+],
+"cv2.VIDEO_ACCELERATION_D3D11": [
+4,
+15
+],
+"cv2.VIDEO_ACCELERATION_DRM": [
+12,
+15
+],
+"cv2.VIDEO_ACCELERATION_MFX": [
+4,
+15
+],
+"cv2.VIDEO_ACCELERATION_NONE": [
+4,
+15
+],
+"cv2.VIDEO_ACCELERATION_VAAPI": [
+4,
+15
+],
+"cv2.VOLUME_TYPE_COLOR_HASH_TSDF": [
+15,
+15
+],
+"cv2.VOLUME_TYPE_COLOR_TSDF": [
+14,
+15
+],
+"cv2.VOLUME_TYPE_HASH_TSDF": [
+14,
+15
+],
+"cv2.VOLUME_TYPE_TSDF": [
+14,
+15
+],
+"cv2.VOLUME_VOLUME_UNIT": [
+14,
+15
+],
+"cv2.VOLUME_VOXEL": [
+14,
+15
+],
+"cv2.VariableType_LINEAR": [
+14,
+15
+],
+"cv2.VariableType_SE3": [
+14,
+15
+],
+"cv2.VariableType_SO3": [
+14,
+15
+],
+"cv2.VariationalRefinement.getEpsilon": [
+9,
+15
+],
+"cv2.VariationalRefinement.setEpsilon": [
+9,
+15
+],
+"cv2.VideoCapture.waitAny": [
+6,
+15
+],
+"cv2.VideoCapture_waitAny": [
+6,
+15
+],
+"cv2.VideoDeviceInfo": [
+15,
+15
+],
+"cv2.Volume": [
+14,
+15
+],
+"cv2.VolumeSettings": [
+14,
+15
+],
+"cv2.VolumeSettings.getGradientDeltaFactor": [
+15,
+15
+],
+"cv2.VolumeSettings.getVolumeUnitHideThreshold": [
+15,
+15
+],
+"cv2.VolumeSettings.setGradientDeltaFactor": [
+15,
+15
+],
+"cv2.VolumeSettings.setVolumeUnitHideThreshold": [
+15,
+15
+],
+"cv2.VolumeType_ColorHashTSDF": [
+15,
+15
+],
+"cv2.VolumeType_ColorTSDF": [
+14,
+15
+],
+"cv2.VolumeType_HashTSDF": [
+14,
+15
+],
+"cv2.VolumeType_TSDF": [
+14,
+15
+],
+"cv2.Volume_VOLUME_UNIT": [
+14,
+15
+],
+"cv2.Volume_VOXEL": [
+14,
+15
+],
+"cv2.WARP_RELATIVE_MAP": [
+9,
+15
+],
+"cv2.WND_PROP_VSYNC": [
+4,
+15
+],
+"cv2.XFeat": [
+15,
+15
+],
+"cv2.XFeat_create": [
+15,
+15
+],
+"cv2.XFeat_createFromMemory": [
+15,
+15
+],
+"cv2.alphaComposite": [
+15,
+15
+],
+"cv2.approxEnclosingSphere3D": [
+15,
+15
+],
+"cv2.approxPolyN": [
+10,
+15
+],
+"cv2.aruco_ArucoDetector": [
+6,
+15
+],
+"cv2.aruco_ArucoDetector.detectMarkersMultiDict": [
+11,
+15
+],
+"cv2.aruco_ArucoDetector.detectMarkersWithConfidence": [
+12,
+15
+],
+"cv2.aruco_ArucoDetector.getDictionaries": [
+11,
+15
+],
+"cv2.aruco_ArucoDetector.setDictionaries": [
+11,
+15
+],
+"cv2.aruco_Board": [
+6,
+15
+],
+"cv2.aruco_CharucoBoard": [
+6,
+15
+],
+"cv2.aruco_CharucoBoard.getLegacyPattern": [
+7,
+15
+],
+"cv2.aruco_CharucoBoard.setLegacyPattern": [
+7,
+15
+],
+"cv2.aruco_CharucoDetector": [
+6,
+15
+],
+"cv2.aruco_CharucoParameters": [
+6,
+15
+],
+"cv2.aruco_CharucoParameters.checkMarkers": [
+11,
+15
+],
+"cv2.aruco_DetectorParameters": [
+6,
+15
+],
+"cv2.aruco_DetectorParameters.minGroupDistance": [
+8,
+15
+],
+"cv2.aruco_DetectorParameters.relativeCornerRefinmentWinSize": [
+8,
+15
+],
+"cv2.aruco_DetectorParameters.validBitIdThreshold": [
+13,
+15
+],
+"cv2.aruco_Dictionary": [
+6,
+15
+],
+"cv2.aruco_Dictionary.getMarkerBits": [
+13,
+15
+],
+"cv2.aruco_GridBoard": [
+6,
+15
+],
+"cv2.aruco_RefineParameters": [
+6,
+15
+],
+"cv2.barcode_BarcodeDetector": [
+7,
+15
+],
+"cv2.barcode_BarcodeDetector.decodeBytes": [
+11,
+15
+],
+"cv2.barcode_BarcodeDetector.decodeBytesMulti": [
+11,
+15
+],
+"cv2.barcode_BarcodeDetector.detectAndDecodeBytes": [
+11,
+15
+],
+"cv2.barcode_BarcodeDetector.detectAndDecodeBytesMulti": [
+11,
+15
+],
+"cv2.barcode_BarcodeDetector.getDetectorScales": [
+9,
+15
+],
+"cv2.barcode_BarcodeDetector.getDownsamplingThreshold": [
+9,
+15
+],
+"cv2.barcode_BarcodeDetector.getGradientThreshold": [
+9,
+15
+],
+"cv2.barcode_BarcodeDetector.setDetectorScales": [
+9,
+15
+],
+"cv2.barcode_BarcodeDetector.setDownsamplingThreshold": [
+9,
+15
+],
+"cv2.barcode_BarcodeDetector.setGradientThreshold": [
+9,
+15
+],
+"cv2.blendLinear": [
+4,
+15
+],
+"cv2.bootstrap": [
+4,
+15
+],
+"cv2.boundingBox3D": [
+15,
+15
+],
+"cv2.broadcast": [
+8,
+15
+],
+"cv2.buildMST": [
+14,
+15
+],
+"cv2.calibrateMultiview": [
+14,
+15
+],
+"cv2.calibrateMultiviewExtended": [
+14,
+15
+],
+"cv2.ccm_ColorCorrectionModel": [
+14,
+15
+],
+"cv2.ci_and_not_headless": [
+2,
+3
+],
+"cv2.ci_build": [
+2,
+3
+],
+"cv2.concat": [
+15,
+15
+],
+"cv2.convertFp16": [
+0,
+13
+],
+"cv2.correctChromaticAberration": [
+14,
+15
+],
+"cv2.createMeshBPA": [
+15,
+15
+],
+"cv2.cuda_GpuData": [
+4,
+15
+],
+"cv2.cuda_GpuMat.Allocator": [
+5,
+15
+],
+"cv2.cuda_GpuMat.cudaPtr": [
+2,
+15
+],
+"cv2.cuda_GpuMat.from_dlpack": [
+12,
+15
+],
+"cv2.cuda_GpuMat.getStdAllocator": [
+10,
+15
+],
+"cv2.cuda_GpuMat.release": [
+5,
+15
+],
+"cv2.cuda_GpuMatND": [
+4,
+15
+],
+"cv2.cuda_GpuMatND.from_dlpack": [
+12,
+15
+],
+"cv2.cuda_Stream.cudaPtr": [
+2,
+15
+],
+"cv2.currentUIFramework": [
+9,
+15
+],
+"cv2.decodeGaussianSplats": [
+15,
+15
+],
+"cv2.decodeGaussianSplatsPacked": [
+15,
+15
+],
+"cv2.depthTo3d": [
+14,
+15
+],
+"cv2.depthTo3dSparse": [
+14,
+15
+],
+"cv2.detail_BlocksChannelsCompensator.getSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_BlocksChannelsCompensator.setSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_BlocksCompensator.getSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_BlocksCompensator.setSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_BlocksGainCompensator.getSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_BlocksGainCompensator.setSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_ChannelsCompensator.getSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_ChannelsCompensator.setSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_GainCompensator.getSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_GainCompensator.setSimilarityThreshold": [
+4,
+15
+],
+"cv2.detail_ImageFeatures.keypoints": [
+4,
+15
+],
+"cv2.detail_LightGlueFeaturesMatcher": [
+14,
+15
+],
+"cv2.detail_MatchesInfo.inliers_mask": [
+5,
+15
+],
+"cv2.detail_MatchesInfo.matches": [
+5,
+15
+],
+"cv2.detail_PoseGraph": [
+14,
+15
+],
+"cv2.divSpectrums": [
+4,
+15
+],
+"cv2.dnn_ClassificationModel.connect": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.dump": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.dumpToFile": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.empty": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.enableFusion": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.enableTF32": [
+15,
+15
+],
+"cv2.dnn_ClassificationModel.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_ClassificationModel.forward": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.forwardAndRetrieve": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.forwardAsync": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getEnableSoftmaxPostProcessing": [
+5,
+15
+],
+"cv2.dnn_ClassificationModel.getFLOPS": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getLayer": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getLayerId": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getLayerNames": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getLayerTypes": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getLayersCount": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getLayersShapes": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getMemoryConsumption": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getParam": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getPerfProfile": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getUnconnectedOutLayers": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.getUnconnectedOutLayersNames": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.readFromModelOptimizer": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.setEnableSoftmaxPostProcessing": [
+5,
+15
+],
+"cv2.dnn_ClassificationModel.setHalideScheduler": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.setInput": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.setInputShape": [
+2,
+3
+],
+"cv2.dnn_ClassificationModel.setInputsNames": [
+0,
+3
+],
+"cv2.dnn_ClassificationModel.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_ClassificationModel.setParam": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.connect": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.dump": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.dumpToFile": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.empty": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.enableFusion": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.enableTF32": [
+15,
+15
+],
+"cv2.dnn_DetectionModel.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_DetectionModel.forward": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.forwardAndRetrieve": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.forwardAsync": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getFLOPS": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getLayer": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getLayerId": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getLayerNames": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getLayerTypes": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getLayersCount": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getLayersShapes": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getMemoryConsumption": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getNmsAcrossClasses": [
+4,
+15
+],
+"cv2.dnn_DetectionModel.getParam": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getPerfProfile": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getUnconnectedOutLayers": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.getUnconnectedOutLayersNames": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.readFromModelOptimizer": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.setHalideScheduler": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.setInput": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.setInputShape": [
+2,
+3
+],
+"cv2.dnn_DetectionModel.setInputsNames": [
+0,
+3
+],
+"cv2.dnn_DetectionModel.setNmsAcrossClasses": [
+4,
+15
+],
+"cv2.dnn_DetectionModel.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_DetectionModel.setParam": [
+0,
+3
+],
+"cv2.dnn_Image2BlobParams": [
+7,
+15
+],
+"cv2.dnn_Image2BlobParams.blobRectToImageRect": [
+8,
+15
+],
+"cv2.dnn_Image2BlobParams.blobRectsToImageRects": [
+8,
+15
+],
+"cv2.dnn_Image2BlobParams.borderValue": [
+8,
+15
+],
+"cv2.dnn_Image2BlobParams.interpolation": [
+15,
+15
+],
+"cv2.dnn_KeypointsModel": [
+1,
+15
+],
+"cv2.dnn_KeypointsModel.connect": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.dump": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.dumpToFile": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.empty": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.enableFusion": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.enableTF32": [
+15,
+15
+],
+"cv2.dnn_KeypointsModel.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_KeypointsModel.forward": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.forwardAndRetrieve": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.forwardAsync": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getFLOPS": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getLayer": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getLayerId": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getLayerNames": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getLayerTypes": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getLayersCount": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getLayersShapes": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getMemoryConsumption": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getParam": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getPerfProfile": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getUnconnectedOutLayers": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.getUnconnectedOutLayersNames": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.readFromModelOptimizer": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.setHalideScheduler": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.setInput": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.setInputShape": [
+2,
+3
+],
+"cv2.dnn_KeypointsModel.setInputsNames": [
+1,
+3
+],
+"cv2.dnn_KeypointsModel.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_KeypointsModel.setParam": [
+1,
+3
+],
+"cv2.dnn_Layer.clear": [
+0,
+14
+],
+"cv2.dnn_Layer.empty": [
+0,
+14
+],
+"cv2.dnn_Layer.getDefaultName": [
+0,
+14
+],
+"cv2.dnn_Layer.read": [
+0,
+14
+],
+"cv2.dnn_Layer.save": [
+0,
+14
+],
+"cv2.dnn_Layer.write": [
+0,
+14
+],
+"cv2.dnn_LayerInfo": [
+15,
+15
+],
+"cv2.dnn_Model.connect": [
+0,
+3
+],
+"cv2.dnn_Model.dump": [
+0,
+3
+],
+"cv2.dnn_Model.dumpToFile": [
+0,
+3
+],
+"cv2.dnn_Model.empty": [
+0,
+3
+],
+"cv2.dnn_Model.enableFusion": [
+0,
+3
+],
+"cv2.dnn_Model.enableTF32": [
+15,
+15
+],
+"cv2.dnn_Model.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_Model.forward": [
+0,
+3
+],
+"cv2.dnn_Model.forwardAndRetrieve": [
+0,
+3
+],
+"cv2.dnn_Model.forwardAsync": [
+0,
+3
+],
+"cv2.dnn_Model.getFLOPS": [
+0,
+3
+],
+"cv2.dnn_Model.getLayer": [
+0,
+3
+],
+"cv2.dnn_Model.getLayerId": [
+0,
+3
+],
+"cv2.dnn_Model.getLayerNames": [
+0,
+3
+],
+"cv2.dnn_Model.getLayerTypes": [
+0,
+3
+],
+"cv2.dnn_Model.getLayersCount": [
+0,
+3
+],
+"cv2.dnn_Model.getLayersShapes": [
+0,
+3
+],
+"cv2.dnn_Model.getMemoryConsumption": [
+0,
+3
+],
+"cv2.dnn_Model.getParam": [
+0,
+3
+],
+"cv2.dnn_Model.getPerfProfile": [
+0,
+3
+],
+"cv2.dnn_Model.getUnconnectedOutLayers": [
+0,
+3
+],
+"cv2.dnn_Model.getUnconnectedOutLayersNames": [
+0,
+3
+],
+"cv2.dnn_Model.readFromModelOptimizer": [
+0,
+3
+],
+"cv2.dnn_Model.setHalideScheduler": [
+0,
+3
+],
+"cv2.dnn_Model.setInput": [
+0,
+3
+],
+"cv2.dnn_Model.setInputShape": [
+2,
+3
+],
+"cv2.dnn_Model.setInputsNames": [
+0,
+3
+],
+"cv2.dnn_Model.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_Model.setParam": [
+0,
+3
+],
+"cv2.dnn_Net.addLayer": [
+10,
+15
+],
+"cv2.dnn_Net.addLayerToPrev": [
+10,
+15
+],
+"cv2.dnn_Net.disableKVCache": [
+14,
+15
+],
+"cv2.dnn_Net.dumpToPbtxt": [
+9,
+15
+],
+"cv2.dnn_Net.enableKVCache": [
+14,
+15
+],
+"cv2.dnn_Net.enableTF32": [
+15,
+15
+],
+"cv2.dnn_Net.enableWinograd": [
+6,
+15
+],
+"cv2.dnn_Net.finalizeNet": [
+14,
+15
+],
+"cv2.dnn_Net.getInputDetails": [
+4,
+13
+],
+"cv2.dnn_Net.getLayerShapes": [
+14,
+15
+],
+"cv2.dnn_Net.getLayersShapes": [
+0,
+13
+],
+"cv2.dnn_Net.getModelFormat": [
+14,
+15
+],
+"cv2.dnn_Net.getOutputDetails": [
+4,
+13
+],
+"cv2.dnn_Net.getProfilingMode": [
+14,
+15
+],
+"cv2.dnn_Net.getTracingMode": [
+14,
+15
+],
+"cv2.dnn_Net.printPerfProfile": [
+14,
+15
+],
+"cv2.dnn_Net.quantize": [
+4,
+13
+],
+"cv2.dnn_Net.registerOutput": [
+11,
+15
+],
+"cv2.dnn_Net.reserveKVCache": [
+15,
+15
+],
+"cv2.dnn_Net.resetKVCache": [
+14,
+15
+],
+"cv2.dnn_Net.setHalideScheduler": [
+0,
+13
+],
+"cv2.dnn_Net.setInputShape": [
+2,
+15
+],
+"cv2.dnn_Net.setProfilingMode": [
+14,
+15
+],
+"cv2.dnn_Net.setTracingMode": [
+14,
+15
+],
+"cv2.dnn_SegmentationModel.connect": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.dump": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.dumpToFile": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.empty": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.enableFusion": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.enableTF32": [
+15,
+15
+],
+"cv2.dnn_SegmentationModel.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_SegmentationModel.forward": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.forwardAndRetrieve": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.forwardAsync": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getFLOPS": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getLayer": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getLayerId": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getLayerNames": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getLayerTypes": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getLayersCount": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getLayersShapes": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getMemoryConsumption": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getParam": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getPerfProfile": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getUnconnectedOutLayers": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.getUnconnectedOutLayersNames": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.readFromModelOptimizer": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.setHalideScheduler": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.setInput": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.setInputShape": [
+2,
+3
+],
+"cv2.dnn_SegmentationModel.setInputsNames": [
+0,
+3
+],
+"cv2.dnn_SegmentationModel.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_SegmentationModel.setParam": [
+0,
+3
+],
+"cv2.dnn_TextDetectionModel": [
+4,
+15
+],
+"cv2.dnn_TextDetectionModel.enableTF32": [
+15,
+15
+],
+"cv2.dnn_TextDetectionModel.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_TextDetectionModel.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_TextDetectionModel_DB": [
+4,
+15
+],
+"cv2.dnn_TextDetectionModel_DB.enableTF32": [
+15,
+15
+],
+"cv2.dnn_TextDetectionModel_DB.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_TextDetectionModel_DB.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_TextDetectionModel_EAST": [
+4,
+15
+],
+"cv2.dnn_TextDetectionModel_EAST.enableTF32": [
+15,
+15
+],
+"cv2.dnn_TextDetectionModel_EAST.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_TextDetectionModel_EAST.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_TextRecognitionModel": [
+4,
+15
+],
+"cv2.dnn_TextRecognitionModel.enableTF32": [
+15,
+15
+],
+"cv2.dnn_TextRecognitionModel.enableWinograd": [
+8,
+15
+],
+"cv2.dnn_TextRecognitionModel.setOutputNames": [
+9,
+15
+],
+"cv2.dnn_Tokenizer": [
+14,
+15
+],
+"cv2.empty_array_desc": [
+4,
+13
+],
+"cv2.empty_gopaque_desc": [
+4,
+13
+],
+"cv2.empty_scalar_desc": [
+4,
+13
+],
+"cv2.error.add_note": [
+4,
+15
+],
+"cv2.estimateChessboardSharpness": [
+2,
+15
+],
+"cv2.estimateMedianSpacing": [
+15,
+15
+],
+"cv2.estimateTranslation2D": [
+12,
+15
+],
+"cv2.estimateTranslation3D": [
+3,
+15
+],
+"cv2.filter2Dp": [
+14,
+15
+],
+"cv2.findChessboardCornersSBWithMeta": [
+2,
+15
+],
+"cv2.findContoursLinkRuns": [
+9,
+15
+],
+"cv2.findPlanes": [
+14,
+15
+],
+"cv2.findTransformECCMultiScale": [
+13,
+15
+],
+"cv2.findTransformECCWithMask": [
+12,
+15
+],
+"cv2.finiteMask": [
+14,
+15
+],
+"cv2.flatten": [
+15,
+15
+],
+"cv2.flipND": [
+6,
+15
+],
+"cv2.gapi": [
+4,
+13
+],
+"cv2.gapi.BGR2Gray": [
+6,
+13
+],
+"cv2.gapi.BGR2I420": [
+6,
+13
+],
+"cv2.gapi.BGR2LUV": [
+6,
+13
+],
+"cv2.gapi.BGR2YUV": [
+6,
+13
+],
+"cv2.gapi.BayerGR2RGB": [
+6,
+13
+],
+"cv2.gapi.CV_POINT3F": [
+6,
+13
+],
+"cv2.gapi.CV_UINT64": [
+8,
+13
+],
+"cv2.gapi.Canny": [
+6,
+13
+],
+"cv2.gapi.GArray.Int64": [
+8,
+13
+],
+"cv2.gapi.GArray.Point3f": [
+6,
+13
+],
+"cv2.gapi.GArray.UInt64": [
+8,
+13
+],
+"cv2.gapi.GNetPackage": [
+5,
+13
+],
+"cv2.gapi.GNetParam": [
+5,
+13
+],
+"cv2.gapi.GOpaque.Int64": [
+8,
+13
+],
+"cv2.gapi.GOpaque.Point3f": [
+6,
+13
+],
+"cv2.gapi.GOpaque.UInt64": [
+8,
+13
+],
+"cv2.gapi.I4202BGR": [
+6,
+13
+],
+"cv2.gapi.I4202RGB": [
+6,
+13
+],
+"cv2.gapi.LUT": [
+6,
+13
+],
+"cv2.gapi.LUV2BGR": [
+6,
+13
+],
+"cv2.gapi.Laplacian": [
+6,
+13
+],
+"cv2.gapi.NV12toBGR": [
+6,
+13
+],
+"cv2.gapi.NV12toGray": [
+6,
+13
+],
+"cv2.gapi.NV12toRGB": [
+6,
+13
+],
+"cv2.gapi.RGB2HSV": [
+6,
+13
+],
+"cv2.gapi.RGB2I420": [
+6,
+13
+],
+"cv2.gapi.RGB2Lab": [
+6,
+13
+],
+"cv2.gapi.RGB2YUV": [
+6,
+13
+],
+"cv2.gapi.RGB2YUV422": [
+6,
+13
+],
+"cv2.gapi.Sobel": [
+6,
+13
+],
+"cv2.gapi.SobelXY": [
+6,
+13
+],
+"cv2.gapi.YUV2BGR": [
+6,
+13
+],
+"cv2.gapi.YUV2RGB": [
+6,
+13
+],
+"cv2.gapi.absDiff": [
+6,
+13
+],
+"cv2.gapi.absDiffC": [
+6,
+13
+],
+"cv2.gapi.addWeighted": [
+6,
+13
+],
+"cv2.gapi.bilateralFilter": [
+6,
+13
+],
+"cv2.gapi.bitwise_and": [
+6,
+13
+],
+"cv2.gapi.bitwise_not": [
+6,
+13
+],
+"cv2.gapi.bitwise_or": [
+6,
+13
+],
+"cv2.gapi.bitwise_xor": [
+6,
+13
+],
+"cv2.gapi.blur": [
+6,
+13
+],
+"cv2.gapi.boxFilter": [
+6,
+13
+],
+"cv2.gapi.cartToPolar": [
+6,
+13
+],
+"cv2.gapi.cmpEQ": [
+6,
+13
+],
+"cv2.gapi.cmpGE": [
+6,
+13
+],
+"cv2.gapi.cmpGT": [
+6,
+13
+],
+"cv2.gapi.cmpLE": [
+6,
+13
+],
+"cv2.gapi.cmpLT": [
+6,
+13
+],
+"cv2.gapi.cmpNE": [
+6,
+13
+],
+"cv2.gapi.combine": [
+7,
+13
+],
+"cv2.gapi.concatHor": [
+6,
+13
+],
+"cv2.gapi.concatVert": [
+6,
+13
+],
+"cv2.gapi.convertTo": [
+6,
+13
+],
+"cv2.gapi.countNonZero": [
+6,
+13
+],
+"cv2.gapi.crop": [
+6,
+13
+],
+"cv2.gapi.dilate": [
+6,
+13
+],
+"cv2.gapi.dilate3x3": [
+6,
+13
+],
+"cv2.gapi.div": [
+6,
+13
+],
+"cv2.gapi.divC": [
+6,
+13
+],
+"cv2.gapi.divRC": [
+6,
+13
+],
+"cv2.gapi.equalizeHist": [
+6,
+13
+],
+"cv2.gapi.erode": [
+6,
+13
+],
+"cv2.gapi.erode3x3": [
+6,
+13
+],
+"cv2.gapi.filter2D": [
+6,
+13
+],
+"cv2.gapi.flip": [
+6,
+13
+],
+"cv2.gapi.gaussianBlur": [
+6,
+13
+],
+"cv2.gapi.inRange": [
+6,
+13
+],
+"cv2.gapi.integral": [
+6,
+13
+],
+"cv2.gapi.mask": [
+6,
+13
+],
+"cv2.gapi.max": [
+6,
+13
+],
+"cv2.gapi.merge3": [
+6,
+13
+],
+"cv2.gapi.merge4": [
+6,
+13
+],
+"cv2.gapi.min": [
+6,
+13
+],
+"cv2.gapi.morphologyEx": [
+6,
+13
+],
+"cv2.gapi.mul": [
+6,
+13
+],
+"cv2.gapi.mulC": [
+6,
+13
+],
+"cv2.gapi.normInf": [
+6,
+13
+],
+"cv2.gapi.normL1": [
+6,
+13
+],
+"cv2.gapi.normL2": [
+6,
+13
+],
+"cv2.gapi.normalize": [
+6,
+13
+],
+"cv2.gapi.phase": [
+6,
+13
+],
+"cv2.gapi.polarToCart": [
+6,
+13
+],
+"cv2.gapi.remap": [
+6,
+13
+],
+"cv2.gapi.select": [
+6,
+13
+],
+"cv2.gapi.sepFilter": [
+6,
+13
+],
+"cv2.gapi.split4": [
+6,
+13
+],
+"cv2.gapi.sqrt": [
+6,
+13
+],
+"cv2.gapi.sub": [
+6,
+13
+],
+"cv2.gapi.subC": [
+6,
+13
+],
+"cv2.gapi.subRC": [
+6,
+13
+],
+"cv2.gapi.sum": [
+6,
+13
+],
+"cv2.gapi.transpose": [
+6,
+13
+],
+"cv2.gapi.warpAffine": [
+6,
+13
+],
+"cv2.gapi.warpPerspective": [
+6,
+13
+],
+"cv2.gapi_GKernelPackage": [
+4,
+4
+],
+"cv2.gapi_GNetPackage": [
+4,
+13
+],
+"cv2.gapi_GNetParam": [
+4,
+13
+],
+"cv2.gapi_ie_PyParams": [
+4,
+13
+],
+"cv2.gapi_onnx_PyParams": [
+6,
+13
+],
+"cv2.gapi_onnx_PyParams.cfgAddExecutionProvider": [
+8,
+13
+],
+"cv2.gapi_onnx_PyParams.cfgDisableMemPattern": [
+8,
+13
+],
+"cv2.gapi_onnx_PyParams.cfgMeanStd": [
+7,
+13
+],
+"cv2.gapi_onnx_PyParams.cfgNormalize": [
+7,
+13
+],
+"cv2.gapi_onnx_PyParams.cfgOptLevel": [
+10,
+13
+],
+"cv2.gapi_onnx_PyParams.cfgSessionOptions": [
+10,
+13
+],
+"cv2.gapi_onnx_ep_CUDA": [
+8,
+13
+],
+"cv2.gapi_onnx_ep_CoreML": [
+8,
+13
+],
+"cv2.gapi_onnx_ep_DirectML": [
+8,
+13
+],
+"cv2.gapi_onnx_ep_OpenVINO": [
+8,
+13
+],
+"cv2.gapi_onnx_ep_TensorRT": [
+8,
+13
+],
+"cv2.gapi_ot_ObjectTrackerParams": [
+8,
+13
+],
+"cv2.gapi_ov_PyParams": [
+7,
+13
+],
+"cv2.gapi_streaming_queue_capacity": [
+4,
+13
+],
+"cv2.gapi_wip_GOutputs": [
+4,
+13
+],
+"cv2.gapi_wip_IStreamSource": [
+4,
+13
+],
+"cv2.gapi_wip_draw_Circle": [
+4,
+13
+],
+"cv2.gapi_wip_draw_Image": [
+4,
+13
+],
+"cv2.gapi_wip_draw_Line": [
+4,
+13
+],
+"cv2.gapi_wip_draw_Mosaic": [
+4,
+13
+],
+"cv2.gapi_wip_draw_Poly": [
+4,
+13
+],
+"cv2.gapi_wip_draw_Rect": [
+4,
+13
+],
+"cv2.gapi_wip_draw_Text": [
+4,
+13
+],
+"cv2.gapi_wip_gst_GStreamerPipeline": [
+5,
+13
+],
+"cv2.getCPUFeaturesLine": [
+2,
+15
+],
+"cv2.getClosestEllipsePoints": [
+11,
+15
+],
+"cv2.getDefaultAlgorithmHint": [
+10,
+15
+],
+"cv2.getGaussianSplatPlyPropNames": [
+15,
+15
+],
+"cv2.getLogLevel": [
+4,
+11
+],
+"cv2.gin": [
+4,
+13
+],
+"cv2.goodFeaturesToTrackWithQuality": [
+4,
+15
+],
+"cv2.groupRectangles": [
+0,
+13
+],
+"cv2.haarcascades": [
+0,
+3
+],
+"cv2.hasNonZero": [
+7,
+15
+],
+"cv2.haveOpenVX": [
+0,
+13
+],
+"cv2.headless": [
+2,
+3
+],
+"cv2.imcount": [
+4,
+15
+],
+"cv2.imdecodeWithMetadata": [
+11,
+15
+],
+"cv2.imdecodeanimation": [
+11,
+15
+],
+"cv2.imdecodemulti": [
+6,
+15
+],
+"cv2.imencodeWithMetadata": [
+11,
+15
+],
+"cv2.imencodeanimation": [
+11,
+15
+],
+"cv2.imencodemulti": [
+10,
+15
+],
+"cv2.imreadWithMetadata": [
+11,
+15
+],
+"cv2.imreadanimation": [
+10,
+15
+],
+"cv2.imwriteWithMetadata": [
+11,
+15
+],
+"cv2.imwriteanimation": [
+10,
+15
+],
+"cv2.imwritemulti": [
+4,
+15
+],
+"cv2.initInverseRectificationMap": [
+4,
+15
+],
+"cv2.linearAssignment": [
+15,
+15
+],
+"cv2.linearPolar": [
+0,
+13
+],
+"cv2.loadChromaticAberrationParams": [
+14,
+15
+],
+"cv2.loadGaussianSplats": [
+15,
+15
+],
+"cv2.loadMesh": [
+14,
+15
+],
+"cv2.loadPointCloud": [
+14,
+15
+],
+"cv2.loadWindowParameters": [
+15,
+15
+],
+"cv2.load_config_py2": [
+4,
+15
+],
+"cv2.load_config_py3": [
+4,
+15
+],
+"cv2.logPolar": [
+0,
+13
+],
+"cv2.mat_wrapper": [
+4,
+15
+],
+"cv2.mat_wrapper.Any": [
+8,
+15
+],
+"cv2.mat_wrapper.Mat.device": [
+9,
+15
+],
+"cv2.mat_wrapper.Mat.mT": [
+9,
+15
+],
+"cv2.mat_wrapper.Mat.to_device": [
+9,
+15
+],
+"cv2.mat_wrapper.TYPE_CHECKING": [
+8,
+15
+],
+"cv2.mcc_CChecker": [
+14,
+15
+],
+"cv2.mcc_CCheckerDetector": [
+14,
+15
+],
+"cv2.mcc_DetectorParametersMCC": [
+14,
+15
+],
+"cv2.minEnclosingConvexPolygon": [
+12,
+15
+],
+"cv2.misc": [
+4,
+15
+],
+"cv2.ml_ANN_MLP": [
+0,
+13
+],
+"cv2.ml_Boost": [
+0,
+13
+],
+"cv2.ml_DTrees": [
+0,
+13
+],
+"cv2.ml_EM": [
+0,
+13
+],
+"cv2.ml_KNearest": [
+0,
+13
+],
+"cv2.ml_LogisticRegression": [
+0,
+13
+],
+"cv2.ml_NormalBayesClassifier": [
+0,
+13
+],
+"cv2.ml_ParamGrid": [
+0,
+13
+],
+"cv2.ml_RTrees": [
+0,
+13
+],
+"cv2.ml_RTrees.getOOBError": [
+4,
+13
+],
+"cv2.ml_SVM": [
+0,
+13
+],
+"cv2.ml_SVMSGD": [
+0,
+13
+],
+"cv2.ml_StatModel": [
+0,
+13
+],
+"cv2.ml_TrainData": [
+0,
+13
+],
+"cv2.normalEstimate": [
+15,
+15
+],
+"cv2.ocl_Device.hasFP16": [
+9,
+15
+],
+"cv2.ocl_Device.hasFP64": [
+9,
+15
+],
+"cv2.ocl_OpenCLExecutionContext": [
+4,
+15
+],
+"cv2.orientNormals": [
+15,
+15
+],
+"cv2.orientNormalsConsistent": [
+15,
+15
+],
+"cv2.orientedBoundingBox3D": [
+15,
+15
+],
+"cv2.phaseCorrelateIterative": [
+12,
+15
+],
+"cv2.pollKey": [
+4,
+15
+],
+"cv2.projectPointsSepJ": [
+14,
+15
+],
+"cv2.rectangleIntersectionArea": [
+6,
+15
+],
+"cv2.rectify3Collinear": [
+0,
+13
+],
+"cv2.reduceArgMax": [
+4,
+15
+],
+"cv2.reduceArgMin": [
+4,
+15
+],
+"cv2.registerCameras": [
+14,
+15
+],
+"cv2.registerCamerasExtended": [
+14,
+15
+],
+"cv2.registerDepth": [
+14,
+15
+],
+"cv2.removeRadiusOutliers": [
+15,
+15
+],
+"cv2.removeStatisticalOutliers": [
+15,
+15
+],
+"cv2.rescaleDepth": [
+14,
+15
+],
+"cv2.reshape": [
+15,
+15
+],
+"cv2.saveMesh": [
+14,
+15
+],
+"cv2.savePointCloud": [
+14,
+15
+],
+"cv2.saveWindowParameters": [
+15,
+15
+],
+"cv2.segmentation_IntelligentScissorsMB": [
+4,
+15
+],
+"cv2.setLogLevel": [
+4,
+11
+],
+"cv2.setUseExactNumpyDtypes": [
+15,
+15
+],
+"cv2.setUseOpenVX": [
+0,
+13
+],
+"cv2.slam_OdometryParams": [
+15,
+15
+],
+"cv2.slam_VisualOdometry": [
+15,
+15
+],
+"cv2.slice": [
+15,
+15
+],
+"cv2.squeeze": [
+15,
+15
+],
+"cv2.stackBlur": [
+6,
+15
+],
+"cv2.texpr": [
+15,
+15
+],
+"cv2.thresholdWithMask": [
+11,
+15
+],
+"cv2.transposeND": [
+5,
+15
+],
+"cv2.triangleRasterize": [
+14,
+15
+],
+"cv2.triangleRasterizeColor": [
+14,
+15
+],
+"cv2.triangleRasterizeDepth": [
+14,
+15
+],
+"cv2.typing": [
+7,
+15
+],
+"cv2.typing.DescriptorExtractor.clear": [
+11,
+15
+],
+"cv2.typing.DescriptorExtractor.save": [
+11,
+15
+],
+"cv2.typing.ExtractArgsCallback": [
+7,
+13
+],
+"cv2.typing.ExtractMetaCallback": [
+7,
+13
+],
+"cv2.typing.FeatureDetector.clear": [
+11,
+15
+],
+"cv2.typing.FeatureDetector.save": [
+11,
+15
+],
+"cv2.typing.FeatureExtractor.clear": [
+11,
+15
+],
+"cv2.typing.FeatureExtractor.save": [
+11,
+15
+],
+"cv2.typing.GMetaArg": [
+7,
+13
+],
+"cv2.typing.GOptRunArg": [
+7,
+13
+],
+"cv2.typing.GProtoArg": [
+7,
+13
+],
+"cv2.typing.GProtoInputArgs": [
+7,
+13
+],
+"cv2.typing.GProtoOutputArgs": [
+7,
+13
+],
+"cv2.typing.GRunArg": [
+7,
+13
+],
+"cv2.typing.GTypeInfo": [
+7,
+13
+],
+"cv2.typing.LayerParams": [
+10,
+15
+],
+"cv2.typing.NumPyArrayGeneric": [
+7,
+8
+],
+"cv2.typing.NumPyArrayNumeric": [
+9,
+15
+],
+"cv2.typing.Prim": [
+7,
+13
+],
+"cv2.typing.Rect2f": [
+9,
+15
+],
+"cv2.undistortImagePoints": [
+5,
+15
+],
+"cv2.undistortPointsIter": [
+0,
+13
+],
+"cv2.unsqueeze": [
+15,
+15
+],
+"cv2.useExactNumpyDtypes": [
+15,
+15
+],
+"cv2.useOpenVX": [
+0,
+13
+],
+"cv2.utils": [
+4,
+15
+],
+"cv2.utils.ClassWithKeywordProperties": [
+6,
+15
+],
+"cv2.utils.copyMatAndDumpNamedArguments": [
+7,
+15
+],
+"cv2.utils.dumpInt64": [
+6,
+15
+],
+"cv2.utils.dumpVec2i": [
+6,
+15
+],
+"cv2.utils_ClassWithKeywordProperties": [
+6,
+15
+],
+"cv2.utils_nested_ExportClassName": [
+5,
+15
+],
+"cv2.utils_nested_ExportClassName_Params": [
+5,
+15
+],
+"cv2.warpFrame": [
+14,
+15
+]
+},
+"target": "opencv-python",
+"unsampled": [],
+"versions": [
+"4.1",
+"4.2",
+"4.3",
+"4.4",
+"4.5",
+"4.6",
+"4.7",
+"4.8",
+"4.9",
+"4.10",
+"4.11",
+"4.12",
+"4.13",
+"4.14",
+"5.0",
+"5.1"
+]
+}

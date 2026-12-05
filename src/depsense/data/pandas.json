@@ -600,56 +600,12 @@
 5,
 11
 ],
-"pandas.ArrowDtype.construct_array_type": [
-5,
-11
-],
-"pandas.ArrowDtype.construct_from_string": [
-5,
-11
-],
-"pandas.ArrowDtype.empty": [
-5,
-11
-],
 "pandas.ArrowDtype.index_class": [
 8,
 11
 ],
-"pandas.ArrowDtype.is_dtype": [
-5,
-11
-],
-"pandas.ArrowDtype.itemsize": [
-5,
-11
-],
-"pandas.ArrowDtype.kind": [
-5,
-11
-],
-"pandas.ArrowDtype.na_value": [
-5,
-11
-],
-"pandas.ArrowDtype.name": [
-5,
-11
-],
-"pandas.ArrowDtype.names": [
-5,
-11
-],
-"pandas.ArrowDtype.numpy_dtype": [
-5,
-11
-],
 "pandas.ArrowDtype.storage": [
 10,
-11
-],
-"pandas.ArrowDtype.type": [
-5,
 11
 ],
 "pandas.BooleanDtype.base": [
@@ -1216,23 +1172,7 @@
 2,
 11
 ],
-"pandas.Flags.allows_duplicate_labels": [
-2,
-11
-],
 "pandas.Float32Dtype": [
-2,
-11
-],
-"pandas.Float32Dtype.base": [
-2,
-11
-],
-"pandas.Float32Dtype.construct_array_type": [
-2,
-11
-],
-"pandas.Float32Dtype.construct_from_string": [
 2,
 11
 ],
@@ -1248,10 +1188,6 @@
 8,
 11
 ],
-"pandas.Float32Dtype.is_dtype": [
-2,
-11
-],
 "pandas.Float32Dtype.is_signed_integer": [
 5,
 11
@@ -1260,47 +1196,7 @@
 5,
 11
 ],
-"pandas.Float32Dtype.itemsize": [
-2,
-11
-],
-"pandas.Float32Dtype.kind": [
-2,
-11
-],
-"pandas.Float32Dtype.na_value": [
-2,
-11
-],
-"pandas.Float32Dtype.name": [
-2,
-11
-],
-"pandas.Float32Dtype.names": [
-2,
-11
-],
-"pandas.Float32Dtype.numpy_dtype": [
-2,
-11
-],
-"pandas.Float32Dtype.type": [
-2,
-11
-],
 "pandas.Float64Dtype": [
-2,
-11
-],
-"pandas.Float64Dtype.base": [
-2,
-11
-],
-"pandas.Float64Dtype.construct_array_type": [
-2,
-11
-],
-"pandas.Float64Dtype.construct_from_string": [
 2,
 11
 ],
@@ -1316,10 +1212,6 @@
 8,
 11
 ],
-"pandas.Float64Dtype.is_dtype": [
-2,
-11
-],
 "pandas.Float64Dtype.is_signed_integer": [
 5,
 11
@@ -1328,459 +1220,7 @@
 5,
 11
 ],
-"pandas.Float64Dtype.itemsize": [
-2,
-11
-],
-"pandas.Float64Dtype.kind": [
-2,
-11
-],
-"pandas.Float64Dtype.na_value": [
-2,
-11
-],
-"pandas.Float64Dtype.name": [
-2,
-11
-],
-"pandas.Float64Dtype.names": [
-2,
-11
-],
-"pandas.Float64Dtype.numpy_dtype": [
-2,
-11
-],
-"pandas.Float64Dtype.type": [
-2,
-11
-],
 "pandas.Float64Index": [
-0,
-5
-],
-"pandas.Float64Index.T": [
-0,
-5
-],
-"pandas.Float64Index.all": [
-0,
-5
-],
-"pandas.Float64Index.any": [
-0,
-5
-],
-"pandas.Float64Index.append": [
-0,
-5
-],
-"pandas.Float64Index.argmax": [
-0,
-5
-],
-"pandas.Float64Index.argmin": [
-0,
-5
-],
-"pandas.Float64Index.argsort": [
-0,
-5
-],
-"pandas.Float64Index.array": [
-0,
-5
-],
-"pandas.Float64Index.asi8": [
-0,
-5
-],
-"pandas.Float64Index.asof": [
-0,
-5
-],
-"pandas.Float64Index.asof_locs": [
-0,
-5
-],
-"pandas.Float64Index.astype": [
-0,
-5
-],
-"pandas.Float64Index.copy": [
-0,
-5
-],
-"pandas.Float64Index.delete": [
-0,
-5
-],
-"pandas.Float64Index.difference": [
-0,
-5
-],
-"pandas.Float64Index.drop": [
-0,
-5
-],
-"pandas.Float64Index.drop_duplicates": [
-0,
-5
-],
-"pandas.Float64Index.droplevel": [
-0,
-5
-],
-"pandas.Float64Index.dropna": [
-0,
-5
-],
-"pandas.Float64Index.dtype": [
-0,
-5
-],
-"pandas.Float64Index.duplicated": [
-0,
-5
-],
-"pandas.Float64Index.empty": [
-0,
-5
-],
-"pandas.Float64Index.equals": [
-0,
-5
-],
-"pandas.Float64Index.factorize": [
-0,
-5
-],
-"pandas.Float64Index.fillna": [
-0,
-5
-],
-"pandas.Float64Index.format": [
-0,
-5
-],
-"pandas.Float64Index.get_indexer": [
-0,
-5
-],
-"pandas.Float64Index.get_indexer_for": [
-0,
-5
-],
-"pandas.Float64Index.get_indexer_non_unique": [
-0,
-5
-],
-"pandas.Float64Index.get_level_values": [
-0,
-5
-],
-"pandas.Float64Index.get_loc": [
-0,
-5
-],
-"pandas.Float64Index.get_slice_bound": [
-0,
-5
-],
-"pandas.Float64Index.get_value": [
-0,
-5
-],
-"pandas.Float64Index.groupby": [
-0,
-5
-],
-"pandas.Float64Index.has_duplicates": [
-0,
-5
-],
-"pandas.Float64Index.hasnans": [
-0,
-5
-],
-"pandas.Float64Index.holds_integer": [
-0,
-5
-],
-"pandas.Float64Index.identical": [
-0,
-5
-],
-"pandas.Float64Index.inferred_type": [
-0,
-5
-],
-"pandas.Float64Index.insert": [
-0,
-5
-],
-"pandas.Float64Index.intersection": [
-0,
-5
-],
-"pandas.Float64Index.is_": [
-0,
-5
-],
-"pandas.Float64Index.is_all_dates": [
-0,
-5
-],
-"pandas.Float64Index.is_boolean": [
-0,
-5
-],
-"pandas.Float64Index.is_categorical": [
-0,
-5
-],
-"pandas.Float64Index.is_floating": [
-0,
-5
-],
-"pandas.Float64Index.is_integer": [
-0,
-5
-],
-"pandas.Float64Index.is_interval": [
-0,
-5
-],
-"pandas.Float64Index.is_mixed": [
-0,
-5
-],
-"pandas.Float64Index.is_monotonic": [
-0,
-5
-],
-"pandas.Float64Index.is_monotonic_decreasing": [
-0,
-5
-],
-"pandas.Float64Index.is_monotonic_increasing": [
-0,
-5
-],
-"pandas.Float64Index.is_numeric": [
-0,
-5
-],
-"pandas.Float64Index.is_object": [
-0,
-5
-],
-"pandas.Float64Index.is_type_compatible": [
-0,
-5
-],
-"pandas.Float64Index.is_unique": [
-0,
-5
-],
-"pandas.Float64Index.isin": [
-0,
-5
-],
-"pandas.Float64Index.isna": [
-0,
-5
-],
-"pandas.Float64Index.isnull": [
-0,
-5
-],
-"pandas.Float64Index.item": [
-0,
-5
-],
-"pandas.Float64Index.join": [
-0,
-5
-],
-"pandas.Float64Index.map": [
-0,
-5
-],
-"pandas.Float64Index.max": [
-0,
-5
-],
-"pandas.Float64Index.memory_usage": [
-0,
-5
-],
-"pandas.Float64Index.min": [
-0,
-5
-],
-"pandas.Float64Index.name": [
-0,
-5
-],
-"pandas.Float64Index.names": [
-0,
-5
-],
-"pandas.Float64Index.nbytes": [
-0,
-5
-],
-"pandas.Float64Index.ndim": [
-0,
-5
-],
-"pandas.Float64Index.nlevels": [
-0,
-5
-],
-"pandas.Float64Index.notna": [
-0,
-5
-],
-"pandas.Float64Index.notnull": [
-0,
-5
-],
-"pandas.Float64Index.nunique": [
-0,
-5
-],
-"pandas.Float64Index.putmask": [
-0,
-5
-],
-"pandas.Float64Index.ravel": [
-0,
-5
-],
-"pandas.Float64Index.reindex": [
-0,
-5
-],
-"pandas.Float64Index.rename": [
-0,
-5
-],
-"pandas.Float64Index.repeat": [
-0,
-5
-],
-"pandas.Float64Index.searchsorted": [
-0,
-5
-],
-"pandas.Float64Index.set_names": [
-0,
-5
-],
-"pandas.Float64Index.set_value": [
-0,
-5
-],
-"pandas.Float64Index.shape": [
-0,
-5
-],
-"pandas.Float64Index.shift": [
-0,
-5
-],
-"pandas.Float64Index.size": [
-0,
-5
-],
-"pandas.Float64Index.slice_indexer": [
-0,
-5
-],
-"pandas.Float64Index.slice_locs": [
-0,
-5
-],
-"pandas.Float64Index.sort": [
-0,
-5
-],
-"pandas.Float64Index.sort_values": [
-0,
-5
-],
-"pandas.Float64Index.sortlevel": [
-0,
-5
-],
-"pandas.Float64Index.str": [
-0,
-5
-],
-"pandas.Float64Index.symmetric_difference": [
-0,
-5
-],
-"pandas.Float64Index.take": [
-0,
-5
-],
-"pandas.Float64Index.to_flat_index": [
-0,
-5
-],
-"pandas.Float64Index.to_frame": [
-0,
-5
-],
-"pandas.Float64Index.to_list": [
-0,
-5
-],
-"pandas.Float64Index.to_native_types": [
-0,
-5
-],
-"pandas.Float64Index.to_numpy": [
-0,
-5
-],
-"pandas.Float64Index.to_series": [
-0,
-5
-],
-"pandas.Float64Index.tolist": [
-0,
-5
-],
-"pandas.Float64Index.transpose": [
-0,
-5
-],
-"pandas.Float64Index.union": [
-0,
-5
-],
-"pandas.Float64Index.unique": [
-0,
-5
-],
-"pandas.Float64Index.value_counts": [
-0,
-5
-],
-"pandas.Float64Index.values": [
-0,
-5
-],
-"pandas.Float64Index.view": [
-0,
-5
-],
-"pandas.Float64Index.where": [
 0,
 5
 ],
@@ -1933,430 +1373,6 @@
 11
 ],
 "pandas.Int64Index": [
-0,
-5
-],
-"pandas.Int64Index.T": [
-0,
-5
-],
-"pandas.Int64Index.all": [
-0,
-5
-],
-"pandas.Int64Index.any": [
-0,
-5
-],
-"pandas.Int64Index.append": [
-0,
-5
-],
-"pandas.Int64Index.argmax": [
-0,
-5
-],
-"pandas.Int64Index.argmin": [
-0,
-5
-],
-"pandas.Int64Index.argsort": [
-0,
-5
-],
-"pandas.Int64Index.array": [
-0,
-5
-],
-"pandas.Int64Index.asi8": [
-0,
-5
-],
-"pandas.Int64Index.asof": [
-0,
-5
-],
-"pandas.Int64Index.asof_locs": [
-0,
-5
-],
-"pandas.Int64Index.astype": [
-0,
-5
-],
-"pandas.Int64Index.copy": [
-0,
-5
-],
-"pandas.Int64Index.delete": [
-0,
-5
-],
-"pandas.Int64Index.difference": [
-0,
-5
-],
-"pandas.Int64Index.drop": [
-0,
-5
-],
-"pandas.Int64Index.drop_duplicates": [
-0,
-5
-],
-"pandas.Int64Index.droplevel": [
-0,
-5
-],
-"pandas.Int64Index.dropna": [
-0,
-5
-],
-"pandas.Int64Index.dtype": [
-0,
-5
-],
-"pandas.Int64Index.duplicated": [
-0,
-5
-],
-"pandas.Int64Index.empty": [
-0,
-5
-],
-"pandas.Int64Index.equals": [
-0,
-5
-],
-"pandas.Int64Index.factorize": [
-0,
-5
-],
-"pandas.Int64Index.fillna": [
-0,
-5
-],
-"pandas.Int64Index.format": [
-0,
-5
-],
-"pandas.Int64Index.get_indexer": [
-0,
-5
-],
-"pandas.Int64Index.get_indexer_for": [
-0,
-5
-],
-"pandas.Int64Index.get_indexer_non_unique": [
-0,
-5
-],
-"pandas.Int64Index.get_level_values": [
-0,
-5
-],
-"pandas.Int64Index.get_loc": [
-0,
-5
-],
-"pandas.Int64Index.get_slice_bound": [
-0,
-5
-],
-"pandas.Int64Index.get_value": [
-0,
-5
-],
-"pandas.Int64Index.groupby": [
-0,
-5
-],
-"pandas.Int64Index.has_duplicates": [
-0,
-5
-],
-"pandas.Int64Index.hasnans": [
-0,
-5
-],
-"pandas.Int64Index.holds_integer": [
-0,
-5
-],
-"pandas.Int64Index.identical": [
-0,
-5
-],
-"pandas.Int64Index.inferred_type": [
-0,
-5
-],
-"pandas.Int64Index.insert": [
-0,
-5
-],
-"pandas.Int64Index.intersection": [
-0,
-5
-],
-"pandas.Int64Index.is_": [
-0,
-5
-],
-"pandas.Int64Index.is_all_dates": [
-0,
-5
-],
-"pandas.Int64Index.is_boolean": [
-0,
-5
-],
-"pandas.Int64Index.is_categorical": [
-0,
-5
-],
-"pandas.Int64Index.is_floating": [
-0,
-5
-],
-"pandas.Int64Index.is_integer": [
-0,
-5
-],
-"pandas.Int64Index.is_interval": [
-0,
-5
-],
-"pandas.Int64Index.is_mixed": [
-0,
-5
-],
-"pandas.Int64Index.is_monotonic": [
-0,
-5
-],
-"pandas.Int64Index.is_monotonic_decreasing": [
-0,
-5
-],
-"pandas.Int64Index.is_monotonic_increasing": [
-0,
-5
-],
-"pandas.Int64Index.is_numeric": [
-0,
-5
-],
-"pandas.Int64Index.is_object": [
-0,
-5
-],
-"pandas.Int64Index.is_type_compatible": [
-0,
-5
-],
-"pandas.Int64Index.is_unique": [
-0,
-5
-],
-"pandas.Int64Index.isin": [
-0,
-5
-],
-"pandas.Int64Index.isna": [
-0,
-5
-],
-"pandas.Int64Index.isnull": [
-0,
-5
-],
-"pandas.Int64Index.item": [
-0,
-5
-],
-"pandas.Int64Index.join": [
-0,
-5
-],
-"pandas.Int64Index.map": [
-0,
-5
-],
-"pandas.Int64Index.max": [
-0,
-5
-],
-"pandas.Int64Index.memory_usage": [
-0,
-5
-],
-"pandas.Int64Index.min": [
-0,
-5
-],
-"pandas.Int64Index.name": [
-0,
-5
-],
-"pandas.Int64Index.names": [
-0,
-5
-],
-"pandas.Int64Index.nbytes": [
-0,
-5
-],
-"pandas.Int64Index.ndim": [
-0,
-5
-],
-"pandas.Int64Index.nlevels": [
-0,
-5
-],
-"pandas.Int64Index.notna": [
-0,
-5
-],
-"pandas.Int64Index.notnull": [
-0,
-5
-],
-"pandas.Int64Index.nunique": [
-0,
-5
-],
-"pandas.Int64Index.putmask": [
-0,
-5
-],
-"pandas.Int64Index.ravel": [
-0,
-5
-],
-"pandas.Int64Index.reindex": [
-0,
-5
-],
-"pandas.Int64Index.rename": [
-0,
-5
-],
-"pandas.Int64Index.repeat": [
-0,
-5
-],
-"pandas.Int64Index.searchsorted": [
-0,
-5
-],
-"pandas.Int64Index.set_names": [
-0,
-5
-],
-"pandas.Int64Index.set_value": [
-0,
-5
-],
-"pandas.Int64Index.shape": [
-0,
-5
-],
-"pandas.Int64Index.shift": [
-0,
-5
-],
-"pandas.Int64Index.size": [
-0,
-5
-],
-"pandas.Int64Index.slice_indexer": [
-0,
-5
-],
-"pandas.Int64Index.slice_locs": [
-0,
-5
-],
-"pandas.Int64Index.sort": [
-0,
-5
-],
-"pandas.Int64Index.sort_values": [
-0,
-5
-],
-"pandas.Int64Index.sortlevel": [
-0,
-5
-],
-"pandas.Int64Index.str": [
-0,
-5
-],
-"pandas.Int64Index.symmetric_difference": [
-0,
-5
-],
-"pandas.Int64Index.take": [
-0,
-5
-],
-"pandas.Int64Index.to_flat_index": [
-0,
-5
-],
-"pandas.Int64Index.to_frame": [
-0,
-5
-],
-"pandas.Int64Index.to_list": [
-0,
-5
-],
-"pandas.Int64Index.to_native_types": [
-0,
-5
-],
-"pandas.Int64Index.to_numpy": [
-0,
-5
-],
-"pandas.Int64Index.to_series": [
-0,
-5
-],
-"pandas.Int64Index.tolist": [
-0,
-5
-],
-"pandas.Int64Index.transpose": [
-0,
-5
-],
-"pandas.Int64Index.union": [
-0,
-5
-],
-"pandas.Int64Index.unique": [
-0,
-5
-],
-"pandas.Int64Index.value_counts": [
-0,
-5
-],
-"pandas.Int64Index.values": [
-0,
-5
-],
-"pandas.Int64Index.view": [
-0,
-5
-],
-"pandas.Int64Index.where": [
 0,
 5
 ],
@@ -2593,10 +1609,6 @@
 9
 ],
 "pandas.NamedFunc": [
-11,
-11
-],
-"pandas.NamedFunc.args": [
 11,
 11
 ],
@@ -3112,430 +2124,6 @@
 0,
 5
 ],
-"pandas.UInt64Index.T": [
-0,
-5
-],
-"pandas.UInt64Index.all": [
-0,
-5
-],
-"pandas.UInt64Index.any": [
-0,
-5
-],
-"pandas.UInt64Index.append": [
-0,
-5
-],
-"pandas.UInt64Index.argmax": [
-0,
-5
-],
-"pandas.UInt64Index.argmin": [
-0,
-5
-],
-"pandas.UInt64Index.argsort": [
-0,
-5
-],
-"pandas.UInt64Index.array": [
-0,
-5
-],
-"pandas.UInt64Index.asi8": [
-0,
-5
-],
-"pandas.UInt64Index.asof": [
-0,
-5
-],
-"pandas.UInt64Index.asof_locs": [
-0,
-5
-],
-"pandas.UInt64Index.astype": [
-0,
-5
-],
-"pandas.UInt64Index.copy": [
-0,
-5
-],
-"pandas.UInt64Index.delete": [
-0,
-5
-],
-"pandas.UInt64Index.difference": [
-0,
-5
-],
-"pandas.UInt64Index.drop": [
-0,
-5
-],
-"pandas.UInt64Index.drop_duplicates": [
-0,
-5
-],
-"pandas.UInt64Index.droplevel": [
-0,
-5
-],
-"pandas.UInt64Index.dropna": [
-0,
-5
-],
-"pandas.UInt64Index.dtype": [
-0,
-5
-],
-"pandas.UInt64Index.duplicated": [
-0,
-5
-],
-"pandas.UInt64Index.empty": [
-0,
-5
-],
-"pandas.UInt64Index.equals": [
-0,
-5
-],
-"pandas.UInt64Index.factorize": [
-0,
-5
-],
-"pandas.UInt64Index.fillna": [
-0,
-5
-],
-"pandas.UInt64Index.format": [
-0,
-5
-],
-"pandas.UInt64Index.get_indexer": [
-0,
-5
-],
-"pandas.UInt64Index.get_indexer_for": [
-0,
-5
-],
-"pandas.UInt64Index.get_indexer_non_unique": [
-0,
-5
-],
-"pandas.UInt64Index.get_level_values": [
-0,
-5
-],
-"pandas.UInt64Index.get_loc": [
-0,
-5
-],
-"pandas.UInt64Index.get_slice_bound": [
-0,
-5
-],
-"pandas.UInt64Index.get_value": [
-0,
-5
-],
-"pandas.UInt64Index.groupby": [
-0,
-5
-],
-"pandas.UInt64Index.has_duplicates": [
-0,
-5
-],
-"pandas.UInt64Index.hasnans": [
-0,
-5
-],
-"pandas.UInt64Index.holds_integer": [
-0,
-5
-],
-"pandas.UInt64Index.identical": [
-0,
-5
-],
-"pandas.UInt64Index.inferred_type": [
-0,
-5
-],
-"pandas.UInt64Index.insert": [
-0,
-5
-],
-"pandas.UInt64Index.intersection": [
-0,
-5
-],
-"pandas.UInt64Index.is_": [
-0,
-5
-],
-"pandas.UInt64Index.is_all_dates": [
-0,
-5
-],
-"pandas.UInt64Index.is_boolean": [
-0,
-5
-],
-"pandas.UInt64Index.is_categorical": [
-0,
-5
-],
-"pandas.UInt64Index.is_floating": [
-0,
-5
-],
-"pandas.UInt64Index.is_integer": [
-0,
-5
-],
-"pandas.UInt64Index.is_interval": [
-0,
-5
-],
-"pandas.UInt64Index.is_mixed": [
-0,
-5
-],
-"pandas.UInt64Index.is_monotonic": [
-0,
-5
-],
-"pandas.UInt64Index.is_monotonic_decreasing": [
-0,
-5
-],
-"pandas.UInt64Index.is_monotonic_increasing": [
-0,
-5
-],
-"pandas.UInt64Index.is_numeric": [
-0,
-5
-],
-"pandas.UInt64Index.is_object": [
-0,
-5
-],
-"pandas.UInt64Index.is_type_compatible": [
-0,
-5
-],
-"pandas.UInt64Index.is_unique": [
-0,
-5
-],
-"pandas.UInt64Index.isin": [
-0,
-5
-],
-"pandas.UInt64Index.isna": [
-0,
-5
-],
-"pandas.UInt64Index.isnull": [
-0,
-5
-],
-"pandas.UInt64Index.item": [
-0,
-5
-],
-"pandas.UInt64Index.join": [
-0,
-5
-],
-"pandas.UInt64Index.map": [
-0,
-5
-],
-"pandas.UInt64Index.max": [
-0,
-5
-],
-"pandas.UInt64Index.memory_usage": [
-0,
-5
-],
-"pandas.UInt64Index.min": [
-0,
-5
-],
-"pandas.UInt64Index.name": [
-0,
-5
-],
-"pandas.UInt64Index.names": [
-0,
-5
-],
-"pandas.UInt64Index.nbytes": [
-0,
-5
-],
-"pandas.UInt64Index.ndim": [
-0,
-5
-],
-"pandas.UInt64Index.nlevels": [
-0,
-5
-],
-"pandas.UInt64Index.notna": [
-0,
-5
-],
-"pandas.UInt64Index.notnull": [
-0,
-5
-],
-"pandas.UInt64Index.nunique": [
-0,
-5
-],
-"pandas.UInt64Index.putmask": [
-0,
-5
-],
-"pandas.UInt64Index.ravel": [
-0,
-5
-],
-"pandas.UInt64Index.reindex": [
-0,
-5
-],
-"pandas.UInt64Index.rename": [
-0,
-5
-],
-"pandas.UInt64Index.repeat": [
-0,
-5
-],
-"pandas.UInt64Index.searchsorted": [
-0,
-5
-],
-"pandas.UInt64Index.set_names": [
-0,
-5
-],
-"pandas.UInt64Index.set_value": [
-0,
-5
-],
-"pandas.UInt64Index.shape": [
-0,
-5
-],
-"pandas.UInt64Index.shift": [
-0,
-5
-],
-"pandas.UInt64Index.size": [
-0,
-5
-],
-"pandas.UInt64Index.slice_indexer": [
-0,
-5
-],
-"pandas.UInt64Index.slice_locs": [
-0,
-5
-],
-"pandas.UInt64Index.sort": [
-0,
-5
-],
-"pandas.UInt64Index.sort_values": [
-0,
-5
-],
-"pandas.UInt64Index.sortlevel": [
-0,
-5
-],
-"pandas.UInt64Index.str": [
-0,
-5
-],
-"pandas.UInt64Index.symmetric_difference": [
-0,
-5
-],
-"pandas.UInt64Index.take": [
-0,
-5
-],
-"pandas.UInt64Index.to_flat_index": [
-0,
-5
-],
-"pandas.UInt64Index.to_frame": [
-0,
-5
-],
-"pandas.UInt64Index.to_list": [
-0,
-5
-],
-"pandas.UInt64Index.to_native_types": [
-0,
-5
-],
-"pandas.UInt64Index.to_numpy": [
-0,
-5
-],
-"pandas.UInt64Index.to_series": [
-0,
-5
-],
-"pandas.UInt64Index.tolist": [
-0,
-5
-],
-"pandas.UInt64Index.transpose": [
-0,
-5
-],
-"pandas.UInt64Index.union": [
-0,
-5
-],
-"pandas.UInt64Index.unique": [
-0,
-5
-],
-"pandas.UInt64Index.value_counts": [
-0,
-5
-],
-"pandas.UInt64Index.values": [
-0,
-5
-],
-"pandas.UInt64Index.view": [
-0,
-5
-],
-"pandas.UInt64Index.where": [
-0,
-5
-],
 "pandas.UInt8Dtype.empty": [
 4,
 11
@@ -3556,10 +2144,6 @@
 5,
 11
 ],
-"pandas.arrays.ArrowExtensionArray.T": [
-5,
-11
-],
 "pandas.arrays.ArrowExtensionArray.all": [
 6,
 11
@@ -3568,72 +2152,16 @@
 6,
 11
 ],
-"pandas.arrays.ArrowExtensionArray.argmax": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.argmin": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.argsort": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.astype": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.copy": [
-5,
-11
-],
 "pandas.arrays.ArrowExtensionArray.count": [
 11,
-11
-],
-"pandas.arrays.ArrowExtensionArray.delete": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.dropna": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.dtype": [
-5,
 11
 ],
 "pandas.arrays.ArrowExtensionArray.duplicated": [
 8,
 11
 ],
-"pandas.arrays.ArrowExtensionArray.equals": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.factorize": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.fillna": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.insert": [
-5,
-11
-],
 "pandas.arrays.ArrowExtensionArray.interpolate": [
 7,
-11
-],
-"pandas.arrays.ArrowExtensionArray.isin": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.isna": [
-5,
 11
 ],
 "pandas.arrays.ArrowExtensionArray.item": [
@@ -3664,52 +2192,16 @@
 11,
 11
 ],
-"pandas.arrays.ArrowExtensionArray.nbytes": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.ndim": [
-5,
-11
-],
 "pandas.arrays.ArrowExtensionArray.prod": [
 11,
-11
-],
-"pandas.arrays.ArrowExtensionArray.ravel": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.repeat": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.reshape": [
-5,
 11
 ],
 "pandas.arrays.ArrowExtensionArray.round": [
 6,
 11
 ],
-"pandas.arrays.ArrowExtensionArray.searchsorted": [
-5,
-11
-],
 "pandas.arrays.ArrowExtensionArray.sem": [
 11,
-11
-],
-"pandas.arrays.ArrowExtensionArray.shape": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.shift": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.size": [
-5,
 11
 ],
 "pandas.arrays.ArrowExtensionArray.skew": [
@@ -3728,43 +2220,11 @@
 11,
 11
 ],
-"pandas.arrays.ArrowExtensionArray.take": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.to_numpy": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.tolist": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.transpose": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.unique": [
-5,
-11
-],
-"pandas.arrays.ArrowExtensionArray.value_counts": [
-5,
-11
-],
 "pandas.arrays.ArrowExtensionArray.var": [
 11,
 11
 ],
-"pandas.arrays.ArrowExtensionArray.view": [
-5,
-11
-],
 "pandas.arrays.ArrowStringArray": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.T": [
 3,
 11
 ],
@@ -3776,56 +2236,12 @@
 6,
 11
 ],
-"pandas.arrays.ArrowStringArray.argmax": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.argmin": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.argsort": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.astype": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.copy": [
-3,
-11
-],
 "pandas.arrays.ArrowStringArray.count": [
 11,
 11
 ],
-"pandas.arrays.ArrowStringArray.delete": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.dropna": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.dtype": [
-3,
-11
-],
 "pandas.arrays.ArrowStringArray.duplicated": [
 8,
-11
-],
-"pandas.arrays.ArrowStringArray.equals": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.factorize": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.fillna": [
-3,
 11
 ],
 "pandas.arrays.ArrowStringArray.insert": [
@@ -3834,14 +2250,6 @@
 ],
 "pandas.arrays.ArrowStringArray.interpolate": [
 7,
-11
-],
-"pandas.arrays.ArrowStringArray.isin": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.isna": [
-3,
 11
 ],
 "pandas.arrays.ArrowStringArray.item": [
@@ -3872,24 +2280,8 @@
 11,
 11
 ],
-"pandas.arrays.ArrowStringArray.nbytes": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.ndim": [
-3,
-11
-],
 "pandas.arrays.ArrowStringArray.prod": [
 11,
-11
-],
-"pandas.arrays.ArrowStringArray.ravel": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.repeat": [
-3,
 11
 ],
 "pandas.arrays.ArrowStringArray.reshape": [
@@ -3900,24 +2292,8 @@
 6,
 11
 ],
-"pandas.arrays.ArrowStringArray.searchsorted": [
-3,
-11
-],
 "pandas.arrays.ArrowStringArray.sem": [
 11,
-11
-],
-"pandas.arrays.ArrowStringArray.shape": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.shift": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.size": [
-3,
 11
 ],
 "pandas.arrays.ArrowStringArray.skew": [
@@ -3936,36 +2312,12 @@
 11,
 11
 ],
-"pandas.arrays.ArrowStringArray.take": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.to_numpy": [
-3,
-11
-],
 "pandas.arrays.ArrowStringArray.tolist": [
 4,
 11
 ],
-"pandas.arrays.ArrowStringArray.transpose": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.unique": [
-3,
-11
-],
-"pandas.arrays.ArrowStringArray.value_counts": [
-3,
-11
-],
 "pandas.arrays.ArrowStringArray.var": [
 11,
-11
-],
-"pandas.arrays.ArrowStringArray.view": [
-3,
 11
 ],
 "pandas.arrays.BooleanArray.T": [
@@ -4308,36 +2660,12 @@
 2,
 11
 ],
-"pandas.arrays.FloatingArray.T": [
-2,
-11
-],
 "pandas.arrays.FloatingArray.all": [
 4,
 11
 ],
 "pandas.arrays.FloatingArray.any": [
 4,
-11
-],
-"pandas.arrays.FloatingArray.argmax": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.argmin": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.argsort": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.astype": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.copy": [
-2,
 11
 ],
 "pandas.arrays.FloatingArray.count": [
@@ -4348,28 +2676,8 @@
 3,
 11
 ],
-"pandas.arrays.FloatingArray.dropna": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.dtype": [
-2,
-11
-],
 "pandas.arrays.FloatingArray.duplicated": [
 8,
-11
-],
-"pandas.arrays.FloatingArray.equals": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.factorize": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.fillna": [
-2,
 11
 ],
 "pandas.arrays.FloatingArray.insert": [
@@ -4384,10 +2692,6 @@
 3,
 11
 ],
-"pandas.arrays.FloatingArray.isna": [
-2,
-11
-],
 "pandas.arrays.FloatingArray.item": [
 10,
 11
@@ -4400,40 +2704,12 @@
 7,
 11
 ],
-"pandas.arrays.FloatingArray.max": [
-2,
-11
-],
 "pandas.arrays.FloatingArray.mean": [
 6,
 11
 ],
 "pandas.arrays.FloatingArray.median": [
 11,
-11
-],
-"pandas.arrays.FloatingArray.min": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.nbytes": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.ndim": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.prod": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.ravel": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.repeat": [
-2,
 11
 ],
 "pandas.arrays.FloatingArray.reshape": [
@@ -4444,24 +2720,8 @@
 3,
 11
 ],
-"pandas.arrays.FloatingArray.searchsorted": [
-2,
-11
-],
 "pandas.arrays.FloatingArray.sem": [
 11,
-11
-],
-"pandas.arrays.FloatingArray.shape": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.shift": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.size": [
-2,
 11
 ],
 "pandas.arrays.FloatingArray.skew": [
@@ -4476,44 +2736,16 @@
 6,
 11
 ],
-"pandas.arrays.FloatingArray.sum": [
-2,
-11
-],
 "pandas.arrays.FloatingArray.swapaxes": [
 4,
-11
-],
-"pandas.arrays.FloatingArray.take": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.to_numpy": [
-2,
 11
 ],
 "pandas.arrays.FloatingArray.tolist": [
 4,
 11
 ],
-"pandas.arrays.FloatingArray.transpose": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.unique": [
-2,
-11
-],
-"pandas.arrays.FloatingArray.value_counts": [
-2,
-11
-],
 "pandas.arrays.FloatingArray.var": [
 6,
-11
-],
-"pandas.arrays.FloatingArray.view": [
-2,
 11
 ],
 "pandas.arrays.IntegerArray.T": [
@@ -4720,212 +2952,24 @@
 7,
 11
 ],
-"pandas.arrays.NumpyExtensionArray.T": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.all": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.any": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.argmax": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.argmin": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.argsort": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.astype": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.copy": [
-7,
-11
-],
 "pandas.arrays.NumpyExtensionArray.count": [
 11,
-11
-],
-"pandas.arrays.NumpyExtensionArray.delete": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.dropna": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.dtype": [
-7,
 11
 ],
 "pandas.arrays.NumpyExtensionArray.duplicated": [
 8,
 11
 ],
-"pandas.arrays.NumpyExtensionArray.equals": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.factorize": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.fillna": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.insert": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.interpolate": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.isin": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.isna": [
-7,
-11
-],
 "pandas.arrays.NumpyExtensionArray.item": [
 10,
-11
-],
-"pandas.arrays.NumpyExtensionArray.kurt": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.map": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.max": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.mean": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.median": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.min": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.nbytes": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.ndim": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.prod": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.ravel": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.repeat": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.reshape": [
-7,
 11
 ],
 "pandas.arrays.NumpyExtensionArray.round": [
 11,
 11
 ],
-"pandas.arrays.NumpyExtensionArray.searchsorted": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.sem": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.shape": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.shift": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.size": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.skew": [
-7,
-11
-],
 "pandas.arrays.NumpyExtensionArray.sort": [
 11,
-11
-],
-"pandas.arrays.NumpyExtensionArray.std": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.sum": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.swapaxes": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.take": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.to_numpy": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.tolist": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.transpose": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.unique": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.value_counts": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.var": [
-7,
-11
-],
-"pandas.arrays.NumpyExtensionArray.view": [
-7,
 11
 ],
 "pandas.arrays.PandasArray": [
@@ -4936,14 +2980,6 @@
 1,
 6
 ],
-"pandas.arrays.PandasArray.all": [
-0,
-6
-],
-"pandas.arrays.PandasArray.any": [
-0,
-6
-],
 "pandas.arrays.PandasArray.argmax": [
 1,
 6
@@ -4952,40 +2988,12 @@
 1,
 6
 ],
-"pandas.arrays.PandasArray.argsort": [
-0,
-6
-],
-"pandas.arrays.PandasArray.astype": [
-0,
-6
-],
-"pandas.arrays.PandasArray.copy": [
-0,
-6
-],
 "pandas.arrays.PandasArray.delete": [
 3,
 6
 ],
-"pandas.arrays.PandasArray.dropna": [
-0,
-6
-],
-"pandas.arrays.PandasArray.dtype": [
-0,
-6
-],
 "pandas.arrays.PandasArray.equals": [
 1,
-6
-],
-"pandas.arrays.PandasArray.factorize": [
-0,
-6
-],
-"pandas.arrays.PandasArray.fillna": [
-0,
 6
 ],
 "pandas.arrays.PandasArray.insert": [
@@ -4996,100 +3004,16 @@
 3,
 6
 ],
-"pandas.arrays.PandasArray.isna": [
-0,
-6
-],
-"pandas.arrays.PandasArray.kurt": [
-0,
-6
-],
-"pandas.arrays.PandasArray.max": [
-0,
-6
-],
-"pandas.arrays.PandasArray.mean": [
-0,
-6
-],
-"pandas.arrays.PandasArray.median": [
-0,
-6
-],
-"pandas.arrays.PandasArray.min": [
-0,
-6
-],
-"pandas.arrays.PandasArray.nbytes": [
-0,
-6
-],
-"pandas.arrays.PandasArray.ndim": [
-0,
-6
-],
-"pandas.arrays.PandasArray.prod": [
-0,
-6
-],
 "pandas.arrays.PandasArray.putmask": [
 2,
 3
-],
-"pandas.arrays.PandasArray.ravel": [
-0,
-6
-],
-"pandas.arrays.PandasArray.repeat": [
-0,
-6
 ],
 "pandas.arrays.PandasArray.reshape": [
 1,
 6
 ],
-"pandas.arrays.PandasArray.searchsorted": [
-0,
-6
-],
-"pandas.arrays.PandasArray.sem": [
-0,
-6
-],
-"pandas.arrays.PandasArray.shape": [
-0,
-6
-],
-"pandas.arrays.PandasArray.shift": [
-0,
-6
-],
-"pandas.arrays.PandasArray.size": [
-0,
-6
-],
-"pandas.arrays.PandasArray.skew": [
-0,
-6
-],
-"pandas.arrays.PandasArray.std": [
-0,
-6
-],
-"pandas.arrays.PandasArray.sum": [
-0,
-6
-],
 "pandas.arrays.PandasArray.swapaxes": [
 3,
-6
-],
-"pandas.arrays.PandasArray.take": [
-0,
-6
-],
-"pandas.arrays.PandasArray.to_numpy": [
-0,
 6
 ],
 "pandas.arrays.PandasArray.tolist": [
@@ -5100,20 +3024,8 @@
 2,
 6
 ],
-"pandas.arrays.PandasArray.unique": [
-0,
-6
-],
 "pandas.arrays.PandasArray.value_counts": [
 3,
-6
-],
-"pandas.arrays.PandasArray.var": [
-0,
-6
-],
-"pandas.arrays.PandasArray.view": [
-0,
 6
 ],
 "pandas.arrays.PandasArray.where": [
@@ -5512,27 +3424,7 @@
 5,
 6
 ],
-"pandas.errors.AccessorRegistrationWarning.args": [
-0,
-6
-],
-"pandas.errors.AccessorRegistrationWarning.with_traceback": [
-0,
-6
-],
 "pandas.errors.AttributeConflictWarning": [
-5,
-11
-],
-"pandas.errors.AttributeConflictWarning.add_note": [
-5,
-11
-],
-"pandas.errors.AttributeConflictWarning.args": [
-5,
-11
-],
-"pandas.errors.AttributeConflictWarning.with_traceback": [
 5,
 11
 ],
@@ -5540,31 +3432,7 @@
 5,
 11
 ],
-"pandas.errors.CSSWarning.add_note": [
-5,
-11
-],
-"pandas.errors.CSSWarning.args": [
-5,
-11
-],
-"pandas.errors.CSSWarning.with_traceback": [
-5,
-11
-],
 "pandas.errors.CategoricalConversionWarning": [
-5,
-11
-],
-"pandas.errors.CategoricalConversionWarning.add_note": [
-5,
-11
-],
-"pandas.errors.CategoricalConversionWarning.args": [
-5,
-11
-],
-"pandas.errors.CategoricalConversionWarning.with_traceback": [
 5,
 11
 ],
@@ -5572,31 +3440,7 @@
 6,
 11
 ],
-"pandas.errors.ChainedAssignmentError.add_note": [
-6,
-11
-],
-"pandas.errors.ChainedAssignmentError.args": [
-6,
-11
-],
-"pandas.errors.ChainedAssignmentError.with_traceback": [
-6,
-11
-],
 "pandas.errors.ClosedFileError": [
-5,
-11
-],
-"pandas.errors.ClosedFileError.add_note": [
-5,
-11
-],
-"pandas.errors.ClosedFileError.args": [
-5,
-11
-],
-"pandas.errors.ClosedFileError.with_traceback": [
 5,
 11
 ],
@@ -5604,51 +3448,7 @@
 5,
 11
 ],
-"pandas.errors.DataError.add_note": [
-5,
-11
-],
-"pandas.errors.DataError.args": [
-5,
-11
-],
-"pandas.errors.DataError.with_traceback": [
-5,
-11
-],
 "pandas.errors.DatabaseError": [
-5,
-11
-],
-"pandas.errors.DatabaseError.add_note": [
-5,
-11
-],
-"pandas.errors.DatabaseError.args": [
-5,
-11
-],
-"pandas.errors.DatabaseError.characters_written": [
-5,
-11
-],
-"pandas.errors.DatabaseError.errno": [
-5,
-11
-],
-"pandas.errors.DatabaseError.filename": [
-5,
-11
-],
-"pandas.errors.DatabaseError.filename2": [
-5,
-11
-],
-"pandas.errors.DatabaseError.strerror": [
-5,
-11
-],
-"pandas.errors.DatabaseError.with_traceback": [
 5,
 11
 ],
@@ -5664,14 +3464,6 @@
 5,
 11
 ],
-"pandas.errors.DuplicateLabelError.args": [
-2,
-11
-],
-"pandas.errors.DuplicateLabelError.with_traceback": [
-2,
-11
-],
 "pandas.errors.EmptyDataError.add_note": [
 5,
 11
@@ -5680,47 +3472,11 @@
 5,
 11
 ],
-"pandas.errors.IncompatibilityWarning.add_note": [
-5,
-11
-],
-"pandas.errors.IncompatibilityWarning.args": [
-5,
-11
-],
-"pandas.errors.IncompatibilityWarning.with_traceback": [
-5,
-11
-],
 "pandas.errors.IncompatibleFrequency": [
 10,
 11
 ],
-"pandas.errors.IncompatibleFrequency.add_note": [
-10,
-11
-],
-"pandas.errors.IncompatibleFrequency.args": [
-10,
-11
-],
-"pandas.errors.IncompatibleFrequency.with_traceback": [
-10,
-11
-],
 "pandas.errors.IndexingError": [
-5,
-11
-],
-"pandas.errors.IndexingError.add_note": [
-5,
-11
-],
-"pandas.errors.IndexingError.args": [
-5,
-11
-],
-"pandas.errors.IndexingError.with_traceback": [
 5,
 11
 ],
@@ -5732,43 +3488,11 @@
 5,
 11
 ],
-"pandas.errors.IntCastingNaNError.args": [
-3,
-11
-],
-"pandas.errors.IntCastingNaNError.with_traceback": [
-3,
-11
-],
 "pandas.errors.InvalidColumnName": [
 5,
 11
 ],
-"pandas.errors.InvalidColumnName.add_note": [
-5,
-11
-],
-"pandas.errors.InvalidColumnName.args": [
-5,
-11
-],
-"pandas.errors.InvalidColumnName.with_traceback": [
-5,
-11
-],
 "pandas.errors.InvalidComparison": [
-6,
-11
-],
-"pandas.errors.InvalidComparison.add_note": [
-6,
-11
-],
-"pandas.errors.InvalidComparison.args": [
-6,
-11
-],
-"pandas.errors.InvalidComparison.with_traceback": [
 6,
 11
 ],
@@ -5780,43 +3504,11 @@
 5,
 11
 ],
-"pandas.errors.InvalidIndexError.args": [
-1,
-11
-],
-"pandas.errors.InvalidIndexError.with_traceback": [
-1,
-11
-],
 "pandas.errors.InvalidVersion": [
 6,
 11
 ],
-"pandas.errors.InvalidVersion.add_note": [
-6,
-11
-],
-"pandas.errors.InvalidVersion.args": [
-6,
-11
-],
-"pandas.errors.InvalidVersion.with_traceback": [
-6,
-11
-],
 "pandas.errors.LossySetitemError": [
-6,
-11
-],
-"pandas.errors.LossySetitemError.add_note": [
-6,
-11
-],
-"pandas.errors.LossySetitemError.args": [
-6,
-11
-],
-"pandas.errors.LossySetitemError.with_traceback": [
 6,
 11
 ],
@@ -5828,39 +3520,11 @@
 6,
 11
 ],
-"pandas.errors.NoBufferPresent.add_note": [
-6,
-11
-],
-"pandas.errors.NoBufferPresent.args": [
-6,
-11
-],
-"pandas.errors.NoBufferPresent.with_traceback": [
-6,
-11
-],
 "pandas.errors.NullFrequencyError.add_note": [
 5,
 11
 ],
 "pandas.errors.NumExprClobberingError": [
-5,
-11
-],
-"pandas.errors.NumExprClobberingError.add_note": [
-5,
-11
-],
-"pandas.errors.NumExprClobberingError.args": [
-5,
-11
-],
-"pandas.errors.NumExprClobberingError.name": [
-5,
-11
-],
-"pandas.errors.NumExprClobberingError.with_traceback": [
 5,
 11
 ],
@@ -5872,14 +3536,6 @@
 5,
 11
 ],
-"pandas.errors.NumbaUtilError.args": [
-1,
-11
-],
-"pandas.errors.NumbaUtilError.with_traceback": [
-1,
-11
-],
 "pandas.errors.OptionError": [
 1,
 11
@@ -5888,20 +3544,12 @@
 5,
 11
 ],
-"pandas.errors.OptionError.args": [
-1,
-11
-],
 "pandas.errors.OptionError.name": [
 3,
 11
 ],
 "pandas.errors.OptionError.obj": [
 3,
-11
-],
-"pandas.errors.OptionError.with_traceback": [
-1,
 11
 ],
 "pandas.errors.OutOfBoundsDatetime.add_note": [
@@ -5916,31 +3564,7 @@
 5,
 11
 ],
-"pandas.errors.OutOfBoundsTimedelta.args": [
-1,
-11
-],
-"pandas.errors.OutOfBoundsTimedelta.with_traceback": [
-1,
-11
-],
 "pandas.errors.Pandas4Warning": [
-10,
-11
-],
-"pandas.errors.Pandas4Warning.add_note": [
-10,
-11
-],
-"pandas.errors.Pandas4Warning.args": [
-10,
-11
-],
-"pandas.errors.Pandas4Warning.version": [
-10,
-11
-],
-"pandas.errors.Pandas4Warning.with_traceback": [
 10,
 11
 ],
@@ -5948,39 +3572,7 @@
 10,
 11
 ],
-"pandas.errors.Pandas5Warning.add_note": [
-10,
-11
-],
-"pandas.errors.Pandas5Warning.args": [
-10,
-11
-],
-"pandas.errors.Pandas5Warning.version": [
-10,
-11
-],
-"pandas.errors.Pandas5Warning.with_traceback": [
-10,
-11
-],
 "pandas.errors.PandasChangeWarning": [
-10,
-11
-],
-"pandas.errors.PandasChangeWarning.add_note": [
-10,
-11
-],
-"pandas.errors.PandasChangeWarning.args": [
-10,
-11
-],
-"pandas.errors.PandasChangeWarning.version": [
-10,
-11
-],
-"pandas.errors.PandasChangeWarning.with_traceback": [
 10,
 11
 ],
@@ -5988,59 +3580,11 @@
 10,
 11
 ],
-"pandas.errors.PandasDeprecationWarning.add_note": [
-10,
-11
-],
-"pandas.errors.PandasDeprecationWarning.args": [
-10,
-11
-],
-"pandas.errors.PandasDeprecationWarning.version": [
-10,
-11
-],
-"pandas.errors.PandasDeprecationWarning.with_traceback": [
-10,
-11
-],
 "pandas.errors.PandasFutureWarning": [
 10,
 11
 ],
-"pandas.errors.PandasFutureWarning.add_note": [
-10,
-11
-],
-"pandas.errors.PandasFutureWarning.args": [
-10,
-11
-],
-"pandas.errors.PandasFutureWarning.version": [
-10,
-11
-],
-"pandas.errors.PandasFutureWarning.with_traceback": [
-10,
-11
-],
 "pandas.errors.PandasPendingDeprecationWarning": [
-10,
-11
-],
-"pandas.errors.PandasPendingDeprecationWarning.add_note": [
-10,
-11
-],
-"pandas.errors.PandasPendingDeprecationWarning.args": [
-10,
-11
-],
-"pandas.errors.PandasPendingDeprecationWarning.version": [
-10,
-11
-],
-"pandas.errors.PandasPendingDeprecationWarning.with_traceback": [
 10,
 11
 ],
@@ -6060,31 +3604,7 @@
 5,
 11
 ],
-"pandas.errors.PossibleDataLossError.add_note": [
-5,
-11
-],
-"pandas.errors.PossibleDataLossError.args": [
-5,
-11
-],
-"pandas.errors.PossibleDataLossError.with_traceback": [
-5,
-11
-],
 "pandas.errors.PossiblePrecisionLoss": [
-5,
-11
-],
-"pandas.errors.PossiblePrecisionLoss.add_note": [
-5,
-11
-],
-"pandas.errors.PossiblePrecisionLoss.args": [
-5,
-11
-],
-"pandas.errors.PossiblePrecisionLoss.with_traceback": [
 5,
 11
 ],
@@ -6092,31 +3612,7 @@
 5,
 11
 ],
-"pandas.errors.PyperclipException.add_note": [
-5,
-11
-],
-"pandas.errors.PyperclipException.args": [
-5,
-11
-],
-"pandas.errors.PyperclipException.with_traceback": [
-5,
-11
-],
 "pandas.errors.PyperclipWindowsException": [
-5,
-11
-],
-"pandas.errors.PyperclipWindowsException.add_note": [
-5,
-11
-],
-"pandas.errors.PyperclipWindowsException.args": [
-5,
-11
-],
-"pandas.errors.PyperclipWindowsException.with_traceback": [
 5,
 11
 ],
@@ -6124,31 +3620,7 @@
 5,
 9
 ],
-"pandas.errors.SettingWithCopyError.add_note": [
-5,
-9
-],
-"pandas.errors.SettingWithCopyError.args": [
-5,
-9
-],
-"pandas.errors.SettingWithCopyError.with_traceback": [
-5,
-9
-],
 "pandas.errors.SettingWithCopyWarning": [
-5,
-9
-],
-"pandas.errors.SettingWithCopyWarning.add_note": [
-5,
-9
-],
-"pandas.errors.SettingWithCopyWarning.args": [
-5,
-9
-],
-"pandas.errors.SettingWithCopyWarning.with_traceback": [
 5,
 9
 ],
@@ -6156,35 +3628,7 @@
 5,
 11
 ],
-"pandas.errors.SpecificationError.add_note": [
-5,
-11
-],
-"pandas.errors.SpecificationError.args": [
-5,
-11
-],
-"pandas.errors.SpecificationError.with_traceback": [
-5,
-11
-],
 "pandas.errors.UndefinedVariableError": [
-5,
-11
-],
-"pandas.errors.UndefinedVariableError.add_note": [
-5,
-11
-],
-"pandas.errors.UndefinedVariableError.args": [
-5,
-11
-],
-"pandas.errors.UndefinedVariableError.name": [
-5,
-11
-],
-"pandas.errors.UndefinedVariableError.with_traceback": [
 5,
 11
 ],
@@ -6197,18 +3641,6 @@
 11
 ],
 "pandas.errors.ValueLabelTypeMismatch": [
-5,
-11
-],
-"pandas.errors.ValueLabelTypeMismatch.add_note": [
-5,
-11
-],
-"pandas.errors.ValueLabelTypeMismatch.args": [
-5,
-11
-],
-"pandas.errors.ValueLabelTypeMismatch.with_traceback": [
 5,
 11
 ],
@@ -6248,10 +3680,6 @@
 0,
 6
 ],
-"pandas.util.Substitution.update": [
-0,
-6
-],
 "pandas.util.cache_readonly": [
 0,
 6
@@ -6263,10 +3691,6 @@
 "pandas.util.cache_readonly.func": [
 0,
 3
-],
-"pandas.util.cache_readonly.name": [
-0,
-6
 ],
 "pandas.util.capitalize_first_letter": [
 8,

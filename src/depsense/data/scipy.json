@@ -3508,31 +3508,11 @@
 5,
 10
 ],
-"scipy.integrate.AccuracyWarning.args": [
-1,
-10
-],
-"scipy.integrate.AccuracyWarning.with_traceback": [
-1,
-10
-],
 "scipy.integrate.IntegrationWarning.add_note": [
 5,
 14
 ],
 "scipy.integrate.ODEintWarning": [
-8,
-14
-],
-"scipy.integrate.ODEintWarning.add_note": [
-8,
-14
-],
-"scipy.integrate.ODEintWarning.args": [
-8,
-14
-],
-"scipy.integrate.ODEintWarning.with_traceback": [
 8,
 14
 ],
@@ -3616,30 +3596,6 @@
 11,
 14
 ],
-"scipy.interpolate.AAA.clean_up": [
-11,
-14
-],
-"scipy.interpolate.AAA.poles": [
-11,
-14
-],
-"scipy.interpolate.AAA.residues": [
-11,
-14
-],
-"scipy.interpolate.AAA.roots": [
-11,
-14
-],
-"scipy.interpolate.AAA.support_points": [
-11,
-14
-],
-"scipy.interpolate.AAA.support_values": [
-11,
-14
-],
 "scipy.interpolate.BSpline.axis": [
 14,
 14
@@ -3685,18 +3641,6 @@
 14
 ],
 "scipy.interpolate.FloaterHormannInterpolator": [
-11,
-14
-],
-"scipy.interpolate.FloaterHormannInterpolator.poles": [
-11,
-14
-],
-"scipy.interpolate.FloaterHormannInterpolator.residues": [
-11,
-14
-],
-"scipy.interpolate.FloaterHormannInterpolator.roots": [
 11,
 14
 ],
@@ -4460,71 +4404,11 @@
 6,
 14
 ],
-"scipy.optimize.BroydenFirst.aspreconditioner": [
-6,
-14
-],
-"scipy.optimize.BroydenFirst.matvec": [
-6,
-14
-],
-"scipy.optimize.BroydenFirst.rmatvec": [
-6,
-14
-],
-"scipy.optimize.BroydenFirst.rsolve": [
-6,
-14
-],
-"scipy.optimize.BroydenFirst.setup": [
-6,
-14
-],
-"scipy.optimize.BroydenFirst.solve": [
-6,
-14
-],
-"scipy.optimize.BroydenFirst.todense": [
-6,
-14
-],
-"scipy.optimize.BroydenFirst.update": [
-6,
-14
-],
 "scipy.optimize.InverseJacobian": [
 6,
 14
 ],
-"scipy.optimize.InverseJacobian.dtype": [
-6,
-14
-],
-"scipy.optimize.InverseJacobian.shape": [
-6,
-14
-],
 "scipy.optimize.KrylovJacobian": [
-6,
-14
-],
-"scipy.optimize.KrylovJacobian.aspreconditioner": [
-6,
-14
-],
-"scipy.optimize.KrylovJacobian.matvec": [
-6,
-14
-],
-"scipy.optimize.KrylovJacobian.setup": [
-6,
-14
-],
-"scipy.optimize.KrylovJacobian.solve": [
-6,
-14
-],
-"scipy.optimize.KrylovJacobian.update": [
 6,
 14
 ],
@@ -4541,18 +4425,6 @@
 14
 ],
 "scipy.optimize.NoConvergence": [
-9,
-14
-],
-"scipy.optimize.NoConvergence.add_note": [
-9,
-14
-],
-"scipy.optimize.NoConvergence.args": [
-9,
-14
-],
-"scipy.optimize.NoConvergence.with_traceback": [
 9,
 14
 ],
@@ -4992,55 +4864,7 @@
 4,
 14
 ],
-"scipy.signal.CZT.points": [
-4,
-14
-],
 "scipy.signal.ShortTimeFFT": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.T": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.delta_f": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.delta_t": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.dual_win": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.extent": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.f": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.f_pts": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.fac_magnitude": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.fac_psd": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.fft_mode": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.from_dual": [
 8,
 14
 ],
@@ -5048,115 +4872,7 @@
 12,
 14
 ],
-"scipy.signal.ShortTimeFFT.from_window": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.fs": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.hop": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.invertible": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.istft": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.k_max": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.k_min": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.lower_border_end": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.m_num": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.m_num_mid": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.mfft": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.nearest_k_p": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.onesided_fft": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.p_max": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.p_min": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.p_num": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.p_range": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.phase_shift": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.scale_to": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.scaling": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.spectrogram": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.stft": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.stft_detrend": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.t": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.upper_border_begin": [
-8,
-14
-],
-"scipy.signal.ShortTimeFFT.win": [
-8,
-14
-],
 "scipy.signal.ZoomFFT": [
-4,
-14
-],
-"scipy.signal.ZoomFFT.points": [
 4,
 14
 ],
@@ -5440,101 +5156,9 @@
 7,
 14
 ],
-"scipy.sparse.bsr_array.arcsin": [
-4,
-14
-],
-"scipy.sparse.bsr_array.arcsinh": [
-4,
-14
-],
-"scipy.sparse.bsr_array.arctan": [
-4,
-14
-],
-"scipy.sparse.bsr_array.arctanh": [
-4,
-14
-],
-"scipy.sparse.bsr_array.argmax": [
-4,
-14
-],
-"scipy.sparse.bsr_array.argmin": [
-4,
-14
-],
-"scipy.sparse.bsr_array.asformat": [
-4,
-14
-],
 "scipy.sparse.bsr_array.asfptype": [
 4,
 9
-],
-"scipy.sparse.bsr_array.astype": [
-4,
-14
-],
-"scipy.sparse.bsr_array.blocksize": [
-4,
-14
-],
-"scipy.sparse.bsr_array.ceil": [
-4,
-14
-],
-"scipy.sparse.bsr_array.check_format": [
-4,
-14
-],
-"scipy.sparse.bsr_array.conj": [
-4,
-14
-],
-"scipy.sparse.bsr_array.conjugate": [
-4,
-14
-],
-"scipy.sparse.bsr_array.copy": [
-4,
-14
-],
-"scipy.sparse.bsr_array.count_nonzero": [
-4,
-14
-],
-"scipy.sparse.bsr_array.deg2rad": [
-4,
-14
-],
-"scipy.sparse.bsr_array.diagonal": [
-4,
-14
-],
-"scipy.sparse.bsr_array.dot": [
-4,
-14
-],
-"scipy.sparse.bsr_array.dtype": [
-4,
-14
-],
-"scipy.sparse.bsr_array.eliminate_zeros": [
-4,
-14
-],
-"scipy.sparse.bsr_array.expm1": [
-4,
-14
-],
-"scipy.sparse.bsr_array.floor": [
-4,
-14
-],
-"scipy.sparse.bsr_array.format": [
-4,
-14
 ],
 "scipy.sparse.bsr_array.getH": [
 4,
@@ -5564,20 +5188,8 @@
 4,
 9
 ],
-"scipy.sparse.bsr_array.has_canonical_format": [
-4,
-14
-],
-"scipy.sparse.bsr_array.has_sorted_indices": [
-4,
-14
-],
 "scipy.sparse.bsr_array.imag": [
 7,
-14
-],
-"scipy.sparse.bsr_array.log1p": [
-4,
 14
 ],
 "scipy.sparse.bsr_array.mT": [
@@ -5592,30 +5204,6 @@
 4,
 4
 ],
-"scipy.sparse.bsr_array.max": [
-4,
-14
-],
-"scipy.sparse.bsr_array.maximum": [
-4,
-14
-],
-"scipy.sparse.bsr_array.mean": [
-4,
-14
-],
-"scipy.sparse.bsr_array.min": [
-4,
-14
-],
-"scipy.sparse.bsr_array.minimum": [
-4,
-14
-],
-"scipy.sparse.bsr_array.multiply": [
-4,
-14
-],
 "scipy.sparse.bsr_array.nanmax": [
 7,
 14
@@ -5624,148 +5212,16 @@
 7,
 14
 ],
-"scipy.sparse.bsr_array.ndim": [
-4,
-14
-],
-"scipy.sparse.bsr_array.nnz": [
-4,
-14
-],
-"scipy.sparse.bsr_array.nonzero": [
-4,
-14
-],
-"scipy.sparse.bsr_array.power": [
-4,
-14
-],
-"scipy.sparse.bsr_array.prune": [
-4,
-14
-],
-"scipy.sparse.bsr_array.rad2deg": [
-4,
-14
-],
 "scipy.sparse.bsr_array.real": [
 7,
-14
-],
-"scipy.sparse.bsr_array.reshape": [
-4,
-14
-],
-"scipy.sparse.bsr_array.resize": [
-4,
-14
-],
-"scipy.sparse.bsr_array.rint": [
-4,
 14
 ],
 "scipy.sparse.bsr_array.set_shape": [
 4,
 9
 ],
-"scipy.sparse.bsr_array.setdiag": [
-4,
-14
-],
-"scipy.sparse.bsr_array.shape": [
-4,
-14
-],
-"scipy.sparse.bsr_array.sign": [
-4,
-14
-],
-"scipy.sparse.bsr_array.sin": [
-4,
-14
-],
-"scipy.sparse.bsr_array.sinh": [
-4,
-14
-],
 "scipy.sparse.bsr_array.size": [
 7,
-14
-],
-"scipy.sparse.bsr_array.sort_indices": [
-4,
-14
-],
-"scipy.sparse.bsr_array.sorted_indices": [
-4,
-14
-],
-"scipy.sparse.bsr_array.sqrt": [
-4,
-14
-],
-"scipy.sparse.bsr_array.sum": [
-4,
-14
-],
-"scipy.sparse.bsr_array.sum_duplicates": [
-4,
-14
-],
-"scipy.sparse.bsr_array.tan": [
-4,
-14
-],
-"scipy.sparse.bsr_array.tanh": [
-4,
-14
-],
-"scipy.sparse.bsr_array.toarray": [
-4,
-14
-],
-"scipy.sparse.bsr_array.tobsr": [
-4,
-14
-],
-"scipy.sparse.bsr_array.tocoo": [
-4,
-14
-],
-"scipy.sparse.bsr_array.tocsc": [
-4,
-14
-],
-"scipy.sparse.bsr_array.tocsr": [
-4,
-14
-],
-"scipy.sparse.bsr_array.todense": [
-4,
-14
-],
-"scipy.sparse.bsr_array.todia": [
-4,
-14
-],
-"scipy.sparse.bsr_array.todok": [
-4,
-14
-],
-"scipy.sparse.bsr_array.tolil": [
-4,
-14
-],
-"scipy.sparse.bsr_array.trace": [
-4,
-14
-],
-"scipy.sparse.bsr_array.transpose": [
-4,
-14
-],
-"scipy.sparse.bsr_array.trunc": [
-4,
 14
 ],
 "scipy.sparse.bsr_matrix.A": [
@@ -5832,96 +5288,12 @@
 7,
 14
 ],
-"scipy.sparse.coo_array.arcsin": [
-4,
-14
-],
-"scipy.sparse.coo_array.arcsinh": [
-4,
-14
-],
-"scipy.sparse.coo_array.arctan": [
-4,
-14
-],
-"scipy.sparse.coo_array.arctanh": [
-4,
-14
-],
-"scipy.sparse.coo_array.argmax": [
-4,
-14
-],
-"scipy.sparse.coo_array.argmin": [
-4,
-14
-],
-"scipy.sparse.coo_array.asformat": [
-4,
-14
-],
 "scipy.sparse.coo_array.asfptype": [
 4,
 9
 ],
-"scipy.sparse.coo_array.astype": [
-4,
-14
-],
-"scipy.sparse.coo_array.ceil": [
-4,
-14
-],
 "scipy.sparse.coo_array.col": [
 9,
-14
-],
-"scipy.sparse.coo_array.conj": [
-4,
-14
-],
-"scipy.sparse.coo_array.conjugate": [
-4,
-14
-],
-"scipy.sparse.coo_array.copy": [
-4,
-14
-],
-"scipy.sparse.coo_array.count_nonzero": [
-4,
-14
-],
-"scipy.sparse.coo_array.deg2rad": [
-4,
-14
-],
-"scipy.sparse.coo_array.diagonal": [
-4,
-14
-],
-"scipy.sparse.coo_array.dot": [
-4,
-14
-],
-"scipy.sparse.coo_array.dtype": [
-4,
-14
-],
-"scipy.sparse.coo_array.eliminate_zeros": [
-4,
-14
-],
-"scipy.sparse.coo_array.expm1": [
-4,
-14
-],
-"scipy.sparse.coo_array.floor": [
-4,
-14
-],
-"scipy.sparse.coo_array.format": [
-4,
 14
 ],
 "scipy.sparse.coo_array.getH": [
@@ -5956,36 +5328,8 @@
 7,
 14
 ],
-"scipy.sparse.coo_array.log1p": [
-4,
-14
-],
 "scipy.sparse.coo_array.mT": [
 14,
-14
-],
-"scipy.sparse.coo_array.max": [
-4,
-14
-],
-"scipy.sparse.coo_array.maximum": [
-4,
-14
-],
-"scipy.sparse.coo_array.mean": [
-4,
-14
-],
-"scipy.sparse.coo_array.min": [
-4,
-14
-],
-"scipy.sparse.coo_array.minimum": [
-4,
-14
-],
-"scipy.sparse.coo_array.multiply": [
-4,
 14
 ],
 "scipy.sparse.coo_array.nanmax": [
@@ -5996,40 +5340,8 @@
 7,
 14
 ],
-"scipy.sparse.coo_array.ndim": [
-4,
-14
-],
-"scipy.sparse.coo_array.nnz": [
-4,
-14
-],
-"scipy.sparse.coo_array.nonzero": [
-4,
-14
-],
-"scipy.sparse.coo_array.power": [
-4,
-14
-],
-"scipy.sparse.coo_array.rad2deg": [
-4,
-14
-],
 "scipy.sparse.coo_array.real": [
 7,
-14
-],
-"scipy.sparse.coo_array.reshape": [
-4,
-14
-],
-"scipy.sparse.coo_array.resize": [
-4,
-14
-],
-"scipy.sparse.coo_array.rint": [
-4,
 14
 ],
 "scipy.sparse.coo_array.row": [
@@ -6040,100 +5352,12 @@
 4,
 9
 ],
-"scipy.sparse.coo_array.setdiag": [
-4,
-14
-],
-"scipy.sparse.coo_array.shape": [
-4,
-14
-],
-"scipy.sparse.coo_array.sign": [
-4,
-14
-],
-"scipy.sparse.coo_array.sin": [
-4,
-14
-],
-"scipy.sparse.coo_array.sinh": [
-4,
-14
-],
 "scipy.sparse.coo_array.size": [
 7,
 14
 ],
-"scipy.sparse.coo_array.sqrt": [
-4,
-14
-],
-"scipy.sparse.coo_array.sum": [
-4,
-14
-],
-"scipy.sparse.coo_array.sum_duplicates": [
-4,
-14
-],
-"scipy.sparse.coo_array.tan": [
-4,
-14
-],
-"scipy.sparse.coo_array.tanh": [
-4,
-14
-],
 "scipy.sparse.coo_array.tensordot": [
 11,
-14
-],
-"scipy.sparse.coo_array.toarray": [
-4,
-14
-],
-"scipy.sparse.coo_array.tobsr": [
-4,
-14
-],
-"scipy.sparse.coo_array.tocoo": [
-4,
-14
-],
-"scipy.sparse.coo_array.tocsc": [
-4,
-14
-],
-"scipy.sparse.coo_array.tocsr": [
-4,
-14
-],
-"scipy.sparse.coo_array.todense": [
-4,
-14
-],
-"scipy.sparse.coo_array.todia": [
-4,
-14
-],
-"scipy.sparse.coo_array.todok": [
-4,
-14
-],
-"scipy.sparse.coo_array.tolil": [
-4,
-14
-],
-"scipy.sparse.coo_array.trace": [
-4,
-14
-],
-"scipy.sparse.coo_array.transpose": [
-4,
-14
-],
-"scipy.sparse.coo_array.trunc": [
-4,
 14
 ],
 "scipy.sparse.coo_matrix.A": [
@@ -6204,97 +5428,9 @@
 7,
 14
 ],
-"scipy.sparse.csc_array.arcsin": [
-4,
-14
-],
-"scipy.sparse.csc_array.arcsinh": [
-4,
-14
-],
-"scipy.sparse.csc_array.arctan": [
-4,
-14
-],
-"scipy.sparse.csc_array.arctanh": [
-4,
-14
-],
-"scipy.sparse.csc_array.argmax": [
-4,
-14
-],
-"scipy.sparse.csc_array.argmin": [
-4,
-14
-],
-"scipy.sparse.csc_array.asformat": [
-4,
-14
-],
 "scipy.sparse.csc_array.asfptype": [
 4,
 9
-],
-"scipy.sparse.csc_array.astype": [
-4,
-14
-],
-"scipy.sparse.csc_array.ceil": [
-4,
-14
-],
-"scipy.sparse.csc_array.check_format": [
-4,
-14
-],
-"scipy.sparse.csc_array.conj": [
-4,
-14
-],
-"scipy.sparse.csc_array.conjugate": [
-4,
-14
-],
-"scipy.sparse.csc_array.copy": [
-4,
-14
-],
-"scipy.sparse.csc_array.count_nonzero": [
-4,
-14
-],
-"scipy.sparse.csc_array.deg2rad": [
-4,
-14
-],
-"scipy.sparse.csc_array.diagonal": [
-4,
-14
-],
-"scipy.sparse.csc_array.dot": [
-4,
-14
-],
-"scipy.sparse.csc_array.dtype": [
-4,
-14
-],
-"scipy.sparse.csc_array.eliminate_zeros": [
-4,
-14
-],
-"scipy.sparse.csc_array.expm1": [
-4,
-14
-],
-"scipy.sparse.csc_array.floor": [
-4,
-14
-],
-"scipy.sparse.csc_array.format": [
-4,
-14
 ],
 "scipy.sparse.csc_array.getH": [
 4,
@@ -6324,48 +5460,12 @@
 4,
 9
 ],
-"scipy.sparse.csc_array.has_canonical_format": [
-4,
-14
-],
-"scipy.sparse.csc_array.has_sorted_indices": [
-4,
-14
-],
 "scipy.sparse.csc_array.imag": [
 7,
 14
 ],
-"scipy.sparse.csc_array.log1p": [
-4,
-14
-],
 "scipy.sparse.csc_array.mT": [
 14,
-14
-],
-"scipy.sparse.csc_array.max": [
-4,
-14
-],
-"scipy.sparse.csc_array.maximum": [
-4,
-14
-],
-"scipy.sparse.csc_array.mean": [
-4,
-14
-],
-"scipy.sparse.csc_array.min": [
-4,
-14
-],
-"scipy.sparse.csc_array.minimum": [
-4,
-14
-],
-"scipy.sparse.csc_array.multiply": [
-4,
 14
 ],
 "scipy.sparse.csc_array.nanmax": [
@@ -6376,148 +5476,16 @@
 7,
 14
 ],
-"scipy.sparse.csc_array.ndim": [
-4,
-14
-],
-"scipy.sparse.csc_array.nnz": [
-4,
-14
-],
-"scipy.sparse.csc_array.nonzero": [
-4,
-14
-],
-"scipy.sparse.csc_array.power": [
-4,
-14
-],
-"scipy.sparse.csc_array.prune": [
-4,
-14
-],
-"scipy.sparse.csc_array.rad2deg": [
-4,
-14
-],
 "scipy.sparse.csc_array.real": [
 7,
-14
-],
-"scipy.sparse.csc_array.reshape": [
-4,
-14
-],
-"scipy.sparse.csc_array.resize": [
-4,
-14
-],
-"scipy.sparse.csc_array.rint": [
-4,
 14
 ],
 "scipy.sparse.csc_array.set_shape": [
 4,
 9
 ],
-"scipy.sparse.csc_array.setdiag": [
-4,
-14
-],
-"scipy.sparse.csc_array.shape": [
-4,
-14
-],
-"scipy.sparse.csc_array.sign": [
-4,
-14
-],
-"scipy.sparse.csc_array.sin": [
-4,
-14
-],
-"scipy.sparse.csc_array.sinh": [
-4,
-14
-],
 "scipy.sparse.csc_array.size": [
 7,
-14
-],
-"scipy.sparse.csc_array.sort_indices": [
-4,
-14
-],
-"scipy.sparse.csc_array.sorted_indices": [
-4,
-14
-],
-"scipy.sparse.csc_array.sqrt": [
-4,
-14
-],
-"scipy.sparse.csc_array.sum": [
-4,
-14
-],
-"scipy.sparse.csc_array.sum_duplicates": [
-4,
-14
-],
-"scipy.sparse.csc_array.tan": [
-4,
-14
-],
-"scipy.sparse.csc_array.tanh": [
-4,
-14
-],
-"scipy.sparse.csc_array.toarray": [
-4,
-14
-],
-"scipy.sparse.csc_array.tobsr": [
-4,
-14
-],
-"scipy.sparse.csc_array.tocoo": [
-4,
-14
-],
-"scipy.sparse.csc_array.tocsc": [
-4,
-14
-],
-"scipy.sparse.csc_array.tocsr": [
-4,
-14
-],
-"scipy.sparse.csc_array.todense": [
-4,
-14
-],
-"scipy.sparse.csc_array.todia": [
-4,
-14
-],
-"scipy.sparse.csc_array.todok": [
-4,
-14
-],
-"scipy.sparse.csc_array.tolil": [
-4,
-14
-],
-"scipy.sparse.csc_array.trace": [
-4,
-14
-],
-"scipy.sparse.csc_array.transpose": [
-4,
-14
-],
-"scipy.sparse.csc_array.trunc": [
-4,
 14
 ],
 "scipy.sparse.csc_matrix.A": [
@@ -6576,97 +5544,9 @@
 7,
 14
 ],
-"scipy.sparse.csr_array.arcsin": [
-4,
-14
-],
-"scipy.sparse.csr_array.arcsinh": [
-4,
-14
-],
-"scipy.sparse.csr_array.arctan": [
-4,
-14
-],
-"scipy.sparse.csr_array.arctanh": [
-4,
-14
-],
-"scipy.sparse.csr_array.argmax": [
-4,
-14
-],
-"scipy.sparse.csr_array.argmin": [
-4,
-14
-],
-"scipy.sparse.csr_array.asformat": [
-4,
-14
-],
 "scipy.sparse.csr_array.asfptype": [
 4,
 9
-],
-"scipy.sparse.csr_array.astype": [
-4,
-14
-],
-"scipy.sparse.csr_array.ceil": [
-4,
-14
-],
-"scipy.sparse.csr_array.check_format": [
-4,
-14
-],
-"scipy.sparse.csr_array.conj": [
-4,
-14
-],
-"scipy.sparse.csr_array.conjugate": [
-4,
-14
-],
-"scipy.sparse.csr_array.copy": [
-4,
-14
-],
-"scipy.sparse.csr_array.count_nonzero": [
-4,
-14
-],
-"scipy.sparse.csr_array.deg2rad": [
-4,
-14
-],
-"scipy.sparse.csr_array.diagonal": [
-4,
-14
-],
-"scipy.sparse.csr_array.dot": [
-4,
-14
-],
-"scipy.sparse.csr_array.dtype": [
-4,
-14
-],
-"scipy.sparse.csr_array.eliminate_zeros": [
-4,
-14
-],
-"scipy.sparse.csr_array.expm1": [
-4,
-14
-],
-"scipy.sparse.csr_array.floor": [
-4,
-14
-],
-"scipy.sparse.csr_array.format": [
-4,
-14
 ],
 "scipy.sparse.csr_array.getH": [
 4,
@@ -6696,48 +5576,12 @@
 4,
 9
 ],
-"scipy.sparse.csr_array.has_canonical_format": [
-4,
-14
-],
-"scipy.sparse.csr_array.has_sorted_indices": [
-4,
-14
-],
 "scipy.sparse.csr_array.imag": [
 7,
 14
 ],
-"scipy.sparse.csr_array.log1p": [
-4,
-14
-],
 "scipy.sparse.csr_array.mT": [
 14,
-14
-],
-"scipy.sparse.csr_array.max": [
-4,
-14
-],
-"scipy.sparse.csr_array.maximum": [
-4,
-14
-],
-"scipy.sparse.csr_array.mean": [
-4,
-14
-],
-"scipy.sparse.csr_array.min": [
-4,
-14
-],
-"scipy.sparse.csr_array.minimum": [
-4,
-14
-],
-"scipy.sparse.csr_array.multiply": [
-4,
 14
 ],
 "scipy.sparse.csr_array.nanmax": [
@@ -6748,148 +5592,16 @@
 7,
 14
 ],
-"scipy.sparse.csr_array.ndim": [
-4,
-14
-],
-"scipy.sparse.csr_array.nnz": [
-4,
-14
-],
-"scipy.sparse.csr_array.nonzero": [
-4,
-14
-],
-"scipy.sparse.csr_array.power": [
-4,
-14
-],
-"scipy.sparse.csr_array.prune": [
-4,
-14
-],
-"scipy.sparse.csr_array.rad2deg": [
-4,
-14
-],
 "scipy.sparse.csr_array.real": [
 7,
-14
-],
-"scipy.sparse.csr_array.reshape": [
-4,
-14
-],
-"scipy.sparse.csr_array.resize": [
-4,
-14
-],
-"scipy.sparse.csr_array.rint": [
-4,
 14
 ],
 "scipy.sparse.csr_array.set_shape": [
 4,
 9
 ],
-"scipy.sparse.csr_array.setdiag": [
-4,
-14
-],
-"scipy.sparse.csr_array.shape": [
-4,
-14
-],
-"scipy.sparse.csr_array.sign": [
-4,
-14
-],
-"scipy.sparse.csr_array.sin": [
-4,
-14
-],
-"scipy.sparse.csr_array.sinh": [
-4,
-14
-],
 "scipy.sparse.csr_array.size": [
 7,
-14
-],
-"scipy.sparse.csr_array.sort_indices": [
-4,
-14
-],
-"scipy.sparse.csr_array.sorted_indices": [
-4,
-14
-],
-"scipy.sparse.csr_array.sqrt": [
-4,
-14
-],
-"scipy.sparse.csr_array.sum": [
-4,
-14
-],
-"scipy.sparse.csr_array.sum_duplicates": [
-4,
-14
-],
-"scipy.sparse.csr_array.tan": [
-4,
-14
-],
-"scipy.sparse.csr_array.tanh": [
-4,
-14
-],
-"scipy.sparse.csr_array.toarray": [
-4,
-14
-],
-"scipy.sparse.csr_array.tobsr": [
-4,
-14
-],
-"scipy.sparse.csr_array.tocoo": [
-4,
-14
-],
-"scipy.sparse.csr_array.tocsc": [
-4,
-14
-],
-"scipy.sparse.csr_array.tocsr": [
-4,
-14
-],
-"scipy.sparse.csr_array.todense": [
-4,
-14
-],
-"scipy.sparse.csr_array.todia": [
-4,
-14
-],
-"scipy.sparse.csr_array.todok": [
-4,
-14
-],
-"scipy.sparse.csr_array.tolil": [
-4,
-14
-],
-"scipy.sparse.csr_array.trace": [
-4,
-14
-],
-"scipy.sparse.csr_array.transpose": [
-4,
-14
-],
-"scipy.sparse.csr_array.trunc": [
-4,
 14
 ],
 "scipy.sparse.csr_matrix.A": [
@@ -6948,81 +5660,9 @@
 7,
 14
 ],
-"scipy.sparse.dia_array.arcsin": [
-4,
-14
-],
-"scipy.sparse.dia_array.arcsinh": [
-4,
-14
-],
-"scipy.sparse.dia_array.arctan": [
-4,
-14
-],
-"scipy.sparse.dia_array.arctanh": [
-4,
-14
-],
-"scipy.sparse.dia_array.asformat": [
-4,
-14
-],
 "scipy.sparse.dia_array.asfptype": [
 4,
 9
-],
-"scipy.sparse.dia_array.astype": [
-4,
-14
-],
-"scipy.sparse.dia_array.ceil": [
-4,
-14
-],
-"scipy.sparse.dia_array.conj": [
-4,
-14
-],
-"scipy.sparse.dia_array.conjugate": [
-4,
-14
-],
-"scipy.sparse.dia_array.copy": [
-4,
-14
-],
-"scipy.sparse.dia_array.count_nonzero": [
-4,
-14
-],
-"scipy.sparse.dia_array.deg2rad": [
-4,
-14
-],
-"scipy.sparse.dia_array.diagonal": [
-4,
-14
-],
-"scipy.sparse.dia_array.dot": [
-4,
-14
-],
-"scipy.sparse.dia_array.dtype": [
-4,
-14
-],
-"scipy.sparse.dia_array.expm1": [
-4,
-14
-],
-"scipy.sparse.dia_array.floor": [
-4,
-14
-],
-"scipy.sparse.dia_array.format": [
-4,
-14
 ],
 "scipy.sparse.dia_array.getH": [
 4,
@@ -7056,156 +5696,20 @@
 7,
 14
 ],
-"scipy.sparse.dia_array.log1p": [
-4,
-14
-],
 "scipy.sparse.dia_array.mT": [
 14,
-14
-],
-"scipy.sparse.dia_array.maximum": [
-4,
-14
-],
-"scipy.sparse.dia_array.mean": [
-4,
-14
-],
-"scipy.sparse.dia_array.minimum": [
-4,
-14
-],
-"scipy.sparse.dia_array.multiply": [
-4,
-14
-],
-"scipy.sparse.dia_array.ndim": [
-4,
-14
-],
-"scipy.sparse.dia_array.nnz": [
-4,
-14
-],
-"scipy.sparse.dia_array.nonzero": [
-4,
-14
-],
-"scipy.sparse.dia_array.power": [
-4,
-14
-],
-"scipy.sparse.dia_array.rad2deg": [
-4,
 14
 ],
 "scipy.sparse.dia_array.real": [
 7,
 14
 ],
-"scipy.sparse.dia_array.reshape": [
-4,
-14
-],
-"scipy.sparse.dia_array.resize": [
-4,
-14
-],
-"scipy.sparse.dia_array.rint": [
-4,
-14
-],
 "scipy.sparse.dia_array.set_shape": [
 4,
 9
 ],
-"scipy.sparse.dia_array.setdiag": [
-4,
-14
-],
-"scipy.sparse.dia_array.shape": [
-4,
-14
-],
-"scipy.sparse.dia_array.sign": [
-4,
-14
-],
-"scipy.sparse.dia_array.sin": [
-4,
-14
-],
-"scipy.sparse.dia_array.sinh": [
-4,
-14
-],
 "scipy.sparse.dia_array.size": [
 7,
-14
-],
-"scipy.sparse.dia_array.sqrt": [
-4,
-14
-],
-"scipy.sparse.dia_array.sum": [
-4,
-14
-],
-"scipy.sparse.dia_array.tan": [
-4,
-14
-],
-"scipy.sparse.dia_array.tanh": [
-4,
-14
-],
-"scipy.sparse.dia_array.toarray": [
-4,
-14
-],
-"scipy.sparse.dia_array.tobsr": [
-4,
-14
-],
-"scipy.sparse.dia_array.tocoo": [
-4,
-14
-],
-"scipy.sparse.dia_array.tocsc": [
-4,
-14
-],
-"scipy.sparse.dia_array.tocsr": [
-4,
-14
-],
-"scipy.sparse.dia_array.todense": [
-4,
-14
-],
-"scipy.sparse.dia_array.todia": [
-4,
-14
-],
-"scipy.sparse.dia_array.todok": [
-4,
-14
-],
-"scipy.sparse.dia_array.tolil": [
-4,
-14
-],
-"scipy.sparse.dia_array.trace": [
-4,
-14
-],
-"scipy.sparse.dia_array.transpose": [
-4,
-14
-],
-"scipy.sparse.dia_array.trunc": [
-4,
 14
 ],
 "scipy.sparse.dia_matrix.A": [
@@ -7264,57 +5768,13 @@
 7,
 14
 ],
-"scipy.sparse.dok_array.asformat": [
-4,
-14
-],
 "scipy.sparse.dok_array.asfptype": [
 4,
 9
 ],
-"scipy.sparse.dok_array.astype": [
-4,
-14
-],
-"scipy.sparse.dok_array.clear": [
-4,
-14
-],
-"scipy.sparse.dok_array.conj": [
-4,
-14
-],
 "scipy.sparse.dok_array.conjtransp": [
 4,
 11
-],
-"scipy.sparse.dok_array.conjugate": [
-4,
-14
-],
-"scipy.sparse.dok_array.copy": [
-4,
-14
-],
-"scipy.sparse.dok_array.count_nonzero": [
-4,
-14
-],
-"scipy.sparse.dok_array.diagonal": [
-4,
-14
-],
-"scipy.sparse.dok_array.dot": [
-4,
-14
-],
-"scipy.sparse.dok_array.format": [
-4,
-14
-],
-"scipy.sparse.dok_array.get": [
-4,
-14
 ],
 "scipy.sparse.dok_array.getH": [
 4,
@@ -7348,140 +5808,20 @@
 7,
 14
 ],
-"scipy.sparse.dok_array.items": [
-4,
-14
-],
-"scipy.sparse.dok_array.keys": [
-4,
-14
-],
 "scipy.sparse.dok_array.mT": [
 14,
-14
-],
-"scipy.sparse.dok_array.maximum": [
-4,
-14
-],
-"scipy.sparse.dok_array.mean": [
-4,
-14
-],
-"scipy.sparse.dok_array.minimum": [
-4,
-14
-],
-"scipy.sparse.dok_array.multiply": [
-4,
-14
-],
-"scipy.sparse.dok_array.ndim": [
-4,
-14
-],
-"scipy.sparse.dok_array.nnz": [
-4,
-14
-],
-"scipy.sparse.dok_array.nonzero": [
-4,
-14
-],
-"scipy.sparse.dok_array.popitem": [
-4,
-14
-],
-"scipy.sparse.dok_array.power": [
-4,
 14
 ],
 "scipy.sparse.dok_array.real": [
 7,
 14
 ],
-"scipy.sparse.dok_array.reshape": [
-4,
-14
-],
-"scipy.sparse.dok_array.resize": [
-4,
-14
-],
 "scipy.sparse.dok_array.set_shape": [
 4,
 9
 ],
-"scipy.sparse.dok_array.setdefault": [
-4,
-14
-],
-"scipy.sparse.dok_array.setdiag": [
-4,
-14
-],
-"scipy.sparse.dok_array.shape": [
-4,
-14
-],
 "scipy.sparse.dok_array.size": [
 7,
-14
-],
-"scipy.sparse.dok_array.sum": [
-4,
-14
-],
-"scipy.sparse.dok_array.toarray": [
-4,
-14
-],
-"scipy.sparse.dok_array.tobsr": [
-4,
-14
-],
-"scipy.sparse.dok_array.tocoo": [
-4,
-14
-],
-"scipy.sparse.dok_array.tocsc": [
-4,
-14
-],
-"scipy.sparse.dok_array.tocsr": [
-4,
-14
-],
-"scipy.sparse.dok_array.todense": [
-4,
-14
-],
-"scipy.sparse.dok_array.todia": [
-4,
-14
-],
-"scipy.sparse.dok_array.todok": [
-4,
-14
-],
-"scipy.sparse.dok_array.tolil": [
-4,
-14
-],
-"scipy.sparse.dok_array.trace": [
-4,
-14
-],
-"scipy.sparse.dok_array.transpose": [
-4,
-14
-],
-"scipy.sparse.dok_array.update": [
-4,
-14
-],
-"scipy.sparse.dok_array.values": [
-4,
 14
 ],
 "scipy.sparse.dok_matrix.A": [
@@ -7548,45 +5888,9 @@
 7,
 14
 ],
-"scipy.sparse.lil_array.asformat": [
-4,
-14
-],
 "scipy.sparse.lil_array.asfptype": [
 4,
 9
-],
-"scipy.sparse.lil_array.astype": [
-4,
-14
-],
-"scipy.sparse.lil_array.conj": [
-4,
-14
-],
-"scipy.sparse.lil_array.conjugate": [
-4,
-14
-],
-"scipy.sparse.lil_array.copy": [
-4,
-14
-],
-"scipy.sparse.lil_array.count_nonzero": [
-4,
-14
-],
-"scipy.sparse.lil_array.diagonal": [
-4,
-14
-],
-"scipy.sparse.lil_array.dot": [
-4,
-14
-],
-"scipy.sparse.lil_array.format": [
-4,
-14
 ],
 "scipy.sparse.lil_array.getH": [
 4,
@@ -7612,14 +5916,6 @@
 4,
 9
 ],
-"scipy.sparse.lil_array.getrow": [
-4,
-14
-],
-"scipy.sparse.lil_array.getrowview": [
-4,
-14
-],
 "scipy.sparse.lil_array.imag": [
 7,
 14
@@ -7628,112 +5924,16 @@
 14,
 14
 ],
-"scipy.sparse.lil_array.maximum": [
-4,
-14
-],
-"scipy.sparse.lil_array.mean": [
-4,
-14
-],
-"scipy.sparse.lil_array.minimum": [
-4,
-14
-],
-"scipy.sparse.lil_array.multiply": [
-4,
-14
-],
-"scipy.sparse.lil_array.ndim": [
-4,
-14
-],
-"scipy.sparse.lil_array.nnz": [
-4,
-14
-],
-"scipy.sparse.lil_array.nonzero": [
-4,
-14
-],
-"scipy.sparse.lil_array.power": [
-4,
-14
-],
 "scipy.sparse.lil_array.real": [
 7,
-14
-],
-"scipy.sparse.lil_array.reshape": [
-4,
-14
-],
-"scipy.sparse.lil_array.resize": [
-4,
 14
 ],
 "scipy.sparse.lil_array.set_shape": [
 4,
 9
 ],
-"scipy.sparse.lil_array.setdiag": [
-4,
-14
-],
-"scipy.sparse.lil_array.shape": [
-4,
-14
-],
 "scipy.sparse.lil_array.size": [
 7,
-14
-],
-"scipy.sparse.lil_array.sum": [
-4,
-14
-],
-"scipy.sparse.lil_array.toarray": [
-4,
-14
-],
-"scipy.sparse.lil_array.tobsr": [
-4,
-14
-],
-"scipy.sparse.lil_array.tocoo": [
-4,
-14
-],
-"scipy.sparse.lil_array.tocsc": [
-4,
-14
-],
-"scipy.sparse.lil_array.tocsr": [
-4,
-14
-],
-"scipy.sparse.lil_array.todense": [
-4,
-14
-],
-"scipy.sparse.lil_array.todia": [
-4,
-14
-],
-"scipy.sparse.lil_array.todok": [
-4,
-14
-],
-"scipy.sparse.lil_array.tolil": [
-4,
-14
-],
-"scipy.sparse.lil_array.trace": [
-4,
-14
-],
-"scipy.sparse.lil_array.transpose": [
-4,
 14
 ],
 "scipy.sparse.lil_matrix.A": [
@@ -7976,14 +6176,6 @@
 5,
 14
 ],
-"scipy.spatial.QhullError.args": [
-4,
-14
-],
-"scipy.spatial.QhullError.with_traceback": [
-4,
-14
-],
 "scipy.spatial.SphericalVoronoi.calculate_areas": [
 1,
 14
@@ -8164,163 +6356,15 @@
 12,
 14
 ],
-"scipy.stats.Binomial.cache_policy": [
-12,
-14
-],
-"scipy.stats.Binomial.ccdf": [
-12,
-14
-],
-"scipy.stats.Binomial.cdf": [
-12,
-14
-],
-"scipy.stats.Binomial.entropy": [
-12,
-14
-],
-"scipy.stats.Binomial.iccdf": [
-12,
-14
-],
-"scipy.stats.Binomial.icdf": [
-12,
-14
-],
-"scipy.stats.Binomial.ilogccdf": [
-12,
-14
-],
-"scipy.stats.Binomial.ilogcdf": [
-12,
-14
-],
-"scipy.stats.Binomial.kurtosis": [
-12,
-14
-],
 "scipy.stats.Binomial.lmoment": [
 14,
-14
-],
-"scipy.stats.Binomial.logccdf": [
-12,
-14
-],
-"scipy.stats.Binomial.logcdf": [
-12,
-14
-],
-"scipy.stats.Binomial.logentropy": [
-12,
-14
-],
-"scipy.stats.Binomial.logpdf": [
-12,
-14
-],
-"scipy.stats.Binomial.logpmf": [
-12,
-14
-],
-"scipy.stats.Binomial.mean": [
-12,
-14
-],
-"scipy.stats.Binomial.median": [
-12,
-14
-],
-"scipy.stats.Binomial.mode": [
-12,
-14
-],
-"scipy.stats.Binomial.moment": [
-12,
-14
-],
-"scipy.stats.Binomial.n": [
-12,
-14
-],
-"scipy.stats.Binomial.p": [
-12,
-14
-],
-"scipy.stats.Binomial.pdf": [
-12,
-14
-],
-"scipy.stats.Binomial.plot": [
-12,
-14
-],
-"scipy.stats.Binomial.pmf": [
-12,
-14
-],
-"scipy.stats.Binomial.reset_cache": [
-12,
-14
-],
-"scipy.stats.Binomial.sample": [
-12,
-14
-],
-"scipy.stats.Binomial.skewness": [
-12,
-14
-],
-"scipy.stats.Binomial.standard_deviation": [
-12,
-14
-],
-"scipy.stats.Binomial.support": [
-12,
-14
-],
-"scipy.stats.Binomial.tol": [
-12,
-14
-],
-"scipy.stats.Binomial.validation_policy": [
-12,
-14
-],
-"scipy.stats.Binomial.variance": [
-12,
 14
 ],
 "scipy.stats.BootstrapDegenerateDistributionWarning": [
 4,
 4
 ],
-"scipy.stats.BootstrapDegenerateDistributionWarning.args": [
-4,
-4
-],
-"scipy.stats.BootstrapDegenerateDistributionWarning.with_traceback": [
-4,
-4
-],
 "scipy.stats.BootstrapMethod": [
-7,
-14
-],
-"scipy.stats.BootstrapMethod.batch": [
-7,
-14
-],
-"scipy.stats.BootstrapMethod.method": [
-7,
-14
-],
-"scipy.stats.BootstrapMethod.n_resamples": [
-7,
-14
-],
-"scipy.stats.BootstrapMethod.random_state": [
 7,
 14
 ],
@@ -8332,35 +6376,7 @@
 7,
 14
 ],
-"scipy.stats.CensoredData.interval_censored": [
-7,
-14
-],
-"scipy.stats.CensoredData.left_censored": [
-7,
-14
-],
-"scipy.stats.CensoredData.num_censored": [
-7,
-14
-],
-"scipy.stats.CensoredData.right_censored": [
-7,
-14
-],
 "scipy.stats.ConstantInputWarning": [
-5,
-14
-],
-"scipy.stats.ConstantInputWarning.add_note": [
-5,
-14
-],
-"scipy.stats.ConstantInputWarning.args": [
-5,
-14
-],
-"scipy.stats.ConstantInputWarning.with_traceback": [
 5,
 14
 ],
@@ -8368,59 +6384,7 @@
 6,
 14
 ],
-"scipy.stats.Covariance.colorize": [
-6,
-14
-],
-"scipy.stats.Covariance.covariance": [
-6,
-14
-],
-"scipy.stats.Covariance.from_cholesky": [
-6,
-14
-],
-"scipy.stats.Covariance.from_diagonal": [
-6,
-14
-],
-"scipy.stats.Covariance.from_eigendecomposition": [
-6,
-14
-],
-"scipy.stats.Covariance.from_precision": [
-6,
-14
-],
-"scipy.stats.Covariance.log_pdet": [
-6,
-14
-],
-"scipy.stats.Covariance.rank": [
-6,
-14
-],
-"scipy.stats.Covariance.shape": [
-6,
-14
-],
-"scipy.stats.Covariance.whiten": [
-6,
-14
-],
 "scipy.stats.DegenerateDataWarning": [
-5,
-14
-],
-"scipy.stats.DegenerateDataWarning.add_note": [
-5,
-14
-],
-"scipy.stats.DegenerateDataWarning.args": [
-5,
-14
-],
-"scipy.stats.DegenerateDataWarning.with_traceback": [
 5,
 14
 ],
@@ -8428,23 +6392,7 @@
 1,
 4
 ],
-"scipy.stats.F_onewayBadInputSizesWarning.args": [
-1,
-4
-],
-"scipy.stats.F_onewayBadInputSizesWarning.with_traceback": [
-1,
-4
-],
 "scipy.stats.F_onewayConstantInputWarning": [
-1,
-4
-],
-"scipy.stats.F_onewayConstantInputWarning.args": [
-1,
-4
-],
-"scipy.stats.F_onewayConstantInputWarning.with_traceback": [
 1,
 4
 ],
@@ -8452,55 +6400,7 @@
 5,
 14
 ],
-"scipy.stats.FitError.add_note": [
-5,
-14
-],
-"scipy.stats.FitError.args": [
-5,
-14
-],
-"scipy.stats.FitError.with_traceback": [
-5,
-14
-],
 "scipy.stats.Logistic": [
-13,
-14
-],
-"scipy.stats.Logistic.cache_policy": [
-13,
-14
-],
-"scipy.stats.Logistic.ccdf": [
-13,
-14
-],
-"scipy.stats.Logistic.cdf": [
-13,
-14
-],
-"scipy.stats.Logistic.entropy": [
-13,
-14
-],
-"scipy.stats.Logistic.iccdf": [
-13,
-14
-],
-"scipy.stats.Logistic.icdf": [
-13,
-14
-],
-"scipy.stats.Logistic.ilogccdf": [
-13,
-14
-],
-"scipy.stats.Logistic.ilogcdf": [
-13,
-14
-],
-"scipy.stats.Logistic.kurtosis": [
 13,
 14
 ],
@@ -8508,123 +6408,7 @@
 14,
 14
 ],
-"scipy.stats.Logistic.logccdf": [
-13,
-14
-],
-"scipy.stats.Logistic.logcdf": [
-13,
-14
-],
-"scipy.stats.Logistic.logentropy": [
-13,
-14
-],
-"scipy.stats.Logistic.logpdf": [
-13,
-14
-],
-"scipy.stats.Logistic.logpmf": [
-13,
-14
-],
-"scipy.stats.Logistic.mean": [
-13,
-14
-],
-"scipy.stats.Logistic.median": [
-13,
-14
-],
-"scipy.stats.Logistic.mode": [
-13,
-14
-],
-"scipy.stats.Logistic.moment": [
-13,
-14
-],
-"scipy.stats.Logistic.pdf": [
-13,
-14
-],
-"scipy.stats.Logistic.plot": [
-13,
-14
-],
-"scipy.stats.Logistic.pmf": [
-13,
-14
-],
-"scipy.stats.Logistic.reset_cache": [
-13,
-14
-],
-"scipy.stats.Logistic.sample": [
-13,
-14
-],
-"scipy.stats.Logistic.skewness": [
-13,
-14
-],
-"scipy.stats.Logistic.standard_deviation": [
-13,
-14
-],
-"scipy.stats.Logistic.support": [
-13,
-14
-],
-"scipy.stats.Logistic.tol": [
-13,
-14
-],
-"scipy.stats.Logistic.validation_policy": [
-13,
-14
-],
-"scipy.stats.Logistic.variance": [
-13,
-14
-],
 "scipy.stats.Mixture": [
-11,
-14
-],
-"scipy.stats.Mixture.ccdf": [
-11,
-14
-],
-"scipy.stats.Mixture.cdf": [
-11,
-14
-],
-"scipy.stats.Mixture.components": [
-11,
-14
-],
-"scipy.stats.Mixture.entropy": [
-11,
-14
-],
-"scipy.stats.Mixture.iccdf": [
-11,
-14
-],
-"scipy.stats.Mixture.icdf": [
-11,
-14
-],
-"scipy.stats.Mixture.ilogccdf": [
-11,
-14
-],
-"scipy.stats.Mixture.ilogcdf": [
-11,
-14
-],
-"scipy.stats.Mixture.kurtosis": [
 11,
 14
 ],
@@ -8632,83 +6416,15 @@
 14,
 14
 ],
-"scipy.stats.Mixture.logccdf": [
-11,
-14
-],
-"scipy.stats.Mixture.logcdf": [
-11,
-14
-],
-"scipy.stats.Mixture.logentropy": [
-11,
-14
-],
-"scipy.stats.Mixture.logpdf": [
-11,
-14
-],
 "scipy.stats.Mixture.logpmf": [
 12,
-14
-],
-"scipy.stats.Mixture.mean": [
-11,
-14
-],
-"scipy.stats.Mixture.median": [
-11,
-14
-],
-"scipy.stats.Mixture.mode": [
-11,
-14
-],
-"scipy.stats.Mixture.moment": [
-11,
-14
-],
-"scipy.stats.Mixture.pdf": [
-11,
 14
 ],
 "scipy.stats.Mixture.pmf": [
 12,
 14
 ],
-"scipy.stats.Mixture.sample": [
-11,
-14
-],
-"scipy.stats.Mixture.skewness": [
-11,
-14
-],
-"scipy.stats.Mixture.standard_deviation": [
-11,
-14
-],
-"scipy.stats.Mixture.support": [
-11,
-14
-],
-"scipy.stats.Mixture.variance": [
-11,
-14
-],
-"scipy.stats.Mixture.weights": [
-11,
-14
-],
 "scipy.stats.MonteCarloMethod": [
-7,
-14
-],
-"scipy.stats.MonteCarloMethod.batch": [
-7,
-14
-],
-"scipy.stats.MonteCarloMethod.n_resamples": [
 7,
 14
 ],
@@ -8716,23 +6432,7 @@
 11,
 14
 ],
-"scipy.stats.MonteCarloMethod.rvs": [
-7,
-14
-],
 "scipy.stats.NearConstantInputWarning": [
-5,
-14
-],
-"scipy.stats.NearConstantInputWarning.add_note": [
-5,
-14
-],
-"scipy.stats.NearConstantInputWarning.args": [
-5,
-14
-],
-"scipy.stats.NearConstantInputWarning.with_traceback": [
 5,
 14
 ],
@@ -8740,147 +6440,19 @@
 11,
 14
 ],
-"scipy.stats.Normal.cache_policy": [
-11,
-14
-],
-"scipy.stats.Normal.ccdf": [
-11,
-14
-],
-"scipy.stats.Normal.cdf": [
-11,
-14
-],
-"scipy.stats.Normal.entropy": [
-11,
-14
-],
-"scipy.stats.Normal.iccdf": [
-11,
-14
-],
-"scipy.stats.Normal.icdf": [
-11,
-14
-],
-"scipy.stats.Normal.ilogccdf": [
-11,
-14
-],
-"scipy.stats.Normal.ilogcdf": [
-11,
-14
-],
-"scipy.stats.Normal.kurtosis": [
-11,
-14
-],
 "scipy.stats.Normal.lmoment": [
 14,
-14
-],
-"scipy.stats.Normal.logccdf": [
-11,
-14
-],
-"scipy.stats.Normal.logcdf": [
-11,
-14
-],
-"scipy.stats.Normal.logentropy": [
-11,
-14
-],
-"scipy.stats.Normal.logpdf": [
-11,
 14
 ],
 "scipy.stats.Normal.logpmf": [
 12,
 14
 ],
-"scipy.stats.Normal.mean": [
-11,
-14
-],
-"scipy.stats.Normal.median": [
-11,
-14
-],
-"scipy.stats.Normal.mode": [
-11,
-14
-],
-"scipy.stats.Normal.moment": [
-11,
-14
-],
-"scipy.stats.Normal.mu": [
-11,
-14
-],
-"scipy.stats.Normal.pdf": [
-11,
-14
-],
-"scipy.stats.Normal.plot": [
-11,
-14
-],
 "scipy.stats.Normal.pmf": [
 12,
 14
 ],
-"scipy.stats.Normal.reset_cache": [
-11,
-14
-],
-"scipy.stats.Normal.sample": [
-11,
-14
-],
-"scipy.stats.Normal.sigma": [
-11,
-14
-],
-"scipy.stats.Normal.skewness": [
-11,
-14
-],
-"scipy.stats.Normal.standard_deviation": [
-11,
-14
-],
-"scipy.stats.Normal.support": [
-11,
-14
-],
-"scipy.stats.Normal.tol": [
-11,
-14
-],
-"scipy.stats.Normal.validation_policy": [
-11,
-14
-],
-"scipy.stats.Normal.variance": [
-11,
-14
-],
 "scipy.stats.NumericalInverseHermite": [
-3,
-5
-],
-"scipy.stats.NumericalInverseHermite.ppf": [
-3,
-5
-],
-"scipy.stats.NumericalInverseHermite.qrvs": [
-3,
-5
-],
-"scipy.stats.NumericalInverseHermite.rvs": [
 3,
 5
 ],
@@ -8888,39 +6460,11 @@
 0,
 4
 ],
-"scipy.stats.PearsonRConstantInputWarning.args": [
-0,
-4
-],
-"scipy.stats.PearsonRConstantInputWarning.with_traceback": [
-0,
-4
-],
 "scipy.stats.PearsonRNearConstantInputWarning": [
 0,
 4
 ],
-"scipy.stats.PearsonRNearConstantInputWarning.args": [
-0,
-4
-],
-"scipy.stats.PearsonRNearConstantInputWarning.with_traceback": [
-0,
-4
-],
 "scipy.stats.PermutationMethod": [
-7,
-14
-],
-"scipy.stats.PermutationMethod.batch": [
-7,
-14
-],
-"scipy.stats.PermutationMethod.n_resamples": [
-7,
-14
-],
-"scipy.stats.PermutationMethod.random_state": [
 7,
 14
 ],
@@ -8932,63 +6476,7 @@
 1,
 4
 ],
-"scipy.stats.SpearmanRConstantInputWarning.args": [
-1,
-4
-],
-"scipy.stats.SpearmanRConstantInputWarning.with_traceback": [
-1,
-4
-],
 "scipy.stats.Uniform": [
-11,
-14
-],
-"scipy.stats.Uniform.a": [
-11,
-14
-],
-"scipy.stats.Uniform.ab": [
-11,
-14
-],
-"scipy.stats.Uniform.b": [
-11,
-14
-],
-"scipy.stats.Uniform.cache_policy": [
-11,
-14
-],
-"scipy.stats.Uniform.ccdf": [
-11,
-14
-],
-"scipy.stats.Uniform.cdf": [
-11,
-14
-],
-"scipy.stats.Uniform.entropy": [
-11,
-14
-],
-"scipy.stats.Uniform.iccdf": [
-11,
-14
-],
-"scipy.stats.Uniform.icdf": [
-11,
-14
-],
-"scipy.stats.Uniform.ilogccdf": [
-11,
-14
-],
-"scipy.stats.Uniform.ilogcdf": [
-11,
-14
-],
-"scipy.stats.Uniform.kurtosis": [
 11,
 14
 ],
@@ -8996,84 +6484,12 @@
 14,
 14
 ],
-"scipy.stats.Uniform.logccdf": [
-11,
-14
-],
-"scipy.stats.Uniform.logcdf": [
-11,
-14
-],
-"scipy.stats.Uniform.logentropy": [
-11,
-14
-],
-"scipy.stats.Uniform.logpdf": [
-11,
-14
-],
 "scipy.stats.Uniform.logpmf": [
 12,
 14
 ],
-"scipy.stats.Uniform.mean": [
-11,
-14
-],
-"scipy.stats.Uniform.median": [
-11,
-14
-],
-"scipy.stats.Uniform.mode": [
-11,
-14
-],
-"scipy.stats.Uniform.moment": [
-11,
-14
-],
-"scipy.stats.Uniform.pdf": [
-11,
-14
-],
-"scipy.stats.Uniform.plot": [
-11,
-14
-],
 "scipy.stats.Uniform.pmf": [
 12,
-14
-],
-"scipy.stats.Uniform.reset_cache": [
-11,
-14
-],
-"scipy.stats.Uniform.sample": [
-11,
-14
-],
-"scipy.stats.Uniform.skewness": [
-11,
-14
-],
-"scipy.stats.Uniform.standard_deviation": [
-11,
-14
-],
-"scipy.stats.Uniform.support": [
-11,
-14
-],
-"scipy.stats.Uniform.tol": [
-11,
-14
-],
-"scipy.stats.Uniform.validation_policy": [
-11,
-14
-],
-"scipy.stats.Uniform.variance": [
-11,
 14
 ],
 "scipy.stats.abs": [

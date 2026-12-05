@@ -1,0 +1,5845 @@
+{
+"attrs": {
+"RegisterExtension": [
+0,
+13
+],
+"bytes_list": [
+0,
+7
+],
+"cluster_device_filters": [
+0,
+7
+],
+"default_session_config": [
+0,
+7
+],
+"experimental_prefetch_to_device": [
+0,
+0
+],
+"experimental_stats": [
+0,
+1
+],
+"feature_list": [
+0,
+7
+],
+"feature_lists": [
+0,
+7
+],
+"float_list": [
+0,
+7
+],
+"int64_list": [
+0,
+7
+],
+"job_name": [
+0,
+7
+],
+"task_index": [
+0,
+7
+],
+"value_index": [
+0,
+9
+]
+},
+"import": "tensorflow",
+"kind": "package",
+"kwargs": {
+"tensorflow.UnconnectedGradients": {
+"boundary": [
+8,
+11
+],
+"module": [
+0,
+11
+],
+"names": [
+0,
+11
+],
+"qualname": [
+0,
+11
+],
+"start": [
+0,
+11
+],
+"type": [
+0,
+11
+],
+"value": [
+0,
+11
+]
+},
+"tensorflow.VariableAggregation": {
+"boundary": [
+8,
+11
+],
+"module": [
+0,
+11
+],
+"names": [
+0,
+11
+],
+"qualname": [
+0,
+11
+],
+"start": [
+0,
+11
+],
+"type": [
+0,
+11
+],
+"value": [
+0,
+11
+]
+},
+"tensorflow.VariableSynchronization": {
+"boundary": [
+8,
+11
+],
+"module": [
+0,
+11
+],
+"names": [
+0,
+11
+],
+"qualname": [
+0,
+11
+],
+"start": [
+0,
+11
+],
+"type": [
+0,
+11
+],
+"value": [
+0,
+11
+]
+},
+"tensorflow.config.LogicalDeviceConfiguration": {
+"experimental_device_ordinal": [
+6,
+18
+]
+},
+"tensorflow.constant_initializer": {
+"support_partition": [
+11,
+18
+]
+},
+"tensorflow.data.FixedLengthRecordDataset": {
+"name": [
+3,
+18
+]
+},
+"tensorflow.data.TFRecordDataset": {
+"name": [
+3,
+18
+]
+},
+"tensorflow.data.TextLineDataset": {
+"name": [
+3,
+18
+]
+},
+"tensorflow.distribute.InputOptions": {
+"experimental_fetch_to_device": [
+1,
+2
+],
+"experimental_per_replica_buffer_size": [
+1,
+2
+],
+"experimental_prefetch_to_device": [
+0,
+0
+]
+},
+"tensorflow.distribute.RunOptions": {
+"experimental_xla_options": [
+1,
+2
+]
+},
+"tensorflow.errors.UnknownError": {
+"error_code": [
+0,
+0
+]
+},
+"tensorflow.experimental.DynamicRaggedShape": {
+"static_inner_shape": [
+6,
+18
+]
+},
+"tensorflow.feature_column.categorical_column_with_vocabulary_file": {
+"file_format": [
+2,
+18
+]
+},
+"tensorflow.fill": {
+"layout": [
+10,
+18
+]
+},
+"tensorflow.function": {
+"experimental_attributes": [
+8,
+18
+],
+"jit_compile": [
+1,
+18
+],
+"reduce_retracing": [
+5,
+18
+]
+},
+"tensorflow.gather_nd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.image.adjust_jpeg_quality": {
+"dct_method": [
+12,
+18
+]
+},
+"tensorflow.image.ssim": {
+"return_index_map": [
+7,
+18
+]
+},
+"tensorflow.linalg.l2_normalize": {
+"dim": [
+1,
+18
+]
+},
+"tensorflow.linalg.matmul": {
+"grad_a": [
+12,
+18
+],
+"grad_b": [
+12,
+18
+],
+"output_type": [
+2,
+18
+]
+},
+"tensorflow.linalg.tridiagonal_solve": {
+"perturb_singular": [
+2,
+18
+]
+},
+"tensorflow.lookup.TextFileInitializer": {
+"value_index_offset": [
+1,
+18
+]
+},
+"tensorflow.math.l2_normalize": {
+"dim": [
+1,
+18
+]
+},
+"tensorflow.math.top_k": {
+"index_type": [
+9,
+18
+]
+},
+"tensorflow.matmul": {
+"grad_a": [
+12,
+18
+],
+"grad_b": [
+12,
+18
+],
+"output_type": [
+2,
+18
+]
+},
+"tensorflow.nn.ctc_greedy_decoder": {
+"blank_index": [
+2,
+18
+]
+},
+"tensorflow.nn.embedding_lookup_sparse": {
+"allow_fast_lookup": [
+9,
+18
+]
+},
+"tensorflow.nn.l2_normalize": {
+"dim": [
+1,
+18
+]
+},
+"tensorflow.nn.safe_embedding_lookup_sparse": {
+"allow_fast_lookup": [
+9,
+18
+]
+},
+"tensorflow.nn.silu": {
+"beta": [
+4,
+18
+]
+},
+"tensorflow.nn.swish": {
+"beta": [
+4,
+18
+]
+},
+"tensorflow.nn.top_k": {
+"index_type": [
+9,
+18
+]
+},
+"tensorflow.numpy_function": {
+"stateful": [
+5,
+18
+]
+},
+"tensorflow.ones": {
+"layout": [
+10,
+18
+]
+},
+"tensorflow.ones_like": {
+"layout": [
+10,
+18
+]
+},
+"tensorflow.python.function": {
+"experimental_attributes": [
+8,
+9
+],
+"jit_compile": [
+1,
+9
+],
+"reduce_retracing": [
+5,
+9
+]
+},
+"tensorflow.random.Algorithm": {
+"boundary": [
+8,
+11
+],
+"module": [
+0,
+11
+],
+"names": [
+0,
+11
+],
+"qualname": [
+0,
+11
+],
+"start": [
+0,
+11
+],
+"type": [
+0,
+11
+],
+"value": [
+0,
+11
+]
+},
+"tensorflow.random.stateless_normal": {
+"alg": [
+3,
+18
+]
+},
+"tensorflow.random.stateless_truncated_normal": {
+"alg": [
+3,
+18
+]
+},
+"tensorflow.random.stateless_uniform": {
+"alg": [
+3,
+18
+]
+},
+"tensorflow.random_index_shuffle": {
+"rounds": [
+7,
+18
+]
+},
+"tensorflow.raw_ops.AssignVariableOp": {
+"validate_shape": [
+4,
+18
+]
+},
+"tensorflow.raw_ops.BatchDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.BatchDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.BatchFunction": {
+"batch_padding_policy": [
+14,
+18
+],
+"enable_batching_task_lazy_cancellation": [
+18,
+18
+],
+"enable_priority_aware_batch_scheduler": [
+18,
+18
+],
+"enable_priority_aware_batch_scheduler_resplit": [
+18,
+18
+],
+"low_priority_allowed_batch_sizes": [
+10,
+18
+],
+"low_priority_batch_timeout_micros": [
+10,
+18
+],
+"low_priority_max_batch_size": [
+10,
+18
+],
+"low_priority_max_enqueued_batches": [
+10,
+18
+],
+"mixed_priority_policy": [
+13,
+18
+],
+"num_warmup_batch_threads": [
+18,
+18
+],
+"per_criticality_batch_timeout_micros": [
+18,
+18
+]
+},
+"tensorflow.raw_ops.BatchMatMul": {
+"grad_x": [
+12,
+18
+],
+"grad_y": [
+12,
+18
+]
+},
+"tensorflow.raw_ops.BatchMatMulV2": {
+"grad_x": [
+12,
+18
+],
+"grad_y": [
+12,
+18
+]
+},
+"tensorflow.raw_ops.BatchMatMulV3": {
+"grad_x": [
+12,
+18
+],
+"grad_y": [
+12,
+18
+]
+},
+"tensorflow.raw_ops.CTCGreedyDecoder": {
+"blank_index": [
+2,
+18
+]
+},
+"tensorflow.raw_ops.CacheDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.CacheDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.CollectiveAllToAllV2": {
+"is_stateless": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.CollectiveGatherV2": {
+"is_stateless": [
+11,
+18
+],
+"ordering_token": [
+1,
+18
+]
+},
+"tensorflow.raw_ops.CollectiveReduceScatterV2": {
+"is_stateless": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.CollectiveReduceV2": {
+"is_stateless": [
+11,
+18
+],
+"max_subdivs_per_device": [
+2,
+18
+],
+"ordering_token": [
+1,
+18
+]
+},
+"tensorflow.raw_ops.ConcatenateDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ConfigureDistributedTPU": {
+"tpu_cancellation_closes_chips": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.DataServiceDataset": {
+"cross_trainer_cache_options": [
+6,
+18
+],
+"data_transfer_protocol": [
+1,
+18
+],
+"target_workers": [
+2,
+18
+]
+},
+"tensorflow.raw_ops.DataServiceDatasetV2": {
+"cross_trainer_cache_options": [
+6,
+18
+],
+"target_workers": [
+2,
+18
+]
+},
+"tensorflow.raw_ops.DataServiceDatasetV3": {
+"cross_trainer_cache_options": [
+6,
+18
+]
+},
+"tensorflow.raw_ops.DatasetCardinality": {
+"cardinality_options": [
+9,
+18
+]
+},
+"tensorflow.raw_ops.DatasetToSingleElement": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.DirectedInterleaveDataset": {
+"stop_on_empty_dataset": [
+2,
+18
+]
+},
+"tensorflow.raw_ops.DynamicEnqueueTPUEmbeddingArbitraryTensorBatch": {
+"sample_indices_or_row_lengths": [
+4,
+4
+],
+"sample_indices_or_row_splits": [
+5,
+18
+]
+},
+"tensorflow.raw_ops.EnqueueTPUEmbeddingArbitraryTensorBatch": {
+"sample_indices_or_row_lengths": [
+4,
+4
+],
+"sample_indices_or_row_splits": [
+5,
+18
+]
+},
+"tensorflow.raw_ops.EnqueueTPUEmbeddingRaggedTensorBatch": {
+"num_features": [
+1,
+18
+]
+},
+"tensorflow.raw_ops.EnqueueTPUEmbeddingSparseTensorBatch": {
+"num_features": [
+1,
+18
+]
+},
+"tensorflow.raw_ops.ExperimentalMapDataset": {
+"force_synchronous": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.FilterDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.FixedLengthRecordDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.FixedLengthRecordDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.FlatMapDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.GatherNd": {
+"bad_indices_policy": [
+13,
+18
+]
+},
+"tensorflow.raw_ops.GeneratorDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.GroupByWindowDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.InitializeTableFromTextFile": {
+"offset": [
+1,
+18
+]
+},
+"tensorflow.raw_ops.InitializeTableFromTextFileV2": {
+"offset": [
+1,
+18
+]
+},
+"tensorflow.raw_ops.InterleaveDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.IsTPUEmbeddingInitialized": {
+"config": [
+4,
+18
+]
+},
+"tensorflow.raw_ops.LegacyParallelInterleaveDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.MapAndBatchDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.MapDataset": {
+"force_synchronous": [
+14,
+18
+],
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.MatMul": {
+"grad_a": [
+12,
+18
+],
+"grad_b": [
+12,
+18
+]
+},
+"tensorflow.raw_ops.MergeV2Checkpoints": {
+"allow_missing_files": [
+6,
+18
+]
+},
+"tensorflow.raw_ops.OptionsDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.PaddedBatchDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.PaddedBatchDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ParallelBatchDataset": {
+"metadata": [
+3,
+18
+],
+"parallel_copy": [
+2,
+18
+]
+},
+"tensorflow.raw_ops.ParallelInterleaveDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ParallelInterleaveDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ParallelInterleaveDatasetV3": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ParallelInterleaveDatasetV4": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ParallelMapDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ParallelMapDatasetV2": {
+"metadata": [
+3,
+18
+],
+"use_unbounded_threadpool": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.PrefetchDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.RandomDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.RandomIndexShuffle": {
+"rounds": [
+7,
+18
+]
+},
+"tensorflow.raw_ops.RangeDataset": {
+"metadata": [
+3,
+18
+],
+"replicate_on_split": [
+6,
+18
+]
+},
+"tensorflow.raw_ops.ReduceDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.RegisterDataset": {
+"element_spec": [
+3,
+18
+],
+"metadata": [
+4,
+18
+]
+},
+"tensorflow.raw_ops.RepeatDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ResourceScatterNdAdd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ResourceScatterNdMax": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ResourceScatterNdMin": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ResourceScatterNdSub": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ResourceScatterNdUpdate": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ScanDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ScatterNd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ScatterNdAdd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ScatterNdMax": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ScatterNdMin": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ScatterNdNonAliasingAdd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ScatterNdSub": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ScatterNdUpdate": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.ShardDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ShuffleAndRepeatDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ShuffleAndRepeatDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ShuffleDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ShuffleDatasetV2": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.ShuffleDatasetV3": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.SkipDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.SlidingWindowDataset": {
+"drop_remainder": [
+4,
+18
+]
+},
+"tensorflow.raw_ops.SnapshotDatasetV2": {
+"hash": [
+1,
+18
+],
+"hash_valid": [
+1,
+18
+],
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.SparseSegmentMean": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.SparseSegmentMeanWithNumSegments": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.SparseSegmentSqrtN": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.SparseSegmentSqrtNWithNumSegments": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.SparseSegmentSum": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.SparseSegmentSumWithNumSegments": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.TFRecordDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.TPUReplicateMetadata": {
+"tpu_compile_options_proto": [
+6,
+18
+],
+"use_shardy_partitioner": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.TakeDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.TakeWhileDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.TensorDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.TensorListSetItem": {
+"resize_if_index_out_of_bounds": [
+9,
+18
+]
+},
+"tensorflow.raw_ops.TensorScatterAdd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.TensorScatterMax": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.TensorScatterMin": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.TensorScatterSub": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.TensorScatterUpdate": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.raw_ops.TensorSliceDataset": {
+"is_files": [
+3,
+18
+],
+"metadata": [
+3,
+18
+],
+"replicate_on_split": [
+6,
+18
+]
+},
+"tensorflow.raw_ops.TextLineDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.TopKV2": {
+"index_type": [
+9,
+18
+]
+},
+"tensorflow.raw_ops.TridiagonalSolve": {
+"perturb_singular": [
+2,
+18
+]
+},
+"tensorflow.raw_ops.UnbatchDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.UniqueDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.VarHandleOp": {
+"debug_name": [
+11,
+18
+]
+},
+"tensorflow.raw_ops.WindowDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradAndCsrInput": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradAndStaticBufferSize": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradMomentumAndCsrInput": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradMomentumAndStaticBufferSize": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdamAndCsrInput": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdamAndStaticBufferSize": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithCsrInput": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithFtrlAndCsrInput": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithFtrlAndStaticBufferSize": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithSgdAndCsrInput": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithSgdAndStaticBufferSize": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulWithCsrInput": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.XlaSparseDenseMatmulWithStaticBufferSize": {
+"num_sparsecores_per_device": [
+16,
+18
+]
+},
+"tensorflow.raw_ops.ZipDataset": {
+"metadata": [
+3,
+18
+]
+},
+"tensorflow.saved_model.LoadOptions": {
+"allow_partial_checkpoint": [
+2,
+18
+],
+"experimental_load_function_aliases": [
+9,
+18
+],
+"experimental_skip_checkpoint": [
+2,
+18
+],
+"experimental_variable_policy": [
+6,
+18
+]
+},
+"tensorflow.saved_model.SaveOptions": {
+"experimental_custom_gradients": [
+2,
+18
+],
+"experimental_debug_stripper": [
+12,
+18
+],
+"experimental_image_format": [
+10,
+18
+],
+"experimental_sharding_callback": [
+12,
+18
+],
+"experimental_skip_saver": [
+11,
+18
+],
+"extra_tags": [
+13,
+18
+]
+},
+"tensorflow.scatter_nd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.sparse.segment_mean": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.sparse.segment_sqrt_n": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.sparse.segment_sum": {
+"sparse_gradient": [
+11,
+18
+]
+},
+"tensorflow.summary.create_file_writer": {
+"experimental_mesh": [
+10,
+18
+],
+"experimental_trackable": [
+2,
+18
+]
+},
+"tensorflow.summary.trace_on": {
+"profiler_outdir": [
+12,
+18
+]
+},
+"tensorflow.tensor_scatter_nd_add": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.tensor_scatter_nd_max": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.tensor_scatter_nd_min": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.tensor_scatter_nd_sub": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.tpu.XLAOptions": {
+"use_shardy_partitioner": [
+16,
+18
+]
+},
+"tensorflow.train.CheckpointManager": {
+"last_checkpoint_step": [
+16,
+18
+]
+},
+"tensorflow.train.CheckpointOptions": {
+"enable_async": [
+8,
+18
+],
+"experimental_enable_async_checkpoint": [
+5,
+18
+],
+"experimental_sharding_callback": [
+12,
+18
+],
+"experimental_skip_slot_variables": [
+12,
+18
+],
+"experimental_write_callbacks": [
+11,
+18
+]
+},
+"tensorflow.v2.gather_nd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.v2.scatter_nd": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.v2.tensor_scatter_nd_add": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.v2.tensor_scatter_nd_max": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.v2.tensor_scatter_nd_min": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.v2.tensor_scatter_nd_sub": {
+"bad_indices_policy": [
+14,
+18
+]
+},
+"tensorflow.vectorized_map": {
+"warn": [
+6,
+18
+]
+},
+"tensorflow.zeros": {
+"layout": [
+10,
+18
+]
+},
+"tensorflow.zeros_like": {
+"layout": [
+10,
+18
+]
+}
+},
+"paths": {
+"tensorflow.DType.cast": [
+11,
+18
+],
+"tensorflow.DType.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.DType.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.DType.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.DType.flatten": [
+11,
+18
+],
+"tensorflow.DType.from_tensors": [
+11,
+18
+],
+"tensorflow.DType.is_numeric": [
+10,
+18
+],
+"tensorflow.DType.is_subtype_of": [
+6,
+18
+],
+"tensorflow.DType.most_specific_common_supertype": [
+6,
+18
+],
+"tensorflow.DType.placeholder_value": [
+8,
+18
+],
+"tensorflow.DType.to_tensors": [
+11,
+18
+],
+"tensorflow.Graph.Dismantle": [
+9,
+18
+],
+"tensorflow.Graph.get": [
+9,
+18
+],
+"tensorflow.Graph.new_operations": [
+9,
+18
+],
+"tensorflow.Graph.num_operations": [
+9,
+18
+],
+"tensorflow.Graph.op_def_for_type": [
+9,
+18
+],
+"tensorflow.Graph.operations": [
+9,
+18
+],
+"tensorflow.IndexedSlicesSpec.cast": [
+11,
+18
+],
+"tensorflow.IndexedSlicesSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.IndexedSlicesSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.IndexedSlicesSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.IndexedSlicesSpec.flatten": [
+11,
+18
+],
+"tensorflow.IndexedSlicesSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.IndexedSlicesSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.IndexedSlicesSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.IndexedSlicesSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.IndexedSlicesSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.Module.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.NoneTensorSpec": [
+17,
+18
+],
+"tensorflow.Operation.experimental_set_type": [
+5,
+18
+],
+"tensorflow.Operation.from_node_def": [
+9,
+18
+],
+"tensorflow.OptionalSpec.cast": [
+11,
+18
+],
+"tensorflow.OptionalSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.OptionalSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.OptionalSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.OptionalSpec.flatten": [
+11,
+18
+],
+"tensorflow.OptionalSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.OptionalSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.OptionalSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.OptionalSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.OptionalSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.RaggedTensorSpec.cast": [
+11,
+18
+],
+"tensorflow.RaggedTensorSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.RaggedTensorSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.RaggedTensorSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.RaggedTensorSpec.flatten": [
+11,
+18
+],
+"tensorflow.RaggedTensorSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.RaggedTensorSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.RaggedTensorSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.RaggedTensorSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.RaggedTensorSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.SparseTensor.set_shape": [
+7,
+18
+],
+"tensorflow.SparseTensorSpec.cast": [
+11,
+18
+],
+"tensorflow.SparseTensorSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.SparseTensorSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.SparseTensorSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.SparseTensorSpec.flatten": [
+11,
+18
+],
+"tensorflow.SparseTensorSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.SparseTensorSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.SparseTensorSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.SparseTensorSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.SparseTensorSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.Tensor.consumers": [
+0,
+9
+],
+"tensorflow.Tensor.device": [
+0,
+9
+],
+"tensorflow.Tensor.graph": [
+0,
+9
+],
+"tensorflow.Tensor.ndim": [
+9,
+18
+],
+"tensorflow.Tensor.op": [
+0,
+9
+],
+"tensorflow.Tensor.value_index": [
+0,
+9
+],
+"tensorflow.TensorArraySpec.cast": [
+11,
+18
+],
+"tensorflow.TensorArraySpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.TensorArraySpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.TensorArraySpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.TensorArraySpec.flatten": [
+11,
+18
+],
+"tensorflow.TensorArraySpec.from_tensors": [
+11,
+18
+],
+"tensorflow.TensorArraySpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.TensorArraySpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.TensorArraySpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.TensorArraySpec.to_tensors": [
+11,
+18
+],
+"tensorflow.TensorShape.cast": [
+11,
+18
+],
+"tensorflow.TensorShape.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.TensorShape.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.TensorShape.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.TensorShape.flatten": [
+11,
+18
+],
+"tensorflow.TensorShape.from_tensors": [
+11,
+18
+],
+"tensorflow.TensorShape.is_subtype_of": [
+5,
+18
+],
+"tensorflow.TensorShape.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.TensorShape.placeholder_value": [
+8,
+18
+],
+"tensorflow.TensorShape.to_tensors": [
+11,
+18
+],
+"tensorflow.TensorSpec.cast": [
+11,
+18
+],
+"tensorflow.TensorSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.TensorSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.TensorSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.TensorSpec.flatten": [
+11,
+18
+],
+"tensorflow.TensorSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.TensorSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.TensorSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.TensorSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.TensorSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.TypeSpec.cast": [
+11,
+18
+],
+"tensorflow.TypeSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.TypeSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.TypeSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.TypeSpec.flatten": [
+11,
+18
+],
+"tensorflow.TypeSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.TypeSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.TypeSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.TypeSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.TypeSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.approx_top_k": [
+6,
+18
+],
+"tensorflow.batch_mat_mul_v3": [
+2,
+2
+],
+"tensorflow.check_pinned": [
+14,
+18
+],
+"tensorflow.config.LogicalDeviceConfiguration.experimental_device_ordinal": [
+6,
+18
+],
+"tensorflow.conv": [
+10,
+18
+],
+"tensorflow.conv2d_backprop_filter_v2": [
+8,
+18
+],
+"tensorflow.conv2d_backprop_input_v2": [
+8,
+18
+],
+"tensorflow.data.Dataset.bucket_by_sequence_length": [
+2,
+18
+],
+"tensorflow.data.Dataset.choose_from_datasets": [
+3,
+18
+],
+"tensorflow.data.Dataset.counter": [
+7,
+18
+],
+"tensorflow.data.Dataset.fingerprint": [
+12,
+18
+],
+"tensorflow.data.Dataset.get_single_element": [
+2,
+18
+],
+"tensorflow.data.Dataset.group_by_window": [
+2,
+18
+],
+"tensorflow.data.Dataset.ignore_errors": [
+7,
+18
+],
+"tensorflow.data.Dataset.load": [
+6,
+18
+],
+"tensorflow.data.Dataset.ragged_batch": [
+8,
+18
+],
+"tensorflow.data.Dataset.random": [
+2,
+18
+],
+"tensorflow.data.Dataset.rebatch": [
+7,
+18
+],
+"tensorflow.data.Dataset.rejection_resample": [
+3,
+18
+],
+"tensorflow.data.Dataset.sample_from_datasets": [
+3,
+18
+],
+"tensorflow.data.Dataset.save": [
+6,
+18
+],
+"tensorflow.data.Dataset.scan": [
+2,
+18
+],
+"tensorflow.data.Dataset.snapshot": [
+2,
+18
+],
+"tensorflow.data.Dataset.sparse_batch": [
+8,
+18
+],
+"tensorflow.data.Dataset.take_while": [
+2,
+18
+],
+"tensorflow.data.Dataset.unique": [
+2,
+18
+],
+"tensorflow.data.DatasetSpec.cast": [
+11,
+18
+],
+"tensorflow.data.DatasetSpec.element_spec": [
+1,
+18
+],
+"tensorflow.data.DatasetSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.data.DatasetSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.data.DatasetSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.data.DatasetSpec.flatten": [
+11,
+18
+],
+"tensorflow.data.DatasetSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.data.DatasetSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.data.DatasetSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.data.DatasetSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.data.DatasetSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.bucket_by_sequence_length": [
+2,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.choose_from_datasets": [
+3,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.counter": [
+7,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.fingerprint": [
+12,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.get_single_element": [
+2,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.group_by_window": [
+2,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.ignore_errors": [
+7,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.load": [
+6,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.ragged_batch": [
+8,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.random": [
+2,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.rebatch": [
+7,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.rejection_resample": [
+3,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.sample_from_datasets": [
+3,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.save": [
+6,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.scan": [
+2,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.snapshot": [
+2,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.sparse_batch": [
+8,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.take_while": [
+2,
+18
+],
+"tensorflow.data.FixedLengthRecordDataset.unique": [
+2,
+18
+],
+"tensorflow.data.IteratorSpec.cast": [
+11,
+18
+],
+"tensorflow.data.IteratorSpec.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.data.IteratorSpec.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.data.IteratorSpec.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.data.IteratorSpec.flatten": [
+11,
+18
+],
+"tensorflow.data.IteratorSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.data.IteratorSpec.is_subtype_of": [
+5,
+18
+],
+"tensorflow.data.IteratorSpec.most_specific_common_supertype": [
+5,
+18
+],
+"tensorflow.data.IteratorSpec.placeholder_value": [
+8,
+18
+],
+"tensorflow.data.IteratorSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.data.NumpyIterator": [
+10,
+18
+],
+"tensorflow.data.Options.autotune": [
+3,
+18
+],
+"tensorflow.data.Options.dataset_name": [
+12,
+18
+],
+"tensorflow.data.Options.deterministic": [
+3,
+18
+],
+"tensorflow.data.Options.experimental_service": [
+14,
+18
+],
+"tensorflow.data.Options.experimental_stats": [
+0,
+1
+],
+"tensorflow.data.Options.experimental_symbolic_checkpoint": [
+8,
+18
+],
+"tensorflow.data.Options.experimental_warm_start": [
+11,
+18
+],
+"tensorflow.data.Options.framework_type": [
+12,
+18
+],
+"tensorflow.data.Options.threading": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.bucket_by_sequence_length": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.choose_from_datasets": [
+3,
+18
+],
+"tensorflow.data.TFRecordDataset.counter": [
+7,
+18
+],
+"tensorflow.data.TFRecordDataset.fingerprint": [
+12,
+18
+],
+"tensorflow.data.TFRecordDataset.get_single_element": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.group_by_window": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.ignore_errors": [
+7,
+18
+],
+"tensorflow.data.TFRecordDataset.load": [
+6,
+18
+],
+"tensorflow.data.TFRecordDataset.ragged_batch": [
+8,
+18
+],
+"tensorflow.data.TFRecordDataset.random": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.rebatch": [
+7,
+18
+],
+"tensorflow.data.TFRecordDataset.rejection_resample": [
+3,
+18
+],
+"tensorflow.data.TFRecordDataset.sample_from_datasets": [
+3,
+18
+],
+"tensorflow.data.TFRecordDataset.save": [
+6,
+18
+],
+"tensorflow.data.TFRecordDataset.scan": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.snapshot": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.sparse_batch": [
+8,
+18
+],
+"tensorflow.data.TFRecordDataset.take_while": [
+2,
+18
+],
+"tensorflow.data.TFRecordDataset.unique": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.bucket_by_sequence_length": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.choose_from_datasets": [
+3,
+18
+],
+"tensorflow.data.TextLineDataset.counter": [
+7,
+18
+],
+"tensorflow.data.TextLineDataset.fingerprint": [
+12,
+18
+],
+"tensorflow.data.TextLineDataset.get_single_element": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.group_by_window": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.ignore_errors": [
+7,
+18
+],
+"tensorflow.data.TextLineDataset.load": [
+6,
+18
+],
+"tensorflow.data.TextLineDataset.ragged_batch": [
+8,
+18
+],
+"tensorflow.data.TextLineDataset.random": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.rebatch": [
+7,
+18
+],
+"tensorflow.data.TextLineDataset.rejection_resample": [
+3,
+18
+],
+"tensorflow.data.TextLineDataset.sample_from_datasets": [
+3,
+18
+],
+"tensorflow.data.TextLineDataset.save": [
+6,
+18
+],
+"tensorflow.data.TextLineDataset.scan": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.snapshot": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.sparse_batch": [
+8,
+18
+],
+"tensorflow.data.TextLineDataset.take_while": [
+2,
+18
+],
+"tensorflow.data.TextLineDataset.unique": [
+2,
+18
+],
+"tensorflow.data.ThreadingOptions": [
+2,
+18
+],
+"tensorflow.debugging.disable_traceback_filtering": [
+3,
+18
+],
+"tensorflow.debugging.enable_traceback_filtering": [
+3,
+18
+],
+"tensorflow.debugging.is_traceback_filtering_enabled": [
+3,
+18
+],
+"tensorflow.distribute.CrossDeviceOps": [
+0,
+2
+],
+"tensorflow.distribute.DistributedDataset": [
+0,
+2
+],
+"tensorflow.distribute.DistributedIterator": [
+0,
+2
+],
+"tensorflow.distribute.DistributedValues": [
+0,
+2
+],
+"tensorflow.distribute.HierarchicalCopyAllReduce": [
+0,
+2
+],
+"tensorflow.distribute.InputContext": [
+0,
+2
+],
+"tensorflow.distribute.InputOptions": [
+0,
+2
+],
+"tensorflow.distribute.InputOptions.experimental_fetch_to_device": [
+1,
+2
+],
+"tensorflow.distribute.InputOptions.experimental_per_replica_buffer_size": [
+1,
+2
+],
+"tensorflow.distribute.InputOptions.experimental_prefetch_to_device": [
+0,
+0
+],
+"tensorflow.distribute.InputReplicationMode": [
+0,
+2
+],
+"tensorflow.distribute.MirroredStrategy": [
+0,
+2
+],
+"tensorflow.distribute.MultiWorkerMirroredStrategy": [
+0,
+2
+],
+"tensorflow.distribute.NcclAllReduce": [
+0,
+2
+],
+"tensorflow.distribute.OneDeviceStrategy": [
+0,
+2
+],
+"tensorflow.distribute.ReduceOp": [
+0,
+2
+],
+"tensorflow.distribute.ReductionToOneDevice": [
+0,
+2
+],
+"tensorflow.distribute.ReplicaContext": [
+0,
+2
+],
+"tensorflow.distribute.RunOptions": [
+0,
+2
+],
+"tensorflow.distribute.RunOptions.experimental_xla_options": [
+1,
+2
+],
+"tensorflow.distribute.Server": [
+0,
+2
+],
+"tensorflow.distribute.Strategy": [
+0,
+2
+],
+"tensorflow.distribute.StrategyExtended": [
+0,
+2
+],
+"tensorflow.distribute.TPUStrategy": [
+0,
+2
+],
+"tensorflow.distribute.experimental_set_strategy": [
+0,
+2
+],
+"tensorflow.distribute.get_replica_context": [
+0,
+2
+],
+"tensorflow.distribute.get_strategy": [
+0,
+2
+],
+"tensorflow.distribute.has_strategy": [
+0,
+2
+],
+"tensorflow.distribute.in_cross_replica_context": [
+0,
+2
+],
+"tensorflow.dtensor": [
+5,
+18
+],
+"tensorflow.dtypes.DType.cast": [
+11,
+18
+],
+"tensorflow.dtypes.DType.experimental_as_proto": [
+6,
+18
+],
+"tensorflow.dtypes.DType.experimental_from_proto": [
+6,
+18
+],
+"tensorflow.dtypes.DType.experimental_type_proto": [
+6,
+18
+],
+"tensorflow.dtypes.DType.flatten": [
+11,
+18
+],
+"tensorflow.dtypes.DType.from_tensors": [
+11,
+18
+],
+"tensorflow.dtypes.DType.is_numeric": [
+10,
+18
+],
+"tensorflow.dtypes.DType.is_subtype_of": [
+6,
+18
+],
+"tensorflow.dtypes.DType.most_specific_common_supertype": [
+6,
+18
+],
+"tensorflow.dtypes.DType.placeholder_value": [
+8,
+18
+],
+"tensorflow.dtypes.DType.to_tensors": [
+11,
+18
+],
+"tensorflow.errors.AbortedError.add_note": [
+8,
+18
+],
+"tensorflow.errors.AbortedError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.AlreadyExistsError.add_note": [
+8,
+18
+],
+"tensorflow.errors.AlreadyExistsError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.CancelledError.add_note": [
+8,
+18
+],
+"tensorflow.errors.CancelledError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.DataLossError.add_note": [
+8,
+18
+],
+"tensorflow.errors.DataLossError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.DeadlineExceededError.add_note": [
+8,
+18
+],
+"tensorflow.errors.DeadlineExceededError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.FailedPreconditionError.add_note": [
+8,
+18
+],
+"tensorflow.errors.FailedPreconditionError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.InternalError.add_note": [
+8,
+18
+],
+"tensorflow.errors.InternalError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.InvalidArgumentError.add_note": [
+8,
+18
+],
+"tensorflow.errors.InvalidArgumentError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.NotFoundError.add_note": [
+8,
+18
+],
+"tensorflow.errors.NotFoundError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.OpError.add_note": [
+8,
+18
+],
+"tensorflow.errors.OpError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.OperatorNotAllowedInGraphError.add_note": [
+8,
+18
+],
+"tensorflow.errors.OutOfRangeError.add_note": [
+8,
+18
+],
+"tensorflow.errors.OutOfRangeError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.PermissionDeniedError.add_note": [
+8,
+18
+],
+"tensorflow.errors.PermissionDeniedError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.ResourceExhaustedError.add_note": [
+8,
+18
+],
+"tensorflow.errors.ResourceExhaustedError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.UnauthenticatedError.add_note": [
+8,
+18
+],
+"tensorflow.errors.UnauthenticatedError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.UnavailableError.add_note": [
+8,
+18
+],
+"tensorflow.errors.UnavailableError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.UnimplementedError.add_note": [
+8,
+18
+],
+"tensorflow.errors.UnimplementedError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.errors.UnknownError.add_note": [
+8,
+18
+],
+"tensorflow.errors.UnknownError.experimental_payloads": [
+1,
+18
+],
+"tensorflow.estimator": [
+0,
+11
+],
+"tensorflow.estimator.BoostedTreesClassifier": [
+0,
+4
+],
+"tensorflow.estimator.BoostedTreesEstimator": [
+0,
+4
+],
+"tensorflow.estimator.BoostedTreesRegressor": [
+0,
+4
+],
+"tensorflow.estimator.NanLossDuringTrainingError.add_note": [
+8,
+11
+],
+"tensorflow.experimental.BatchableExtensionType": [
+3,
+18
+],
+"tensorflow.experimental.DynamicRaggedShape": [
+5,
+18
+],
+"tensorflow.experimental.ExtensionType": [
+3,
+18
+],
+"tensorflow.experimental.ExtensionTypeBatchEncoder": [
+3,
+18
+],
+"tensorflow.experimental.ExtensionTypeSpec": [
+10,
+18
+],
+"tensorflow.experimental.ExtensionTypeSpec.cast": [
+11,
+18
+],
+"tensorflow.experimental.ExtensionTypeSpec.flatten": [
+11,
+18
+],
+"tensorflow.experimental.ExtensionTypeSpec.from_tensors": [
+11,
+18
+],
+"tensorflow.experimental.ExtensionTypeSpec.to_tensors": [
+11,
+18
+],
+"tensorflow.experimental.RowPartition": [
+5,
+18
+],
+"tensorflow.experimental.StructuredTensor": [
+7,
+18
+],
+"tensorflow.experimental.dispatch_for_api": [
+3,
+18
+],
+"tensorflow.experimental.dispatch_for_binary_elementwise_apis": [
+3,
+18
+],
+"tensorflow.experimental.dispatch_for_binary_elementwise_assert_apis": [
+6,
+18
+],
+"tensorflow.experimental.dispatch_for_unary_elementwise_apis": [
+3,
+18
+],
+"tensorflow.experimental.enable_strict_mode": [
+10,
+18
+],
+"tensorflow.experimental.float4_e2m1fn": [
+17,
+18
+],
+"tensorflow.experimental.float8_e4m3b11fnuz": [
+15,
+18
+],
+"tensorflow.experimental.float8_e4m3fn": [
+8,
+18
+],
+"tensorflow.experimental.float8_e4m3fnuz": [
+15,
+18
+],
+"tensorflow.experimental.float8_e5m2": [
+8,
+18
+],
+"tensorflow.experimental.float8_e5m2fnuz": [
+15,
+18
+],
+"tensorflow.experimental.int2": [
+16,
+18
+],
+"tensorflow.experimental.int4": [
+11,
+18
+],
+"tensorflow.experimental.uint2": [
+16,
+18
+],
+"tensorflow.experimental.uint4": [
+11,
+18
+],
+"tensorflow.experimental.unregister_dispatch_for": [
+3,
+18
+],
+"tensorflow.fftnd": [
+11,
+18
+],
+"tensorflow.get_current_name_scope": [
+2,
+18
+],
+"tensorflow.ifftnd": [
+11,
+18
+],
+"tensorflow.image.decode_jxl": [
+17,
+18
+],
+"tensorflow.image.decode_webp": [
+16,
+18
+],
+"tensorflow.io.decode_jxl": [
+17,
+18
+],
+"tensorflow.io.decode_webp": [
+16,
+18
+],
+"tensorflow.irfftnd": [
+11,
+18
+],
+"tensorflow.is_symbolic_tensor": [
+9,
+18
+],
+"tensorflow.keras.DTypePolicy": [
+12,
+18
+],
+"tensorflow.keras.FloatDTypePolicy": [
+12,
+18
+],
+"tensorflow.keras.Function": [
+12,
+18
+],
+"tensorflow.keras.Initializer": [
+12,
+18
+],
+"tensorflow.keras.InputSpec": [
+12,
+18
+],
+"tensorflow.keras.KerasTensor": [
+12,
+18
+],
+"tensorflow.keras.Layer": [
+12,
+18
+],
+"tensorflow.keras.Loss": [
+12,
+18
+],
+"tensorflow.keras.Metric": [
+12,
+18
+],
+"tensorflow.keras.Model.activity_regularizer": [
+0,
+1
+],
+"tensorflow.keras.Model.add_loss": [
+0,
+1
+],
+"tensorflow.keras.Model.add_metric": [
+0,
+1
+],
+"tensorflow.keras.Model.add_update": [
+0,
+1
+],
+"tensorflow.keras.Model.add_variable": [
+0,
+1
+],
+"tensorflow.keras.Model.add_weight": [
+0,
+1
+],
+"tensorflow.keras.Model.apply": [
+0,
+1
+],
+"tensorflow.keras.Model.build": [
+0,
+1
+],
+"tensorflow.keras.Model.call": [
+0,
+1
+],
+"tensorflow.keras.Model.compile": [
+0,
+1
+],
+"tensorflow.keras.Model.compute_dtype": [
+0,
+1
+],
+"tensorflow.keras.Model.compute_mask": [
+0,
+1
+],
+"tensorflow.keras.Model.compute_output_shape": [
+0,
+1
+],
+"tensorflow.keras.Model.compute_output_signature": [
+0,
+1
+],
+"tensorflow.keras.Model.count_params": [
+0,
+1
+],
+"tensorflow.keras.Model.distribute_strategy": [
+0,
+1
+],
+"tensorflow.keras.Model.dtype": [
+0,
+1
+],
+"tensorflow.keras.Model.dtype_policy": [
+0,
+1
+],
+"tensorflow.keras.Model.dynamic": [
+0,
+1
+],
+"tensorflow.keras.Model.evaluate": [
+0,
+1
+],
+"tensorflow.keras.Model.evaluate_generator": [
+0,
+1
+],
+"tensorflow.keras.Model.fit": [
+0,
+1
+],
+"tensorflow.keras.Model.fit_generator": [
+0,
+1
+],
+"tensorflow.keras.Model.from_config": [
+0,
+1
+],
+"tensorflow.keras.Model.get_config": [
+0,
+1
+],
+"tensorflow.keras.Model.get_input_at": [
+0,
+1
+],
+"tensorflow.keras.Model.get_input_mask_at": [
+0,
+1
+],
+"tensorflow.keras.Model.get_input_shape_at": [
+0,
+1
+],
+"tensorflow.keras.Model.get_layer": [
+0,
+1
+],
+"tensorflow.keras.Model.get_losses_for": [
+0,
+1
+],
+"tensorflow.keras.Model.get_output_at": [
+0,
+1
+],
+"tensorflow.keras.Model.get_output_mask_at": [
+0,
+1
+],
+"tensorflow.keras.Model.get_output_shape_at": [
+0,
+1
+],
+"tensorflow.keras.Model.get_updates_for": [
+0,
+1
+],
+"tensorflow.keras.Model.get_weights": [
+0,
+1
+],
+"tensorflow.keras.Model.inbound_nodes": [
+0,
+1
+],
+"tensorflow.keras.Model.input": [
+0,
+1
+],
+"tensorflow.keras.Model.input_mask": [
+0,
+1
+],
+"tensorflow.keras.Model.input_shape": [
+0,
+1
+],
+"tensorflow.keras.Model.input_spec": [
+0,
+1
+],
+"tensorflow.keras.Model.layers": [
+0,
+1
+],
+"tensorflow.keras.Model.load_weights": [
+0,
+1
+],
+"tensorflow.keras.Model.losses": [
+0,
+1
+],
+"tensorflow.keras.Model.make_predict_function": [
+0,
+1
+],
+"tensorflow.keras.Model.make_test_function": [
+0,
+1
+],
+"tensorflow.keras.Model.make_train_function": [
+0,
+1
+],
+"tensorflow.keras.Model.metrics": [
+0,
+1
+],
+"tensorflow.keras.Model.metrics_names": [
+0,
+1
+],
+"tensorflow.keras.Model.name": [
+0,
+1
+],
+"tensorflow.keras.Model.name_scope": [
+0,
+1
+],
+"tensorflow.keras.Model.non_trainable_variables": [
+0,
+1
+],
+"tensorflow.keras.Model.non_trainable_weights": [
+0,
+1
+],
+"tensorflow.keras.Model.outbound_nodes": [
+0,
+1
+],
+"tensorflow.keras.Model.output": [
+0,
+1
+],
+"tensorflow.keras.Model.output_mask": [
+0,
+1
+],
+"tensorflow.keras.Model.output_shape": [
+0,
+1
+],
+"tensorflow.keras.Model.predict": [
+0,
+1
+],
+"tensorflow.keras.Model.predict_generator": [
+0,
+1
+],
+"tensorflow.keras.Model.predict_on_batch": [
+0,
+1
+],
+"tensorflow.keras.Model.predict_step": [
+0,
+1
+],
+"tensorflow.keras.Model.reset_metrics": [
+0,
+1
+],
+"tensorflow.keras.Model.reset_states": [
+0,
+1
+],
+"tensorflow.keras.Model.run_eagerly": [
+0,
+1
+],
+"tensorflow.keras.Model.save": [
+0,
+1
+],
+"tensorflow.keras.Model.save_weights": [
+0,
+1
+],
+"tensorflow.keras.Model.set_weights": [
+0,
+1
+],
+"tensorflow.keras.Model.state_updates": [
+0,
+1
+],
+"tensorflow.keras.Model.stateful": [
+0,
+1
+],
+"tensorflow.keras.Model.submodules": [
+0,
+1
+],
+"tensorflow.keras.Model.summary": [
+0,
+1
+],
+"tensorflow.keras.Model.supports_masking": [
+0,
+1
+],
+"tensorflow.keras.Model.test_on_batch": [
+0,
+1
+],
+"tensorflow.keras.Model.test_step": [
+0,
+1
+],
+"tensorflow.keras.Model.to_json": [
+0,
+1
+],
+"tensorflow.keras.Model.to_yaml": [
+0,
+1
+],
+"tensorflow.keras.Model.train_on_batch": [
+0,
+1
+],
+"tensorflow.keras.Model.train_step": [
+0,
+1
+],
+"tensorflow.keras.Model.trainable": [
+0,
+1
+],
+"tensorflow.keras.Model.trainable_variables": [
+0,
+1
+],
+"tensorflow.keras.Model.trainable_weights": [
+0,
+1
+],
+"tensorflow.keras.Model.updates": [
+0,
+1
+],
+"tensorflow.keras.Model.variable_dtype": [
+0,
+1
+],
+"tensorflow.keras.Model.variables": [
+0,
+1
+],
+"tensorflow.keras.Model.weights": [
+0,
+1
+],
+"tensorflow.keras.Model.with_name_scope": [
+0,
+1
+],
+"tensorflow.keras.Operation": [
+12,
+18
+],
+"tensorflow.keras.Optimizer": [
+12,
+18
+],
+"tensorflow.keras.Quantizer": [
+12,
+18
+],
+"tensorflow.keras.Regularizer": [
+12,
+18
+],
+"tensorflow.keras.RematScope": [
+14,
+18
+],
+"tensorflow.keras.Sequential.activity_regularizer": [
+0,
+1
+],
+"tensorflow.keras.Sequential.add": [
+0,
+1
+],
+"tensorflow.keras.Sequential.add_loss": [
+0,
+1
+],
+"tensorflow.keras.Sequential.add_metric": [
+0,
+1
+],
+"tensorflow.keras.Sequential.add_update": [
+0,
+1
+],
+"tensorflow.keras.Sequential.add_variable": [
+0,
+1
+],
+"tensorflow.keras.Sequential.add_weight": [
+0,
+1
+],
+"tensorflow.keras.Sequential.apply": [
+0,
+1
+],
+"tensorflow.keras.Sequential.build": [
+0,
+1
+],
+"tensorflow.keras.Sequential.call": [
+0,
+1
+],
+"tensorflow.keras.Sequential.compile": [
+0,
+1
+],
+"tensorflow.keras.Sequential.compute_dtype": [
+0,
+1
+],
+"tensorflow.keras.Sequential.compute_mask": [
+0,
+1
+],
+"tensorflow.keras.Sequential.compute_output_shape": [
+0,
+1
+],
+"tensorflow.keras.Sequential.compute_output_signature": [
+0,
+1
+],
+"tensorflow.keras.Sequential.count_params": [
+0,
+1
+],
+"tensorflow.keras.Sequential.distribute_strategy": [
+0,
+1
+],
+"tensorflow.keras.Sequential.dtype": [
+0,
+1
+],
+"tensorflow.keras.Sequential.dtype_policy": [
+0,
+1
+],
+"tensorflow.keras.Sequential.dynamic": [
+0,
+1
+],
+"tensorflow.keras.Sequential.evaluate": [
+0,
+1
+],
+"tensorflow.keras.Sequential.evaluate_generator": [
+0,
+1
+],
+"tensorflow.keras.Sequential.fit": [
+0,
+1
+],
+"tensorflow.keras.Sequential.fit_generator": [
+0,
+1
+],
+"tensorflow.keras.Sequential.from_config": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_config": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_input_at": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_input_mask_at": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_input_shape_at": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_layer": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_losses_for": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_output_at": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_output_mask_at": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_output_shape_at": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_updates_for": [
+0,
+1
+],
+"tensorflow.keras.Sequential.get_weights": [
+0,
+1
+],
+"tensorflow.keras.Sequential.inbound_nodes": [
+0,
+1
+],
+"tensorflow.keras.Sequential.input": [
+0,
+1
+],
+"tensorflow.keras.Sequential.input_mask": [
+0,
+1
+],
+"tensorflow.keras.Sequential.input_shape": [
+0,
+1
+],
+"tensorflow.keras.Sequential.input_spec": [
+0,
+1
+],
+"tensorflow.keras.Sequential.layers": [
+0,
+1
+],
+"tensorflow.keras.Sequential.load_weights": [
+0,
+1
+],
+"tensorflow.keras.Sequential.losses": [
+0,
+1
+],
+"tensorflow.keras.Sequential.make_predict_function": [
+0,
+1
+],
+"tensorflow.keras.Sequential.make_test_function": [
+0,
+1
+],
+"tensorflow.keras.Sequential.make_train_function": [
+0,
+1
+],
+"tensorflow.keras.Sequential.metrics": [
+0,
+1
+],
+"tensorflow.keras.Sequential.metrics_names": [
+0,
+1
+],
+"tensorflow.keras.Sequential.name": [
+0,
+1
+],
+"tensorflow.keras.Sequential.name_scope": [
+0,
+1
+],
+"tensorflow.keras.Sequential.non_trainable_variables": [
+0,
+1
+],
+"tensorflow.keras.Sequential.non_trainable_weights": [
+0,
+1
+],
+"tensorflow.keras.Sequential.outbound_nodes": [
+0,
+1
+],
+"tensorflow.keras.Sequential.output": [
+0,
+1
+],
+"tensorflow.keras.Sequential.output_mask": [
+0,
+1
+],
+"tensorflow.keras.Sequential.output_shape": [
+0,
+1
+],
+"tensorflow.keras.Sequential.pop": [
+0,
+1
+],
+"tensorflow.keras.Sequential.predict": [
+0,
+1
+],
+"tensorflow.keras.Sequential.predict_classes": [
+0,
+1
+],
+"tensorflow.keras.Sequential.predict_generator": [
+0,
+1
+],
+"tensorflow.keras.Sequential.predict_on_batch": [
+0,
+1
+],
+"tensorflow.keras.Sequential.predict_proba": [
+0,
+1
+],
+"tensorflow.keras.Sequential.predict_step": [
+0,
+1
+],
+"tensorflow.keras.Sequential.reset_metrics": [
+0,
+1
+],
+"tensorflow.keras.Sequential.reset_states": [
+0,
+1
+],
+"tensorflow.keras.Sequential.run_eagerly": [
+0,
+1
+],
+"tensorflow.keras.Sequential.save": [
+0,
+1
+],
+"tensorflow.keras.Sequential.save_weights": [
+0,
+1
+],
+"tensorflow.keras.Sequential.set_weights": [
+0,
+1
+],
+"tensorflow.keras.Sequential.state_updates": [
+0,
+1
+],
+"tensorflow.keras.Sequential.stateful": [
+0,
+1
+],
+"tensorflow.keras.Sequential.submodules": [
+0,
+1
+],
+"tensorflow.keras.Sequential.summary": [
+0,
+1
+],
+"tensorflow.keras.Sequential.supports_masking": [
+0,
+1
+],
+"tensorflow.keras.Sequential.test_on_batch": [
+0,
+1
+],
+"tensorflow.keras.Sequential.test_step": [
+0,
+1
+],
+"tensorflow.keras.Sequential.to_json": [
+0,
+1
+],
+"tensorflow.keras.Sequential.to_yaml": [
+0,
+1
+],
+"tensorflow.keras.Sequential.train_on_batch": [
+0,
+1
+],
+"tensorflow.keras.Sequential.train_step": [
+0,
+1
+],
+"tensorflow.keras.Sequential.trainable": [
+0,
+1
+],
+"tensorflow.keras.Sequential.trainable_variables": [
+0,
+1
+],
+"tensorflow.keras.Sequential.trainable_weights": [
+0,
+1
+],
+"tensorflow.keras.Sequential.updates": [
+0,
+1
+],
+"tensorflow.keras.Sequential.variable_dtype": [
+0,
+1
+],
+"tensorflow.keras.Sequential.variables": [
+0,
+1
+],
+"tensorflow.keras.Sequential.weights": [
+0,
+1
+],
+"tensorflow.keras.Sequential.with_name_scope": [
+0,
+1
+],
+"tensorflow.keras.StatelessScope": [
+12,
+18
+],
+"tensorflow.keras.SymbolicScope": [
+12,
+18
+],
+"tensorflow.keras.Variable": [
+12,
+18
+],
+"tensorflow.keras.device": [
+12,
+18
+],
+"tensorflow.keras.name_scope": [
+12,
+18
+],
+"tensorflow.keras.remat": [
+14,
+18
+],
+"tensorflow.keras.version": [
+12,
+18
+],
+"tensorflow.linalg.LinearOperator.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorAdjoint.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorBlockDiag.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorBlockLowerTriangular.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorCirculant.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorCirculant2D.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorCirculant3D.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorComposition.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorDiag.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorFullMatrix.matrix": [
+6,
+18
+],
+"tensorflow.linalg.LinearOperatorFullMatrix.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorHouseholder.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorIdentity.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorInversion.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorKronecker.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorLowRankUpdate.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorLowerTriangular.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorLowerTriangular.tril": [
+6,
+18
+],
+"tensorflow.linalg.LinearOperatorPermutation.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorScaledIdentity.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorToeplitz.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorTridiag.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.LinearOperatorZeros.non_trainable_variables": [
+1,
+18
+],
+"tensorflow.linalg.eigh_tridiagonal": [
+2,
+18
+],
+"tensorflow.math.approx_max_k": [
+6,
+18
+],
+"tensorflow.math.approx_min_k": [
+6,
+18
+],
+"tensorflow.mixed_precision": [
+0,
+4
+],
+"tensorflow.nn.RNNCellDeviceWrapper.finalize_state": [
+2,
+18
+],
+"tensorflow.nn.RNNCellDropoutWrapper.finalize_state": [
+2,
+18
+],
+"tensorflow.nn.RNNCellResidualWrapper.finalize_state": [
+2,
+18
+],
+"tensorflow.nn.approx_max_k": [
+6,
+18
+],
+"tensorflow.nn.approx_min_k": [
+6,
+18
+],
+"tensorflow.python.connect_to_remote_host": [
+0,
+9
+],
+"tensorflow.python.enable_eager_execution": [
+0,
+9
+],
+"tensorflow.python.executing_eagerly": [
+0,
+9
+],
+"tensorflow.python.from_dlpack": [
+0,
+9
+],
+"tensorflow.python.function": [
+0,
+9
+],
+"tensorflow.python.make_all": [
+0,
+9
+],
+"tensorflow.python.tf_export": [
+0,
+9
+],
+"tensorflow.python.to_dlpack": [
+0,
+9
+],
+"tensorflow.quantize_and_dequantize_v4": [
+0,
+2
+],
+"tensorflow.ragged_fill_empty_rows": [
+9,
+18
+],
+"tensorflow.ragged_fill_empty_rows_grad": [
+9,
+18
+],
+"tensorflow.random.Algorithm.AUTO_SELECT": [
+3,
+18
+],
+"tensorflow.random.fold_in": [
+8,
+18
+],
+"tensorflow.random.split": [
+8,
+18
+],
+"tensorflow.random_index_shuffle": [
+5,
+18
+],
+"tensorflow.raw_ops.AnonymousHashTable": [
+3,
+18
+],
+"tensorflow.raw_ops.AnonymousIteratorV3": [
+4,
+18
+],
+"tensorflow.raw_ops.AnonymousMultiDeviceIteratorV3": [
+5,
+18
+],
+"tensorflow.raw_ops.AnonymousMutableDenseHashTable": [
+4,
+18
+],
+"tensorflow.raw_ops.AnonymousMutableHashTable": [
+4,
+18
+],
+"tensorflow.raw_ops.AnonymousMutableHashTableOfTensors": [
+4,
+18
+],
+"tensorflow.raw_ops.ApproxTopK": [
+6,
+18
+],
+"tensorflow.raw_ops.AssertPrevDataset": [
+5,
+18
+],
+"tensorflow.raw_ops.AssignVariableXlaConcatND": [
+3,
+18
+],
+"tensorflow.raw_ops.BatchMatMulV3": [
+2,
+18
+],
+"tensorflow.raw_ops.CheckPinned": [
+14,
+18
+],
+"tensorflow.raw_ops.CollectiveAllToAllV2": [
+9,
+18
+],
+"tensorflow.raw_ops.CollectiveAllToAllV3": [
+3,
+18
+],
+"tensorflow.raw_ops.CollectiveAssignGroupV2": [
+5,
+18
+],
+"tensorflow.raw_ops.CollectiveBcastRecvV2": [
+1,
+18
+],
+"tensorflow.raw_ops.CollectiveBcastSendV2": [
+1,
+18
+],
+"tensorflow.raw_ops.CollectiveInitializeCommunicator": [
+3,
+18
+],
+"tensorflow.raw_ops.CollectiveReduceScatterV2": [
+8,
+18
+],
+"tensorflow.raw_ops.CollectiveReduceV3": [
+3,
+18
+],
+"tensorflow.raw_ops.CompareAndBitpack": [
+0,
+1
+],
+"tensorflow.raw_ops.CompositeTensorVariantFromComponents": [
+2,
+18
+],
+"tensorflow.raw_ops.CompositeTensorVariantToComponents": [
+2,
+18
+],
+"tensorflow.raw_ops.Conv": [
+10,
+18
+],
+"tensorflow.raw_ops.Conv2DBackpropFilterV2": [
+8,
+18
+],
+"tensorflow.raw_ops.Conv2DBackpropInputV2": [
+8,
+18
+],
+"tensorflow.raw_ops.ConvertToCooTensor": [
+12,
+18
+],
+"tensorflow.raw_ops.ConvertToListOfSparseCoreCooTensors": [
+13,
+18
+],
+"tensorflow.raw_ops.ConvertToSparseCoreCsrWrappedCooTensor": [
+13,
+18
+],
+"tensorflow.raw_ops.DataServiceDatasetV2": [
+1,
+18
+],
+"tensorflow.raw_ops.DataServiceDatasetV3": [
+4,
+18
+],
+"tensorflow.raw_ops.DataServiceDatasetV4": [
+6,
+18
+],
+"tensorflow.raw_ops.DatasetFingerprint": [
+12,
+18
+],
+"tensorflow.raw_ops.DebugIdentityV3": [
+9,
+18
+],
+"tensorflow.raw_ops.DecodeJxl": [
+17,
+18
+],
+"tensorflow.raw_ops.DecodeWebP": [
+16,
+18
+],
+"tensorflow.raw_ops.DisableCopyOnRead": [
+6,
+18
+],
+"tensorflow.raw_ops.DistributedSave": [
+8,
+18
+],
+"tensorflow.raw_ops.DynamicEnqueueTPUEmbeddingArbitraryTensorBatch": [
+4,
+18
+],
+"tensorflow.raw_ops.DynamicEnqueueTPUEmbeddingRaggedTensorBatch": [
+11,
+18
+],
+"tensorflow.raw_ops.EmptyTensorMap": [
+11,
+18
+],
+"tensorflow.raw_ops.EnqueueTPUEmbeddingArbitraryTensorBatch": [
+4,
+18
+],
+"tensorflow.raw_ops.FFTND": [
+11,
+18
+],
+"tensorflow.raw_ops.FileSystemSetConfiguration": [
+11,
+18
+],
+"tensorflow.raw_ops.FinalizeDataset": [
+1,
+18
+],
+"tensorflow.raw_ops.GetElementAtIndex": [
+3,
+18
+],
+"tensorflow.raw_ops.GetMinibatchSplitsWithPhysicalReplica": [
+12,
+18
+],
+"tensorflow.raw_ops.GetMinibatchesInCsrWithPhysicalReplica": [
+12,
+18
+],
+"tensorflow.raw_ops.GetOptions": [
+1,
+18
+],
+"tensorflow.raw_ops.GetStatsFromListOfSparseCoreCooTensors": [
+13,
+18
+],
+"tensorflow.raw_ops.GlobalIterId": [
+12,
+18
+],
+"tensorflow.raw_ops.GlobalShuffleDataset": [
+13,
+18
+],
+"tensorflow.raw_ops.IFFTND": [
+11,
+18
+],
+"tensorflow.raw_ops.IRFFTND": [
+11,
+18
+],
+"tensorflow.raw_ops.IndexFlatMapDataset": [
+13,
+18
+],
+"tensorflow.raw_ops.IsTPUEmbeddingInitialized": [
+3,
+18
+],
+"tensorflow.raw_ops.IteratorGetModelProto": [
+13,
+18
+],
+"tensorflow.raw_ops.KMC2ChainInitialization": [
+11,
+18
+],
+"tensorflow.raw_ops.KmeansPlusPlusInitialization": [
+11,
+18
+],
+"tensorflow.raw_ops.ListDataset": [
+6,
+18
+],
+"tensorflow.raw_ops.ListSnapshotChunksDataset": [
+12,
+18
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingADAMParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingAdadeltaParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingAdagradMomentumParameters": [
+3,
+18
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingAdagradParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingFTRLParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingFrequencyEstimatorParameters": [
+1,
+18
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingFrequencyEstimatorParametersGradAccumDebug": [
+1,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingMomentumParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingProximalAdagradParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingProximalYogiParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingRMSPropParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.LoadTPUEmbeddingStochasticGradientDescentParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.NearestNeighbors": [
+11,
+18
+],
+"tensorflow.raw_ops.OptionsDataset": [
+1,
+18
+],
+"tensorflow.raw_ops.ParallelBatchDataset": [
+1,
+18
+],
+"tensorflow.raw_ops.ParallelFilterDataset": [
+5,
+18
+],
+"tensorflow.raw_ops.RFFTND": [
+11,
+18
+],
+"tensorflow.raw_ops.RaggedFillEmptyRows": [
+9,
+18
+],
+"tensorflow.raw_ops.RaggedFillEmptyRowsGrad": [
+9,
+18
+],
+"tensorflow.raw_ops.RandomDatasetV2": [
+8,
+18
+],
+"tensorflow.raw_ops.RandomIndexShuffle": [
+5,
+18
+],
+"tensorflow.raw_ops.ReadVariableXlaSplitND": [
+3,
+18
+],
+"tensorflow.raw_ops.RegisterDatasetV2": [
+6,
+18
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingADAMParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingAdadeltaParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingAdagradMomentumParameters": [
+3,
+18
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingAdagradParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingFTRLParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingFrequencyEstimatorParameters": [
+1,
+18
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingFrequencyEstimatorParametersGradAccumDebug": [
+1,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingMomentumParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingProximalAdagradParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingProximalYogiParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingRMSPropParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RetrieveTPUEmbeddingStochasticGradientDescentParametersGradAccumDebug": [
+0,
+2
+],
+"tensorflow.raw_ops.RewriteDataset": [
+6,
+18
+],
+"tensorflow.raw_ops.SaveDatasetV2": [
+3,
+18
+],
+"tensorflow.raw_ops.SegmentMaxV2": [
+9,
+18
+],
+"tensorflow.raw_ops.SegmentMinV2": [
+9,
+18
+],
+"tensorflow.raw_ops.SegmentProdV2": [
+8,
+18
+],
+"tensorflow.raw_ops.SegmentSumV2": [
+8,
+18
+],
+"tensorflow.raw_ops.SnapshotChunkDataset": [
+9,
+18
+],
+"tensorflow.raw_ops.SnapshotDatasetReader": [
+2,
+18
+],
+"tensorflow.raw_ops.SnapshotNestedDatasetReader": [
+2,
+18
+],
+"tensorflow.raw_ops.SortListOfSparseCoreCooTensors": [
+13,
+18
+],
+"tensorflow.raw_ops.SparseSegmentMeanGradV2": [
+10,
+18
+],
+"tensorflow.raw_ops.SparseSegmentSqrtNGradV2": [
+10,
+18
+],
+"tensorflow.raw_ops.SparseSegmentSumGrad": [
+2,
+18
+],
+"tensorflow.raw_ops.SparseSegmentSumGradV2": [
+10,
+18
+],
+"tensorflow.raw_ops.StatelessRandomGammaV3": [
+8,
+18
+],
+"tensorflow.raw_ops.StatelessRandomGetAlg": [
+1,
+18
+],
+"tensorflow.raw_ops.StatelessRandomGetKeyCounter": [
+1,
+18
+],
+"tensorflow.raw_ops.StatelessShuffle": [
+6,
+18
+],
+"tensorflow.raw_ops.StoreMinibatchStatisticsInFdo": [
+12,
+18
+],
+"tensorflow.raw_ops.SyncDevice": [
+8,
+18
+],
+"tensorflow.raw_ops.TFRecordDatasetV2": [
+10,
+18
+],
+"tensorflow.raw_ops.TPUAnnotateTensorsWithDynamicShape": [
+12,
+18
+],
+"tensorflow.raw_ops.TPUCopyWithDynamicShape": [
+12,
+18
+],
+"tensorflow.raw_ops.TPUDummyInput": [
+16,
+18
+],
+"tensorflow.raw_ops.TPUPartitionedInput": [
+4,
+18
+],
+"tensorflow.raw_ops.TPUPartitionedInputV2": [
+8,
+18
+],
+"tensorflow.raw_ops.TPUPartitionedOutput": [
+4,
+18
+],
+"tensorflow.raw_ops.TPUPartitionedOutputV2": [
+8,
+18
+],
+"tensorflow.raw_ops.TensorMapErase": [
+11,
+18
+],
+"tensorflow.raw_ops.TensorMapHasKey": [
+11,
+18
+],
+"tensorflow.raw_ops.TensorMapInsert": [
+11,
+18
+],
+"tensorflow.raw_ops.TensorMapLookup": [
+11,
+18
+],
+"tensorflow.raw_ops.TensorMapSize": [
+11,
+18
+],
+"tensorflow.raw_ops.TensorMapStackKeys": [
+11,
+18
+],
+"tensorflow.raw_ops.UniformDequantize": [
+7,
+18
+],
+"tensorflow.raw_ops.UniformQuantize": [
+7,
+18
+],
+"tensorflow.raw_ops.UniformQuantizedAdd": [
+8,
+18
+],
+"tensorflow.raw_ops.UniformQuantizedClipByValue": [
+7,
+18
+],
+"tensorflow.raw_ops.UniformQuantizedConvolution": [
+8,
+18
+],
+"tensorflow.raw_ops.UniformQuantizedConvolutionHybrid": [
+8,
+18
+],
+"tensorflow.raw_ops.UniformQuantizedDot": [
+7,
+18
+],
+"tensorflow.raw_ops.UniformQuantizedDotHybrid": [
+7,
+18
+],
+"tensorflow.raw_ops.UniformRequantize": [
+7,
+18
+],
+"tensorflow.raw_ops.WeightedFlatMapDataset": [
+13,
+18
+],
+"tensorflow.raw_ops.Window": [
+2,
+2
+],
+"tensorflow.raw_ops.WindowOp": [
+3,
+18
+],
+"tensorflow.raw_ops.XlaConcatND": [
+3,
+18
+],
+"tensorflow.raw_ops.XlaSparseCoreAdagrad": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseCoreAdagradMomentum": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseCoreAdam": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseCoreFtrl": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseCoreSgd": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmul": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulCustomCombinerOnTcGradWithAdagradAndCsrInput": [
+16,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulCustomCombinerOnTcGradWithAdagradMomentumAndCsrInput": [
+16,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulCustomCombinerOnTcGradWithAdamAndCsrInput": [
+16,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulCustomCombinerOnTcGradWithCsrInput": [
+16,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulCustomCombinerOnTcGradWithFtrlAndCsrInput": [
+16,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulCustomCombinerOnTcGradWithSgdAndCsrInput": [
+16,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulCustomCombinerOnTcWithCsrInput": [
+16,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradAndCsrInput": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradAndStaticBufferSize": [
+13,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradMomentumAndCsrInput": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdagradMomentumAndStaticBufferSize": [
+13,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdamAndCsrInput": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithAdamAndStaticBufferSize": [
+13,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithCsrInput": [
+14,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithFtrlAndCsrInput": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithFtrlAndStaticBufferSize": [
+13,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithSgdAndCsrInput": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulGradWithSgdAndStaticBufferSize": [
+13,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulPositionalWeightedGradWithAdagradAndCsrInput": [
+18,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulPositionalWeightedWithCsrInput": [
+18,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulWithCsrInput": [
+12,
+18
+],
+"tensorflow.raw_ops.XlaSparseDenseMatmulWithStaticBufferSize": [
+13,
+18
+],
+"tensorflow.raw_ops.XlaSplitND": [
+3,
+18
+],
+"tensorflow.rfftnd": [
+11,
+18
+],
+"tensorflow.saved_model.LoadOptions.allow_partial_checkpoint": [
+2,
+18
+],
+"tensorflow.saved_model.LoadOptions.experimental_load_function_aliases": [
+9,
+18
+],
+"tensorflow.saved_model.LoadOptions.experimental_skip_checkpoint": [
+2,
+18
+],
+"tensorflow.saved_model.LoadOptions.experimental_variable_policy": [
+6,
+18
+],
+"tensorflow.saved_model.SaveOptions.experimental_custom_gradients": [
+2,
+18
+],
+"tensorflow.saved_model.SaveOptions.experimental_debug_stripper": [
+12,
+18
+],
+"tensorflow.saved_model.SaveOptions.experimental_image_format": [
+10,
+18
+],
+"tensorflow.saved_model.SaveOptions.experimental_sharding_callback": [
+12,
+18
+],
+"tensorflow.saved_model.SaveOptions.experimental_skip_saver": [
+11,
+18
+],
+"tensorflow.saved_model.SaveOptions.extra_tags": [
+13,
+18
+],
+"tensorflow.security": [
+9,
+18
+],
+"tensorflow.signal.fftnd": [
+11,
+18
+],
+"tensorflow.signal.ifftnd": [
+11,
+18
+],
+"tensorflow.signal.irfftnd": [
+11,
+18
+],
+"tensorflow.signal.rfftnd": [
+11,
+18
+],
+"tensorflow.sparse.SparseTensor.set_shape": [
+7,
+18
+],
+"tensorflow.sparse.sampled_addmm": [
+13,
+18
+],
+"tensorflow.sparse_segment_sum_grad": [
+2,
+2
+],
+"tensorflow.summary.graph": [
+1,
+18
+],
+"tensorflow.sysconfig.CXX_VERSION": [
+7,
+18
+],
+"tensorflow.tpu.XLAOptions": [
+1,
+18
+],
+"tensorflow.tpu.XLAOptions.use_shardy_partitioner": [
+16,
+18
+],
+"tensorflow.tpu_partitioned_output_v2": [
+8,
+8
+],
+"tensorflow.train.BytesList.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.BytesList.value": [
+0,
+7
+],
+"tensorflow.train.Checkpoint.sync": [
+9,
+18
+],
+"tensorflow.train.CheckpointManager.sync": [
+9,
+18
+],
+"tensorflow.train.CheckpointOptions.enable_async": [
+8,
+18
+],
+"tensorflow.train.CheckpointOptions.experimental_enable_async_checkpoint": [
+5,
+18
+],
+"tensorflow.train.CheckpointOptions.experimental_sharding_callback": [
+12,
+18
+],
+"tensorflow.train.CheckpointOptions.experimental_skip_slot_variables": [
+12,
+18
+],
+"tensorflow.train.CheckpointOptions.experimental_write_callbacks": [
+11,
+18
+],
+"tensorflow.train.CheckpointView": [
+7,
+18
+],
+"tensorflow.train.ClusterDef.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.ClusterDef.job": [
+0,
+7
+],
+"tensorflow.train.Example.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.Example.features": [
+0,
+7
+],
+"tensorflow.train.Feature.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.Feature.bytes_list": [
+0,
+7
+],
+"tensorflow.train.Feature.float_list": [
+0,
+7
+],
+"tensorflow.train.Feature.int64_list": [
+0,
+7
+],
+"tensorflow.train.FeatureList.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.FeatureList.feature": [
+0,
+7
+],
+"tensorflow.train.FeatureLists.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.FeatureLists.feature_list": [
+0,
+7
+],
+"tensorflow.train.Features.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.Features.feature": [
+0,
+7
+],
+"tensorflow.train.FloatList.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.FloatList.value": [
+0,
+7
+],
+"tensorflow.train.Int64List.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.Int64List.value": [
+0,
+7
+],
+"tensorflow.train.JobDef.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.JobDef.name": [
+0,
+7
+],
+"tensorflow.train.JobDef.tasks": [
+0,
+7
+],
+"tensorflow.train.SequenceExample.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.SequenceExample.context": [
+0,
+7
+],
+"tensorflow.train.SequenceExample.feature_lists": [
+0,
+7
+],
+"tensorflow.train.ServerDef.RegisterExtension": [
+0,
+13
+],
+"tensorflow.train.ServerDef.cluster": [
+0,
+7
+],
+"tensorflow.train.ServerDef.cluster_device_filters": [
+0,
+7
+],
+"tensorflow.train.ServerDef.default_session_config": [
+0,
+7
+],
+"tensorflow.train.ServerDef.job_name": [
+0,
+7
+],
+"tensorflow.train.ServerDef.port": [
+0,
+7
+],
+"tensorflow.train.ServerDef.protocol": [
+0,
+7
+],
+"tensorflow.train.ServerDef.task_index": [
+0,
+7
+],
+"tensorflow.train.TrackableView": [
+6,
+18
+],
+"tensorflow.tsl": [
+7,
+18
+],
+"tensorflow.v2.AggregationMethod": [
+12,
+18
+],
+"tensorflow.v2.Assert": [
+12,
+18
+],
+"tensorflow.v2.CriticalSection": [
+12,
+18
+],
+"tensorflow.v2.DType": [
+12,
+18
+],
+"tensorflow.v2.DeviceSpec": [
+12,
+18
+],
+"tensorflow.v2.GradientTape": [
+12,
+18
+],
+"tensorflow.v2.Graph": [
+12,
+18
+],
+"tensorflow.v2.IndexedSlices": [
+12,
+18
+],
+"tensorflow.v2.IndexedSlicesSpec": [
+12,
+18
+],
+"tensorflow.v2.Module": [
+12,
+18
+],
+"tensorflow.v2.NoneTensorSpec": [
+17,
+18
+],
+"tensorflow.v2.Operation": [
+12,
+18
+],
+"tensorflow.v2.OptionalSpec": [
+12,
+18
+],
+"tensorflow.v2.RaggedTensor": [
+12,
+18
+],
+"tensorflow.v2.RaggedTensorSpec": [
+12,
+18
+],
+"tensorflow.v2.RegisterGradient": [
+12,
+18
+],
+"tensorflow.v2.SparseTensor": [
+12,
+18
+],
+"tensorflow.v2.SparseTensorSpec": [
+12,
+18
+],
+"tensorflow.v2.Tensor": [
+12,
+18
+],
+"tensorflow.v2.TensorArray": [
+12,
+18
+],
+"tensorflow.v2.TensorArraySpec": [
+12,
+18
+],
+"tensorflow.v2.TensorShape": [
+12,
+18
+],
+"tensorflow.v2.TensorSpec": [
+12,
+18
+],
+"tensorflow.v2.TypeSpec": [
+12,
+18
+],
+"tensorflow.v2.UnconnectedGradients": [
+12,
+18
+],
+"tensorflow.v2.Variable": [
+12,
+18
+],
+"tensorflow.v2.VariableAggregation": [
+12,
+18
+],
+"tensorflow.v2.VariableSynchronization": [
+12,
+18
+],
+"tensorflow.v2.abs": [
+12,
+18
+],
+"tensorflow.v2.acos": [
+12,
+18
+],
+"tensorflow.v2.acosh": [
+12,
+18
+],
+"tensorflow.v2.add": [
+12,
+18
+],
+"tensorflow.v2.add_n": [
+12,
+18
+],
+"tensorflow.v2.approx_top_k": [
+12,
+18
+],
+"tensorflow.v2.argmax": [
+12,
+18
+],
+"tensorflow.v2.argmin": [
+12,
+18
+],
+"tensorflow.v2.argsort": [
+12,
+18
+],
+"tensorflow.v2.as_dtype": [
+12,
+18
+],
+"tensorflow.v2.as_string": [
+12,
+18
+],
+"tensorflow.v2.asin": [
+12,
+18
+],
+"tensorflow.v2.asinh": [
+12,
+18
+],
+"tensorflow.v2.assert_equal": [
+12,
+18
+],
+"tensorflow.v2.assert_greater": [
+12,
+18
+],
+"tensorflow.v2.assert_less": [
+12,
+18
+],
+"tensorflow.v2.assert_rank": [
+12,
+18
+],
+"tensorflow.v2.atan": [
+12,
+18
+],
+"tensorflow.v2.atan2": [
+12,
+18
+],
+"tensorflow.v2.atanh": [
+12,
+18
+],
+"tensorflow.v2.batch_to_space": [
+12,
+18
+],
+"tensorflow.v2.bfloat16": [
+12,
+18
+],
+"tensorflow.v2.bitcast": [
+12,
+18
+],
+"tensorflow.v2.bool": [
+12,
+18
+],
+"tensorflow.v2.boolean_mask": [
+12,
+18
+],
+"tensorflow.v2.broadcast_dynamic_shape": [
+12,
+18
+],
+"tensorflow.v2.broadcast_static_shape": [
+12,
+18
+],
+"tensorflow.v2.broadcast_to": [
+12,
+18
+],
+"tensorflow.v2.case": [
+12,
+18
+],
+"tensorflow.v2.cast": [
+12,
+18
+],
+"tensorflow.v2.check_pinned": [
+14,
+18
+],
+"tensorflow.v2.clip_by_global_norm": [
+12,
+18
+],
+"tensorflow.v2.clip_by_norm": [
+12,
+18
+],
+"tensorflow.v2.clip_by_value": [
+12,
+18
+],
+"tensorflow.v2.complex": [
+12,
+18
+],
+"tensorflow.v2.complex128": [
+12,
+18
+],
+"tensorflow.v2.complex64": [
+12,
+18
+],
+"tensorflow.v2.concat": [
+12,
+18
+],
+"tensorflow.v2.cond": [
+12,
+18
+],
+"tensorflow.v2.constant": [
+12,
+18
+],
+"tensorflow.v2.constant_initializer": [
+12,
+18
+],
+"tensorflow.v2.control_dependencies": [
+12,
+18
+],
+"tensorflow.v2.conv": [
+12,
+18
+],
+"tensorflow.v2.conv2d_backprop_filter_v2": [
+12,
+18
+],
+"tensorflow.v2.conv2d_backprop_input_v2": [
+12,
+18
+],
+"tensorflow.v2.convert_to_tensor": [
+12,
+18
+],
+"tensorflow.v2.cos": [
+12,
+18
+],
+"tensorflow.v2.cosh": [
+12,
+18
+],
+"tensorflow.v2.cumsum": [
+12,
+18
+],
+"tensorflow.v2.custom_gradient": [
+12,
+18
+],
+"tensorflow.v2.device": [
+12,
+18
+],
+"tensorflow.v2.divide": [
+12,
+18
+],
+"tensorflow.v2.double": [
+12,
+18
+],
+"tensorflow.v2.dynamic_partition": [
+12,
+18
+],
+"tensorflow.v2.dynamic_stitch": [
+12,
+18
+],
+"tensorflow.v2.edit_distance": [
+12,
+18
+],
+"tensorflow.v2.eig": [
+12,
+18
+],
+"tensorflow.v2.eigvals": [
+12,
+18
+],
+"tensorflow.v2.einsum": [
+12,
+18
+],
+"tensorflow.v2.ensure_shape": [
+12,
+18
+],
+"tensorflow.v2.equal": [
+12,
+18
+],
+"tensorflow.v2.executing_eagerly": [
+12,
+18
+],
+"tensorflow.v2.exp": [
+12,
+18
+],
+"tensorflow.v2.expand_dims": [
+12,
+18
+],
+"tensorflow.v2.extract_volume_patches": [
+12,
+18
+],
+"tensorflow.v2.eye": [
+12,
+18
+],
+"tensorflow.v2.fftnd": [
+12,
+18
+],
+"tensorflow.v2.fill": [
+12,
+18
+],
+"tensorflow.v2.fingerprint": [
+12,
+18
+],
+"tensorflow.v2.float16": [
+12,
+18
+],
+"tensorflow.v2.float32": [
+12,
+18
+],
+"tensorflow.v2.float64": [
+12,
+18
+],
+"tensorflow.v2.floor": [
+12,
+18
+],
+"tensorflow.v2.foldl": [
+12,
+18
+],
+"tensorflow.v2.foldr": [
+12,
+18
+],
+"tensorflow.v2.function": [
+12,
+18
+],
+"tensorflow.v2.gather": [
+12,
+18
+],
+"tensorflow.v2.gather_nd": [
+12,
+18
+],
+"tensorflow.v2.get_current_name_scope": [
+12,
+18
+],
+"tensorflow.v2.get_logger": [
+12,
+18
+],
+"tensorflow.v2.get_static_value": [
+12,
+18
+],
+"tensorflow.v2.grad_pass_through": [
+12,
+18
+],
+"tensorflow.v2.gradients": [
+12,
+18
+],
+"tensorflow.v2.greater": [
+12,
+18
+],
+"tensorflow.v2.greater_equal": [
+12,
+18
+],
+"tensorflow.v2.group": [
+12,
+18
+],
+"tensorflow.v2.guarantee_const": [
+12,
+18
+],
+"tensorflow.v2.half": [
+12,
+18
+],
+"tensorflow.v2.hessians": [
+12,
+18
+],
+"tensorflow.v2.histogram_fixed_width": [
+12,
+18
+],
+"tensorflow.v2.histogram_fixed_width_bins": [
+12,
+18
+],
+"tensorflow.v2.identity": [
+12,
+18
+],
+"tensorflow.v2.identity_n": [
+12,
+18
+],
+"tensorflow.v2.ifftnd": [
+12,
+18
+],
+"tensorflow.v2.import_graph_def": [
+12,
+18
+],
+"tensorflow.v2.init_scope": [
+12,
+18
+],
+"tensorflow.v2.inside_function": [
+12,
+18
+],
+"tensorflow.v2.int16": [
+12,
+18
+],
+"tensorflow.v2.int32": [
+12,
+18
+],
+"tensorflow.v2.int64": [
+12,
+18
+],
+"tensorflow.v2.int8": [
+12,
+18
+],
+"tensorflow.v2.irfftnd": [
+12,
+18
+],
+"tensorflow.v2.is_symbolic_tensor": [
+12,
+18
+],
+"tensorflow.v2.is_tensor": [
+12,
+18
+],
+"tensorflow.v2.less": [
+12,
+18
+],
+"tensorflow.v2.less_equal": [
+12,
+18
+],
+"tensorflow.v2.linspace": [
+12,
+18
+],
+"tensorflow.v2.load_library": [
+12,
+18
+],
+"tensorflow.v2.load_op_library": [
+12,
+18
+],
+"tensorflow.v2.logical_and": [
+12,
+18
+],
+"tensorflow.v2.logical_not": [
+12,
+18
+],
+"tensorflow.v2.logical_or": [
+12,
+18
+],
+"tensorflow.v2.make_ndarray": [
+12,
+18
+],
+"tensorflow.v2.make_tensor_proto": [
+12,
+18
+],
+"tensorflow.v2.map_fn": [
+12,
+18
+],
+"tensorflow.v2.matmul": [
+12,
+18
+],
+"tensorflow.v2.matrix_square_root": [
+12,
+18
+],
+"tensorflow.v2.maximum": [
+12,
+18
+],
+"tensorflow.v2.meshgrid": [
+12,
+18
+],
+"tensorflow.v2.minimum": [
+12,
+18
+],
+"tensorflow.v2.multiply": [
+12,
+18
+],
+"tensorflow.v2.name_scope": [
+12,
+18
+],
+"tensorflow.v2.negative": [
+12,
+18
+],
+"tensorflow.v2.newaxis": [
+12,
+18
+],
+"tensorflow.v2.no_gradient": [
+12,
+18
+],
+"tensorflow.v2.no_op": [
+12,
+18
+],
+"tensorflow.v2.nondifferentiable_batch_function": [
+12,
+18
+],
+"tensorflow.v2.norm": [
+12,
+18
+],
+"tensorflow.v2.not_equal": [
+12,
+18
+],
+"tensorflow.v2.numpy_function": [
+12,
+18
+],
+"tensorflow.v2.one_hot": [
+12,
+18
+],
+"tensorflow.v2.ones": [
+12,
+18
+],
+"tensorflow.v2.ones_initializer": [
+12,
+18
+],
+"tensorflow.v2.ones_like": [
+12,
+18
+],
+"tensorflow.v2.pad": [
+12,
+18
+],
+"tensorflow.v2.parallel_stack": [
+12,
+18
+],
+"tensorflow.v2.pow": [
+12,
+18
+],
+"tensorflow.v2.print": [
+12,
+18
+],
+"tensorflow.v2.py_function": [
+12,
+18
+],
+"tensorflow.v2.qint16": [
+12,
+18
+],
+"tensorflow.v2.qint32": [
+12,
+18
+],
+"tensorflow.v2.qint8": [
+12,
+18
+],
+"tensorflow.v2.quint16": [
+12,
+18
+],
+"tensorflow.v2.quint8": [
+12,
+18
+],
+"tensorflow.v2.ragged_fill_empty_rows": [
+12,
+18
+],
+"tensorflow.v2.ragged_fill_empty_rows_grad": [
+12,
+18
+],
+"tensorflow.v2.random_index_shuffle": [
+12,
+18
+],
+"tensorflow.v2.random_normal_initializer": [
+12,
+18
+],
+"tensorflow.v2.random_uniform_initializer": [
+12,
+18
+],
+"tensorflow.v2.range": [
+12,
+18
+],
+"tensorflow.v2.rank": [
+12,
+18
+],
+"tensorflow.v2.realdiv": [
+12,
+18
+],
+"tensorflow.v2.recompute_grad": [
+12,
+18
+],
+"tensorflow.v2.reduce_all": [
+12,
+18
+],
+"tensorflow.v2.reduce_any": [
+12,
+18
+],
+"tensorflow.v2.reduce_logsumexp": [
+12,
+18
+],
+"tensorflow.v2.reduce_max": [
+12,
+18
+],
+"tensorflow.v2.reduce_mean": [
+12,
+18
+],
+"tensorflow.v2.reduce_min": [
+12,
+18
+],
+"tensorflow.v2.reduce_prod": [
+12,
+18
+],
+"tensorflow.v2.reduce_sum": [
+12,
+18
+],
+"tensorflow.v2.register_tensor_conversion_function": [
+12,
+18
+],
+"tensorflow.v2.repeat": [
+12,
+18
+],
+"tensorflow.v2.required_space_to_batch_paddings": [
+12,
+18
+],
+"tensorflow.v2.reshape": [
+12,
+18
+],
+"tensorflow.v2.resource": [
+12,
+18
+],
+"tensorflow.v2.reverse": [
+12,
+18
+],
+"tensorflow.v2.reverse_sequence": [
+12,
+18
+],
+"tensorflow.v2.rfftnd": [
+12,
+18
+],
+"tensorflow.v2.roll": [
+12,
+18
+],
+"tensorflow.v2.round": [
+12,
+18
+],
+"tensorflow.v2.saturate_cast": [
+12,
+18
+],
+"tensorflow.v2.scalar_mul": [
+12,
+18
+],
+"tensorflow.v2.scan": [
+12,
+18
+],
+"tensorflow.v2.scatter_nd": [
+12,
+18
+],
+"tensorflow.v2.searchsorted": [
+12,
+18
+],
+"tensorflow.v2.sequence_mask": [
+12,
+18
+],
+"tensorflow.v2.shape": [
+12,
+18
+],
+"tensorflow.v2.shape_n": [
+12,
+18
+],
+"tensorflow.v2.sigmoid": [
+12,
+18
+],
+"tensorflow.v2.sign": [
+12,
+18
+],
+"tensorflow.v2.sin": [
+12,
+18
+],
+"tensorflow.v2.sinh": [
+12,
+18
+],
+"tensorflow.v2.size": [
+12,
+18
+],
+"tensorflow.v2.slice": [
+12,
+18
+],
+"tensorflow.v2.sort": [
+12,
+18
+],
+"tensorflow.v2.space_to_batch": [
+12,
+18
+],
+"tensorflow.v2.space_to_batch_nd": [
+12,
+18
+],
+"tensorflow.v2.split": [
+12,
+18
+],
+"tensorflow.v2.sqrt": [
+12,
+18
+],
+"tensorflow.v2.square": [
+12,
+18
+],
+"tensorflow.v2.squeeze": [
+12,
+18
+],
+"tensorflow.v2.stack": [
+12,
+18
+],
+"tensorflow.v2.stop_gradient": [
+12,
+18
+],
+"tensorflow.v2.strided_slice": [
+12,
+18
+],
+"tensorflow.v2.string": [
+12,
+18
+],
+"tensorflow.v2.subtract": [
+12,
+18
+],
+"tensorflow.v2.switch_case": [
+12,
+18
+],
+"tensorflow.v2.tan": [
+12,
+18
+],
+"tensorflow.v2.tanh": [
+12,
+18
+],
+"tensorflow.v2.tensor_scatter_nd_add": [
+12,
+18
+],
+"tensorflow.v2.tensor_scatter_nd_max": [
+12,
+18
+],
+"tensorflow.v2.tensor_scatter_nd_min": [
+12,
+18
+],
+"tensorflow.v2.tensor_scatter_nd_sub": [
+12,
+18
+],
+"tensorflow.v2.tensor_scatter_nd_update": [
+12,
+18
+],
+"tensorflow.v2.tensordot": [
+12,
+18
+],
+"tensorflow.v2.tile": [
+12,
+18
+],
+"tensorflow.v2.timestamp": [
+12,
+18
+],
+"tensorflow.v2.transpose": [
+12,
+18
+],
+"tensorflow.v2.truediv": [
+12,
+18
+],
+"tensorflow.v2.truncatediv": [
+12,
+18
+],
+"tensorflow.v2.truncatemod": [
+12,
+18
+],
+"tensorflow.v2.tuple": [
+12,
+18
+],
+"tensorflow.v2.type_spec_from_value": [
+12,
+18
+],
+"tensorflow.v2.uint16": [
+12,
+18
+],
+"tensorflow.v2.uint32": [
+12,
+18
+],
+"tensorflow.v2.uint64": [
+12,
+18
+],
+"tensorflow.v2.uint8": [
+12,
+18
+],
+"tensorflow.v2.unique": [
+12,
+18
+],
+"tensorflow.v2.unique_with_counts": [
+12,
+18
+],
+"tensorflow.v2.unravel_index": [
+12,
+18
+],
+"tensorflow.v2.unstack": [
+12,
+18
+],
+"tensorflow.v2.variable_creator_scope": [
+12,
+18
+],
+"tensorflow.v2.variant": [
+12,
+18
+],
+"tensorflow.v2.vectorized_map": [
+12,
+18
+],
+"tensorflow.v2.where": [
+12,
+18
+],
+"tensorflow.v2.while_loop": [
+12,
+18
+],
+"tensorflow.v2.zeros": [
+12,
+18
+],
+"tensorflow.v2.zeros_initializer": [
+12,
+18
+],
+"tensorflow.v2.zeros_like": [
+12,
+18
+]
+},
+"target": "tensorflow",
+"unsampled": [],
+"versions": [
+"2.4",
+"2.5",
+"2.6",
+"2.7",
+"2.8",
+"2.9",
+"2.10",
+"2.11",
+"2.12",
+"2.13",
+"2.14",
+"2.15",
+"2.16",
+"2.17",
+"2.18",
+"2.19",
+"2.20",
+"2.21",
+"2.22"
+]
+}

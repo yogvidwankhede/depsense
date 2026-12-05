@@ -1,0 +1,2592 @@
+{
+"attrs": {},
+"import": "skimage",
+"kind": "package",
+"kwargs": {
+"skimage.color.combine_stains": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.convert_colorspace": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.deltaE_cie76": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.deltaE_ciede2000": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.deltaE_ciede94": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.deltaE_cmc": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.gray2rgb": {
+"alpha": [
+0,
+2
+],
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.gray2rgba": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.hed2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.hsv2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.lab2lch": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.lab2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.lab2xyz": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.label2rgb": {
+"channel_axis": [
+3,
+10
+],
+"saturation": [
+3,
+10
+]
+},
+"skimage.color.lch2lab": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.luv2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.luv2xyz": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2gray": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2hed": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2hsv": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2lab": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2luv": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2rgbcie": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2xyz": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2ycbcr": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2ydbdr": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2yiq": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2ypbpr": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgb2yuv": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgba2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.rgbcie2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.separate_stains": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.xyz2lab": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.xyz2luv": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.xyz2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.ycbcr2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.ydbdr2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.yiq2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.ypbpr2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.color.yuv2rgb": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.data.binary_blobs": {
+"boundary_mode": [
+10,
+10
+],
+"rng": [
+5,
+10
+],
+"seed": [
+0,
+4
+]
+},
+"skimage.draw.random_shapes": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"random_seed": [
+0,
+4
+],
+"rng": [
+5,
+10
+]
+},
+"skimage.exposure.histogram": {
+"channel_axis": [
+3,
+10
+]
+},
+"skimage.exposure.match_histograms": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.feature.BRIEF": {
+"rng": [
+5,
+10
+],
+"sample_seed": [
+0,
+4
+]
+},
+"skimage.feature.blob_dog": {
+"threshold_rel": [
+3,
+10
+]
+},
+"skimage.feature.blob_doh": {
+"threshold_rel": [
+3,
+10
+]
+},
+"skimage.feature.blob_log": {
+"threshold_rel": [
+3,
+10
+]
+},
+"skimage.feature.canny": {
+"cval": [
+3,
+10
+],
+"mode": [
+3,
+10
+]
+},
+"skimage.feature.corner_peaks": {
+"num_peaks_per_label": [
+1,
+10
+],
+"p_norm": [
+1,
+10
+]
+},
+"skimage.feature.draw_haar_like_feature": {
+"random_state": [
+0,
+4
+],
+"rng": [
+5,
+10
+]
+},
+"skimage.feature.hessian_matrix": {
+"use_gaussian_derivatives": [
+4,
+10
+]
+},
+"skimage.feature.hog": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.feature.multiscale_basic_features": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+2,
+3
+],
+"num_workers": [
+2,
+9
+],
+"workers": [
+10,
+10
+]
+},
+"skimage.feature.peak_local_max": {
+"indices": [
+0,
+3
+],
+"p_norm": [
+2,
+10
+]
+},
+"skimage.feature.structure_tensor": {
+"order": [
+2,
+10
+]
+},
+"skimage.filters.butterworth": {
+"npad": [
+4,
+10
+],
+"squared_butterworth": [
+4,
+10
+]
+},
+"skimage.filters.difference_of_gaussians": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+1,
+3
+]
+},
+"skimage.filters.farid": {
+"axis": [
+4,
+10
+],
+"cval": [
+4,
+10
+],
+"mode": [
+4,
+10
+]
+},
+"skimage.filters.frangi": {
+"beta1": [
+0,
+0
+],
+"beta2": [
+0,
+0
+],
+"cval": [
+1,
+10
+],
+"mode": [
+1,
+10
+]
+},
+"skimage.filters.gabor_kernel": {
+"dtype": [
+3,
+10
+]
+},
+"skimage.filters.gaussian": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"out": [
+7,
+10
+],
+"output": [
+0,
+8
+]
+},
+"skimage.filters.hessian": {
+"beta1": [
+0,
+0
+],
+"beta2": [
+0,
+0
+],
+"cval": [
+1,
+10
+],
+"mode": [
+1,
+10
+]
+},
+"skimage.filters.median": {
+"footprint": [
+3,
+10
+],
+"mask": [
+0,
+0
+],
+"selem": [
+0,
+2
+],
+"shift_x": [
+0,
+0
+],
+"shift_y": [
+0,
+0
+]
+},
+"skimage.filters.meijering": {
+"cval": [
+1,
+10
+],
+"mode": [
+1,
+10
+]
+},
+"skimage.filters.prewitt": {
+"axis": [
+1,
+10
+],
+"cval": [
+1,
+10
+],
+"mode": [
+1,
+10
+]
+},
+"skimage.filters.sato": {
+"cval": [
+1,
+10
+],
+"mode": [
+1,
+10
+]
+},
+"skimage.filters.scharr": {
+"axis": [
+1,
+10
+],
+"cval": [
+1,
+10
+],
+"mode": [
+1,
+10
+]
+},
+"skimage.filters.sobel": {
+"axis": [
+1,
+10
+],
+"cval": [
+1,
+10
+],
+"mode": [
+1,
+10
+]
+},
+"skimage.filters.threshold_isodata": {
+"hist": [
+2,
+10
+]
+},
+"skimage.filters.threshold_minimum": {
+"hist": [
+2,
+10
+],
+"max_iter": [
+0,
+2
+],
+"max_num_iter": [
+3,
+10
+]
+},
+"skimage.filters.threshold_multiotsu": {
+"hist": [
+3,
+10
+]
+},
+"skimage.filters.threshold_otsu": {
+"hist": [
+2,
+10
+]
+},
+"skimage.filters.threshold_yen": {
+"hist": [
+2,
+10
+]
+},
+"skimage.filters.unsharp_mask": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.graph.cut_normalized": {
+"random_state": [
+4,
+4
+],
+"rng": [
+5,
+10
+]
+},
+"skimage.graph.pixel_graph": {
+"sparse_type": [
+9,
+10
+]
+},
+"skimage.measure.CircleModel": {
+"center": [
+10,
+10
+],
+"radius": [
+10,
+10
+]
+},
+"skimage.measure.EllipseModel": {
+"axis_lengths": [
+10,
+10
+],
+"center": [
+10,
+10
+],
+"theta": [
+10,
+10
+]
+},
+"skimage.measure.LineModelND": {
+"direction": [
+10,
+10
+],
+"origin": [
+10,
+10
+]
+},
+"skimage.measure.block_reduce": {
+"func_kwargs": [
+1,
+10
+]
+},
+"skimage.measure.centroid": {
+"spacing": [
+4,
+10
+]
+},
+"skimage.measure.find_contours": {
+"array": [
+0,
+1
+],
+"image": [
+2,
+10
+]
+},
+"skimage.measure.grid_points_in_poly": {
+"binarize": [
+4,
+10
+]
+},
+"skimage.measure.inertia_tensor": {
+"spacing": [
+4,
+10
+]
+},
+"skimage.measure.inertia_tensor_eigvals": {
+"spacing": [
+4,
+10
+]
+},
+"skimage.measure.label": {
+"input": [
+0,
+2
+],
+"label_image": [
+3,
+10
+],
+"neighbors": [
+0,
+1
+]
+},
+"skimage.measure.marching_cubes_lewiner": {
+"mask": [
+1,
+2
+]
+},
+"skimage.measure.moments": {
+"spacing": [
+4,
+10
+]
+},
+"skimage.measure.moments_normalized": {
+"spacing": [
+4,
+10
+]
+},
+"skimage.measure.perimeter": {
+"neighborhood": [
+4,
+10
+],
+"neighbourhood": [
+0,
+3
+]
+},
+"skimage.measure.profile_line": {
+"reduce_func": [
+1,
+10
+]
+},
+"skimage.measure.ransac": {
+"random_state": [
+0,
+4
+],
+"rng": [
+5,
+10
+]
+},
+"skimage.measure.regionprops": {
+"coordinates": [
+0,
+3
+],
+"extra_properties": [
+2,
+10
+],
+"offset": [
+4,
+10
+],
+"spacing": [
+4,
+10
+]
+},
+"skimage.measure.regionprops_table": {
+"extra_properties": [
+2,
+10
+],
+"spacing": [
+4,
+10
+]
+},
+"skimage.metrics.adapted_rand_error": {
+"alpha": [
+4,
+10
+]
+},
+"skimage.metrics.contingency_table": {
+"sparse_type": [
+9,
+10
+]
+},
+"skimage.metrics.hausdorff_distance": {
+"method": [
+4,
+10
+]
+},
+"skimage.morphology.ball": {
+"decomposition": [
+4,
+10
+],
+"strict_radius": [
+4,
+10
+]
+},
+"skimage.morphology.binary_closing": {
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.binary_dilation": {
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.binary_erosion": {
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.binary_opening": {
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.black_tophat": {
+"cval": [
+7,
+10
+],
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.closing": {
+"cval": [
+7,
+10
+],
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.convex_hull_image": {
+"include_borders": [
+4,
+10
+]
+},
+"skimage.morphology.convex_hull_object": {
+"neighbors": [
+0,
+1
+]
+},
+"skimage.morphology.cube": {
+"decomposition": [
+4,
+10
+]
+},
+"skimage.morphology.diamond": {
+"decomposition": [
+4,
+10
+]
+},
+"skimage.morphology.dilation": {
+"cval": [
+7,
+10
+],
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+],
+"shift_x": [
+0,
+9
+],
+"shift_y": [
+0,
+9
+]
+},
+"skimage.morphology.disk": {
+"decomposition": [
+4,
+10
+],
+"strict_radius": [
+4,
+10
+]
+},
+"skimage.morphology.erosion": {
+"cval": [
+7,
+10
+],
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+],
+"shift_x": [
+0,
+9
+],
+"shift_y": [
+0,
+9
+]
+},
+"skimage.morphology.flood": {
+"footprint": [
+3,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.flood_fill": {
+"footprint": [
+3,
+10
+],
+"in_place": [
+1,
+10
+],
+"inplace": [
+0,
+2
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.h_maxima": {
+"footprint": [
+3,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.h_minima": {
+"footprint": [
+3,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.label": {
+"input": [
+0,
+2
+],
+"label_image": [
+3,
+10
+],
+"neighbors": [
+0,
+1
+]
+},
+"skimage.morphology.local_maxima": {
+"footprint": [
+3,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.local_minima": {
+"footprint": [
+3,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.medial_axis": {
+"random_state": [
+3,
+4
+],
+"rng": [
+5,
+10
+]
+},
+"skimage.morphology.octagon": {
+"decomposition": [
+4,
+10
+]
+},
+"skimage.morphology.octahedron": {
+"decomposition": [
+4,
+10
+]
+},
+"skimage.morphology.opening": {
+"cval": [
+7,
+10
+],
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.reconstruction": {
+"footprint": [
+3,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.morphology.rectangle": {
+"decomposition": [
+4,
+10
+],
+"height": [
+0,
+1
+],
+"ncols": [
+2,
+10
+],
+"nrows": [
+2,
+10
+],
+"width": [
+0,
+1
+]
+},
+"skimage.morphology.remove_small_holes": {
+"in_place": [
+0,
+3
+],
+"max_size": [
+10,
+10
+],
+"out": [
+3,
+10
+]
+},
+"skimage.morphology.remove_small_objects": {
+"in_place": [
+0,
+3
+],
+"max_size": [
+10,
+10
+],
+"out": [
+3,
+10
+]
+},
+"skimage.morphology.skeletonize_3d": {
+"img": [
+0,
+0
+]
+},
+"skimage.morphology.square": {
+"decomposition": [
+4,
+10
+]
+},
+"skimage.morphology.thin": {
+"max_iter": [
+0,
+2
+],
+"max_num_iter": [
+3,
+10
+]
+},
+"skimage.morphology.white_tophat": {
+"cval": [
+7,
+10
+],
+"footprint": [
+3,
+10
+],
+"mode": [
+7,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.registration.phase_cross_correlation": {
+"disambiguate": [
+4,
+10
+],
+"normalization": [
+3,
+10
+],
+"return_error": [
+1,
+6
+]
+},
+"skimage.restoration.cycle_spin": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"workers": [
+10,
+10
+]
+},
+"skimage.restoration.denoise_bilateral": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.restoration.denoise_nl_means": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"preserve_range": [
+1,
+10
+]
+},
+"skimage.restoration.denoise_tv_bregman": {
+"channel_axis": [
+3,
+10
+],
+"max_iter": [
+0,
+2
+],
+"max_num_iter": [
+3,
+10
+],
+"multichannel": [
+1,
+3
+]
+},
+"skimage.restoration.denoise_tv_chambolle": {
+"channel_axis": [
+3,
+10
+],
+"max_num_iter": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"n_iter_max": [
+0,
+2
+]
+},
+"skimage.restoration.denoise_wavelet": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.restoration.estimate_sigma": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.restoration.inpaint_biharmonic": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"split_into_regions": [
+3,
+10
+]
+},
+"skimage.restoration.richardson_lucy": {
+"filter_epsilon": [
+2,
+10
+],
+"iterations": [
+0,
+2
+],
+"num_iter": [
+3,
+10
+]
+},
+"skimage.restoration.rolling_ball": {
+"workers": [
+10,
+10
+]
+},
+"skimage.restoration.unsupervised_wiener": {
+"random_state": [
+3,
+4
+],
+"rng": [
+5,
+10
+]
+},
+"skimage.restoration.unwrap_phase": {
+"rng": [
+5,
+10
+],
+"seed": [
+0,
+4
+]
+},
+"skimage.segmentation.active_contour": {
+"bc": [
+0,
+1
+],
+"coordinates": [
+0,
+3
+],
+"max_iterations": [
+0,
+2
+],
+"max_num_iter": [
+3,
+10
+]
+},
+"skimage.segmentation.chan_vese": {
+"max_iter": [
+0,
+2
+],
+"max_num_iter": [
+3,
+10
+]
+},
+"skimage.segmentation.clear_border": {
+"in_place": [
+0,
+3
+],
+"out": [
+3,
+10
+]
+},
+"skimage.segmentation.expand_labels": {
+"spacing": [
+7,
+10
+]
+},
+"skimage.segmentation.felzenszwalb": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.segmentation.flood": {
+"footprint": [
+3,
+10
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.segmentation.flood_fill": {
+"footprint": [
+3,
+10
+],
+"in_place": [
+1,
+10
+],
+"inplace": [
+0,
+2
+],
+"selem": [
+0,
+2
+]
+},
+"skimage.segmentation.join_segmentations": {
+"return_mapping": [
+5,
+10
+]
+},
+"skimage.segmentation.morphological_chan_vese": {
+"iterations": [
+0,
+2
+],
+"num_iter": [
+3,
+10
+]
+},
+"skimage.segmentation.morphological_geodesic_active_contour": {
+"iterations": [
+0,
+2
+],
+"num_iter": [
+3,
+10
+]
+},
+"skimage.segmentation.quickshift": {
+"channel_axis": [
+3,
+10
+],
+"random_seed": [
+0,
+4
+],
+"rng": [
+5,
+10
+]
+},
+"skimage.segmentation.random_walker": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"prob_tol": [
+2,
+10
+]
+},
+"skimage.segmentation.slic": {
+"channel_axis": [
+3,
+10
+],
+"mask": [
+1,
+10
+],
+"max_iter": [
+0,
+2
+],
+"max_num_iter": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"start_label": [
+1,
+10
+]
+},
+"skimage.transform.AffineTransform": {
+"dimensionality": [
+3,
+10
+]
+},
+"skimage.transform.EssentialMatrixTransform": {
+"dimensionality": [
+3,
+10
+]
+},
+"skimage.transform.EuclideanTransform": {
+"dimensionality": [
+3,
+10
+]
+},
+"skimage.transform.FundamentalMatrixTransform": {
+"dimensionality": [
+3,
+10
+]
+},
+"skimage.transform.PolynomialTransform": {
+"dimensionality": [
+3,
+10
+]
+},
+"skimage.transform.ProjectiveTransform": {
+"dimensionality": [
+3,
+10
+]
+},
+"skimage.transform.SimilarityTransform": {
+"dimensionality": [
+3,
+10
+]
+},
+"skimage.transform.integral_image": {
+"dtype": [
+3,
+10
+]
+},
+"skimage.transform.iradon": {
+"filter": [
+0,
+0
+],
+"filter_name": [
+1,
+10
+],
+"preserve_range": [
+2,
+10
+]
+},
+"skimage.transform.iradon_sart": {
+"dtype": [
+1,
+10
+]
+},
+"skimage.transform.probabilistic_hough_line": {
+"rng": [
+5,
+10
+],
+"seed": [
+0,
+4
+]
+},
+"skimage.transform.pyramid_expand": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"preserve_range": [
+1,
+10
+]
+},
+"skimage.transform.pyramid_gaussian": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"preserve_range": [
+1,
+10
+]
+},
+"skimage.transform.pyramid_laplacian": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"preserve_range": [
+1,
+10
+]
+},
+"skimage.transform.pyramid_reduce": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+],
+"preserve_range": [
+1,
+10
+]
+},
+"skimage.transform.rescale": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+},
+"skimage.util.apply_parallel": {
+"channel_axis": [
+3,
+10
+],
+"dtype": [
+2,
+10
+],
+"multichannel": [
+2,
+3
+]
+},
+"skimage.util.compare_images": {
+"image0": [
+8,
+10
+],
+"image2": [
+0,
+7
+]
+},
+"skimage.util.montage": {
+"channel_axis": [
+3,
+10
+],
+"multichannel": [
+0,
+3
+]
+}
+},
+"paths": {
+"skimage.color.gray2rgba": [
+1,
+10
+],
+"skimage.color.grey2rgb": [
+0,
+2
+],
+"skimage.color.guess_spatial_dimensions": [
+0,
+1
+],
+"skimage.color.rgb2grey": [
+0,
+2
+],
+"skimage.color.xyz_tristimulus_values": [
+5,
+10
+],
+"skimage.data.LooseVersion": [
+2,
+2
+],
+"skimage.data.brain": [
+2,
+10
+],
+"skimage.data.cat": [
+2,
+10
+],
+"skimage.data.cells3d": [
+2,
+10
+],
+"skimage.data.create_image_fetcher": [
+1,
+4
+],
+"skimage.data.download_all": [
+1,
+10
+],
+"skimage.data.eagle": [
+2,
+10
+],
+"skimage.data.file_hash": [
+1,
+10
+],
+"skimage.data.has_pooch": [
+1,
+2
+],
+"skimage.data.human_mitosis": [
+2,
+10
+],
+"skimage.data.image_fetcher": [
+1,
+4
+],
+"skimage.data.img_as_bool": [
+0,
+2
+],
+"skimage.data.kidney": [
+2,
+10
+],
+"skimage.data.legacy_data_dir": [
+1,
+2
+],
+"skimage.data.legacy_registry": [
+1,
+2
+],
+"skimage.data.lily": [
+2,
+10
+],
+"skimage.data.load": [
+0,
+1
+],
+"skimage.data.nickel_solidification": [
+3,
+10
+],
+"skimage.data.palisades_of_vogt": [
+6,
+10
+],
+"skimage.data.protein_transport": [
+3,
+10
+],
+"skimage.data.registry": [
+1,
+2
+],
+"skimage.data.registry_urls": [
+1,
+2
+],
+"skimage.data.rough_wall": [
+0,
+0
+],
+"skimage.data.skimage_distribution_dir": [
+1,
+2
+],
+"skimage.data.skin": [
+2,
+10
+],
+"skimage.data.vortex": [
+2,
+10
+],
+"skimage.data.warn": [
+0,
+2
+],
+"skimage.data_dir": [
+0,
+3
+],
+"skimage.draw.circle": [
+0,
+2
+],
+"skimage.draw.disk": [
+1,
+10
+],
+"skimage.dtype_limits": [
+0,
+2
+],
+"skimage.ensure_python_version": [
+0,
+2
+],
+"skimage.external": [
+0,
+0
+],
+"skimage.feature.SIFT": [
+3,
+10
+],
+"skimage.feature.deprecated": [
+1,
+3
+],
+"skimage.feature.fisher_vector": [
+5,
+10
+],
+"skimage.feature.graycomatrix": [
+3,
+10
+],
+"skimage.feature.graycoprops": [
+3,
+10
+],
+"skimage.feature.greycomatrix": [
+0,
+3
+],
+"skimage.feature.greycoprops": [
+0,
+3
+],
+"skimage.feature.learn_gmm": [
+5,
+10
+],
+"skimage.feature.masked_register_translation": [
+0,
+2
+],
+"skimage.feature.multiscale_basic_features": [
+2,
+10
+],
+"skimage.feature.plot_matched_features": [
+9,
+10
+],
+"skimage.feature.plot_matches": [
+0,
+8
+],
+"skimage.feature.register_translation": [
+0,
+2
+],
+"skimage.feature.structure_tensor_eigenvalues": [
+2,
+10
+],
+"skimage.feature.structure_tensor_eigvals": [
+0,
+3
+],
+"skimage.filters.butterworth": [
+3,
+10
+],
+"skimage.filters.compute_hessian_eigenvalues": [
+4,
+5
+],
+"skimage.filters.correlate_sparse": [
+2,
+10
+],
+"skimage.filters.difference_of_gaussians": [
+1,
+10
+],
+"skimage.filters.filter_forward": [
+5,
+10
+],
+"skimage.filters.filter_inverse": [
+4,
+10
+],
+"skimage.filters.inverse": [
+0,
+5
+],
+"skimage.filters.window": [
+1,
+10
+],
+"skimage.future.TrainableSegmenter": [
+2,
+10
+],
+"skimage.future.fit_segmenter": [
+2,
+10
+],
+"skimage.future.predict_segmenter": [
+2,
+10
+],
+"skimage.graph.MCP.offsets": [
+3,
+10
+],
+"skimage.graph.MCP_Connect.offsets": [
+3,
+10
+],
+"skimage.graph.MCP_Flexible.offsets": [
+3,
+10
+],
+"skimage.graph.MCP_Geometric.offsets": [
+3,
+10
+],
+"skimage.graph.RAG": [
+4,
+10
+],
+"skimage.graph.central_pixel": [
+3,
+10
+],
+"skimage.graph.cut_normalized": [
+4,
+10
+],
+"skimage.graph.cut_threshold": [
+4,
+10
+],
+"skimage.graph.merge_hierarchical": [
+4,
+10
+],
+"skimage.graph.pixel_graph": [
+3,
+10
+],
+"skimage.graph.rag_boundary": [
+4,
+10
+],
+"skimage.graph.rag_mean_color": [
+4,
+10
+],
+"skimage.graph.show_rag": [
+4,
+10
+],
+"skimage.img_as_bool": [
+0,
+2
+],
+"skimage.img_as_float": [
+0,
+2
+],
+"skimage.img_as_float32": [
+0,
+2
+],
+"skimage.img_as_float64": [
+0,
+2
+],
+"skimage.img_as_int": [
+0,
+2
+],
+"skimage.img_as_ubyte": [
+0,
+2
+],
+"skimage.img_as_uint": [
+0,
+2
+],
+"skimage.io.WRAP_LEN": [
+0,
+8
+],
+"skimage.io.available_plugins": [
+0,
+8
+],
+"skimage.lookfor": [
+0,
+2
+],
+"skimage.measure.CircleModel.from_estimate": [
+10,
+10
+],
+"skimage.measure.CircleModel.params": [
+10,
+10
+],
+"skimage.measure.EllipseModel.from_estimate": [
+10,
+10
+],
+"skimage.measure.EllipseModel.params": [
+10,
+10
+],
+"skimage.measure.LineModelND.from_estimate": [
+10,
+10
+],
+"skimage.measure.LineModelND.params": [
+10,
+10
+],
+"skimage.measure.RansacModelProtocol": [
+10,
+10
+],
+"skimage.measure.blur_effect": [
+3,
+10
+],
+"skimage.measure.compare_mse": [
+0,
+1
+],
+"skimage.measure.compare_nrmse": [
+0,
+1
+],
+"skimage.measure.compare_psnr": [
+0,
+1
+],
+"skimage.measure.compare_ssim": [
+0,
+1
+],
+"skimage.measure.euler_number": [
+2,
+10
+],
+"skimage.measure.intersection_coeff": [
+4,
+10
+],
+"skimage.measure.manders_coloc_coeff": [
+4,
+10
+],
+"skimage.measure.manders_overlap_coeff": [
+4,
+10
+],
+"skimage.measure.marching_cubes": [
+1,
+10
+],
+"skimage.measure.marching_cubes_classic": [
+0,
+2
+],
+"skimage.measure.marching_cubes_lewiner": [
+0,
+2
+],
+"skimage.measure.pearson_corr_coeff": [
+4,
+10
+],
+"skimage.measure.perimeter_crofton": [
+2,
+10
+],
+"skimage.metrics.hausdorff_distance": [
+2,
+10
+],
+"skimage.metrics.hausdorff_pair": [
+3,
+10
+],
+"skimage.metrics.normalized_mutual_information": [
+3,
+10
+],
+"skimage.morphology.ellipse": [
+4,
+10
+],
+"skimage.morphology.footprint_from_sequence": [
+4,
+10
+],
+"skimage.morphology.footprint_rectangle": [
+9,
+10
+],
+"skimage.morphology.isotropic_closing": [
+4,
+10
+],
+"skimage.morphology.isotropic_dilation": [
+4,
+10
+],
+"skimage.morphology.isotropic_erosion": [
+4,
+10
+],
+"skimage.morphology.isotropic_opening": [
+4,
+10
+],
+"skimage.morphology.mirror_footprint": [
+7,
+10
+],
+"skimage.morphology.pad_footprint": [
+7,
+10
+],
+"skimage.morphology.remove_objects_by_distance": [
+8,
+10
+],
+"skimage.morphology.skeletonize_3d": [
+0,
+8
+],
+"skimage.morphology.watershed": [
+0,
+2
+],
+"skimage.registration.optical_flow_ilk": [
+2,
+10
+],
+"skimage.registration.phase_cross_correlation": [
+1,
+10
+],
+"skimage.restoration.ball_kernel": [
+2,
+10
+],
+"skimage.restoration.calibrate_denoiser": [
+1,
+10
+],
+"skimage.restoration.denoise_invariant": [
+5,
+10
+],
+"skimage.restoration.ellipsoid_kernel": [
+2,
+10
+],
+"skimage.restoration.rolling_ball": [
+2,
+10
+],
+"skimage.scripts": [
+0,
+3
+],
+"skimage.segmentation.circle_level_set": [
+0,
+2
+],
+"skimage.segmentation.disk_level_set": [
+1,
+10
+],
+"skimage.segmentation.expand_labels": [
+2,
+10
+],
+"skimage.segmentation.relabel_from_one": [
+0,
+0
+],
+"skimage.transform.AffineTransform.dimensionality": [
+3,
+10
+],
+"skimage.transform.AffineTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.AffineTransform.identity": [
+10,
+10
+],
+"skimage.transform.AffineTransform.scaling": [
+10,
+10
+],
+"skimage.transform.EssentialMatrixTransform.dimensionality": [
+10,
+10
+],
+"skimage.transform.EssentialMatrixTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.EssentialMatrixTransform.identity": [
+10,
+10
+],
+"skimage.transform.EssentialMatrixTransform.scaling": [
+10,
+10
+],
+"skimage.transform.EuclideanTransform.dimensionality": [
+3,
+10
+],
+"skimage.transform.EuclideanTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.EuclideanTransform.identity": [
+10,
+10
+],
+"skimage.transform.EuclideanTransform.scaling": [
+10,
+10
+],
+"skimage.transform.FundamentalMatrixTransform.dimensionality": [
+10,
+10
+],
+"skimage.transform.FundamentalMatrixTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.FundamentalMatrixTransform.identity": [
+10,
+10
+],
+"skimage.transform.FundamentalMatrixTransform.scaling": [
+10,
+10
+],
+"skimage.transform.PiecewiseAffineTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.PiecewiseAffineTransform.identity": [
+10,
+10
+],
+"skimage.transform.PolynomialTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.PolynomialTransform.identity": [
+10,
+10
+],
+"skimage.transform.ProjectiveTransform.dimensionality": [
+3,
+10
+],
+"skimage.transform.ProjectiveTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.ProjectiveTransform.identity": [
+10,
+10
+],
+"skimage.transform.ProjectiveTransform.scaling": [
+10,
+10
+],
+"skimage.transform.SimilarityTransform.dimensionality": [
+3,
+10
+],
+"skimage.transform.SimilarityTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.SimilarityTransform.identity": [
+10,
+10
+],
+"skimage.transform.SimilarityTransform.scaling": [
+10,
+10
+],
+"skimage.transform.ThinPlateSplineTransform": [
+8,
+10
+],
+"skimage.transform.ThinPlateSplineTransform.from_estimate": [
+10,
+10
+],
+"skimage.transform.match_histograms": [
+0,
+1
+],
+"skimage.transform.resize_local_mean": [
+3,
+10
+],
+"skimage.util.FailedEstimationAccessError": [
+10,
+10
+],
+"skimage.util.PendingSkimage2Change": [
+10,
+10
+],
+"skimage.util.copy_func": [
+0,
+0
+],
+"skimage.util.label_points": [
+3,
+10
+],
+"skimage.util.lookfor": [
+7,
+10
+],
+"skimage.util.map_array": [
+1,
+10
+],
+"skimage.util.numpy_pad": [
+0,
+0
+],
+"skimage.util.pad": [
+0,
+2
+],
+"skimage.util.slice_along_axes": [
+5,
+10
+],
+"skimage.viewer": [
+0,
+3
+],
+"skimage.viewer.CollectionViewer.add_tool": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.closeEvent": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.connect_event": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.disconnect_event": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.dock_areas": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.image": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.keyPressEvent": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.open_file": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.original_image_changed": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.redraw": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.remove_tool": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.reset_image": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.save_to_file": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.show": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.update_image": [
+0,
+2
+],
+"skimage.viewer.CollectionViewer.update_index": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.add_tool": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.closeEvent": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.connect_event": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.disconnect_event": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.dock_areas": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.image": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.open_file": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.original_image_changed": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.redraw": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.remove_tool": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.reset_image": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.save_to_file": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.show": [
+0,
+2
+],
+"skimage.viewer.ImageViewer.update_image": [
+0,
+2
+],
+"skimage.viewer.has_mpl": [
+3,
+3
+]
+},
+"target": "scikit-image",
+"unsampled": [],
+"versions": [
+"0.16",
+"0.17",
+"0.18",
+"0.19",
+"0.20",
+"0.21",
+"0.22",
+"0.23",
+"0.24",
+"0.25",
+"0.26"
+]
+}
