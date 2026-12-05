@@ -1,6 +1,6 @@
 [project]
 name = "depsense"
-version = "0.1.0"
+version = "0.1.1"
 description = "Detect the Python version and exact library versions a script needs, then run it."
 readme = "README.md"
 authors = [

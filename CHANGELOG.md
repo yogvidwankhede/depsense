@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 (2026-12-05)
 
 - Rules for older releases (numpy 1.17+, pandas 1.0+, scikit-learn 0.22+, scipy 1.4+, matplotlib 3.1+), generated on Linux with dependencies from each release's own era.
 - Re-exported names (`scipy.interp`) and submodules that fail to import are handled correctly by the generator.
