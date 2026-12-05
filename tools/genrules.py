@@ -55,6 +55,10 @@ PACKAGES: dict[str, tuple[str, str]] = {
     "torch": ("torch", "1.10"),
     "tensorflow": ("tensorflow", "2.4"),
 }
+# Optional dependencies a package's public submodules need (plotly.figure_factory needs numpy).
+EXTRA_DEPS: dict[str, list[str]] = {
+    "plotly": ["numpy", "pandas"],
+}
 # Extra uv flags per package. CPU-only torch wheels are ~200 MB instead of ~2 GB with CUDA.
 INSTALL_FLAGS: dict[str, list[str]] = {
     "torch": ["--index", "https://download.pytorch.org/whl/cpu"],
@@ -82,18 +86,24 @@ MIN_ATTR_LEN = 5  # unresolved attribute rules: skip short, generic names
 
 
 def _run(cmd: list[str], stdin: str | None = None, timeout: int = 900) -> dict | None:
+    return _run_ex(cmd, stdin, timeout)[0]
+
+
+def _run_ex(cmd: list[str], stdin: str | None = None, timeout: int = 900) -> tuple[dict | None, str]:
+    """(parsed JSON from the last stdout line, or None; last stderr line on failure)."""
     try:
         # Headless backend: old matplotlib picks Tk on import, which fails in uv's standalone Pythons.
         env = {**os.environ, "MPLBACKEND": "Agg"}
         p = subprocess.run(cmd, input=stdin, capture_output=True, text=True, timeout=timeout, env=env)
     except subprocess.TimeoutExpired:
-        return None
+        return None, f"timed out after {timeout}s"
+    err = ((p.stderr or "").strip().splitlines() or [""])[-1][:300]
     if p.returncode != 0:
-        return None
+        return None, err or f"exit code {p.returncode}"
     try:
-        return json.loads(p.stdout.strip().splitlines()[-1])
+        return json.loads(p.stdout.strip().splitlines()[-1]), ""
     except (json.JSONDecodeError, IndexError):
-        return None
+        return None, err or "no JSON on stdout"
 
 
 def uv_python(version: str, extra: list[str] | None = None) -> list[str]:
@@ -177,6 +187,7 @@ def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tu
     if cached.exists():
         return key, json.loads(cached.read_text())
     cutoff = era(client, name, version)
+    last_err = "no Python to try"
     for py in tries(pythons_for(client, name, version)):
         # Dependencies from the release's own era first. Then latest dependencies, and for
         # releases from before numpy 2, latest with numpy<2.
@@ -185,9 +196,10 @@ def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tu
         for flags, extra in attempts:
             if name == "numpy" and extra:
                 continue
-            cmd = uv_python(py, [f"{name}=={version}", *extra])
+            cmd = uv_python(py, [f"{name}=={version}", *EXTRA_DEPS.get(name, []), *extra])
             flags = [*flags, *INSTALL_FLAGS.get(name, [])]
-            data = _run([*cmd[:2], *flags, *cmd[2:], "python", str(INTROSPECT), "package", imp])
+            data, err = _run_ex([*cmd[:2], *flags, *cmd[2:], "python", str(INTROSPECT), "package", imp])
+            last_err = f"py{py}: {err}"
             if data is not None:
                 data["release"] = str(version)
                 cached.parent.mkdir(parents=True, exist_ok=True)
@@ -197,7 +209,7 @@ def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tu
                 for m, err in sorted(data.get("broken", {}).items()):
                     print(f"    could not import {m}: {err}", file=sys.stderr)
                 return key, data
-    print(f"  {name} {version}: FAILED on every Python", file=sys.stderr)
+    print(f"  {name} {version}: FAILED on every Python (last error: {last_err})", file=sys.stderr)
     return key, None
 
 
@@ -261,6 +273,11 @@ def diff(snapshots: dict[str, dict], builtin_members: set[str] | None = None) ->
             continue
         # Redundant with the module's own rule when it appears/disappears together with its module.
         if mod and mod != path and mb == b:
+            continue
+        # Same for a class member that comes and goes with its class: rules match by prefix, so
+        # `transformers.BertModel` already covers `transformers.BertModel.from_pretrained`.
+        parts = path.split(".")
+        if any(paths.get(".".join(parts[:i])) == list(b) for i in range(len(parts) - 1, 0, -1)):
             continue
         paths[path] = list(b)
 
