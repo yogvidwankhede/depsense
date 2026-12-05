@@ -176,6 +176,8 @@ def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tu
                 cached.write_text(json.dumps(data))
                 how = " (deps as of release)" if flags else (" +numpy<2" if extra else "")
                 print(f"  {name} {version} on {py}{how}: {len(data['paths'])} names", file=sys.stderr)
+                for m, err in sorted(data.get("broken", {}).items()):
+                    print(f"    could not import {m}: {err}", file=sys.stderr)
                 return key, data
     print(f"  {name} {version}: FAILED on every Python", file=sys.stderr)
     return key, None
@@ -221,6 +223,11 @@ def diff(snapshots: dict[str, dict], builtin_members: set[str] | None = None) ->
 
     # A module that imported in a non-contiguous set of releases is flaky (optional deps): ignore it.
     mod_block = {m: _block([m in ms for ms in mod_sets]) for m in all_modules}
+    # So is one that was on disk but failed to import somewhere (matplotlib.pyplot with no usable
+    # backend): "failed to import" must not read as "didn't exist yet".
+    for s in snaps:
+        for m in s.get("broken", {}):
+            mod_block[m] = None
 
     paths: dict[str, list[int]] = {}
     for path in sorted(set().union(*path_sets)):

@@ -196,6 +196,7 @@ def stdlib():
 
 def package(top):
     paths, kwargs, modules, classes = set(), {}, set(), set()
+    broken = {}  # submodules that exist on disk but failed to import: name -> error
     mod = import_quiet(top)
     walk(mod, top, paths, kwargs, top, modules, classes)
     for info in pkgutil.iter_modules(getattr(mod, "__path__", []) or []):
@@ -204,15 +205,20 @@ def package(top):
         name = top + "." + info.name
         try:
             sub = import_quiet(name)
-        except Exception:
+        except BaseException as e:  # SystemExit from some backends, too
+            broken[name] = (type(e).__name__ + ": " + str(e))[:200]
             continue
         walk(sub, name, paths, kwargs, top, modules, classes)
-    return paths, kwargs, modules, classes
+    return paths, kwargs, modules, classes, broken
 
 
 def main():
     kind = sys.argv[1]
-    paths, kwargs, modules, classes = stdlib() if kind == "stdlib" else package(sys.argv[2])
+    if kind == "stdlib":
+        paths, kwargs, modules, classes = stdlib()
+        broken = {}
+    else:
+        paths, kwargs, modules, classes, broken = package(sys.argv[2])
     print(
         json.dumps(
             {
@@ -221,6 +227,7 @@ def main():
                 "modules": sorted(modules),
                 "classes": sorted(classes),
                 "kwargs": kwargs,
+                "broken": broken,
             }
         )
     )
