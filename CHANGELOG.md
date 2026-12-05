@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.2 (2026-12-05)
 
 - Ten more libraries: requests, httpx, opencv-python, seaborn, statsmodels, scikit-image, plotly, transformers, torch and tensorflow.
 - Smaller rule data: class members that change together with their class, or on 25+ classes at once (a base-class change), are dropped.
