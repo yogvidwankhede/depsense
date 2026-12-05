@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -68,7 +69,9 @@ MIN_ATTR_LEN = 5  # unresolved attribute rules: skip short, generic names
 
 def _run(cmd: list[str], stdin: str | None = None, timeout: int = 900) -> dict | None:
     try:
-        p = subprocess.run(cmd, input=stdin, capture_output=True, text=True, timeout=timeout)
+        # Headless backend: old matplotlib picks Tk on import, which fails in uv's standalone Pythons.
+        env = {**os.environ, "MPLBACKEND": "Agg"}
+        p = subprocess.run(cmd, input=stdin, capture_output=True, text=True, timeout=timeout, env=env)
     except subprocess.TimeoutExpired:
         return None
     if p.returncode != 0:
