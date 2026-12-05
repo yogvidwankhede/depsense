@@ -1,0 +1,577 @@
+{
+"attrs": {},
+"import": "statsmodels",
+"kind": "package",
+"kwargs": {
+"statsmodels.api.BayesGaussMI": {
+"rng": [
+5,
+5
+]
+},
+"statsmodels.api.MICEData": {
+"rng": [
+5,
+5
+]
+},
+"statsmodels.api.PCA": {
+"svd_full_matrices": [
+3,
+5
+]
+},
+"statsmodels.api.webdoc": {
+"arg": [
+0,
+0
+],
+"func": [
+1,
+5
+]
+},
+"statsmodels.regression.yule_walker": {
+"X": [
+0,
+0
+],
+"result_object": [
+5,
+5
+],
+"x": [
+1,
+5
+]
+}
+},
+"paths": {
+"statsmodels.api.ConditionalLogit": [
+4,
+5
+],
+"statsmodels.api.ConditionalMNLogit": [
+4,
+5
+],
+"statsmodels.api.ConditionalPoisson": [
+4,
+5
+],
+"statsmodels.api.GEE.estimate_tweedie_power": [
+2,
+5
+],
+"statsmodels.api.GEE.exposure_name": [
+5,
+5
+],
+"statsmodels.api.GEE.fit_constrained": [
+2,
+5
+],
+"statsmodels.api.GEE.freq_weights_name": [
+5,
+5
+],
+"statsmodels.api.GEE.get_distribution": [
+2,
+5
+],
+"statsmodels.api.GEE.hessian": [
+2,
+5
+],
+"statsmodels.api.GEE.hessian_factor": [
+2,
+5
+],
+"statsmodels.api.GEE.information": [
+2,
+5
+],
+"statsmodels.api.GEE.initialize": [
+2,
+5
+],
+"statsmodels.api.GEE.loglike": [
+2,
+5
+],
+"statsmodels.api.GEE.loglike_mu": [
+2,
+5
+],
+"statsmodels.api.GEE.offset_name": [
+5,
+5
+],
+"statsmodels.api.GEE.score": [
+2,
+5
+],
+"statsmodels.api.GEE.score_factor": [
+2,
+5
+],
+"statsmodels.api.GEE.score_obs": [
+2,
+5
+],
+"statsmodels.api.GEE.score_test": [
+2,
+5
+],
+"statsmodels.api.GEE.var_weights_name": [
+5,
+5
+],
+"statsmodels.api.GLM.exposure_name": [
+5,
+5
+],
+"statsmodels.api.GLM.freq_weights_name": [
+5,
+5
+],
+"statsmodels.api.GLM.offset_name": [
+5,
+5
+],
+"statsmodels.api.GLM.var_weights_name": [
+5,
+5
+],
+"statsmodels.api.GLMGam.exposure_name": [
+5,
+5
+],
+"statsmodels.api.GLMGam.freq_weights_name": [
+5,
+5
+],
+"statsmodels.api.GLMGam.offset_name": [
+5,
+5
+],
+"statsmodels.api.GLMGam.var_weights_name": [
+5,
+5
+],
+"statsmodels.api.GeneralizedPoisson.get_distribution": [
+4,
+5
+],
+"statsmodels.api.GeneralizedPoisson.hessian_factor": [
+4,
+5
+],
+"statsmodels.api.GeneralizedPoisson.score_factor": [
+4,
+5
+],
+"statsmodels.api.HurdleCountModel": [
+4,
+5
+],
+"statsmodels.api.HurdleCountModel.score_obs": [
+5,
+5
+],
+"statsmodels.api.Logit.family": [
+4,
+5
+],
+"statsmodels.api.Logit.fit_constrained": [
+4,
+5
+],
+"statsmodels.api.Logit.get_distribution": [
+4,
+5
+],
+"statsmodels.api.Logit.hessian_factor": [
+4,
+5
+],
+"statsmodels.api.Logit.link": [
+4,
+5
+],
+"statsmodels.api.Logit.score_factor": [
+4,
+5
+],
+"statsmodels.api.MNLogit.fit_constrained": [
+4,
+5
+],
+"statsmodels.api.MNLogit.get_distribution": [
+4,
+5
+],
+"statsmodels.api.MNLogit.hessian_factor": [
+5,
+5
+],
+"statsmodels.api.MNLogit.score_factor": [
+5,
+5
+],
+"statsmodels.api.MultivariateLS": [
+5,
+5
+],
+"statsmodels.api.NegativeBinomial.get_distribution": [
+4,
+5
+],
+"statsmodels.api.NegativeBinomialP.get_distribution": [
+4,
+5
+],
+"statsmodels.api.NegativeBinomialP.hessian_factor": [
+4,
+5
+],
+"statsmodels.api.NegativeBinomialP.score_factor": [
+4,
+5
+],
+"statsmodels.api.NominalGEE.estimate_tweedie_power": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.exposure_name": [
+5,
+5
+],
+"statsmodels.api.NominalGEE.fit_constrained": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.freq_weights_name": [
+5,
+5
+],
+"statsmodels.api.NominalGEE.get_distribution": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.hessian": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.hessian_factor": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.information": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.initialize": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.loglike": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.loglike_mu": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.offset_name": [
+5,
+5
+],
+"statsmodels.api.NominalGEE.score": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.score_factor": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.score_obs": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.score_test": [
+2,
+5
+],
+"statsmodels.api.NominalGEE.var_weights_name": [
+5,
+5
+],
+"statsmodels.api.OrdinalGEE.estimate_tweedie_power": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.exposure_name": [
+5,
+5
+],
+"statsmodels.api.OrdinalGEE.fit_constrained": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.freq_weights_name": [
+5,
+5
+],
+"statsmodels.api.OrdinalGEE.get_distribution": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.hessian": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.hessian_factor": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.information": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.initialize": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.loglike": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.loglike_mu": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.offset_name": [
+5,
+5
+],
+"statsmodels.api.OrdinalGEE.score": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.score_factor": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.score_obs": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.score_test": [
+2,
+5
+],
+"statsmodels.api.OrdinalGEE.var_weights_name": [
+5,
+5
+],
+"statsmodels.api.Poisson.get_distribution": [
+4,
+5
+],
+"statsmodels.api.Probit.fit_constrained": [
+4,
+5
+],
+"statsmodels.api.Probit.get_distribution": [
+4,
+5
+],
+"statsmodels.api.Probit.hessian_factor": [
+4,
+5
+],
+"statsmodels.api.Probit.link": [
+4,
+5
+],
+"statsmodels.api.Probit.score_factor": [
+4,
+5
+],
+"statsmodels.api.QIF": [
+5,
+5
+],
+"statsmodels.api.RecursiveLS.clone": [
+1,
+5
+],
+"statsmodels.api.RecursiveLS.fit_constrained": [
+1,
+5
+],
+"statsmodels.api.RecursiveLS.fix_params": [
+1,
+5
+],
+"statsmodels.api.RecursiveLS.handle_params": [
+1,
+5
+],
+"statsmodels.api.RecursiveLS.state_names": [
+1,
+5
+],
+"statsmodels.api.TruncatedLFNegativeBinomialP": [
+4,
+5
+],
+"statsmodels.api.TruncatedLFPoisson": [
+4,
+5
+],
+"statsmodels.api.VCSpec": [
+5,
+5
+],
+"statsmodels.api.ZeroInflatedGeneralizedPoisson.get_distribution": [
+4,
+5
+],
+"statsmodels.api.ZeroInflatedNegativeBinomialP.get_distribution": [
+4,
+5
+],
+"statsmodels.api.ZeroInflatedPoisson.get_distribution": [
+4,
+5
+],
+"statsmodels.api.categorical": [
+0,
+4
+],
+"statsmodels.api.impute_ros": [
+5,
+5
+],
+"statsmodels.api.load_pickle": [
+1,
+5
+],
+"statsmodels.debug_warnings": [
+0,
+4
+],
+"statsmodels.distributions.BernsteinDistribution": [
+5,
+5
+],
+"statsmodels.distributions.BernsteinDistributionBV": [
+5,
+5
+],
+"statsmodels.distributions.BernsteinDistributionUV": [
+5,
+5
+],
+"statsmodels.distributions.ECDFDiscrete": [
+4,
+5
+],
+"statsmodels.distributions.MixtureDistribution": [
+5,
+5
+],
+"statsmodels.distributions.mixture_rvs": [
+5,
+5
+],
+"statsmodels.distributions.mv_mixture_rvs": [
+5,
+5
+],
+"statsmodels.formula.options": [
+5,
+5
+],
+"statsmodels.includes": [
+5,
+5
+],
+"statsmodels.interface": [
+0,
+4
+],
+"statsmodels.iolib.StataReader": [
+0,
+2
+],
+"statsmodels.iolib.genfromdta": [
+0,
+2
+],
+"statsmodels.monkey_patch_cat_dtype": [
+4,
+4
+],
+"statsmodels.othermod": [
+3,
+5
+],
+"statsmodels.resampling": [
+0,
+1
+],
+"statsmodels.robust.CovDetMCD": [
+5,
+5
+],
+"statsmodels.robust.CovDetMM": [
+5,
+5
+],
+"statsmodels.robust.CovDetS": [
+5,
+5
+],
+"statsmodels.robust.CovM": [
+5,
+5
+],
+"statsmodels.robust.MScale": [
+5,
+5
+],
+"statsmodels.robust.RLMDetS": [
+5,
+5
+],
+"statsmodels.robust.RLMDetSMM": [
+5,
+5
+],
+"statsmodels.src": [
+0,
+4
+],
+"statsmodels.tools.categorical": [
+0,
+4
+],
+"statsmodels.treatment": [
+4,
+5
+]
+},
+"target": "statsmodels",
+"unsampled": [],
+"versions": [
+"0.10",
+"0.11",
+"0.12",
+"0.13",
+"0.14",
+"0.15"
+]
+}

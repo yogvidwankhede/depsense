@@ -1,0 +1,7312 @@
+{
+"attrs": {},
+"import": "torch",
+"kind": "package",
+"kwargs": {
+"torch.accelerator.current_accelerator": {
+"check_available": [
+8,
+16
+]
+},
+"torch.autograd.enable_grad": {
+"orig_func": [
+2,
+16
+]
+},
+"torch.autograd.grad": {
+"materialize_grads": [
+2,
+16
+]
+},
+"torch.autograd.gradcheck": {
+"check_sparse_nnz": [
+0,
+3
+],
+"masked": [
+2,
+16
+]
+},
+"torch.autograd.gradgradcheck": {
+"masked": [
+2,
+16
+]
+},
+"torch.compile": {
+"dynamic_shapes": [
+15,
+16
+],
+"isolate_recompiles": [
+14,
+16
+],
+"name": [
+13,
+16
+],
+"recompile_limit": [
+13,
+16
+],
+"shapes_spec": [
+14,
+14
+]
+},
+"torch.compiler.NestedCompileRegionOptions": {
+"bw_inductor_config_patches": [
+15,
+16
+],
+"inductor_config_patches": [
+15,
+16
+]
+},
+"torch.compiler.disable": {
+"reason": [
+9,
+16
+]
+},
+"torch.compiler.load_compiled_function": {
+"external_data": [
+12,
+16
+],
+"f_globals": [
+11,
+16
+]
+},
+"torch.compiler.nested_compile_region": {
+"max_reuse_entries": [
+13,
+16
+],
+"options": [
+12,
+16
+],
+"reuse_hash_fn": [
+13,
+16
+]
+},
+"torch.cpu.Stream": {
+"priority": [
+3,
+16
+]
+},
+"torch.cuda.CUDAGraph": {
+"keep_graph": [
+9,
+16
+]
+},
+"torch.cuda.Event": {
+"external": [
+9,
+16
+]
+},
+"torch.cuda.GreenContext": {
+"device_id": [
+15,
+16
+],
+"num_sms": [
+15,
+16
+],
+"sm_partition": [
+16,
+16
+],
+"workqueue_concurrency_limit": [
+15,
+16
+],
+"workqueue_scope": [
+15,
+16
+]
+},
+"torch.cuda.MemPool": {
+"no_split": [
+11,
+16
+],
+"symmetric": [
+9,
+9
+],
+"use_on_oom": [
+9,
+16
+]
+},
+"torch.cuda.graph": {
+"annotation_config": [
+16,
+16
+],
+"capture_error_mode": [
+2,
+16
+],
+"check_input_liveness": [
+14,
+16
+],
+"enable_annotations": [
+13,
+16
+]
+},
+"torch.cuda.is_bf16_supported": {
+"including_emulation": [
+5,
+16
+]
+},
+"torch.cuda.make_graphed_callables": {
+"allow_unused_input": [
+1,
+16
+],
+"capture_error_mode": [
+15,
+16
+],
+"enable_annotations": [
+15,
+16
+],
+"pool": [
+4,
+16
+]
+},
+"torch.cuda.memory_snapshot": {
+"include_traces": [
+12,
+16
+],
+"mempool_id": [
+9,
+16
+]
+},
+"torch.distributed.DeviceMesh": {
+"backend_override": [
+10,
+16
+],
+"preserve_rank_order": [
+16,
+16
+]
+},
+"torch.distributed.P2POp": {
+"group_peer": [
+7,
+16
+]
+},
+"torch.distributed.all_gather_object": {
+"weights_only": [
+15,
+16
+]
+},
+"torch.distributed.barrier": {
+"timeout": [
+13,
+16
+]
+},
+"torch.distributed.breakpoint": {
+"skip": [
+6,
+16
+],
+"timeout_s": [
+10,
+16
+]
+},
+"torch.distributed.broadcast": {
+"group_src": [
+7,
+16
+]
+},
+"torch.distributed.broadcast_object_list": {
+"group_src": [
+7,
+16
+],
+"weights_only": [
+15,
+16
+]
+},
+"torch.distributed.gather": {
+"group_dst": [
+7,
+16
+]
+},
+"torch.distributed.gather_object": {
+"group_dst": [
+7,
+16
+],
+"weights_only": [
+15,
+16
+]
+},
+"torch.distributed.init_device_mesh": {
+"backend_override": [
+10,
+16
+]
+},
+"torch.distributed.init_process_group": {
+"device_id": [
+4,
+16
+],
+"enable_reconfigure": [
+15,
+16
+]
+},
+"torch.distributed.irecv": {
+"group_src": [
+7,
+16
+]
+},
+"torch.distributed.isend": {
+"group_dst": [
+7,
+16
+]
+},
+"torch.distributed.new_group": {
+"device_id": [
+7,
+16
+],
+"group_desc": [
+5,
+16
+],
+"sort_ranks": [
+13,
+16
+],
+"use_local_synchronization": [
+2,
+16
+]
+},
+"torch.distributed.new_subgroups": {
+"group_desc": [
+5,
+16
+]
+},
+"torch.distributed.new_subgroups_by_enumeration": {
+"group_desc": [
+5,
+16
+]
+},
+"torch.distributed.recv": {
+"group_src": [
+7,
+16
+]
+},
+"torch.distributed.recv_object_list": {
+"group_src": [
+7,
+16
+],
+"use_batch": [
+10,
+16
+],
+"weights_only": [
+15,
+16
+]
+},
+"torch.distributed.reduce": {
+"group_dst": [
+7,
+16
+]
+},
+"torch.distributed.scatter": {
+"group_src": [
+7,
+16
+]
+},
+"torch.distributed.scatter_object_list": {
+"group_src": [
+7,
+16
+],
+"weights_only": [
+15,
+16
+]
+},
+"torch.distributed.send": {
+"group_dst": [
+7,
+16
+]
+},
+"torch.distributed.send_object_list": {
+"group_dst": [
+7,
+16
+],
+"use_batch": [
+10,
+16
+],
+"weights_only": [
+15,
+16
+]
+},
+"torch.distributed.split_group": {
+"backend": [
+14,
+16
+]
+},
+"torch.enable_grad": {
+"orig_func": [
+2,
+16
+]
+},
+"torch.export.ExportGraphSignature": {
+"assertion_dep_token": [
+2,
+2
+],
+"backward_signature": [
+2,
+2
+],
+"buffers": [
+2,
+2
+],
+"buffers_to_mutate": [
+2,
+2
+],
+"input_specs": [
+3,
+16
+],
+"inputs_to_buffers": [
+2,
+2
+],
+"inputs_to_parameters": [
+2,
+2
+],
+"output_specs": [
+3,
+16
+],
+"parameters": [
+2,
+2
+],
+"user_inputs": [
+2,
+2
+],
+"user_outputs": [
+2,
+2
+]
+},
+"torch.export.ExportedProgram": {
+"call_spec": [
+2,
+2
+],
+"constants": [
+4,
+16
+],
+"equality_constraints": [
+2,
+3
+],
+"tensor_constants": [
+3,
+5
+],
+"verifier": [
+3,
+5
+],
+"verifiers": [
+6,
+16
+]
+},
+"torch.export.ModuleCallSignature": {
+"forward_arg_names": [
+7,
+16
+]
+},
+"torch.export.draft_export": {
+"prefer_deferred_runtime_asserts_over_guards": [
+10,
+16
+]
+},
+"torch.export.dynamic_dim": {
+"debug_name": [
+4,
+5
+]
+},
+"torch.export.export": {
+"constraints": [
+2,
+3
+],
+"dynamic_shapes": [
+3,
+16
+],
+"f": [
+2,
+3
+],
+"mod": [
+4,
+16
+],
+"prefer_deferred_runtime_asserts_over_guards": [
+10,
+16
+],
+"preserve_module_call_signature": [
+3,
+16
+],
+"strict": [
+3,
+16
+]
+},
+"torch.export.export_for_training": {
+"prefer_deferred_runtime_asserts_over_guards": [
+10,
+11
+]
+},
+"torch.export.register_dataclass": {
+"serialized_type_name": [
+4,
+16
+]
+},
+"torch.export.save": {
+"pickle_protocol": [
+8,
+16
+]
+},
+"torch.from_dlpack": {
+"copy": [
+10,
+16
+],
+"device": [
+10,
+16
+]
+},
+"torch.functional.stft": {
+"align_to_window": [
+8,
+16
+]
+},
+"torch.fx.Interpreter": {
+"graph": [
+4,
+16
+]
+},
+"torch.hub.list": {
+"verbose": [
+4,
+16
+]
+},
+"torch.hub.load_state_dict_from_url": {
+"weights_only": [
+2,
+16
+]
+},
+"torch.is_storage": {
+"obj": [
+0,
+5
+]
+},
+"torch.is_tensor": {
+"obj": [
+0,
+5
+]
+},
+"torch.jit.trace": {
+"example_kwarg_inputs": [
+1,
+16
+]
+},
+"torch.jit.trace_module": {
+"example_inputs_is_kwarg": [
+1,
+16
+]
+},
+"torch.library.CustomOpDef": {
+"tags": [
+9,
+16
+]
+},
+"torch.library.custom_op": {
+"tags": [
+9,
+16
+]
+},
+"torch.library.define": {
+"alias_analysis": [
+0,
+2
+],
+"qualname": [
+3,
+16
+],
+"tags": [
+3,
+16
+]
+},
+"torch.library.impl": {
+"dispatch_key": [
+0,
+2
+],
+"func": [
+3,
+16
+],
+"name": [
+0,
+2
+],
+"qualname": [
+3,
+16
+],
+"types": [
+3,
+16
+]
+},
+"torch.library.infer_schema": {
+"tags": [
+14,
+16
+]
+},
+"torch.library.opcheck": {
+"atol": [
+8,
+16
+],
+"rtol": [
+8,
+16
+]
+},
+"torch.library.register_fake": {
+"allow_override": [
+9,
+16
+]
+},
+"torch.masked.is_masked_tensor": {
+"a": [
+0,
+5
+]
+},
+"torch.masked.std": {
+"correction": [
+1,
+16
+]
+},
+"torch.masked.var": {
+"correction": [
+1,
+16
+]
+},
+"torch.mps.get_rng_state": {
+"device": [
+5,
+16
+]
+},
+"torch.mps.set_rng_state": {
+"device": [
+5,
+16
+]
+},
+"torch.mtia.synchronize": {
+"device": [
+6,
+16
+]
+},
+"torch.multiprocessing.ProcessContext": {
+"error_files": [
+4,
+16
+],
+"error_queues": [
+0,
+3
+]
+},
+"torch.multiprocessing.SpawnContext": {
+"error_files": [
+4,
+16
+],
+"error_queues": [
+0,
+3
+]
+},
+"torch.multiprocessing.start_processes": {
+"numa_options": [
+10,
+10
+]
+},
+"torch.nested.as_nested_tensor": {
+"layout": [
+3,
+16
+],
+"tensor_list": [
+0,
+4
+],
+"ts": [
+5,
+16
+]
+},
+"torch.nested.nested_tensor_from_jagged": {
+"max_seqlen": [
+6,
+16
+],
+"min_seqlen": [
+6,
+16
+]
+},
+"torch.nn.BatchNorm1d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.BatchNorm2d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.BatchNorm3d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.GroupNorm": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.InstanceNorm1d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.InstanceNorm2d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.InstanceNorm3d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.LayerNorm": {
+"bias": [
+2,
+16
+]
+},
+"torch.nn.LazyBatchNorm1d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.LazyBatchNorm2d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.LazyBatchNorm3d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.LazyInstanceNorm1d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.LazyInstanceNorm2d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.LazyInstanceNorm3d": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.SyncBatchNorm": {
+"bias": [
+13,
+16
+]
+},
+"torch.nn.Transformer": {
+"bias": [
+2,
+16
+]
+},
+"torch.nn.TransformerDecoderLayer": {
+"bias": [
+2,
+16
+]
+},
+"torch.nn.TransformerEncoderLayer": {
+"bias": [
+2,
+16
+]
+},
+"torch.nn.UninitializedBuffer": {
+"persistent": [
+6,
+16
+]
+},
+"torch.onnx.ExportOptions": {
+"diagnostic_options": [
+2,
+8
+],
+"fake_context": [
+2,
+8
+],
+"onnx_registry": [
+2,
+8
+],
+"op_level_debug": [
+2,
+5
+]
+},
+"torch.onnx.JitScalarType": {
+"boundary": [
+0,
+2
+],
+"module": [
+0,
+2
+],
+"names": [
+0,
+2
+],
+"qualname": [
+0,
+2
+],
+"start": [
+0,
+2
+],
+"type": [
+0,
+2
+],
+"value": [
+0,
+2
+]
+},
+"torch.onnx.ONNXProgram": {
+"diagnostic_context": [
+3,
+6
+],
+"export_exception": [
+3,
+6
+],
+"exported_program": [
+7,
+16
+],
+"fake_context": [
+3,
+6
+],
+"input_adapter": [
+3,
+6
+],
+"model": [
+7,
+16
+],
+"model_proto": [
+3,
+6
+],
+"model_signature": [
+3,
+5
+],
+"model_torch": [
+3,
+6
+],
+"output_adapter": [
+3,
+6
+]
+},
+"torch.optim.ASGD": {
+"capturable": [
+3,
+16
+],
+"differentiable": [
+1,
+16
+]
+},
+"torch.optim.Adadelta": {
+"capturable": [
+5,
+16
+],
+"differentiable": [
+1,
+16
+]
+},
+"torch.optim.Adagrad": {
+"differentiable": [
+1,
+16
+],
+"fused": [
+5,
+16
+]
+},
+"torch.optim.Adam": {
+"decoupled_weight_decay": [
+8,
+16
+]
+},
+"torch.optim.AdamW": {
+"differentiable": [
+1,
+16
+],
+"fused": [
+1,
+16
+]
+},
+"torch.optim.Adamax": {
+"capturable": [
+4,
+16
+],
+"differentiable": [
+1,
+16
+]
+},
+"torch.optim.LBFGS": {
+"maximize": [
+15,
+16
+]
+},
+"torch.optim.NAdam": {
+"capturable": [
+2,
+16
+],
+"decoupled_weight_decay": [
+2,
+16
+],
+"differentiable": [
+1,
+16
+],
+"maximize": [
+5,
+16
+]
+},
+"torch.optim.RAdam": {
+"capturable": [
+4,
+16
+],
+"decoupled_weight_decay": [
+3,
+16
+],
+"differentiable": [
+1,
+16
+],
+"maximize": [
+5,
+16
+]
+},
+"torch.optim.RMSprop": {
+"capturable": [
+5,
+16
+]
+},
+"torch.optim.Rprop": {
+"capturable": [
+5,
+16
+],
+"differentiable": [
+1,
+16
+]
+},
+"torch.optim.SGD": {
+"fused": [
+4,
+16
+]
+},
+"torch.package.PackageExporter": {
+"debug": [
+1,
+16
+]
+},
+"torch.package.PackagingError": {
+"debug": [
+1,
+16
+]
+},
+"torch.profiler.ProfilerAction": {
+"boundary": [
+0,
+2
+],
+"module": [
+0,
+2
+],
+"names": [
+0,
+2
+],
+"qualname": [
+0,
+2
+],
+"start": [
+0,
+2
+],
+"type": [
+0,
+2
+],
+"value": [
+0,
+2
+]
+},
+"torch.profiler.profile": {
+"acc_events": [
+6,
+16
+],
+"custom_trace_id_callback": [
+7,
+16
+],
+"execution_trace_observer": [
+4,
+16
+],
+"post_processing_timeout_s": [
+12,
+16
+],
+"use_cuda": [
+0,
+14
+]
+},
+"torch.profiler.schedule": {
+"skip_first_wait": [
+7,
+16
+]
+},
+"torch.profiler.tensorboard_trace_handler": {
+"use_python_export": [
+14,
+16
+]
+},
+"torch.quantization.ObserverBase": {
+"is_dynamic": [
+3,
+16
+]
+},
+"torch.quantization.PlaceholderObserver": {
+"eps": [
+2,
+16
+],
+"is_dynamic": [
+1,
+16
+],
+"qscheme": [
+2,
+16
+],
+"quant_max": [
+1,
+16
+],
+"quant_min": [
+1,
+16
+]
+},
+"torch.quantization.QuantType": {
+"boundary": [
+0,
+2
+],
+"module": [
+0,
+2
+],
+"names": [
+0,
+2
+],
+"qualname": [
+0,
+2
+],
+"start": [
+0,
+2
+],
+"type": [
+0,
+2
+],
+"value": [
+0,
+2
+]
+},
+"torch.quantization.convert": {
+"use_precomputed_fake_quant": [
+5,
+16
+]
+},
+"torch.quantization.default_placeholder_observer": {
+"eps": [
+2,
+16
+],
+"is_dynamic": [
+1,
+16
+],
+"qscheme": [
+2,
+16
+],
+"quant_max": [
+1,
+16
+],
+"quant_min": [
+1,
+16
+]
+},
+"torch.quantization.swap_module": {
+"use_precomputed_fake_quant": [
+5,
+16
+]
+},
+"torch.random.fork_rng": {
+"device_type": [
+2,
+16
+]
+},
+"torch.serialization.LoadEndianness": {
+"boundary": [
+2,
+2
+],
+"module": [
+2,
+2
+],
+"names": [
+2,
+2
+],
+"qualname": [
+2,
+2
+],
+"start": [
+2,
+2
+],
+"type": [
+2,
+2
+],
+"value": [
+2,
+2
+]
+},
+"torch.set_default_dtype": {
+"d": [
+0,
+5
+]
+},
+"torch.set_default_tensor_type": {
+"t": [
+0,
+5
+]
+},
+"torch.set_warn_always": {
+"b": [
+0,
+5
+]
+},
+"torch.sparse.SparseSemiStructuredTensor": {
+"alg_id_cusparselt": [
+4,
+16
+],
+"compressed_swizzled_bitmask": [
+5,
+16
+],
+"compressed_tensor": [
+2,
+2
+],
+"compressed_tensor_cusparselt": [
+3,
+3
+],
+"fuse_transpose_cusparselt": [
+4,
+16
+],
+"meta": [
+4,
+16
+],
+"meta_t": [
+4,
+16
+],
+"meta_tensor_cutlass": [
+3,
+3
+],
+"original_shape": [
+2,
+3
+],
+"original_tensor": [
+2,
+3
+],
+"packed": [
+4,
+16
+],
+"packed_t": [
+4,
+16
+],
+"requires_grad": [
+4,
+16
+],
+"shape": [
+4,
+16
+],
+"sparse_tensor_cutlass": [
+3,
+3
+],
+"threads_masks": [
+4,
+4
+],
+"transposed": [
+2,
+3
+]
+},
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT": {
+"compressed_swizzled_bitmask": [
+5,
+16
+],
+"threads_masks": [
+4,
+4
+]
+},
+"torch.sparse.SparseSemiStructuredTensorCUTLASS": {
+"compressed_swizzled_bitmask": [
+5,
+16
+],
+"threads_masks": [
+4,
+4
+]
+},
+"torch.sparse.to_sparse_semi_structured": {
+"alg_id": [
+13,
+16
+]
+},
+"torch.stft": {
+"align_to_window": [
+8,
+16
+]
+},
+"torch.sym_sum": {
+"args": [
+7,
+12
+]
+},
+"torch.typename": {
+"o": [
+0,
+5
+]
+},
+"torch.types.SymInt": {
+"node": [
+6,
+16
+]
+},
+"torch.utils.generate_methods_for_privateuse1_backend": {
+"for_packed_sequence": [
+5,
+16
+]
+},
+"torch.xpu.Event": {
+"blocking": [
+16,
+16
+],
+"interprocess": [
+16,
+16
+]
+},
+"torch.xpu.MemPool": {
+"no_split": [
+16,
+16
+]
+},
+"torch.xpu.is_bf16_supported": {
+"including_emulation": [
+9,
+16
+]
+}
+},
+"paths": {
+"torch.AcceleratorError": [
+9,
+16
+],
+"torch.Any": [
+0,
+5
+],
+"torch.Argument.is_write": [
+7,
+16
+],
+"torch.Argument.real_type": [
+1,
+16
+],
+"torch.AwaitType": [
+1,
+16
+],
+"torch.Block.op": [
+0,
+0
+],
+"torch.CONV_BN_FUSION": [
+0,
+0
+],
+"torch.Callable": [
+0,
+5
+],
+"torch.ClassType.method_names": [
+7,
+16
+],
+"torch.Dict": [
+1,
+5
+],
+"torch.DisableTorchFunctionSubclass": [
+1,
+16
+],
+"torch.DispatchKey.AutocastCPU": [
+1,
+16
+],
+"torch.DispatchKey.AutocastCUDA": [
+1,
+16
+],
+"torch.DispatchKey.AutocastHPU": [
+1,
+16
+],
+"torch.DispatchKey.AutocastIPU": [
+2,
+16
+],
+"torch.DispatchKey.AutocastMPS": [
+6,
+16
+],
+"torch.DispatchKey.AutocastPrivateUse1": [
+2,
+16
+],
+"torch.DispatchKey.AutocastXPU": [
+1,
+16
+],
+"torch.DispatchKey.AutogradMAIA": [
+9,
+16
+],
+"torch.DispatchKey.AutogradMTIA": [
+1,
+16
+],
+"torch.DispatchKey.AutogradNestedTensor": [
+3,
+16
+],
+"torch.DispatchKey.Conjugate": [
+3,
+16
+],
+"torch.DispatchKey.EndOfSparseCsrBackends": [
+4,
+16
+],
+"torch.DispatchKey.FuncTorchBatched": [
+2,
+16
+],
+"torch.DispatchKey.FuncTorchBatchedDecomposition": [
+2,
+16
+],
+"torch.DispatchKey.FuncTorchDynamicLayerBackMode": [
+1,
+16
+],
+"torch.DispatchKey.FuncTorchDynamicLayerFrontMode": [
+1,
+16
+],
+"torch.DispatchKey.FuncTorchGradWrapper": [
+2,
+16
+],
+"torch.DispatchKey.FuncTorchVmapMode": [
+2,
+16
+],
+"torch.DispatchKey.Functionalize": [
+1,
+16
+],
+"torch.DispatchKey.MAIA": [
+9,
+16
+],
+"torch.DispatchKey.MTIA": [
+1,
+16
+],
+"torch.DispatchKey.Negative": [
+3,
+16
+],
+"torch.DispatchKey.NestedTensorMAIA": [
+9,
+16
+],
+"torch.DispatchKey.NestedTensorMTIA": [
+1,
+16
+],
+"torch.DispatchKey.PreDispatch": [
+2,
+16
+],
+"torch.DispatchKey.PythonDispatcher": [
+1,
+16
+],
+"torch.DispatchKey.QuantizedMAIA": [
+9,
+16
+],
+"torch.DispatchKey.QuantizedMTIA": [
+1,
+16
+],
+"torch.DispatchKey.SparseCsr": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrCPU": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrCUDA": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrHIP": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrHPU": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrIPU": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrLazy": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrMAIA": [
+9,
+16
+],
+"torch.DispatchKey.SparseCsrMPS": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrMTIA": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrMeta": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrPrivateUse1": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrPrivateUse2": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrPrivateUse3": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrVE": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrXLA": [
+4,
+16
+],
+"torch.DispatchKey.SparseCsrXPU": [
+4,
+16
+],
+"torch.DispatchKey.SparseMAIA": [
+9,
+16
+],
+"torch.DispatchKey.SparseMTIA": [
+1,
+16
+],
+"torch.DispatchKey.StartOfSparseCsrBackends": [
+4,
+16
+],
+"torch.DispatchKey.ZeroTensor": [
+3,
+16
+],
+"torch.DispatchKeySet.add": [
+2,
+16
+],
+"torch.DispatchKeySet.from_raw_repr": [
+9,
+16
+],
+"torch.DispatchKeySet.raw_repr": [
+6,
+16
+],
+"torch.DispatchKeySet.remove": [
+2,
+16
+],
+"torch.Event": [
+5,
+16
+],
+"torch.FUSE_ADD_RELU": [
+0,
+0
+],
+"torch.FileCheck.check_regex": [
+3,
+16
+],
+"torch.Generator.clone_state": [
+5,
+16
+],
+"torch.Generator.get_offset": [
+2,
+16
+],
+"torch.Generator.graphsafe_get_state": [
+5,
+16
+],
+"torch.Generator.graphsafe_set_state": [
+5,
+16
+],
+"torch.Generator.philox_state": [
+15,
+16
+],
+"torch.Generator.set_offset": [
+2,
+16
+],
+"torch.GradScaler": [
+4,
+16
+],
+"torch.Graph.at": [
+0,
+0
+],
+"torch.Graph.constant": [
+0,
+0
+],
+"torch.Graph.op": [
+0,
+0
+],
+"torch.HOIST_CONV_PACKED_PARAMS": [
+0,
+0
+],
+"torch.INSERT_FOLD_PREPACK_OPS": [
+0,
+0
+],
+"torch.List": [
+2,
+5
+],
+"torch.ListType.ofStrings": [
+1,
+16
+],
+"torch.MobileOptimizerType": [
+0,
+0
+],
+"torch.Node.ty": [
+1,
+16
+],
+"torch.Node.tys": [
+1,
+16
+],
+"torch.Optional": [
+1,
+5
+],
+"torch.OutOfMemoryError": [
+5,
+16
+],
+"torch.PyTorchFileReader.get_record_header_offset": [
+8,
+16
+],
+"torch.PyTorchFileReader.get_record_offset": [
+2,
+16
+],
+"torch.PyTorchFileReader.get_record_offset_no_read": [
+8,
+16
+],
+"torch.PyTorchFileReader.get_record_size": [
+14,
+16
+],
+"torch.PyTorchFileReader.serialization_id": [
+2,
+16
+],
+"torch.PyTorchFileWriter.serialization_id": [
+2,
+16
+],
+"torch.PyTorchFileWriter.write_record_metadata": [
+5,
+16
+],
+"torch.REMOVE_DROPOUT": [
+0,
+0
+],
+"torch.ScriptMethod.raw_owner": [
+4,
+16
+],
+"torch.Set": [
+0,
+5
+],
+"torch.StorageBase.is_pinned": [
+0,
+1
+],
+"torch.Stream.device_index": [
+1,
+16
+],
+"torch.Stream.device_type": [
+1,
+16
+],
+"torch.Stream.is_capturing": [
+13,
+16
+],
+"torch.Stream.native_handle": [
+12,
+16
+],
+"torch.Stream.query": [
+5,
+16
+],
+"torch.Stream.record_event": [
+5,
+16
+],
+"torch.Stream.stream_id": [
+1,
+16
+],
+"torch.Stream.synchronize": [
+5,
+16
+],
+"torch.Stream.wait_event": [
+5,
+16
+],
+"torch.Stream.wait_stream": [
+5,
+16
+],
+"torch.SymBool": [
+1,
+16
+],
+"torch.SymBool.constant": [
+15,
+16
+],
+"torch.SymBool.hint": [
+15,
+16
+],
+"torch.SymBoolType": [
+2,
+16
+],
+"torch.SymFloat": [
+1,
+16
+],
+"torch.SymFloat.as_integer_ratio": [
+6,
+16
+],
+"torch.SymFloat.conjugate": [
+7,
+16
+],
+"torch.SymFloat.constant": [
+15,
+16
+],
+"torch.SymFloat.has_hint": [
+15,
+16
+],
+"torch.SymFloat.hex": [
+7,
+16
+],
+"torch.SymFloat.hint": [
+15,
+16
+],
+"torch.SymFloat.is_integer": [
+4,
+16
+],
+"torch.SymFloatNode": [
+0,
+0
+],
+"torch.SymInt": [
+1,
+16
+],
+"torch.SymInt.as_integer_ratio": [
+6,
+16
+],
+"torch.SymInt.bit_length": [
+6,
+16
+],
+"torch.SymInt.conjugate": [
+6,
+16
+],
+"torch.SymInt.constant": [
+15,
+16
+],
+"torch.SymInt.has_hint": [
+15,
+16
+],
+"torch.SymInt.hint": [
+15,
+16
+],
+"torch.SymIntNode": [
+0,
+0
+],
+"torch.Tag.core": [
+1,
+16
+],
+"torch.Tag.cudagraph_unsafe": [
+9,
+16
+],
+"torch.Tag.flexible_layout": [
+6,
+16
+],
+"torch.Tag.inplace": [
+14,
+16
+],
+"torch.Tag.maybe_aliasing_or_mutating": [
+7,
+16
+],
+"torch.Tag.needs_contiguous_strides": [
+9,
+16
+],
+"torch.Tag.needs_exact_strides": [
+9,
+16
+],
+"torch.Tag.needs_fixed_stride_order": [
+4,
+16
+],
+"torch.Tag.out": [
+14,
+16
+],
+"torch.Tag.out_variant": [
+12,
+16
+],
+"torch.Tag.pointwise": [
+1,
+16
+],
+"torch.Tag.pt2_compliant_tag": [
+3,
+16
+],
+"torch.Tag.reduction": [
+11,
+16
+],
+"torch.Tuple": [
+2,
+5
+],
+"torch.Union": [
+0,
+5
+],
+"torch.UntypedStorage.byteswap": [
+2,
+16
+],
+"torch.accelerator": [
+7,
+16
+],
+"torch.accelerator.Any": [
+11,
+16
+],
+"torch.accelerator.Device": [
+16,
+16
+],
+"torch.accelerator.Graph": [
+13,
+16
+],
+"torch.accelerator.Optional": [
+8,
+10
+],
+"torch.accelerator.cache": [
+11,
+16
+],
+"torch.accelerator.device_index": [
+9,
+16
+],
+"torch.accelerator.empty_cache": [
+10,
+16
+],
+"torch.accelerator.empty_host_cache": [
+13,
+16
+],
+"torch.accelerator.get_device_capability": [
+11,
+16
+],
+"torch.accelerator.get_memory_info": [
+11,
+16
+],
+"torch.accelerator.max_memory_allocated": [
+10,
+16
+],
+"torch.accelerator.max_memory_reserved": [
+10,
+16
+],
+"torch.accelerator.memory_allocated": [
+10,
+16
+],
+"torch.accelerator.memory_reserved": [
+10,
+16
+],
+"torch.accelerator.memory_stats": [
+10,
+16
+],
+"torch.accelerator.reset_accumulated_memory_stats": [
+10,
+16
+],
+"torch.accelerator.reset_peak_memory_stats": [
+10,
+16
+],
+"torch.align_tensors": [
+0,
+13
+],
+"torch.amp.GradScaler": [
+4,
+16
+],
+"torch.amp.custom_bwd": [
+5,
+16
+],
+"torch.amp.custom_fwd": [
+5,
+16
+],
+"torch.amp.is_autocast_available": [
+5,
+16
+],
+"torch.attr": [
+0,
+4
+],
+"torch.attribute": [
+4,
+4
+],
+"torch.autograd.Any": [
+0,
+5
+],
+"torch.autograd.Callable": [
+0,
+5
+],
+"torch.autograd.DeviceType.MAIA": [
+5,
+16
+],
+"torch.autograd.DeviceType.MTIA": [
+3,
+16
+],
+"torch.autograd.DeviceType.ORT": [
+0,
+4
+],
+"torch.autograd.DeviceType.PrivateUse1": [
+2,
+16
+],
+"torch.autograd.Function.boxed_grads_call": [
+14,
+16
+],
+"torch.autograd.Function.clear_saved_tensors_on_access": [
+12,
+16
+],
+"torch.autograd.Function.generate_vmap_rule": [
+1,
+16
+],
+"torch.autograd.Function.input_grad_buffers": [
+16,
+16
+],
+"torch.autograd.Function.is_traceable": [
+0,
+4
+],
+"torch.autograd.Function.output_grad_dtypes": [
+15,
+16
+],
+"torch.autograd.Function.set_output_grad_dtype": [
+15,
+16
+],
+"torch.autograd.Function.setup_context": [
+1,
+16
+],
+"torch.autograd.Function.vmap": [
+1,
+16
+],
+"torch.autograd.List": [
+0,
+7
+],
+"torch.autograd.Mapping": [
+14,
+16
+],
+"torch.autograd.NestedIOFunction.boxed_grads_call": [
+14,
+16
+],
+"torch.autograd.NestedIOFunction.clear_saved_tensors_on_access": [
+12,
+16
+],
+"torch.autograd.NestedIOFunction.generate_vmap_rule": [
+1,
+16
+],
+"torch.autograd.NestedIOFunction.input_grad_buffers": [
+16,
+16
+],
+"torch.autograd.NestedIOFunction.is_traceable": [
+0,
+4
+],
+"torch.autograd.NestedIOFunction.output_grad_dtypes": [
+15,
+16
+],
+"torch.autograd.NestedIOFunction.set_output_grad_dtype": [
+15,
+16
+],
+"torch.autograd.NestedIOFunction.setup_context": [
+1,
+16
+],
+"torch.autograd.NestedIOFunction.vmap": [
+1,
+16
+],
+"torch.autograd.Optional": [
+0,
+12
+],
+"torch.autograd.ProfilerActivity.HPU": [
+8,
+16
+],
+"torch.autograd.ProfilerActivity.MTIA": [
+2,
+16
+],
+"torch.autograd.ProfilerActivity.PrivateUse1": [
+5,
+16
+],
+"torch.autograd.ProfilerActivity.XPU": [
+2,
+16
+],
+"torch.autograd.ProfilerState.KINETO_PRIVATEUSE1": [
+13,
+16
+],
+"torch.autograd.ProfilerState.KINETO_PRIVATEUSE1_FALLBACK": [
+2,
+16
+],
+"torch.autograd.ProfilerState.PRIVATEUSE1": [
+5,
+16
+],
+"torch.autograd.SavedTensor.data": [
+11,
+16
+],
+"torch.autograd.SavedTensor.unpack": [
+13,
+16
+],
+"torch.autograd.SavedTensor.unpack_hook": [
+11,
+16
+],
+"torch.autograd.Tuple": [
+0,
+7
+],
+"torch.autograd.Union": [
+0,
+12
+],
+"torch.autograd.enforce_grad_layout_policy": [
+14,
+16
+],
+"torch.autograd.is_multithreading_enabled": [
+2,
+16
+],
+"torch.autograd.is_view_replay_enabled": [
+2,
+16
+],
+"torch.autograd.overload": [
+14,
+16
+],
+"torch.autograd.set_multithreading_enabled": [
+1,
+16
+],
+"torch.backends.ContextProp": [
+0,
+9
+],
+"torch.backends.PropModule": [
+0,
+9
+],
+"torch.backends.contextmanager": [
+0,
+9
+],
+"torch.backends.disable_global_flags": [
+0,
+9
+],
+"torch.backends.flags_frozen": [
+0,
+9
+],
+"torch.bcomplex32": [
+15,
+16
+],
+"torch.bit": [
+4,
+16
+],
+"torch.bits16": [
+2,
+16
+],
+"torch.bits1x8": [
+2,
+16
+],
+"torch.bits2x4": [
+2,
+16
+],
+"torch.bits4x2": [
+2,
+16
+],
+"torch.bits8": [
+2,
+16
+],
+"torch.candidate": [
+0,
+4
+],
+"torch.compile": [
+1,
+16
+],
+"torch.compiler": [
+2,
+16
+],
+"torch.compiler.Any": [
+6,
+16
+],
+"torch.compiler.CacheInfo": [
+13,
+16
+],
+"torch.compiler.Callable": [
+6,
+16
+],
+"torch.compiler.F": [
+10,
+16
+],
+"torch.compiler.FuncType": [
+10,
+16
+],
+"torch.compiler.List": [
+2,
+7
+],
+"torch.compiler.NestedCompileRegionOptions": [
+12,
+16
+],
+"torch.compiler.NestedCompileRegionOptions.bw_inductor_config_patches": [
+15,
+16
+],
+"torch.compiler.NestedCompileRegionOptions.inductor_config_patches": [
+15,
+16
+],
+"torch.compiler.NestedCompileRegionOptions.validate_inductor_config_patches": [
+16,
+16
+],
+"torch.compiler.Optional": [
+8,
+12
+],
+"torch.compiler.ParamSpec": [
+8,
+16
+],
+"torch.compiler.PrecompileError": [
+15,
+16
+],
+"torch.compiler.TypeVar": [
+6,
+16
+],
+"torch.compiler.Union": [
+10,
+12
+],
+"torch.compiler.cudagraph_mark_step_begin": [
+3,
+16
+],
+"torch.compiler.cudagraph_mark_warmup_incomplete": [
+15,
+16
+],
+"torch.compiler.dataclass": [
+12,
+12
+],
+"torch.compiler.get_default_backend": [
+14,
+16
+],
+"torch.compiler.is_compiling": [
+4,
+16
+],
+"torch.compiler.is_dynamo_compiling": [
+4,
+16
+],
+"torch.compiler.is_exporting": [
+8,
+16
+],
+"torch.compiler.keep_portable_guards_unsafe": [
+12,
+16
+],
+"torch.compiler.keep_tensor_guards_unsafe": [
+9,
+16
+],
+"torch.compiler.load_cache_artifacts": [
+8,
+16
+],
+"torch.compiler.load_compiled_function": [
+10,
+16
+],
+"torch.compiler.nested_compile_region": [
+9,
+16
+],
+"torch.compiler.nonstrict_trace": [
+15,
+16
+],
+"torch.compiler.precompile": [
+15,
+15
+],
+"torch.compiler.save_cache_artifacts": [
+8,
+16
+],
+"torch.compiler.set_default_backend": [
+14,
+16
+],
+"torch.compiler.set_enable_guard_collectives": [
+9,
+16
+],
+"torch.compiler.set_stance": [
+7,
+16
+],
+"torch.compiler.skip_all_guards_unsafe": [
+11,
+16
+],
+"torch.compiler.skip_guard_on_all_nn_modules_unsafe": [
+9,
+16
+],
+"torch.compiler.skip_guard_on_globals_unsafe": [
+9,
+16
+],
+"torch.compiler.skip_guard_on_inbuilt_nn_modules_unsafe": [
+9,
+16
+],
+"torch.compiler.substitute_in_graph": [
+6,
+16
+],
+"torch.compiler.wrap_numpy": [
+4,
+16
+],
+"torch.cond": [
+3,
+16
+],
+"torch.cpu.AbstractContextManager": [
+2,
+16
+],
+"torch.cpu.Any": [
+2,
+16
+],
+"torch.cpu.Event": [
+3,
+16
+],
+"torch.cpu.Mapping": [
+12,
+16
+],
+"torch.cpu.MappingProxyType": [
+12,
+16
+],
+"torch.cpu.Optional": [
+2,
+11
+],
+"torch.cpu.Stream": [
+2,
+16
+],
+"torch.cpu.Stream.record_event": [
+8,
+16
+],
+"torch.cpu.Stream.wait_event": [
+8,
+16
+],
+"torch.cpu.Stream.wait_stream": [
+3,
+16
+],
+"torch.cpu.StreamContext": [
+2,
+16
+],
+"torch.cpu.Union": [
+2,
+11
+],
+"torch.cpu.current_device": [
+3,
+16
+],
+"torch.cpu.current_stream": [
+2,
+16
+],
+"torch.cpu.device_count": [
+2,
+16
+],
+"torch.cpu.get_capabilities": [
+12,
+16
+],
+"torch.cpu.is_available": [
+2,
+16
+],
+"torch.cpu.is_initialized": [
+9,
+16
+],
+"torch.cpu.lru_cache": [
+12,
+16
+],
+"torch.cpu.set_device": [
+3,
+16
+],
+"torch.cpu.stream": [
+2,
+16
+],
+"torch.cpu.synchronize": [
+2,
+16
+],
+"torch.cuda.AcceleratorError": [
+9,
+16
+],
+"torch.cuda.CUDAGraph.capture_end_post": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.capture_end_pre": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.debug_dump": [
+1,
+16
+],
+"torch.cuda.CUDAGraph.enable_debug_mode": [
+1,
+16
+],
+"torch.cuda.CUDAGraph.get_graph_data": [
+14,
+16
+],
+"torch.cuda.CUDAGraph.instantiate": [
+9,
+16
+],
+"torch.cuda.CUDAGraph.pools": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.raw_cuda_graph": [
+9,
+16
+],
+"torch.cuda.CUDAGraph.raw_cuda_graph_exec": [
+10,
+16
+],
+"torch.cuda.CUDAGraph.register_capture_end_hook": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.register_capture_start_hook": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.register_destroy_callback": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.register_post_instantiate_hook": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.register_replay_end_hook": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.register_replay_start_hook": [
+15,
+16
+],
+"torch.cuda.CUDAGraph.retain_object": [
+15,
+16
+],
+"torch.cuda.CUDAPluggableAllocator": [
+1,
+16
+],
+"torch.cuda.Callable": [
+4,
+16
+],
+"torch.cuda.DEVICE_REQUIREMENT": [
+12,
+16
+],
+"torch.cuda.DEVICE_REQUIREMENT_POST_JETSON_SBSA_UNIFICATION": [
+15,
+16
+],
+"torch.cuda.Enum": [
+16,
+16
+],
+"torch.cuda.GreenContext": [
+11,
+16
+],
+"torch.cuda.GreenContext.Stream": [
+12,
+16
+],
+"torch.cuda.GreenContext.device_id": [
+16,
+16
+],
+"torch.cuda.GreenContext.locality_domain_id": [
+16,
+16
+],
+"torch.cuda.GreenContext.max_workqueue_concurrency": [
+13,
+16
+],
+"torch.cuda.GreenContext.sm_count": [
+16,
+16
+],
+"torch.cuda.GreenContext.sm_partition": [
+16,
+16
+],
+"torch.cuda.GreenContext.split": [
+16,
+16
+],
+"torch.cuda.List": [
+0,
+7
+],
+"torch.cuda.MemPool": [
+6,
+16
+],
+"torch.cuda.MemPool.allocator": [
+6,
+11
+],
+"torch.cuda.MemPool.is_symmetric": [
+9,
+9
+],
+"torch.cuda.MemPool.snapshot": [
+7,
+16
+],
+"torch.cuda.MemPool.use_count": [
+7,
+16
+],
+"torch.cuda.MemPoolContext": [
+6,
+8
+],
+"torch.cuda.NewType": [
+10,
+16
+],
+"torch.cuda.PYTORCH_RELEASES_CODE_CC": [
+12,
+16
+],
+"torch.cuda.Set": [
+0,
+0
+],
+"torch.cuda.TYPE_CHECKING": [
+9,
+16
+],
+"torch.cuda.Tuple": [
+0,
+7
+],
+"torch.cuda.Union": [
+0,
+12
+],
+"torch.cuda.auto": [
+16,
+16
+],
+"torch.cuda.cache": [
+16,
+16
+],
+"torch.cuda.caching_allocator_disabled": [
+13,
+16
+],
+"torch.cuda.caching_allocator_enable": [
+7,
+16
+],
+"torch.cuda.cast": [
+1,
+16
+],
+"torch.cuda.change_current_allocator": [
+1,
+16
+],
+"torch.cuda.clock_rate": [
+2,
+16
+],
+"torch.cuda.current_solver_handle": [
+14,
+16
+],
+"torch.cuda.device_memory_used": [
+7,
+16
+],
+"torch.cuda.export_dot": [
+15,
+16
+],
+"torch.cuda.export_graph_data": [
+15,
+16
+],
+"torch.cuda.get_allocator_backend": [
+1,
+16
+],
+"torch.cuda.get_per_process_memory_fraction": [
+7,
+16
+],
+"torch.cuda.get_stream_from_external": [
+8,
+16
+],
+"torch.cuda.host_memory_stats": [
+8,
+16
+],
+"torch.cuda.host_memory_stats_as_nested_dict": [
+8,
+16
+],
+"torch.cuda.is_tf32_supported": [
+8,
+16
+],
+"torch.cuda.power_draw": [
+2,
+16
+],
+"torch.cuda.reset_accumulated_host_memory_stats": [
+8,
+16
+],
+"torch.cuda.reset_peak_host_memory_stats": [
+8,
+16
+],
+"torch.cuda.temperature": [
+2,
+16
+],
+"torch.cuda.use_mem_pool": [
+6,
+16
+],
+"torch.distributed.AllToAllOptions.asyncOp": [
+9,
+16
+],
+"torch.distributed.AllreduceCoalescedOptions.asyncOp": [
+9,
+16
+],
+"torch.distributed.AllreduceOptions.asyncOp": [
+9,
+16
+],
+"torch.distributed.Backend.FAKE": [
+12,
+16
+],
+"torch.distributed.Backend.TCP": [
+0,
+0
+],
+"torch.distributed.Backend.XCCL": [
+7,
+16
+],
+"torch.distributed.Backend.backend_capability": [
+2,
+16
+],
+"torch.distributed.Backend.backend_list": [
+1,
+16
+],
+"torch.distributed.Backend.backend_type_map": [
+2,
+16
+],
+"torch.distributed.Backend.capitalize": [
+4,
+16
+],
+"torch.distributed.Backend.casefold": [
+4,
+16
+],
+"torch.distributed.Backend.center": [
+4,
+16
+],
+"torch.distributed.Backend.count": [
+4,
+16
+],
+"torch.distributed.Backend.default_device_backend_map": [
+2,
+16
+],
+"torch.distributed.Backend.encode": [
+4,
+16
+],
+"torch.distributed.Backend.endswith": [
+4,
+16
+],
+"torch.distributed.Backend.expandtabs": [
+4,
+16
+],
+"torch.distributed.Backend.find": [
+4,
+16
+],
+"torch.distributed.Backend.format": [
+4,
+16
+],
+"torch.distributed.Backend.format_map": [
+4,
+16
+],
+"torch.distributed.Backend.index": [
+4,
+16
+],
+"torch.distributed.Backend.isalnum": [
+4,
+16
+],
+"torch.distributed.Backend.isalpha": [
+4,
+16
+],
+"torch.distributed.Backend.isascii": [
+4,
+16
+],
+"torch.distributed.Backend.isdecimal": [
+4,
+16
+],
+"torch.distributed.Backend.isdigit": [
+4,
+16
+],
+"torch.distributed.Backend.isidentifier": [
+4,
+16
+],
+"torch.distributed.Backend.islower": [
+4,
+16
+],
+"torch.distributed.Backend.isnumeric": [
+4,
+16
+],
+"torch.distributed.Backend.isprintable": [
+4,
+16
+],
+"torch.distributed.Backend.isspace": [
+4,
+16
+],
+"torch.distributed.Backend.istitle": [
+4,
+16
+],
+"torch.distributed.Backend.isupper": [
+4,
+16
+],
+"torch.distributed.Backend.join": [
+4,
+16
+],
+"torch.distributed.Backend.ljust": [
+4,
+16
+],
+"torch.distributed.Backend.lower": [
+4,
+16
+],
+"torch.distributed.Backend.lstrip": [
+4,
+16
+],
+"torch.distributed.Backend.maketrans": [
+4,
+16
+],
+"torch.distributed.Backend.partition": [
+4,
+16
+],
+"torch.distributed.Backend.removeprefix": [
+4,
+16
+],
+"torch.distributed.Backend.removesuffix": [
+4,
+16
+],
+"torch.distributed.Backend.replace": [
+4,
+16
+],
+"torch.distributed.Backend.rfind": [
+4,
+16
+],
+"torch.distributed.Backend.rindex": [
+4,
+16
+],
+"torch.distributed.Backend.rjust": [
+4,
+16
+],
+"torch.distributed.Backend.rpartition": [
+4,
+16
+],
+"torch.distributed.Backend.rsplit": [
+4,
+16
+],
+"torch.distributed.Backend.rstrip": [
+4,
+16
+],
+"torch.distributed.Backend.split": [
+4,
+16
+],
+"torch.distributed.Backend.splitlines": [
+4,
+16
+],
+"torch.distributed.Backend.startswith": [
+4,
+16
+],
+"torch.distributed.Backend.strip": [
+4,
+16
+],
+"torch.distributed.Backend.swapcase": [
+4,
+16
+],
+"torch.distributed.Backend.title": [
+4,
+16
+],
+"torch.distributed.Backend.translate": [
+4,
+16
+],
+"torch.distributed.Backend.upper": [
+4,
+16
+],
+"torch.distributed.Backend.zfill": [
+4,
+16
+],
+"torch.distributed.BackendConfig": [
+1,
+16
+],
+"torch.distributed.BarrierOptions.asyncOp": [
+9,
+16
+],
+"torch.distributed.BarrierOptions.device": [
+2,
+16
+],
+"torch.distributed.BroadcastOptions.asyncOp": [
+3,
+16
+],
+"torch.distributed.DeviceMesh": [
+5,
+16
+],
+"torch.distributed.DeviceMesh.abort": [
+16,
+16
+],
+"torch.distributed.DeviceMesh.device_type": [
+11,
+16
+],
+"torch.distributed.DeviceMesh.mesh": [
+11,
+16
+],
+"torch.distributed.DeviceMesh.mesh_dim_names": [
+11,
+16
+],
+"torch.distributed.DistBackendError": [
+1,
+16
+],
+"torch.distributed.DistError": [
+3,
+16
+],
+"torch.distributed.DistNetworkError": [
+3,
+16
+],
+"torch.distributed.DistStoreError": [
+3,
+16
+],
+"torch.distributed.Enum": [
+0,
+5
+],
+"torch.distributed.FileStore.append": [
+2,
+16
+],
+"torch.distributed.FileStore.barrier": [
+13,
+16
+],
+"torch.distributed.FileStore.check": [
+4,
+16
+],
+"torch.distributed.FileStore.clone": [
+9,
+16
+],
+"torch.distributed.FileStore.has_extended_api": [
+2,
+16
+],
+"torch.distributed.FileStore.list_keys": [
+11,
+16
+],
+"torch.distributed.FileStore.multi_get": [
+2,
+16
+],
+"torch.distributed.FileStore.multi_set": [
+2,
+16
+],
+"torch.distributed.FileStore.queue_len": [
+9,
+16
+],
+"torch.distributed.FileStore.queue_pop": [
+9,
+16
+],
+"torch.distributed.FileStore.queue_push": [
+9,
+16
+],
+"torch.distributed.GatherOptions.asyncOp": [
+9,
+16
+],
+"torch.distributed.GroupMember.WORLD": [
+0,
+0
+],
+"torch.distributed.GroupName": [
+11,
+16
+],
+"torch.distributed.HashStore.append": [
+2,
+16
+],
+"torch.distributed.HashStore.barrier": [
+13,
+16
+],
+"torch.distributed.HashStore.check": [
+4,
+16
+],
+"torch.distributed.HashStore.clone": [
+9,
+16
+],
+"torch.distributed.HashStore.has_extended_api": [
+2,
+16
+],
+"torch.distributed.HashStore.list_keys": [
+11,
+16
+],
+"torch.distributed.HashStore.multi_get": [
+2,
+16
+],
+"torch.distributed.HashStore.multi_set": [
+2,
+16
+],
+"torch.distributed.HashStore.queue_len": [
+9,
+16
+],
+"torch.distributed.HashStore.queue_pop": [
+9,
+16
+],
+"torch.distributed.HashStore.queue_push": [
+9,
+16
+],
+"torch.distributed.PrefixStore.append": [
+2,
+16
+],
+"torch.distributed.PrefixStore.barrier": [
+13,
+16
+],
+"torch.distributed.PrefixStore.check": [
+4,
+16
+],
+"torch.distributed.PrefixStore.clone": [
+9,
+16
+],
+"torch.distributed.PrefixStore.has_extended_api": [
+2,
+16
+],
+"torch.distributed.PrefixStore.list_keys": [
+11,
+16
+],
+"torch.distributed.PrefixStore.multi_get": [
+2,
+16
+],
+"torch.distributed.PrefixStore.multi_set": [
+2,
+16
+],
+"torch.distributed.PrefixStore.queue_len": [
+9,
+16
+],
+"torch.distributed.PrefixStore.queue_pop": [
+9,
+16
+],
+"torch.distributed.PrefixStore.queue_push": [
+9,
+16
+],
+"torch.distributed.ProcessGroup.BackendType": [
+1,
+16
+],
+"torch.distributed.ProcessGroup.CUSTOM": [
+1,
+16
+],
+"torch.distributed.ProcessGroup.GLOO": [
+1,
+16
+],
+"torch.distributed.ProcessGroup.MPI": [
+1,
+16
+],
+"torch.distributed.ProcessGroup.NCCL": [
+1,
+16
+],
+"torch.distributed.ProcessGroup.Options": [
+0,
+6
+],
+"torch.distributed.ProcessGroup.UCC": [
+1,
+16
+],
+"torch.distributed.ProcessGroup.UNDEFINED": [
+1,
+16
+],
+"torch.distributed.ProcessGroup.XCCL": [
+7,
+16
+],
+"torch.distributed.ProcessGroup.abort": [
+8,
+16
+],
+"torch.distributed.ProcessGroup.all_gather_single": [
+14,
+16
+],
+"torch.distributed.ProcessGroup.all_gather_single_coalesced": [
+14,
+16
+],
+"torch.distributed.ProcessGroup.all_to_all_single": [
+14,
+16
+],
+"torch.distributed.ProcessGroup.allgather_into_tensor_coalesced": [
+2,
+16
+],
+"torch.distributed.ProcessGroup.bound_device_id": [
+4,
+16
+],
+"torch.distributed.ProcessGroup.boxed": [
+3,
+16
+],
+"torch.distributed.ProcessGroup.gather_into_tensor": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.gather_single": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.get_backend": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.get_group_store": [
+10,
+16
+],
+"torch.distributed.ProcessGroup.get_reconfigure_handle": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.group_desc": [
+5,
+16
+],
+"torch.distributed.ProcessGroup.group_name": [
+3,
+16
+],
+"torch.distributed.ProcessGroup.merge_remote_group": [
+10,
+16
+],
+"torch.distributed.ProcessGroup.new_window": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.options": [
+1,
+6
+],
+"torch.distributed.ProcessGroup.reconfigure": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.reduce_scatter_single": [
+14,
+16
+],
+"torch.distributed.ProcessGroup.reduce_scatter_single_coalesced": [
+14,
+16
+],
+"torch.distributed.ProcessGroup.reduce_scatter_tensor_coalesced": [
+2,
+16
+],
+"torch.distributed.ProcessGroup.register_abort_hook": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.register_post_hook": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.register_pre_hook": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.set_timeout": [
+10,
+16
+],
+"torch.distributed.ProcessGroup.shutdown": [
+8,
+16
+],
+"torch.distributed.ProcessGroup.split_group": [
+10,
+16
+],
+"torch.distributed.ProcessGroup.supports_abort_hooks": [
+16,
+16
+],
+"torch.distributed.ProcessGroup.supports_completion_hooks": [
+16,
+16
+],
+"torch.distributed.ProcessGroup.supports_reconfigure": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.supports_window": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.unbox": [
+3,
+16
+],
+"torch.distributed.ProcessGroup.unregister_abort_hook": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.unregister_post_hook": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.unregister_pre_hook": [
+15,
+16
+],
+"torch.distributed.ProcessGroup.use_pg_for_symm_mem_rendezvous": [
+14,
+16
+],
+"torch.distributed.ProcessGroupGloo.abort": [
+8,
+16
+],
+"torch.distributed.ProcessGroupGloo.all_gather_single": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.all_gather_single_coalesced": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.all_to_all_single": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.allocate_tensor": [
+9,
+16
+],
+"torch.distributed.ProcessGroupGloo.allreduce_sparse": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.bound_device_id": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.eager_connect_single_device": [
+4,
+16
+],
+"torch.distributed.ProcessGroupGloo.gather_into_tensor": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.gather_single": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.get_error": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.get_reconfigure_handle": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.mem_allocator": [
+8,
+16
+],
+"torch.distributed.ProcessGroupGloo.memory_stats": [
+13,
+16
+],
+"torch.distributed.ProcessGroupGloo.merge": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.new_window": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.reconfigure": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.reduce_scatter_single": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.reduce_scatter_single_coalesced": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.register_abort_hook": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.resume": [
+13,
+16
+],
+"torch.distributed.ProcessGroupGloo.setUsePgForSymmMemRendezvous": [
+14,
+16
+],
+"torch.distributed.ProcessGroupGloo.set_timeout": [
+10,
+16
+],
+"torch.distributed.ProcessGroupGloo.shrink": [
+11,
+16
+],
+"torch.distributed.ProcessGroupGloo.shutdown": [
+8,
+16
+],
+"torch.distributed.ProcessGroupGloo.split": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_abort_hooks": [
+16,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_coalescing": [
+8,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_completion_hooks": [
+16,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_reconfigure": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_shrinking": [
+11,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_splitting": [
+4,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_tensor_alloc": [
+9,
+16
+],
+"torch.distributed.ProcessGroupGloo.supports_time_estimate": [
+9,
+15
+],
+"torch.distributed.ProcessGroupGloo.supports_window": [
+15,
+16
+],
+"torch.distributed.ProcessGroupGloo.suspend": [
+13,
+16
+],
+"torch.distributed.ProcessGroupGloo.unregister_abort_hook": [
+15,
+16
+],
+"torch.distributed.QueueEmptyError": [
+9,
+16
+],
+"torch.distributed.RankType": [
+12,
+16
+],
+"torch.distributed.ReduceOp.boxed": [
+16,
+16
+],
+"torch.distributed.ReduceOp.factor": [
+14,
+16
+],
+"torch.distributed.ReduceOp.unbox": [
+16,
+16
+],
+"torch.distributed.ReduceOptions.asyncOp": [
+9,
+16
+],
+"torch.distributed.ReduceScatterOptions.asyncOp": [
+3,
+16
+],
+"torch.distributed.ScatterOptions.asyncOp": [
+3,
+16
+],
+"torch.distributed.Store.append": [
+2,
+16
+],
+"torch.distributed.Store.barrier": [
+13,
+16
+],
+"torch.distributed.Store.check": [
+4,
+16
+],
+"torch.distributed.Store.clone": [
+9,
+16
+],
+"torch.distributed.Store.has_extended_api": [
+2,
+16
+],
+"torch.distributed.Store.list_keys": [
+11,
+16
+],
+"torch.distributed.Store.multi_get": [
+2,
+16
+],
+"torch.distributed.Store.multi_set": [
+2,
+16
+],
+"torch.distributed.Store.queue_len": [
+9,
+16
+],
+"torch.distributed.Store.queue_pop": [
+9,
+16
+],
+"torch.distributed.Store.queue_push": [
+9,
+16
+],
+"torch.distributed.TCPStore.append": [
+2,
+16
+],
+"torch.distributed.TCPStore.barrier": [
+13,
+16
+],
+"torch.distributed.TCPStore.check": [
+4,
+16
+],
+"torch.distributed.TCPStore.clone": [
+9,
+16
+],
+"torch.distributed.TCPStore.collect_client_counters": [
+3,
+5
+],
+"torch.distributed.TCPStore.has_extended_api": [
+2,
+16
+],
+"torch.distributed.TCPStore.libuvBackend": [
+3,
+16
+],
+"torch.distributed.TCPStore.list_keys": [
+11,
+16
+],
+"torch.distributed.TCPStore.multi_get": [
+2,
+16
+],
+"torch.distributed.TCPStore.multi_set": [
+2,
+16
+],
+"torch.distributed.TCPStore.queue_len": [
+9,
+16
+],
+"torch.distributed.TCPStore.queue_pop": [
+9,
+16
+],
+"torch.distributed.TCPStore.queue_push": [
+9,
+16
+],
+"torch.distributed.Work.block_current_stream": [
+10,
+16
+],
+"torch.distributed.Work.boxed": [
+3,
+16
+],
+"torch.distributed.Work.get_future_result": [
+7,
+16
+],
+"torch.distributed.Work.timeout": [
+15,
+16
+],
+"torch.distributed.Work.unbox": [
+3,
+16
+],
+"torch.distributed.all_gather_multigpu": [
+0,
+2
+],
+"torch.distributed.all_gather_single": [
+14,
+16
+],
+"torch.distributed.all_reduce_multigpu": [
+0,
+2
+],
+"torch.distributed.breakpoint": [
+3,
+16
+],
+"torch.distributed.broadcast_multigpu": [
+0,
+2
+],
+"torch.distributed.dist_backend": [
+0,
+1
+],
+"torch.distributed.dist_backend.TCP": [
+0,
+0
+],
+"torch.distributed.dist_backend.backend_list": [
+1,
+1
+],
+"torch.distributed.exception_handler": [
+1,
+1
+],
+"torch.distributed.gather_into_tensor": [
+15,
+16
+],
+"torch.distributed.gather_single": [
+15,
+16
+],
+"torch.distributed.get_backend_config": [
+1,
+16
+],
+"torch.distributed.get_backend_impl": [
+15,
+16
+],
+"torch.distributed.get_default_backend_for_device": [
+7,
+16
+],
+"torch.distributed.get_node_local_rank": [
+5,
+16
+],
+"torch.distributed.get_pg_count": [
+4,
+16
+],
+"torch.distributed.group.WORLD": [
+0,
+0
+],
+"torch.distributed.init_device_mesh": [
+5,
+16
+],
+"torch.distributed.is_backend_available": [
+2,
+16
+],
+"torch.distributed.is_xccl_available": [
+7,
+16
+],
+"torch.distributed.log": [
+6,
+16
+],
+"torch.distributed.record_comm": [
+13,
+16
+],
+"torch.distributed.recv_object_list": [
+5,
+16
+],
+"torch.distributed.reduce_multigpu": [
+0,
+2
+],
+"torch.distributed.reduce_scatter_multigpu": [
+0,
+2
+],
+"torch.distributed.reduce_scatter_single": [
+14,
+16
+],
+"torch.distributed.send_object_list": [
+5,
+16
+],
+"torch.distributed.set_timeout": [
+15,
+16
+],
+"torch.distributed.shrink_group": [
+11,
+16
+],
+"torch.distributed.split_group": [
+6,
+16
+],
+"torch.distributed.timedelta": [
+10,
+16
+],
+"torch.distributions.GeneralizedPareto": [
+9,
+16
+],
+"torch.distributions.InverseGamma": [
+3,
+16
+],
+"torch.distributions.PositiveDefiniteTransform": [
+1,
+16
+],
+"torch.dtype.abbr": [
+14,
+16
+],
+"torch.dtype.to_complex": [
+2,
+16
+],
+"torch.dtype.to_real": [
+2,
+16
+],
+"torch.empty_permuted": [
+2,
+16
+],
+"torch.export": [
+2,
+16
+],
+"torch.export.AdditionalInputs": [
+9,
+16
+],
+"torch.export.ArgumentKind": [
+2,
+2
+],
+"torch.export.ArgumentSpec": [
+2,
+2
+],
+"torch.export.Constraint.debug_name": [
+3,
+3
+],
+"torch.export.Constraint.serializable_spec": [
+2,
+3
+],
+"torch.export.Constraint.shared": [
+2,
+3
+],
+"torch.export.CustomDecompTable": [
+7,
+16
+],
+"torch.export.DEFAULT_PICKLE_PROTOCOL": [
+8,
+16
+],
+"torch.export.Dict": [
+2,
+7
+],
+"torch.export.Dim": [
+3,
+16
+],
+"torch.export.Dim.AUTO": [
+9,
+16
+],
+"torch.export.Dim.DYNAMIC": [
+9,
+16
+],
+"torch.export.Dim.STATIC": [
+9,
+16
+],
+"torch.export.Enum": [
+2,
+9
+],
+"torch.export.ExportGraphSignature.backward_signature": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.buffers": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.buffers_to_mutate": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.get_replace_hook": [
+4,
+16
+],
+"torch.export.ExportGraphSignature.input_tokens": [
+4,
+16
+],
+"torch.export.ExportGraphSignature.inputs_to_buffers": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.inputs_to_lifted_custom_objs": [
+4,
+16
+],
+"torch.export.ExportGraphSignature.inputs_to_lifted_tensor_constants": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.inputs_to_parameters": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.lifted_custom_objs": [
+4,
+16
+],
+"torch.export.ExportGraphSignature.lifted_tensor_constants": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.non_persistent_buffers": [
+4,
+16
+],
+"torch.export.ExportGraphSignature.output_tokens": [
+4,
+16
+],
+"torch.export.ExportGraphSignature.parameters": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.parameters_to_mutate": [
+10,
+16
+],
+"torch.export.ExportGraphSignature.replace_all_uses": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.user_inputs": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.user_inputs_to_mutate": [
+3,
+16
+],
+"torch.export.ExportGraphSignature.user_outputs": [
+3,
+16
+],
+"torch.export.ExportedProgram.buffers": [
+3,
+16
+],
+"torch.export.ExportedProgram.constants": [
+4,
+16
+],
+"torch.export.ExportedProgram.dialect": [
+3,
+16
+],
+"torch.export.ExportedProgram.equality_constraints": [
+2,
+3
+],
+"torch.export.ExportedProgram.named_buffers": [
+3,
+16
+],
+"torch.export.ExportedProgram.named_parameters": [
+3,
+16
+],
+"torch.export.ExportedProgram.parameters": [
+3,
+16
+],
+"torch.export.ExportedProgram.run_decompositions": [
+3,
+16
+],
+"torch.export.ExportedProgram.tensor_constants": [
+3,
+16
+],
+"torch.export.ExportedProgram.validate": [
+6,
+16
+],
+"torch.export.ExportedProgram.verifier": [
+3,
+16
+],
+"torch.export.ExportedProgram.verifiers": [
+6,
+16
+],
+"torch.export.FileLike": [
+8,
+16
+],
+"torch.export.FlatArgsAdapter": [
+4,
+16
+],
+"torch.export.FlatArgsAdapter.get_flat_arg_paths": [
+10,
+16
+],
+"torch.export.FlattenFunc": [
+3,
+9
+],
+"torch.export.FromDumpableContextFn": [
+3,
+9
+],
+"torch.export.Iterator": [
+3,
+9
+],
+"torch.export.List": [
+2,
+7
+],
+"torch.export.Mapping": [
+10,
+16
+],
+"torch.export.ModuleCallSignature.forward_arg_names": [
+7,
+16
+],
+"torch.export.ModuleCallSignature.replace_all_uses_with": [
+6,
+16
+],
+"torch.export.Optional": [
+2,
+10
+],
+"torch.export.PassManager": [
+2,
+9
+],
+"torch.export.ShapesCollection": [
+5,
+16
+],
+"torch.export.StrictMinMaxConstraint": [
+2,
+2
+],
+"torch.export.TYPE_CHECKING": [
+3,
+9
+],
+"torch.export.ToDumpableContextFn": [
+3,
+9
+],
+"torch.export.Tuple": [
+2,
+7
+],
+"torch.export.Type": [
+3,
+7
+],
+"torch.export.UnflattenFunc": [
+3,
+9
+],
+"torch.export.UnflattenedModule": [
+4,
+16
+],
+"torch.export.UnflattenedModule.finalize": [
+9,
+16
+],
+"torch.export.UnflattenedModule.print_readable": [
+6,
+16
+],
+"torch.export.UnflattenedModule.process_forward_inputs": [
+7,
+16
+],
+"torch.export.UnflattenedModule.type_name": [
+11,
+16
+],
+"torch.export.Union": [
+2,
+10
+],
+"torch.export.auto": [
+2,
+9
+],
+"torch.export.compatibility": [
+2,
+9
+],
+"torch.export.constrain_as_size": [
+2,
+2
+],
+"torch.export.constrain_as_value": [
+2,
+2
+],
+"torch.export.default_decompositions": [
+7,
+16
+],
+"torch.export.deprecated": [
+10,
+16
+],
+"torch.export.dims": [
+3,
+16
+],
+"torch.export.draft_export": [
+9,
+16
+],
+"torch.export.dynamic_dim": [
+2,
+5
+],
+"torch.export.export_for_inference": [
+7,
+8
+],
+"torch.export.export_for_training": [
+6,
+11
+],
+"torch.export.log": [
+10,
+16
+],
+"torch.export.register_dataclass": [
+3,
+16
+],
+"torch.export.unflatten": [
+4,
+16
+],
+"torch.float4_e2m1fn_x2": [
+9,
+16
+],
+"torch.float8_e4m3fn": [
+2,
+16
+],
+"torch.float8_e4m3fnuz": [
+3,
+16
+],
+"torch.float8_e5m2": [
+2,
+16
+],
+"torch.float8_e5m2fnuz": [
+3,
+16
+],
+"torch.float8_e8m0fnu": [
+8,
+16
+],
+"torch.foreach": [
+16,
+16
+],
+"torch.func": [
+1,
+16
+],
+"torch.func.debug_unwrap": [
+8,
+16
+],
+"torch.func.rearrange": [
+14,
+16
+],
+"torch.functional.List": [
+0,
+7
+],
+"torch.functional.Optional": [
+0,
+10
+],
+"torch.functional.Tuple": [
+0,
+7
+],
+"torch.functional.Union": [
+0,
+10
+],
+"torch.functional.align_tensors": [
+0,
+13
+],
+"torch.functional.unravel_index": [
+3,
+16
+],
+"torch.futures.Callable": [
+0,
+10
+],
+"torch.futures.List": [
+0,
+7
+],
+"torch.futures.Optional": [
+0,
+12
+],
+"torch.futures.TYPE_CHECKING": [
+11,
+16
+],
+"torch.futures.Type": [
+0,
+7
+],
+"torch.futures.Union": [
+0,
+12
+],
+"torch.fx.Graph.create_size_node": [
+14,
+16
+],
+"torch.fx.Graph.create_storage_offset_node": [
+14,
+16
+],
+"torch.fx.Graph.create_stride_node": [
+14,
+16
+],
+"torch.fx.Graph.find_nodes": [
+5,
+16
+],
+"torch.fx.Graph.materialize_symint": [
+14,
+16
+],
+"torch.fx.Graph.materialize_symints": [
+14,
+16
+],
+"torch.fx.Graph.output_node": [
+7,
+16
+],
+"torch.fx.Interpreter.boxed_run": [
+2,
+16
+],
+"torch.fx.Node.graph": [
+8,
+16
+],
+"torch.fx.Node.insert_arg": [
+3,
+16
+],
+"torch.fx.Node.meta": [
+8,
+16
+],
+"torch.fx.Node.name": [
+8,
+16
+],
+"torch.fx.Node.op": [
+8,
+16
+],
+"torch.fx.Node.target": [
+8,
+16
+],
+"torch.fx.Node.type": [
+8,
+16
+],
+"torch.fx.Node.users": [
+8,
+16
+],
+"torch.fx.Tracer.get_fresh_qualname": [
+5,
+16
+],
+"torch.fx.Transformer.boxed_run": [
+2,
+16
+],
+"torch.fx.has_side_effect": [
+2,
+16
+],
+"torch.get_autocast_dtype": [
+5,
+16
+],
+"torch.get_autocast_ipu_dtype": [
+2,
+16
+],
+"torch.get_autocast_xla_dtype": [
+2,
+16
+],
+"torch.get_default_device": [
+4,
+16
+],
+"torch.get_device_module": [
+5,
+16
+],
+"torch.has_cuda": [
+0,
+1
+],
+"torch.has_cudnn": [
+0,
+1
+],
+"torch.has_mkldnn": [
+0,
+1
+],
+"torch.has_mps": [
+0,
+1
+],
+"torch.hash_tensor": [
+10,
+16
+],
+"torch.hub.Dict": [
+0,
+7
+],
+"torch.hub.Optional": [
+0,
+10
+],
+"torch.hub.URLError": [
+1,
+16
+],
+"torch.hub.Union": [
+7,
+10
+],
+"torch.hub.deprecated": [
+5,
+16
+],
+"torch.hub.tqdm.set_description": [
+2,
+16
+],
+"torch.hub.tqdm.write": [
+2,
+16
+],
+"torch.int1": [
+7,
+16
+],
+"torch.int2": [
+7,
+16
+],
+"torch.int3": [
+7,
+16
+],
+"torch.int4": [
+7,
+16
+],
+"torch.int5": [
+7,
+16
+],
+"torch.int6": [
+7,
+16
+],
+"torch.int7": [
+7,
+16
+],
+"torch.is_autocast_ipu_enabled": [
+2,
+16
+],
+"torch.is_autocast_xla_enabled": [
+2,
+16
+],
+"torch.jagged": [
+3,
+16
+],
+"torch.library.Any": [
+3,
+16
+],
+"torch.library.Callable": [
+5,
+16
+],
+"torch.library.CustomOpDef": [
+5,
+16
+],
+"torch.library.CustomOpDef.register_autocast": [
+8,
+16
+],
+"torch.library.CustomOpDef.register_effect": [
+11,
+16
+],
+"torch.library.CustomOpDef.register_torch_dispatch": [
+6,
+16
+],
+"torch.library.CustomOpDef.register_vmap": [
+6,
+16
+],
+"torch.library.CustomOpDef.set_kernel_enabled": [
+6,
+16
+],
+"torch.library.Dict": [
+5,
+7
+],
+"torch.library.EffectType": [
+11,
+16
+],
+"torch.library.Library.fallback": [
+6,
+16
+],
+"torch.library.Library.register_symm_mem_args": [
+14,
+16
+],
+"torch.library.List": [
+3,
+7
+],
+"torch.library.Literal": [
+8,
+10
+],
+"torch.library.NAMELESS_SCHEMA": [
+3,
+16
+],
+"torch.library.OpOverload.has_kernel_for_any_dispatch_key": [
+2,
+16
+],
+"torch.library.OpOverload.has_kernel_for_dispatch_key": [
+2,
+16
+],
+"torch.library.OpOverload.py_functionalize_impl": [
+3,
+16
+],
+"torch.library.OpOverload.redispatch": [
+5,
+16
+],
+"torch.library.Optional": [
+3,
+10
+],
+"torch.library.ParamSpec": [
+8,
+16
+],
+"torch.library.Sequence": [
+5,
+16
+],
+"torch.library.Set": [
+0,
+7
+],
+"torch.library.TYPE_CHECKING": [
+8,
+16
+],
+"torch.library.Tuple": [
+5,
+7
+],
+"torch.library.TypeVar": [
+8,
+16
+],
+"torch.library.Union": [
+5,
+16
+],
+"torch.library.custom_op": [
+5,
+16
+],
+"torch.library.deprecated": [
+5,
+16
+],
+"torch.library.device_types_t": [
+5,
+16
+],
+"torch.library.fallthrough_kernel": [
+2,
+16
+],
+"torch.library.get_ctx": [
+3,
+16
+],
+"torch.library.get_kernel": [
+10,
+16
+],
+"torch.library.impl_abstract": [
+3,
+16
+],
+"torch.library.infer_schema": [
+6,
+16
+],
+"torch.library.opcheck": [
+5,
+16
+],
+"torch.library.overload": [
+8,
+16
+],
+"torch.library.register_autocast": [
+8,
+16
+],
+"torch.library.register_autograd": [
+5,
+16
+],
+"torch.library.register_fake": [
+5,
+16
+],
+"torch.library.register_kernel": [
+5,
+16
+],
+"torch.library.register_torch_dispatch": [
+6,
+16
+],
+"torch.library.register_vmap": [
+6,
+16
+],
+"torch.library.triton_op": [
+7,
+16
+],
+"torch.library.wrap_triton": [
+7,
+16
+],
+"torch.linalg.Tensor": [
+0,
+7
+],
+"torch.linalg.Tensor.dim_order": [
+2,
+7
+],
+"torch.linalg.Tensor.is_maia": [
+5,
+7
+],
+"torch.linalg.Tensor.is_mtia": [
+3,
+7
+],
+"torch.linalg.Tensor.is_xla": [
+2,
+7
+],
+"torch.linalg.Tensor.itemsize": [
+2,
+7
+],
+"torch.linalg.Tensor.module_load": [
+4,
+7
+],
+"torch.linalg.Tensor.mtia": [
+6,
+7
+],
+"torch.linalg.Tensor.nbytes": [
+2,
+7
+],
+"torch.linalg.Tensor.nonzero_static": [
+2,
+7
+],
+"torch.linalg.Tensor.register_post_accumulate_grad_hook": [
+2,
+7
+],
+"torch.linalg.Tensor.slice_inverse": [
+4,
+7
+],
+"torch.linalg.Tensor.untyped_storage": [
+1,
+7
+],
+"torch.linalg.matrix_sqrth": [
+15,
+16
+],
+"torch.linalg.polar": [
+15,
+16
+],
+"torch.miopen_ctc_loss": [
+12,
+16
+],
+"torch.mkldnn_rnn_layer": [
+1,
+16
+],
+"torch.mps": [
+1,
+16
+],
+"torch.mps.Event": [
+2,
+16
+],
+"torch.mps.Stream": [
+16,
+16
+],
+"torch.mps.Tensor.align_as": [
+1,
+13
+],
+"torch.mps.Tensor.align_to": [
+1,
+13
+],
+"torch.mps.Tensor.has_names": [
+1,
+13
+],
+"torch.mps.Tensor.is_ort": [
+1,
+4
+],
+"torch.mps.Tensor.names": [
+1,
+13
+],
+"torch.mps.Tensor.refine_names": [
+1,
+13
+],
+"torch.mps.Tensor.rename": [
+1,
+13
+],
+"torch.mps.Tensor.rename_": [
+1,
+13
+],
+"torch.mps.Union": [
+5,
+11
+],
+"torch.mps.compile_shader": [
+8,
+16
+],
+"torch.mps.current_stream": [
+16,
+16
+],
+"torch.mps.default_stream": [
+16,
+16
+],
+"torch.mps.device_count": [
+5,
+16
+],
+"torch.mps.is_available": [
+6,
+16
+],
+"torch.mps.load_metallib": [
+14,
+16
+],
+"torch.mps.recommended_max_memory": [
+6,
+16
+],
+"torch.mps.set_stream": [
+16,
+16
+],
+"torch.mps.stream": [
+16,
+16
+],
+"torch.mtia": [
+5,
+16
+],
+"torch.mtia.Dict": [
+5,
+7
+],
+"torch.mtia.List": [
+5,
+7
+],
+"torch.mtia.MTIAGraph": [
+11,
+16
+],
+"torch.mtia.Optional": [
+5,
+11
+],
+"torch.mtia.Stream.is_capturing": [
+13,
+16
+],
+"torch.mtia.Stream.native_handle": [
+12,
+16
+],
+"torch.mtia.Tensor.align_as": [
+5,
+13
+],
+"torch.mtia.Tensor.align_to": [
+5,
+13
+],
+"torch.mtia.Tensor.has_names": [
+5,
+13
+],
+"torch.mtia.Tensor.names": [
+5,
+13
+],
+"torch.mtia.Tensor.refine_names": [
+5,
+13
+],
+"torch.mtia.Tensor.rename": [
+5,
+13
+],
+"torch.mtia.Tensor.rename_": [
+5,
+13
+],
+"torch.mtia.Tuple": [
+5,
+7
+],
+"torch.mtia.Union": [
+5,
+11
+],
+"torch.mtia.attach_out_of_memory_observer": [
+9,
+16
+],
+"torch.mtia.classproperty": [
+5,
+11
+],
+"torch.mtia.default_generators": [
+11,
+16
+],
+"torch.mtia.empty_cache": [
+7,
+16
+],
+"torch.mtia.get_device_capability": [
+7,
+16
+],
+"torch.mtia.get_device_properties": [
+9,
+16
+],
+"torch.mtia.get_rng_state": [
+6,
+16
+],
+"torch.mtia.get_rng_state_all": [
+12,
+16
+],
+"torch.mtia.graph": [
+11,
+16
+],
+"torch.mtia.graph_pool_handle": [
+11,
+16
+],
+"torch.mtia.initial_seed": [
+12,
+16
+],
+"torch.mtia.is_bf16_supported": [
+10,
+16
+],
+"torch.mtia.is_current_stream_capturing": [
+16,
+16
+],
+"torch.mtia.is_fbcode": [
+12,
+16
+],
+"torch.mtia.is_prod": [
+12,
+16
+],
+"torch.mtia.manual_seed": [
+12,
+16
+],
+"torch.mtia.manual_seed_all": [
+12,
+16
+],
+"torch.mtia.max_memory_allocated": [
+7,
+16
+],
+"torch.mtia.memory_allocated": [
+10,
+16
+],
+"torch.mtia.memory_stats": [
+6,
+16
+],
+"torch.mtia.record_memory_history": [
+8,
+16
+],
+"torch.mtia.reset_peak_memory_stats": [
+8,
+16
+],
+"torch.mtia.seed": [
+12,
+16
+],
+"torch.mtia.seed_all": [
+12,
+16
+],
+"torch.mtia.set_device": [
+6,
+16
+],
+"torch.mtia.set_rng_state": [
+6,
+16
+],
+"torch.mtia.set_rng_state_all": [
+12,
+16
+],
+"torch.mtia.snapshot": [
+8,
+16
+],
+"torch.multiprocessing.ENV_VAR_PARALLEL_START": [
+6,
+16
+],
+"torch.name": [
+0,
+4
+],
+"torch.nativert": [
+11,
+16
+],
+"torch.nested.DType.abbr": [
+14,
+16
+],
+"torch.nested.DType.to_complex": [
+2,
+16
+],
+"torch.nested.DType.to_real": [
+2,
+16
+],
+"torch.nested.List": [
+0,
+7
+],
+"torch.nested.Sequence": [
+4,
+4
+],
+"torch.nested.SymInt": [
+3,
+16
+],
+"torch.nested.SymInt.as_integer_ratio": [
+6,
+16
+],
+"torch.nested.SymInt.bit_length": [
+6,
+16
+],
+"torch.nested.SymInt.conjugate": [
+6,
+16
+],
+"torch.nested.SymInt.constant": [
+15,
+16
+],
+"torch.nested.SymInt.has_hint": [
+15,
+16
+],
+"torch.nested.SymInt.hint": [
+15,
+16
+],
+"torch.nested.Tuple": [
+5,
+7
+],
+"torch.nested.Union": [
+3,
+16
+],
+"torch.nested.masked_select": [
+6,
+16
+],
+"torch.nested.narrow": [
+3,
+16
+],
+"torch.nested.nested_tensor_from_jagged": [
+5,
+16
+],
+"torch.newaxis": [
+5,
+16
+],
+"torch.nn.Buffer": [
+6,
+16
+],
+"torch.nn.Buffer.align_as": [
+6,
+13
+],
+"torch.nn.Buffer.align_to": [
+6,
+13
+],
+"torch.nn.Buffer.has_names": [
+6,
+13
+],
+"torch.nn.Buffer.names": [
+6,
+13
+],
+"torch.nn.Buffer.refine_names": [
+6,
+13
+],
+"torch.nn.Buffer.rename": [
+6,
+13
+],
+"torch.nn.Buffer.rename_": [
+6,
+13
+],
+"torch.nn.CircularPad1d": [
+2,
+16
+],
+"torch.nn.CircularPad2d": [
+2,
+16
+],
+"torch.nn.CircularPad3d": [
+2,
+16
+],
+"torch.nn.LPPool3d": [
+4,
+16
+],
+"torch.nn.LinearCrossEntropyLoss": [
+14,
+16
+],
+"torch.nn.LinearCrossEntropyOptions": [
+14,
+16
+],
+"torch.nn.MultiheadAttention.merge_masks": [
+1,
+16
+],
+"torch.nn.PReLU.reset_parameters": [
+2,
+16
+],
+"torch.nn.RMSNorm": [
+5,
+16
+],
+"torch.nn.Unflatten.NamedShape": [
+0,
+13
+],
+"torch.nn.ZeroPad1d": [
+2,
+16
+],
+"torch.nn.ZeroPad3d": [
+2,
+16
+],
+"torch.nonzero_static": [
+2,
+16
+],
+"torch.numa": [
+10,
+16
+],
+"torch.obj": [
+0,
+4
+],
+"torch.onnx.Any": [
+6,
+16
+],
+"torch.onnx.Callable": [
+6,
+10
+],
+"torch.onnx.CheckerError": [
+0,
+5
+],
+"torch.onnx.Collection": [
+6,
+7
+],
+"torch.onnx.DiagnosticOptions": [
+2,
+8
+],
+"torch.onnx.ExportOptions": [
+2,
+9
+],
+"torch.onnx.ExportOptions.dynamic_shapes": [
+2,
+8
+],
+"torch.onnx.ExportOptions.fake_context": [
+2,
+8
+],
+"torch.onnx.ExportOptions.onnx_registry": [
+2,
+8
+],
+"torch.onnx.ExportOptions.op_level_debug": [
+2,
+5
+],
+"torch.onnx.ExportOutput": [
+2,
+2
+],
+"torch.onnx.ExportOutputSerializer": [
+2,
+2
+],
+"torch.onnx.ExportTypes": [
+0,
+6
+],
+"torch.onnx.ExportableModule": [
+12,
+16
+],
+"torch.onnx.InputObserver": [
+12,
+16
+],
+"torch.onnx.InvalidExportOptionsError": [
+3,
+5
+],
+"torch.onnx.JitScalarType.FLOAT8E4M3FN": [
+2,
+16
+],
+"torch.onnx.JitScalarType.FLOAT8E4M3FNUZ": [
+4,
+16
+],
+"torch.onnx.JitScalarType.FLOAT8E5M2": [
+2,
+16
+],
+"torch.onnx.JitScalarType.FLOAT8E5M2FNUZ": [
+4,
+16
+],
+"torch.onnx.JitScalarType.is_integer": [
+3,
+16
+],
+"torch.onnx.Mapping": [
+6,
+7
+],
+"torch.onnx.ONNXProgram": [
+3,
+16
+],
+"torch.onnx.ONNXProgram.adapt_torch_inputs_to_onnx": [
+3,
+6
+],
+"torch.onnx.ONNXProgram.adapt_torch_outputs_to_onnx": [
+3,
+6
+],
+"torch.onnx.ONNXProgram.apply_weights": [
+6,
+16
+],
+"torch.onnx.ONNXProgram.call_reference": [
+10,
+16
+],
+"torch.onnx.ONNXProgram.compute_values": [
+8,
+16
+],
+"torch.onnx.ONNXProgram.diagnostic_context": [
+3,
+6
+],
+"torch.onnx.ONNXProgram.fake_context": [
+3,
+6
+],
+"torch.onnx.ONNXProgram.initialize_inference_session": [
+7,
+16
+],
+"torch.onnx.ONNXProgram.model_signature": [
+3,
+5
+],
+"torch.onnx.ONNXProgram.optimize": [
+7,
+16
+],
+"torch.onnx.ONNXProgram.release": [
+7,
+16
+],
+"torch.onnx.ONNXProgram.rename_axes": [
+12,
+16
+],
+"torch.onnx.ONNXProgram.save_diagnostics": [
+3,
+6
+],
+"torch.onnx.ONNXProgramSerializer": [
+3,
+5
+],
+"torch.onnx.ONNXRuntimeOptions": [
+3,
+8
+],
+"torch.onnx.OnnxExporterError": [
+2,
+16
+],
+"torch.onnx.OnnxRegistry": [
+2,
+8
+],
+"torch.onnx.Sequence": [
+6,
+7
+],
+"torch.onnx.SymbolicContext": [
+0,
+5
+],
+"torch.onnx.TYPE_CHECKING": [
+6,
+16
+],
+"torch.onnx.TensorProtoDataType.FLOAT8E4M3FN": [
+2,
+16
+],
+"torch.onnx.TensorProtoDataType.FLOAT8E4M3FNUZ": [
+4,
+16
+],
+"torch.onnx.TensorProtoDataType.FLOAT8E5M2": [
+2,
+16
+],
+"torch.onnx.TensorProtoDataType.FLOAT8E5M2FNUZ": [
+4,
+16
+],
+"torch.onnx.annotations": [
+6,
+16
+],
+"torch.onnx.deprecated": [
+8,
+9
+],
+"torch.onnx.disable_log": [
+0,
+6
+],
+"torch.onnx.dynamo_export": [
+2,
+9
+],
+"torch.onnx.enable_fake_mode": [
+2,
+9
+],
+"torch.onnx.enable_log": [
+0,
+6
+],
+"torch.onnx.export_to_pretty_string": [
+0,
+6
+],
+"torch.onnx.is_onnx_log_enabled": [
+0,
+6
+],
+"torch.onnx.is_onnxrt_backend_supported": [
+2,
+9
+],
+"torch.onnx.log": [
+0,
+6
+],
+"torch.onnx.set_log_stream": [
+0,
+6
+],
+"torch.optim.ASGD.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.ASGD.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.ASGD.profile_hook_step": [
+1,
+16
+],
+"torch.optim.ASGD.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.ASGD.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.ASGD.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.ASGD.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.ASGD.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.ASGD.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.Adadelta.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.Adadelta.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.Adadelta.profile_hook_step": [
+1,
+16
+],
+"torch.optim.Adadelta.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adadelta.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adadelta.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adadelta.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adadelta.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.Adadelta.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.Adafactor": [
+6,
+16
+],
+"torch.optim.Adagrad.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.Adagrad.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.Adagrad.profile_hook_step": [
+1,
+16
+],
+"torch.optim.Adagrad.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adagrad.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adagrad.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adagrad.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adagrad.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.Adagrad.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.Adam.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.Adam.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.Adam.profile_hook_step": [
+1,
+16
+],
+"torch.optim.Adam.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adam.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adam.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adam.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adam.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.Adam.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.AdamW.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.AdamW.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.AdamW.profile_hook_step": [
+1,
+16
+],
+"torch.optim.AdamW.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.AdamW.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.AdamW.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.AdamW.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.AdamW.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.AdamW.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.Adamax.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.Adamax.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.Adamax.profile_hook_step": [
+1,
+16
+],
+"torch.optim.Adamax.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adamax.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adamax.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Adamax.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Adamax.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.Adamax.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.LBFGS.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.LBFGS.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.LBFGS.profile_hook_step": [
+1,
+16
+],
+"torch.optim.LBFGS.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.LBFGS.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.LBFGS.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.LBFGS.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.LBFGS.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.LBFGS.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.Muon": [
+10,
+16
+],
+"torch.optim.NAdam.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.NAdam.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.NAdam.profile_hook_step": [
+1,
+16
+],
+"torch.optim.NAdam.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.NAdam.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.NAdam.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.NAdam.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.NAdam.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.NAdam.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.Optimizer.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.Optimizer.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.Optimizer.profile_hook_step": [
+1,
+16
+],
+"torch.optim.Optimizer.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Optimizer.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Optimizer.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Optimizer.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Optimizer.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.Optimizer.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.RAdam.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.RAdam.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.RAdam.profile_hook_step": [
+1,
+16
+],
+"torch.optim.RAdam.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.RAdam.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.RAdam.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.RAdam.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.RAdam.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.RAdam.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.RMSprop.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.RMSprop.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.RMSprop.profile_hook_step": [
+1,
+16
+],
+"torch.optim.RMSprop.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.RMSprop.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.RMSprop.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.RMSprop.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.RMSprop.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.RMSprop.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.Rprop.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.Rprop.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.Rprop.profile_hook_step": [
+1,
+16
+],
+"torch.optim.Rprop.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Rprop.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Rprop.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.Rprop.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.Rprop.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.Rprop.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.SGD.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.SGD.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.SGD.profile_hook_step": [
+1,
+16
+],
+"torch.optim.SGD.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.SGD.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.SGD.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.SGD.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.SGD.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.SGD.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.SparseAdam.OptimizerPostHook": [
+2,
+16
+],
+"torch.optim.SparseAdam.OptimizerPreHook": [
+2,
+16
+],
+"torch.optim.SparseAdam.profile_hook_step": [
+1,
+16
+],
+"torch.optim.SparseAdam.register_load_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.SparseAdam.register_load_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.SparseAdam.register_state_dict_post_hook": [
+2,
+16
+],
+"torch.optim.SparseAdam.register_state_dict_pre_hook": [
+2,
+16
+],
+"torch.optim.SparseAdam.register_step_post_hook": [
+1,
+16
+],
+"torch.optim.SparseAdam.register_step_pre_hook": [
+1,
+16
+],
+"torch.optim.swap_in_optimizer_params_and_state": [
+14,
+16
+],
+"torch.overrides.Dict": [
+0,
+7
+],
+"torch.overrides.Iterator": [
+0,
+0
+],
+"torch.overrides.List": [
+0,
+7
+],
+"torch.overrides.Optional": [
+7,
+10
+],
+"torch.overrides.ParamSpec": [
+9,
+16
+],
+"torch.overrides.Set": [
+0,
+7
+],
+"torch.overrides.Tuple": [
+0,
+7
+],
+"torch.overrides.Type": [
+0,
+7
+],
+"torch.overrides.TypeVar": [
+9,
+16
+],
+"torch.overrides.cast": [
+13,
+16
+],
+"torch.overrides.get_buffer": [
+0,
+1
+],
+"torch.overrides.redispatch_function": [
+14,
+16
+],
+"torch.overrides.wraps": [
+3,
+16
+],
+"torch.profiler.Any": [
+10,
+16
+],
+"torch.profiler.CuspyConfig": [
+16,
+16
+],
+"torch.profiler.DeviceType.MAIA": [
+5,
+16
+],
+"torch.profiler.DeviceType.MTIA": [
+3,
+16
+],
+"torch.profiler.DeviceType.ORT": [
+0,
+4
+],
+"torch.profiler.DeviceType.PrivateUse1": [
+2,
+16
+],
+"torch.profiler.ExecutionGraphObserver": [
+0,
+1
+],
+"torch.profiler.ExecutionGraphObserver.is_registered": [
+1,
+1
+],
+"torch.profiler.ExecutionTraceObserver": [
+2,
+16
+],
+"torch.profiler.ExecutionTraceObserver.build_execution_trace_obs_from_env": [
+8,
+16
+],
+"torch.profiler.ExecutionTraceObserver.cleanup": [
+4,
+16
+],
+"torch.profiler.ExecutionTraceObserver.get_resources_dir": [
+8,
+16
+],
+"torch.profiler.ExecutionTraceObserver.get_resources_dir_for_et_path": [
+8,
+16
+],
+"torch.profiler.ExecutionTraceObserver.set_extra_resource_collection": [
+8,
+16
+],
+"torch.profiler.KinetoStepTracker": [
+1,
+16
+],
+"torch.profiler.Optimizer": [
+10,
+16
+],
+"torch.profiler.PerformanceMetricsConfig": [
+16,
+16
+],
+"torch.profiler.ProfilerAction.DEVICE_STOPPED": [
+14,
+16
+],
+"torch.profiler.ProfilerActivity.HPU": [
+8,
+16
+],
+"torch.profiler.ProfilerActivity.MTIA": [
+2,
+16
+],
+"torch.profiler.ProfilerActivity.PrivateUse1": [
+5,
+16
+],
+"torch.profiler.ProfilerActivity.XPU": [
+2,
+16
+],
+"torch.profiler.ProfilerActivityConfig": [
+16,
+16
+],
+"torch.profiler.TypeVarTuple": [
+10,
+16
+],
+"torch.profiler.Unpack": [
+10,
+16
+],
+"torch.profiler.is_fbcode": [
+8,
+16
+],
+"torch.profiler.profile.export_memory_timeline": [
+2,
+16
+],
+"torch.profiler.profile.get_trace_id": [
+7,
+16
+],
+"torch.profiler.profile.preset_metadata_json": [
+4,
+16
+],
+"torch.profiler.profile.set_custom_trace_id_callback": [
+7,
+16
+],
+"torch.profiler.profile.take_pending_cupti_export": [
+15,
+15
+],
+"torch.profiler.profile.take_pending_cuspy_export": [
+16,
+16
+],
+"torch.profiler.profile.toggle_collection_dynamic": [
+6,
+16
+],
+"torch.profiler.profile.wait_for_exports": [
+15,
+16
+],
+"torch.profiler.register_optimizer_step_post_hook": [
+1,
+16
+],
+"torch.profiler_allow_cudagraph_cupti_lazy_reinit_cuda12": [
+9,
+16
+],
+"torch.py_float": [
+1,
+5
+],
+"torch.py_int": [
+1,
+5
+],
+"torch.quantization.DEFAULT_OP_LIST_TO_FUSER_METHOD": [
+0,
+0
+],
+"torch.quantization.HistogramObserver.reset_histogram": [
+5,
+16
+],
+"torch.quantization.QuantType.is_integer": [
+3,
+16
+],
+"torch.quantization.add_module_to_qconfig_obs_ctr": [
+0,
+0
+],
+"torch.quantization.add_observer_": [
+0,
+0
+],
+"torch.quantization.assert_valid_qconfig": [
+0,
+0
+],
+"torch.quantization.get_observer_dict": [
+0,
+0
+],
+"torch.quantization.get_unique_devices_": [
+0,
+0
+],
+"torch.quantization.is_activation_post_process": [
+0,
+0
+],
+"torch.quantization.quant_type_to_str": [
+0,
+0
+],
+"torch.quantization.register_activation_post_process_hook": [
+0,
+0
+],
+"torch.quantized_max_pool3d": [
+2,
+16
+],
+"torch.quasirandom.Optional": [
+0,
+10
+],
+"torch.random.TYPE_CHECKING": [
+13,
+16
+],
+"torch.random.thread_safe_generator": [
+13,
+16
+],
+"torch.read_vitals": [
+0,
+12
+],
+"torch.return_types.SequenceKey": [
+4,
+16
+],
+"torch.return_types.SequenceKey.idx": [
+12,
+16
+],
+"torch.return_types.all_return_types": [
+4,
+16
+],
+"torch.return_types.linalg_polar": [
+15,
+16
+],
+"torch.return_types.linalg_polar_out": [
+15,
+16
+],
+"torch.return_types.qr": [
+0,
+14
+],
+"torch.return_types.qr_out": [
+0,
+14
+],
+"torch.return_types.register_pytree_node": [
+4,
+16
+],
+"torch.return_types.symeig": [
+0,
+0
+],
+"torch.return_types.symeig_out": [
+0,
+0
+],
+"torch.rms_norm": [
+5,
+16
+],
+"torch.serialization.BinaryIO": [
+0,
+7
+],
+"torch.serialization.Dict": [
+0,
+7
+],
+"torch.serialization.Enum": [
+2,
+16
+],
+"torch.serialization.FILE_LIKE": [
+0,
+7
+],
+"torch.serialization.FileLike": [
+8,
+16
+],
+"torch.serialization.Generic": [
+8,
+16
+],
+"torch.serialization.IS_WINDOWS": [
+5,
+16
+],
+"torch.serialization.List": [
+4,
+7
+],
+"torch.serialization.LoadEndianness": [
+2,
+16
+],
+"torch.serialization.MAP_PRIVATE": [
+5,
+16
+],
+"torch.serialization.MAP_SHARED": [
+5,
+16
+],
+"torch.serialization.Optional": [
+0,
+10
+],
+"torch.serialization.STORAGE": [
+2,
+16
+],
+"torch.serialization.StorageType.dtype": [
+3,
+16
+],
+"torch.serialization.T": [
+8,
+16
+],
+"torch.serialization.Tuple": [
+0,
+7
+],
+"torch.serialization.Type": [
+0,
+7
+],
+"torch.serialization.TypeGuard": [
+4,
+6
+],
+"torch.serialization.TypeIs": [
+7,
+16
+],
+"torch.serialization.TypeVar": [
+8,
+16
+],
+"torch.serialization.UNSAFE_MESSAGE": [
+7,
+16
+],
+"torch.serialization.Union": [
+0,
+10
+],
+"torch.serialization.add_safe_globals": [
+5,
+16
+],
+"torch.serialization.clear_safe_globals": [
+5,
+16
+],
+"torch.serialization.get_crc32_options": [
+7,
+16
+],
+"torch.serialization.get_default_load_endianness": [
+2,
+16
+],
+"torch.serialization.get_default_mmap_options": [
+5,
+16
+],
+"torch.serialization.get_safe_globals": [
+5,
+16
+],
+"torch.serialization.get_unsafe_globals_in_checkpoint": [
+7,
+16
+],
+"torch.serialization.safe_globals": [
+6,
+16
+],
+"torch.serialization.set_crc32_options": [
+7,
+16
+],
+"torch.serialization.set_default_load_endianness": [
+2,
+16
+],
+"torch.serialization.set_default_mmap_options": [
+5,
+16
+],
+"torch.serialization.skip_data": [
+6,
+16
+],
+"torch.serialization.validate_hpu_device": [
+2,
+16
+],
+"torch.set_autocast_dtype": [
+5,
+16
+],
+"torch.set_autocast_ipu_dtype": [
+2,
+16
+],
+"torch.set_autocast_ipu_enabled": [
+2,
+16
+],
+"torch.set_autocast_xla_dtype": [
+2,
+16
+],
+"torch.set_autocast_xla_enabled": [
+2,
+16
+],
+"torch.set_default_device": [
+1,
+16
+],
+"torch.set_vital": [
+0,
+12
+],
+"torch.signal": [
+1,
+16
+],
+"torch.slice_inverse": [
+4,
+16
+],
+"torch.sparse.Any": [
+2,
+16
+],
+"torch.sparse.List": [
+0,
+7
+],
+"torch.sparse.Optional": [
+0,
+12
+],
+"torch.sparse.SparseSemiStructuredTensor": [
+2,
+16
+],
+"torch.sparse.SparseSemiStructuredTensor.align_as": [
+2,
+13
+],
+"torch.sparse.SparseSemiStructuredTensor.align_to": [
+2,
+13
+],
+"torch.sparse.SparseSemiStructuredTensor.compressed_swizzled_bitmask": [
+5,
+16
+],
+"torch.sparse.SparseSemiStructuredTensor.from_dense": [
+4,
+16
+],
+"torch.sparse.SparseSemiStructuredTensor.has_names": [
+2,
+13
+],
+"torch.sparse.SparseSemiStructuredTensor.is_ort": [
+2,
+4
+],
+"torch.sparse.SparseSemiStructuredTensor.meta": [
+4,
+16
+],
+"torch.sparse.SparseSemiStructuredTensor.meta_t": [
+4,
+16
+],
+"torch.sparse.SparseSemiStructuredTensor.names": [
+2,
+13
+],
+"torch.sparse.SparseSemiStructuredTensor.packed": [
+4,
+16
+],
+"torch.sparse.SparseSemiStructuredTensor.packed_t": [
+4,
+16
+],
+"torch.sparse.SparseSemiStructuredTensor.refine_names": [
+2,
+13
+],
+"torch.sparse.SparseSemiStructuredTensor.rename": [
+2,
+13
+],
+"torch.sparse.SparseSemiStructuredTensor.rename_": [
+2,
+13
+],
+"torch.sparse.SparseSemiStructuredTensor.threads_masks": [
+4,
+4
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT": [
+4,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.BACKEND": [
+5,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.align_as": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.align_to": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.compressed_swizzled_bitmask": [
+5,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.has_names": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.is_ort": [
+4,
+4
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.names": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.prune_dense_static_sort": [
+5,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.refine_names": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.rename": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.rename_": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUSPARSELT.threads_masks": [
+4,
+4
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS": [
+4,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.BACKEND": [
+5,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.align_as": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.align_to": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.compressed_swizzled_bitmask": [
+5,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.has_names": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.is_ort": [
+4,
+4
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.names": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.prune_dense_static_sort": [
+5,
+16
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.refine_names": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.rename": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.rename_": [
+4,
+13
+],
+"torch.sparse.SparseSemiStructuredTensorCUTLASS.threads_masks": [
+4,
+4
+],
+"torch.sparse.Tuple": [
+0,
+7
+],
+"torch.sparse.Union": [
+0,
+12
+],
+"torch.sparse.as_sparse_gradcheck": [
+2,
+16
+],
+"torch.sparse.check_sparse_tensor_invariants": [
+1,
+16
+],
+"torch.sparse.spsolve": [
+6,
+16
+],
+"torch.sparse.to_sparse_semi_structured": [
+2,
+16
+],
+"torch.storage.HAS_NUMPY": [
+6,
+16
+],
+"torch.storage.Self": [
+6,
+16
+],
+"torch.storage.TYPE_CHECKING": [
+7,
+16
+],
+"torch.storage.Type": [
+0,
+7
+],
+"torch.storage.Union": [
+0,
+10
+],
+"torch.storage.UntypedStorage.byteswap": [
+2,
+16
+],
+"torch.storage.annotations": [
+6,
+16
+],
+"torch.storage.lru_cache": [
+0,
+5
+],
+"torch.sym_constrain_range": [
+2,
+16
+],
+"torch.sym_constrain_range_for_size": [
+2,
+16
+],
+"torch.sym_float": [
+1,
+16
+],
+"torch.sym_fresh_size": [
+7,
+16
+],
+"torch.sym_int": [
+1,
+16
+],
+"torch.sym_ite": [
+3,
+16
+],
+"torch.sym_max": [
+1,
+16
+],
+"torch.sym_min": [
+1,
+16
+],
+"torch.sym_not": [
+1,
+16
+],
+"torch.sym_sqrt": [
+3,
+16
+],
+"torch.sym_sum": [
+7,
+16
+],
+"torch.thread_safe_generator": [
+13,
+16
+],
+"torch.torch_version.InvalidVersion.add_note": [
+3,
+16
+],
+"torch.torch_version.InvalidVersion.args": [
+3,
+16
+],
+"torch.torch_version.InvalidVersion.with_traceback": [
+3,
+16
+],
+"torch.torch_version.Version.base_version": [
+3,
+16
+],
+"torch.torch_version.Version.dev": [
+3,
+16
+],
+"torch.torch_version.Version.epoch": [
+3,
+16
+],
+"torch.torch_version.Version.is_devrelease": [
+3,
+16
+],
+"torch.torch_version.Version.is_postrelease": [
+3,
+16
+],
+"torch.torch_version.Version.is_prerelease": [
+3,
+16
+],
+"torch.torch_version.Version.local": [
+3,
+16
+],
+"torch.torch_version.Version.major": [
+3,
+16
+],
+"torch.torch_version.Version.micro": [
+3,
+16
+],
+"torch.torch_version.Version.minor": [
+3,
+16
+],
+"torch.torch_version.Version.post": [
+3,
+16
+],
+"torch.torch_version.Version.pre": [
+3,
+16
+],
+"torch.torch_version.Version.public": [
+3,
+16
+],
+"torch.torch_version.Version.release": [
+3,
+16
+],
+"torch.types.BoolLikeType": [
+6,
+16
+],
+"torch.types.Dict": [
+6,
+7
+],
+"torch.types.DispatchKey": [
+6,
+16
+],
+"torch.types.DispatchKey.AutogradMAIA": [
+9,
+16
+],
+"torch.types.DispatchKey.MAIA": [
+9,
+16
+],
+"torch.types.DispatchKey.NestedTensorMAIA": [
+9,
+16
+],
+"torch.types.DispatchKey.QuantizedMAIA": [
+9,
+16
+],
+"torch.types.DispatchKey.SparseCsrMAIA": [
+9,
+16
+],
+"torch.types.DispatchKey.SparseMAIA": [
+9,
+16
+],
+"torch.types.FileLike": [
+8,
+16
+],
+"torch.types.FloatLikeType": [
+6,
+16
+],
+"torch.types.IO": [
+8,
+16
+],
+"torch.types.IntLikeType": [
+6,
+16
+],
+"torch.types.List": [
+0,
+7
+],
+"torch.types.Optional": [
+12,
+12
+],
+"torch.types.PySymType": [
+6,
+16
+],
+"torch.types.Self": [
+8,
+16
+],
+"torch.types.Size": [
+6,
+16
+],
+"torch.types.SymBool": [
+6,
+16
+],
+"torch.types.SymBool.constant": [
+15,
+16
+],
+"torch.types.SymBool.hint": [
+15,
+16
+],
+"torch.types.SymFloat": [
+6,
+16
+],
+"torch.types.SymFloat.conjugate": [
+7,
+16
+],
+"torch.types.SymFloat.constant": [
+15,
+16
+],
+"torch.types.SymFloat.has_hint": [
+15,
+16
+],
+"torch.types.SymFloat.hex": [
+7,
+16
+],
+"torch.types.SymFloat.hint": [
+15,
+16
+],
+"torch.types.SymInt.as_integer_ratio": [
+6,
+16
+],
+"torch.types.SymInt.bit_length": [
+6,
+16
+],
+"torch.types.SymInt.conjugate": [
+6,
+16
+],
+"torch.types.SymInt.constant": [
+15,
+16
+],
+"torch.types.SymInt.has_hint": [
+15,
+16
+],
+"torch.types.SymInt.hint": [
+15,
+16
+],
+"torch.types.TYPE_CHECKING": [
+6,
+16
+],
+"torch.types.Tensor": [
+6,
+16
+],
+"torch.types.Tensor.align_as": [
+6,
+13
+],
+"torch.types.Tensor.align_to": [
+6,
+13
+],
+"torch.types.Tensor.has_names": [
+6,
+13
+],
+"torch.types.Tensor.names": [
+6,
+13
+],
+"torch.types.Tensor.refine_names": [
+6,
+13
+],
+"torch.types.Tensor.rename": [
+6,
+13
+],
+"torch.types.Tensor.rename_": [
+6,
+13
+],
+"torch.types.Tuple": [
+0,
+7
+],
+"torch.types.TypeAlias": [
+6,
+16
+],
+"torch.types.py_sym_types": [
+6,
+16
+],
+"torch.uint1": [
+4,
+16
+],
+"torch.uint16": [
+4,
+16
+],
+"torch.uint2": [
+4,
+16
+],
+"torch.uint3": [
+4,
+16
+],
+"torch.uint32": [
+4,
+16
+],
+"torch.uint4": [
+4,
+16
+],
+"torch.uint5": [
+4,
+16
+],
+"torch.uint6": [
+4,
+16
+],
+"torch.uint64": [
+4,
+16
+],
+"torch.uint7": [
+4,
+16
+],
+"torch.unravel_index": [
+3,
+16
+],
+"torch.utils.disable_minidumps": [
+0,
+1
+],
+"torch.utils.enable_minidumps": [
+0,
+1
+],
+"torch.utils.enable_minidumps_on_exceptions": [
+0,
+1
+],
+"torch.utils.generate_methods_for_privateuse1_backend": [
+2,
+16
+],
+"torch.utils.rename_privateuse1_backend": [
+1,
+16
+],
+"torch.utils.swap_tensors": [
+4,
+16
+],
+"torch.vitals_enabled": [
+0,
+12
+],
+"torch.vmap": [
+1,
+16
+],
+"torch.while_loop": [
+6,
+16
+],
+"torch.xpu": [
+4,
+16
+],
+"torch.xpu.Callable": [
+4,
+12
+],
+"torch.xpu.Device": [
+12,
+12
+],
+"torch.xpu.Dict": [
+4,
+7
+],
+"torch.xpu.Event.from_ipc_handle": [
+16,
+16
+],
+"torch.xpu.Event.ipc_handle": [
+16,
+16
+],
+"torch.xpu.List": [
+4,
+7
+],
+"torch.xpu.MemPool": [
+12,
+16
+],
+"torch.xpu.MemPool.allocator": [
+12,
+15
+],
+"torch.xpu.NewType": [
+12,
+16
+],
+"torch.xpu.Optional": [
+4,
+12
+],
+"torch.xpu.TYPE_CHECKING": [
+13,
+16
+],
+"torch.xpu.Tuple": [
+4,
+7
+],
+"torch.xpu.Union": [
+4,
+11
+],
+"torch.xpu.XPUGraph": [
+12,
+16
+],
+"torch.xpu.XPUPluggableAllocator": [
+11,
+16
+],
+"torch.xpu.annotations": [
+13,
+16
+],
+"torch.xpu.byref": [
+14,
+16
+],
+"torch.xpu.c_double": [
+14,
+16
+],
+"torch.xpu.c_uint32": [
+14,
+16
+],
+"torch.xpu.c_void_p": [
+14,
+16
+],
+"torch.xpu.can_device_access_peer": [
+11,
+16
+],
+"torch.xpu.cast": [
+14,
+16
+],
+"torch.xpu.change_current_allocator": [
+11,
+16
+],
+"torch.xpu.clock_rate": [
+14,
+16
+],
+"torch.xpu.device_memory_used": [
+14,
+16
+],
+"torch.xpu.get_arch_list": [
+7,
+16
+],
+"torch.xpu.get_gencode_flags": [
+7,
+16
+],
+"torch.xpu.get_per_process_memory_fraction": [
+11,
+16
+],
+"torch.xpu.get_stream_from_external": [
+8,
+16
+],
+"torch.xpu.graph": [
+12,
+16
+],
+"torch.xpu.graph_pool_handle": [
+12,
+16
+],
+"torch.xpu.is_current_stream_capturing": [
+12,
+16
+],
+"torch.xpu.is_tf32_supported": [
+11,
+16
+],
+"torch.xpu.list_gpu_processes": [
+15,
+16
+],
+"torch.xpu.make_graphed_callables": [
+12,
+16
+],
+"torch.xpu.max_memory_allocated": [
+6,
+16
+],
+"torch.xpu.max_memory_reserved": [
+6,
+16
+],
+"torch.xpu.mem_get_info": [
+7,
+16
+],
+"torch.xpu.memory_allocated": [
+6,
+16
+],
+"torch.xpu.memory_reserved": [
+6,
+16
+],
+"torch.xpu.memory_snapshot": [
+12,
+16
+],
+"torch.xpu.memory_stats": [
+6,
+16
+],
+"torch.xpu.memory_stats_as_nested_dict": [
+6,
+16
+],
+"torch.xpu.memory_usage": [
+14,
+16
+],
+"torch.xpu.pointer": [
+14,
+16
+],
+"torch.xpu.power_draw": [
+14,
+16
+],
+"torch.xpu.reset_accumulated_memory_stats": [
+6,
+16
+],
+"torch.xpu.reset_peak_memory_stats": [
+6,
+16
+],
+"torch.xpu.set_per_process_memory_fraction": [
+11,
+16
+],
+"torch.xpu.temperature": [
+14,
+16
+],
+"torch.xpu.use_mem_pool": [
+12,
+16
+],
+"torch.xpu.utilization": [
+14,
+16
+]
+},
+"target": "torch",
+"unsampled": [],
+"versions": [
+"1.13",
+"2.0",
+"2.1",
+"2.2",
+"2.3",
+"2.4",
+"2.5",
+"2.6",
+"2.7",
+"2.8",
+"2.9",
+"2.10",
+"2.11",
+"2.12",
+"2.13",
+"2.14",
+"2.15"
+]
+}

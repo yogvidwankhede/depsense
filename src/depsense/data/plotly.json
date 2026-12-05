@@ -1,0 +1,5345 @@
+{
+"attrs": {
+"add_area": [
+0,
+14
+],
+"add_heatmapgl": [
+0,
+39
+],
+"add_pointcloud": [
+0,
+39
+],
+"add_scattermapbox": [
+0,
+49
+],
+"angularaxis": [
+0,
+14
+],
+"class_map": [
+0,
+6
+],
+"columnordersrc": [
+0,
+49
+],
+"columnwidthsrc": [
+0,
+49
+],
+"countssrc": [
+0,
+49
+],
+"create_2D_density": [
+0,
+49
+],
+"create_annotated_heatmap": [
+0,
+49
+],
+"create_candlestick": [
+0,
+49
+],
+"create_distplot": [
+0,
+49
+],
+"create_facet_grid": [
+0,
+49
+],
+"create_gantt": [
+0,
+49
+],
+"create_ohlc": [
+0,
+49
+],
+"create_scatterplotmatrix": [
+0,
+49
+],
+"create_violin": [
+0,
+49
+],
+"customdatasrc": [
+0,
+49
+],
+"facecolorsrc": [
+0,
+49
+],
+"for_each_mapbox": [
+0,
+49
+],
+"hiddenlabelssrc": [
+0,
+49
+],
+"hidesources": [
+0,
+49
+],
+"hoverinfosrc": [
+0,
+49
+],
+"hovertemplatesrc": [
+0,
+49
+],
+"hovertextsrc": [
+0,
+49
+],
+"intensitysrc": [
+0,
+49
+],
+"labelssrc": [
+0,
+49
+],
+"locationssrc": [
+0,
+49
+],
+"measuresrc": [
+0,
+49
+],
+"offsetsrc": [
+0,
+49
+],
+"parentssrc": [
+0,
+49
+],
+"radialaxis": [
+0,
+14
+],
+"select_mapboxes": [
+0,
+49
+],
+"surfacecolorsrc": [
+0,
+49
+],
+"textpositionsrc": [
+0,
+49
+],
+"titlefont": [
+0,
+39
+],
+"titleposition": [
+0,
+39
+],
+"update_mapboxes": [
+0,
+49
+],
+"valuessrc": [
+0,
+49
+],
+"vertexcolorsrc": [
+0,
+49
+]
+},
+"import": "plotly",
+"kind": "package",
+"kwargs": {
+"plotly.data.carshare": {
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.election": {
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.experiment": {
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.gapminder": {
+"centroids": [
+17,
+52
+],
+"datetimes": [
+17,
+52
+],
+"pretty_names": [
+17,
+52
+],
+"return_type": [
+40,
+52
+],
+"year": [
+17,
+52
+]
+},
+"plotly.data.iris": {
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.medals_long": {
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.medals_wide": {
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.stocks": {
+"datetimes": [
+17,
+52
+],
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.tips": {
+"pretty_names": [
+17,
+52
+],
+"return_type": [
+40,
+52
+]
+},
+"plotly.data.wind": {
+"return_type": [
+40,
+52
+]
+},
+"plotly.express.area": {
+"markers": [
+27,
+52
+],
+"pattern_shape": [
+27,
+52
+],
+"pattern_shape_map": [
+27,
+52
+],
+"pattern_shape_sequence": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"symbol": [
+27,
+52
+],
+"symbol_map": [
+27,
+52
+],
+"symbol_sequence": [
+27,
+52
+]
+},
+"plotly.express.bar": {
+"pattern_shape": [
+27,
+52
+],
+"pattern_shape_map": [
+27,
+52
+],
+"pattern_shape_sequence": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"text_auto": [
+27,
+52
+]
+},
+"plotly.express.bar_polar": {
+"pattern_shape": [
+27,
+52
+],
+"pattern_shape_map": [
+27,
+52
+],
+"pattern_shape_sequence": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.box": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.choropleth": {
+"basemap_visible": [
+27,
+52
+],
+"facet_col": [
+27,
+52
+],
+"facet_col_spacing": [
+27,
+52
+],
+"facet_col_wrap": [
+27,
+52
+],
+"facet_row": [
+27,
+52
+],
+"facet_row_spacing": [
+27,
+52
+],
+"fitbounds": [
+27,
+52
+],
+"size": [
+0,
+3
+],
+"size_max": [
+0,
+3
+],
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.choropleth_map": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.choropleth_mapbox": {
+"subtitle": [
+40,
+49
+]
+},
+"plotly.express.density_contour": {
+"subtitle": [
+40,
+52
+],
+"text_auto": [
+27,
+52
+],
+"trendline_options": [
+27,
+52
+],
+"trendline_scope": [
+27,
+52
+]
+},
+"plotly.express.density_heatmap": {
+"subtitle": [
+40,
+52
+],
+"text_auto": [
+27,
+52
+]
+},
+"plotly.express.density_map": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.density_mapbox": {
+"subtitle": [
+40,
+49
+]
+},
+"plotly.express.ecdf": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.funnel": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.funnel_area": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.histogram": {
+"pattern_shape": [
+27,
+52
+],
+"pattern_shape_map": [
+27,
+52
+],
+"pattern_shape_sequence": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"text_auto": [
+27,
+52
+]
+},
+"plotly.express.icicle": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.imshow": {
+"animation_frame": [
+27,
+52
+],
+"binary_backend": [
+27,
+52
+],
+"binary_compression_level": [
+27,
+52
+],
+"binary_format": [
+27,
+52
+],
+"binary_string": [
+27,
+52
+],
+"contrast_rescaling": [
+27,
+52
+],
+"facet_col": [
+27,
+52
+],
+"facet_col_spacing": [
+27,
+52
+],
+"facet_col_wrap": [
+27,
+52
+],
+"facet_row": [
+47,
+52
+],
+"facet_row_spacing": [
+27,
+52
+],
+"text_auto": [
+27,
+52
+]
+},
+"plotly.express.line": {
+"markers": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"symbol": [
+27,
+52
+],
+"symbol_map": [
+27,
+52
+],
+"symbol_sequence": [
+27,
+52
+]
+},
+"plotly.express.line_3d": {
+"markers": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"symbol": [
+27,
+52
+],
+"symbol_map": [
+27,
+52
+],
+"symbol_sequence": [
+27,
+52
+]
+},
+"plotly.express.line_geo": {
+"basemap_visible": [
+27,
+52
+],
+"facet_col": [
+27,
+52
+],
+"facet_col_spacing": [
+27,
+52
+],
+"facet_col_wrap": [
+27,
+52
+],
+"facet_row": [
+27,
+52
+],
+"facet_row_spacing": [
+27,
+52
+],
+"featureidkey": [
+27,
+52
+],
+"fitbounds": [
+27,
+52
+],
+"geojson": [
+27,
+52
+],
+"markers": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"symbol": [
+27,
+52
+],
+"symbol_map": [
+27,
+52
+],
+"symbol_sequence": [
+27,
+52
+]
+},
+"plotly.express.line_map": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.line_mapbox": {
+"subtitle": [
+40,
+49
+]
+},
+"plotly.express.line_polar": {
+"markers": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"symbol": [
+27,
+52
+],
+"symbol_map": [
+27,
+52
+],
+"symbol_sequence": [
+27,
+52
+]
+},
+"plotly.express.line_ternary": {
+"markers": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"symbol": [
+27,
+52
+],
+"symbol_map": [
+27,
+52
+],
+"symbol_sequence": [
+27,
+52
+]
+},
+"plotly.express.parallel_categories": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.parallel_coordinates": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.pie": {
+"category_orders": [
+27,
+52
+],
+"facet_col": [
+27,
+52
+],
+"facet_col_spacing": [
+27,
+52
+],
+"facet_col_wrap": [
+27,
+52
+],
+"facet_row": [
+27,
+52
+],
+"facet_row_spacing": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.scatter": {
+"subtitle": [
+40,
+52
+],
+"trendline_options": [
+27,
+52
+],
+"trendline_scope": [
+27,
+52
+]
+},
+"plotly.express.scatter_3d": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.scatter_geo": {
+"basemap_visible": [
+27,
+52
+],
+"facet_col": [
+27,
+52
+],
+"facet_col_spacing": [
+27,
+52
+],
+"facet_col_wrap": [
+27,
+52
+],
+"facet_row": [
+27,
+52
+],
+"facet_row_spacing": [
+27,
+52
+],
+"featureidkey": [
+27,
+52
+],
+"fitbounds": [
+27,
+52
+],
+"geojson": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+],
+"symbol": [
+27,
+52
+],
+"symbol_map": [
+27,
+52
+],
+"symbol_sequence": [
+27,
+52
+]
+},
+"plotly.express.scatter_map": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.scatter_mapbox": {
+"subtitle": [
+40,
+49
+]
+},
+"plotly.express.scatter_matrix": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.scatter_polar": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.scatter_ternary": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.strip": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.sunburst": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.timeline": {
+"pattern_shape": [
+27,
+52
+],
+"pattern_shape_map": [
+27,
+52
+],
+"pattern_shape_sequence": [
+27,
+52
+],
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.treemap": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.express.violin": {
+"subtitle": [
+40,
+52
+]
+},
+"plotly.io.from_json": {
+"engine": [
+15,
+52
+]
+},
+"plotly.io.read_json": {
+"engine": [
+15,
+52
+]
+},
+"plotly.io.to_html": {
+"div_id": [
+20,
+52
+]
+},
+"plotly.io.to_image": {
+"engine": [
+9,
+49
+]
+},
+"plotly.io.to_json": {
+"engine": [
+15,
+52
+]
+},
+"plotly.io.write_html": {
+"div_id": [
+20,
+52
+]
+},
+"plotly.io.write_image": {
+"engine": [
+9,
+49
+]
+},
+"plotly.io.write_json": {
+"engine": [
+15,
+52
+]
+},
+"plotly.offline.enable_mpl_offline": {
+"link_text": [
+0,
+49
+],
+"show_link": [
+0,
+49
+]
+},
+"plotly.offline.iplot": {
+"link_text": [
+0,
+49
+],
+"show_link": [
+0,
+49
+]
+},
+"plotly.offline.iplot_mpl": {
+"link_text": [
+0,
+49
+],
+"show_link": [
+0,
+49
+]
+},
+"plotly.offline.plot": {
+"link_text": [
+0,
+49
+],
+"show_link": [
+0,
+49
+]
+},
+"plotly.offline.plot_mpl": {
+"link_text": [
+0,
+49
+],
+"show_link": [
+0,
+49
+]
+}
+},
+"paths": {
+"plotly.absolute_import": [
+0,
+6
+],
+"plotly.api": [
+40,
+52
+],
+"plotly.basedatatypes.BaseDataValidator": [
+0,
+6
+],
+"plotly.basedatatypes.BaseFigure.add_hline": [
+12,
+52
+],
+"plotly.basedatatypes.BaseFigure.add_hrect": [
+12,
+52
+],
+"plotly.basedatatypes.BaseFigure.add_vline": [
+12,
+52
+],
+"plotly.basedatatypes.BaseFigure.add_vrect": [
+12,
+52
+],
+"plotly.basedatatypes.BaseFigure.full_figure_for_development": [
+10,
+52
+],
+"plotly.basedatatypes.BaseFigure.set_subplots": [
+13,
+52
+],
+"plotly.basedatatypes.BaseValidator": [
+0,
+6
+],
+"plotly.basedatatypes.CompoundArrayValidator": [
+0,
+6
+],
+"plotly.basedatatypes.CompoundValidator": [
+0,
+6
+],
+"plotly.basedatatypes.DataValidator": [
+0,
+6
+],
+"plotly.basedatatypes.ElidedPrettyPrinter": [
+0,
+6
+],
+"plotly.basedatatypes.FramesValidator": [
+0,
+6
+],
+"plotly.basedatatypes.InputDeviceState": [
+0,
+6
+],
+"plotly.basedatatypes.LayoutValidator": [
+0,
+6
+],
+"plotly.basedatatypes.LiteralValidator": [
+0,
+6
+],
+"plotly.basedatatypes.PlotlyKeyError": [
+13,
+52
+],
+"plotly.basedatatypes.Points": [
+0,
+6
+],
+"plotly.basedatatypes.absolute_import": [
+0,
+32
+],
+"plotly.basedatatypes.chomp_empty_strings": [
+13,
+52
+],
+"plotly.basedatatypes.convert_to_base64": [
+40,
+52
+],
+"plotly.basedatatypes.display_string_positions": [
+13,
+52
+],
+"plotly.basedatatypes.find_closest_string": [
+13,
+52
+],
+"plotly.basedatatypes.reduce": [
+13,
+52
+],
+"plotly.basedatatypes.split_multichar": [
+13,
+52
+],
+"plotly.basedatatypes.split_string_positions": [
+13,
+52
+],
+"plotly.basedatatypes.string_types": [
+0,
+22
+],
+"plotly.callbacks.absolute_import": [
+0,
+32
+],
+"plotly.colors.absolute_import": [
+0,
+32
+],
+"plotly.colors.get_colorscale": [
+15,
+52
+],
+"plotly.colors.named_colorscales": [
+3,
+52
+],
+"plotly.colors.sample_colorscale": [
+15,
+52
+],
+"plotly.colors.warn": [
+51,
+52
+],
+"plotly.data.AVAILABLE_BACKENDS": [
+40,
+52
+],
+"plotly.data.BACKENDS_WITH_INDEX_SUPPORT": [
+40,
+52
+],
+"plotly.data.election_geojson": [
+5,
+52
+],
+"plotly.data.experiment": [
+8,
+52
+],
+"plotly.data.import_module": [
+40,
+52
+],
+"plotly.data.medals_long": [
+8,
+52
+],
+"plotly.data.medals_wide": [
+8,
+52
+],
+"plotly.data.stocks": [
+8,
+52
+],
+"plotly.exceptions.PlotlyDataTypeError": [
+0,
+41
+],
+"plotly.exceptions.PlotlyDictKeyError": [
+0,
+41
+],
+"plotly.exceptions.PlotlyDictValueError": [
+0,
+41
+],
+"plotly.exceptions.PlotlyEmptyDataError": [
+0,
+41
+],
+"plotly.exceptions.PlotlyGraphObjectError": [
+0,
+41
+],
+"plotly.exceptions.PlotlyKeyError": [
+13,
+41
+],
+"plotly.exceptions.PlotlyListEntryError": [
+0,
+41
+],
+"plotly.exceptions.absolute_import": [
+0,
+32
+],
+"plotly.files.TEST_FILE": [
+0,
+41
+],
+"plotly.files.absolute_import": [
+0,
+32
+],
+"plotly.graph_objects.Area": [
+0,
+14
+],
+"plotly.graph_objects.Bar.basesrc": [
+0,
+49
+],
+"plotly.graph_objects.Bar.offsetsrc": [
+0,
+49
+],
+"plotly.graph_objects.Bar.r": [
+0,
+14
+],
+"plotly.graph_objects.Bar.rsrc": [
+0,
+14
+],
+"plotly.graph_objects.Bar.t": [
+0,
+14
+],
+"plotly.graph_objects.Bar.tsrc": [
+0,
+14
+],
+"plotly.graph_objects.Bar.widthsrc": [
+0,
+49
+],
+"plotly.graph_objects.Bar.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Bar.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Bar.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Bar.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Bar.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Bar.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Barpolar.basesrc": [
+0,
+49
+],
+"plotly.graph_objects.Barpolar.offsetsrc": [
+0,
+49
+],
+"plotly.graph_objects.Barpolar.rsrc": [
+0,
+49
+],
+"plotly.graph_objects.Barpolar.thetasrc": [
+0,
+49
+],
+"plotly.graph_objects.Barpolar.widthsrc": [
+0,
+49
+],
+"plotly.graph_objects.Box.dx": [
+5,
+52
+],
+"plotly.graph_objects.Box.dy": [
+5,
+52
+],
+"plotly.graph_objects.Box.lowerfence": [
+5,
+52
+],
+"plotly.graph_objects.Box.lowerfencesrc": [
+5,
+49
+],
+"plotly.graph_objects.Box.mean": [
+5,
+52
+],
+"plotly.graph_objects.Box.meansrc": [
+5,
+49
+],
+"plotly.graph_objects.Box.median": [
+5,
+52
+],
+"plotly.graph_objects.Box.mediansrc": [
+5,
+49
+],
+"plotly.graph_objects.Box.notchspan": [
+5,
+52
+],
+"plotly.graph_objects.Box.notchspansrc": [
+5,
+49
+],
+"plotly.graph_objects.Box.q1": [
+5,
+52
+],
+"plotly.graph_objects.Box.q1src": [
+5,
+49
+],
+"plotly.graph_objects.Box.q3": [
+5,
+52
+],
+"plotly.graph_objects.Box.q3src": [
+5,
+49
+],
+"plotly.graph_objects.Box.quartilemethod": [
+5,
+52
+],
+"plotly.graph_objects.Box.sd": [
+5,
+52
+],
+"plotly.graph_objects.Box.sdmultiple": [
+32,
+52
+],
+"plotly.graph_objects.Box.sdsrc": [
+5,
+49
+],
+"plotly.graph_objects.Box.showwhiskers": [
+32,
+52
+],
+"plotly.graph_objects.Box.sizemode": [
+32,
+52
+],
+"plotly.graph_objects.Box.upperfence": [
+5,
+52
+],
+"plotly.graph_objects.Box.upperfencesrc": [
+5,
+49
+],
+"plotly.graph_objects.Box.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Box.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Box.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Box.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Box.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Box.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Candlestick.closesrc": [
+0,
+49
+],
+"plotly.graph_objects.Candlestick.highsrc": [
+0,
+49
+],
+"plotly.graph_objects.Candlestick.hovertemplate": [
+45,
+52
+],
+"plotly.graph_objects.Candlestick.hovertemplatefallback": [
+45,
+52
+],
+"plotly.graph_objects.Candlestick.hovertemplatesrc": [
+45,
+49
+],
+"plotly.graph_objects.Candlestick.lowsrc": [
+0,
+49
+],
+"plotly.graph_objects.Candlestick.opensrc": [
+0,
+49
+],
+"plotly.graph_objects.Candlestick.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Candlestick.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Candlestick.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Carpet.asrc": [
+0,
+49
+],
+"plotly.graph_objects.Carpet.bsrc": [
+0,
+49
+],
+"plotly.graph_objects.Carpet.hoverinfo": [
+0,
+1
+],
+"plotly.graph_objects.Carpet.hoverinfosrc": [
+0,
+1
+],
+"plotly.graph_objects.Carpet.hoverlabel": [
+0,
+1
+],
+"plotly.graph_objects.Choropleth.featureidkey": [
+5,
+52
+],
+"plotly.graph_objects.Choropleth.geojson": [
+5,
+52
+],
+"plotly.graph_objects.Choropleth.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Choropleth.locationssrc": [
+0,
+49
+],
+"plotly.graph_objects.Choropleth.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Choroplethmap": [
+39,
+52
+],
+"plotly.graph_objects.Choroplethmap.customdatasrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.hoverinfosrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.hovertemplatesrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.hovertextsrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.idssrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.locationssrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.metasrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.stream": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.textsrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmap.zsrc": [
+39,
+49
+],
+"plotly.graph_objects.Choroplethmapbox": [
+1,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.featureidkey": [
+5,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.hovertemplatefallback": [
+44,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.legend": [
+30,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.legendgroup": [
+5,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.legendgrouptitle": [
+16,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.legendrank": [
+15,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.legendwidth": [
+26,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.showlegend": [
+5,
+49
+],
+"plotly.graph_objects.Choroplethmapbox.to_json": [
+32,
+49
+],
+"plotly.graph_objects.Cone.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Cone.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Cone.uhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Cone.usrc": [
+0,
+49
+],
+"plotly.graph_objects.Cone.vhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Cone.vsrc": [
+0,
+49
+],
+"plotly.graph_objects.Cone.whoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Cone.wsrc": [
+0,
+49
+],
+"plotly.graph_objects.Cone.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Contour.hoverongaps": [
+3,
+52
+],
+"plotly.graph_objects.Contour.textfont": [
+20,
+52
+],
+"plotly.graph_objects.Contour.texttemplate": [
+20,
+52
+],
+"plotly.graph_objects.Contour.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Contour.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Contour.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Contour.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Contour.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Contour.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Contourcarpet.asrc": [
+0,
+49
+],
+"plotly.graph_objects.Contourcarpet.bsrc": [
+0,
+49
+],
+"plotly.graph_objects.Contourcarpet.hoverinfo": [
+0,
+1
+],
+"plotly.graph_objects.Contourcarpet.hoverinfosrc": [
+0,
+1
+],
+"plotly.graph_objects.Contourcarpet.hoverlabel": [
+0,
+1
+],
+"plotly.graph_objects.Densitymap": [
+39,
+52
+],
+"plotly.graph_objects.Densitymap.customdatasrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.hoverinfosrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.hovertemplatesrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.hovertextsrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.idssrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.latsrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.lonsrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.metasrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.radiussrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.stream": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.textsrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymap.zsrc": [
+39,
+49
+],
+"plotly.graph_objects.Densitymapbox": [
+1,
+49
+],
+"plotly.graph_objects.Densitymapbox.hovertemplatefallback": [
+44,
+49
+],
+"plotly.graph_objects.Densitymapbox.legend": [
+30,
+49
+],
+"plotly.graph_objects.Densitymapbox.legendgroup": [
+5,
+49
+],
+"plotly.graph_objects.Densitymapbox.legendgrouptitle": [
+16,
+49
+],
+"plotly.graph_objects.Densitymapbox.legendrank": [
+15,
+49
+],
+"plotly.graph_objects.Densitymapbox.legendwidth": [
+26,
+49
+],
+"plotly.graph_objects.Densitymapbox.showlegend": [
+5,
+49
+],
+"plotly.graph_objects.Densitymapbox.to_json": [
+32,
+49
+],
+"plotly.graph_objects.Figure.add_annotation": [
+2,
+52
+],
+"plotly.graph_objects.Figure.add_area": [
+0,
+14
+],
+"plotly.graph_objects.Figure.add_choroplethmap": [
+39,
+52
+],
+"plotly.graph_objects.Figure.add_choroplethmapbox": [
+1,
+49
+],
+"plotly.graph_objects.Figure.add_densitymap": [
+39,
+52
+],
+"plotly.graph_objects.Figure.add_densitymapbox": [
+1,
+49
+],
+"plotly.graph_objects.Figure.add_heatmapgl": [
+0,
+39
+],
+"plotly.graph_objects.Figure.add_hline": [
+12,
+52
+],
+"plotly.graph_objects.Figure.add_hrect": [
+12,
+52
+],
+"plotly.graph_objects.Figure.add_icicle": [
+15,
+52
+],
+"plotly.graph_objects.Figure.add_image": [
+3,
+52
+],
+"plotly.graph_objects.Figure.add_indicator": [
+1,
+52
+],
+"plotly.graph_objects.Figure.add_layout_image": [
+2,
+52
+],
+"plotly.graph_objects.Figure.add_pointcloud": [
+0,
+39
+],
+"plotly.graph_objects.Figure.add_quiver": [
+50,
+52
+],
+"plotly.graph_objects.Figure.add_scattermap": [
+39,
+52
+],
+"plotly.graph_objects.Figure.add_scattermapbox": [
+0,
+49
+],
+"plotly.graph_objects.Figure.add_scattersmith": [
+19,
+52
+],
+"plotly.graph_objects.Figure.add_selection": [
+25,
+52
+],
+"plotly.graph_objects.Figure.add_shape": [
+2,
+52
+],
+"plotly.graph_objects.Figure.add_treemap": [
+2,
+52
+],
+"plotly.graph_objects.Figure.add_vline": [
+12,
+52
+],
+"plotly.graph_objects.Figure.add_vrect": [
+12,
+52
+],
+"plotly.graph_objects.Figure.for_each_annotation": [
+2,
+52
+],
+"plotly.graph_objects.Figure.for_each_layout_image": [
+2,
+52
+],
+"plotly.graph_objects.Figure.for_each_legend": [
+30,
+52
+],
+"plotly.graph_objects.Figure.for_each_map": [
+39,
+52
+],
+"plotly.graph_objects.Figure.for_each_mapbox": [
+0,
+49
+],
+"plotly.graph_objects.Figure.for_each_selection": [
+25,
+52
+],
+"plotly.graph_objects.Figure.for_each_shape": [
+2,
+52
+],
+"plotly.graph_objects.Figure.for_each_smith": [
+19,
+52
+],
+"plotly.graph_objects.Figure.full_figure_for_development": [
+10,
+52
+],
+"plotly.graph_objects.Figure.select_annotations": [
+2,
+52
+],
+"plotly.graph_objects.Figure.select_layout_images": [
+2,
+52
+],
+"plotly.graph_objects.Figure.select_legends": [
+30,
+52
+],
+"plotly.graph_objects.Figure.select_mapboxes": [
+0,
+49
+],
+"plotly.graph_objects.Figure.select_maps": [
+39,
+52
+],
+"plotly.graph_objects.Figure.select_selections": [
+25,
+52
+],
+"plotly.graph_objects.Figure.select_shapes": [
+2,
+52
+],
+"plotly.graph_objects.Figure.select_smiths": [
+19,
+52
+],
+"plotly.graph_objects.Figure.set_subplots": [
+13,
+52
+],
+"plotly.graph_objects.Figure.update_annotations": [
+2,
+52
+],
+"plotly.graph_objects.Figure.update_layout_images": [
+2,
+52
+],
+"plotly.graph_objects.Figure.update_legends": [
+30,
+52
+],
+"plotly.graph_objects.Figure.update_mapboxes": [
+0,
+49
+],
+"plotly.graph_objects.Figure.update_maps": [
+39,
+52
+],
+"plotly.graph_objects.Figure.update_selections": [
+25,
+52
+],
+"plotly.graph_objects.Figure.update_shapes": [
+2,
+52
+],
+"plotly.graph_objects.Figure.update_smiths": [
+19,
+52
+],
+"plotly.graph_objects.FigureWidget": [
+7,
+52
+],
+"plotly.graph_objects.FigureWidget.add_hline": [
+12,
+52
+],
+"plotly.graph_objects.FigureWidget.add_hrect": [
+12,
+52
+],
+"plotly.graph_objects.FigureWidget.add_vline": [
+12,
+52
+],
+"plotly.graph_objects.FigureWidget.add_vrect": [
+12,
+52
+],
+"plotly.graph_objects.FigureWidget.full_figure_for_development": [
+10,
+52
+],
+"plotly.graph_objects.FigureWidget.set_subplots": [
+13,
+52
+],
+"plotly.graph_objects.Funnel.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Funnel.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Funnel.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Funnel.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Funnel.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Funnel.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Funnelarea.labelssrc": [
+0,
+49
+],
+"plotly.graph_objects.Funnelarea.valuessrc": [
+0,
+49
+],
+"plotly.graph_objects.Heatmap.hoverongaps": [
+3,
+52
+],
+"plotly.graph_objects.Heatmap.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Heatmap.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Heatmap.textfont": [
+20,
+52
+],
+"plotly.graph_objects.Heatmap.texttemplate": [
+20,
+52
+],
+"plotly.graph_objects.Heatmap.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Heatmap.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Heatmap.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Heatmap.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Heatmap.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Heatmap.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Heatmapgl": [
+0,
+39
+],
+"plotly.graph_objects.Heatmapgl.legend": [
+30,
+39
+],
+"plotly.graph_objects.Heatmapgl.legendgrouptitle": [
+16,
+39
+],
+"plotly.graph_objects.Heatmapgl.legendrank": [
+15,
+39
+],
+"plotly.graph_objects.Heatmapgl.legendwidth": [
+26,
+39
+],
+"plotly.graph_objects.Heatmapgl.to_json": [
+32,
+39
+],
+"plotly.graph_objects.Heatmapgl.zsmooth": [
+10,
+39
+],
+"plotly.graph_objects.Histogram.cliponaxis": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.constraintext": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.insidetextanchor": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.insidetextfont": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.outsidetextfont": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.textangle": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.textfont": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.textposition": [
+20,
+52
+],
+"plotly.graph_objects.Histogram.texttemplate": [
+20,
+52
+],
+"plotly.graph_objects.Histogram2d.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Histogram2d.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Histogram2d.textfont": [
+20,
+52
+],
+"plotly.graph_objects.Histogram2d.texttemplate": [
+20,
+52
+],
+"plotly.graph_objects.Histogram2dContour.textfont": [
+20,
+52
+],
+"plotly.graph_objects.Histogram2dContour.texttemplate": [
+20,
+52
+],
+"plotly.graph_objects.Icicle": [
+15,
+52
+],
+"plotly.graph_objects.Icicle.customdatasrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.hoverinfosrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.hovertemplatesrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.hovertextsrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.idssrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.labelssrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.metasrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.parentssrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.stream": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.textsrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.texttemplatesrc": [
+15,
+49
+],
+"plotly.graph_objects.Icicle.valuessrc": [
+15,
+49
+],
+"plotly.graph_objects.Image": [
+3,
+52
+],
+"plotly.graph_objects.Image.customdatasrc": [
+3,
+49
+],
+"plotly.graph_objects.Image.hoverinfosrc": [
+3,
+49
+],
+"plotly.graph_objects.Image.hovertemplatesrc": [
+3,
+49
+],
+"plotly.graph_objects.Image.hovertextsrc": [
+3,
+49
+],
+"plotly.graph_objects.Image.idssrc": [
+3,
+49
+],
+"plotly.graph_objects.Image.metasrc": [
+3,
+49
+],
+"plotly.graph_objects.Image.source": [
+10,
+52
+],
+"plotly.graph_objects.Image.stream": [
+3,
+49
+],
+"plotly.graph_objects.Image.textsrc": [
+3,
+49
+],
+"plotly.graph_objects.Image.zsmooth": [
+15,
+52
+],
+"plotly.graph_objects.Image.zsrc": [
+3,
+49
+],
+"plotly.graph_objects.Indicator": [
+1,
+52
+],
+"plotly.graph_objects.Indicator.customdatasrc": [
+1,
+49
+],
+"plotly.graph_objects.Indicator.idssrc": [
+1,
+49
+],
+"plotly.graph_objects.Indicator.metasrc": [
+1,
+49
+],
+"plotly.graph_objects.Indicator.stream": [
+1,
+49
+],
+"plotly.graph_objects.Isosurface.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Isosurface.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Isosurface.valuehoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Isosurface.valuesrc": [
+0,
+49
+],
+"plotly.graph_objects.Isosurface.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Layout.activeselection": [
+25,
+52
+],
+"plotly.graph_objects.Layout.activeshape": [
+7,
+52
+],
+"plotly.graph_objects.Layout.angularaxis": [
+0,
+14
+],
+"plotly.graph_objects.Layout.autotypenumbers": [
+14,
+52
+],
+"plotly.graph_objects.Layout.barcornerradius": [
+34,
+52
+],
+"plotly.graph_objects.Layout.clickanywhere": [
+47,
+52
+],
+"plotly.graph_objects.Layout.computed": [
+12,
+52
+],
+"plotly.graph_objects.Layout.direction": [
+0,
+14
+],
+"plotly.graph_objects.Layout.extendiciclecolors": [
+15,
+52
+],
+"plotly.graph_objects.Layout.extendtreemapcolors": [
+2,
+52
+],
+"plotly.graph_objects.Layout.hiddenlabelssrc": [
+0,
+49
+],
+"plotly.graph_objects.Layout.hidesources": [
+0,
+49
+],
+"plotly.graph_objects.Layout.hoveranywhere": [
+47,
+52
+],
+"plotly.graph_objects.Layout.hoversort": [
+48,
+52
+],
+"plotly.graph_objects.Layout.hoversubplots": [
+36,
+52
+],
+"plotly.graph_objects.Layout.iciclecolorway": [
+15,
+52
+],
+"plotly.graph_objects.Layout.map": [
+39,
+52
+],
+"plotly.graph_objects.Layout.mapbox": [
+0,
+49
+],
+"plotly.graph_objects.Layout.minreducedheight": [
+26,
+52
+],
+"plotly.graph_objects.Layout.minreducedwidth": [
+26,
+52
+],
+"plotly.graph_objects.Layout.newselection": [
+25,
+52
+],
+"plotly.graph_objects.Layout.newshape": [
+7,
+52
+],
+"plotly.graph_objects.Layout.orientation": [
+0,
+14
+],
+"plotly.graph_objects.Layout.radialaxis": [
+0,
+14
+],
+"plotly.graph_objects.Layout.scattergap": [
+27,
+52
+],
+"plotly.graph_objects.Layout.scattermode": [
+27,
+52
+],
+"plotly.graph_objects.Layout.selectiondefaults": [
+25,
+52
+],
+"plotly.graph_objects.Layout.selections": [
+25,
+52
+],
+"plotly.graph_objects.Layout.smith": [
+19,
+52
+],
+"plotly.graph_objects.Layout.titlefont": [
+0,
+39
+],
+"plotly.graph_objects.Layout.treemapcolorway": [
+2,
+52
+],
+"plotly.graph_objects.Layout.uniformtext": [
+5,
+52
+],
+"plotly.graph_objects.Mesh3d.facecolorsrc": [
+0,
+49
+],
+"plotly.graph_objects.Mesh3d.intensitymode": [
+5,
+52
+],
+"plotly.graph_objects.Mesh3d.intensitysrc": [
+0,
+49
+],
+"plotly.graph_objects.Mesh3d.isrc": [
+0,
+49
+],
+"plotly.graph_objects.Mesh3d.jsrc": [
+0,
+49
+],
+"plotly.graph_objects.Mesh3d.ksrc": [
+0,
+49
+],
+"plotly.graph_objects.Mesh3d.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Mesh3d.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Mesh3d.vertexcolorsrc": [
+0,
+49
+],
+"plotly.graph_objects.Mesh3d.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Ohlc.closesrc": [
+0,
+49
+],
+"plotly.graph_objects.Ohlc.highsrc": [
+0,
+49
+],
+"plotly.graph_objects.Ohlc.hovertemplate": [
+45,
+52
+],
+"plotly.graph_objects.Ohlc.hovertemplatefallback": [
+45,
+52
+],
+"plotly.graph_objects.Ohlc.hovertemplatesrc": [
+45,
+49
+],
+"plotly.graph_objects.Ohlc.lowsrc": [
+0,
+49
+],
+"plotly.graph_objects.Ohlc.opensrc": [
+0,
+49
+],
+"plotly.graph_objects.Ohlc.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Ohlc.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Ohlc.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Parcats.countssrc": [
+0,
+49
+],
+"plotly.graph_objects.Parcoords.labelangle": [
+1,
+52
+],
+"plotly.graph_objects.Parcoords.labelside": [
+1,
+52
+],
+"plotly.graph_objects.Parcoords.unselected": [
+25,
+52
+],
+"plotly.graph_objects.Pie.automargin": [
+3,
+52
+],
+"plotly.graph_objects.Pie.insidetextorientation": [
+5,
+52
+],
+"plotly.graph_objects.Pie.labelssrc": [
+0,
+49
+],
+"plotly.graph_objects.Pie.legendranksrc": [
+48,
+49
+],
+"plotly.graph_objects.Pie.legendsrc": [
+45,
+49
+],
+"plotly.graph_objects.Pie.pullsrc": [
+0,
+49
+],
+"plotly.graph_objects.Pie.showlegendsrc": [
+45,
+49
+],
+"plotly.graph_objects.Pie.titlefont": [
+0,
+39
+],
+"plotly.graph_objects.Pie.titleposition": [
+0,
+39
+],
+"plotly.graph_objects.Pie.valuessrc": [
+0,
+49
+],
+"plotly.graph_objects.Pointcloud": [
+0,
+39
+],
+"plotly.graph_objects.Pointcloud.legend": [
+30,
+39
+],
+"plotly.graph_objects.Pointcloud.legendgrouptitle": [
+16,
+39
+],
+"plotly.graph_objects.Pointcloud.legendrank": [
+15,
+39
+],
+"plotly.graph_objects.Pointcloud.legendwidth": [
+26,
+39
+],
+"plotly.graph_objects.Pointcloud.to_json": [
+32,
+39
+],
+"plotly.graph_objects.Quiver": [
+50,
+52
+],
+"plotly.graph_objects.Sankey.direction": [
+50,
+52
+],
+"plotly.graph_objects.Scatter.alignmentgroup": [
+27,
+52
+],
+"plotly.graph_objects.Scatter.fillgradient": [
+35,
+52
+],
+"plotly.graph_objects.Scatter.fillpattern": [
+22,
+52
+],
+"plotly.graph_objects.Scatter.offsetgroup": [
+27,
+52
+],
+"plotly.graph_objects.Scatter.r": [
+0,
+14
+],
+"plotly.graph_objects.Scatter.rsrc": [
+0,
+14
+],
+"plotly.graph_objects.Scatter.t": [
+0,
+14
+],
+"plotly.graph_objects.Scatter.tsrc": [
+0,
+14
+],
+"plotly.graph_objects.Scatter.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Scatter.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Scatter.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Scatter.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Scatter.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Scatter.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Scatter3d.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Scattercarpet.asrc": [
+0,
+49
+],
+"plotly.graph_objects.Scattercarpet.bsrc": [
+0,
+49
+],
+"plotly.graph_objects.Scattergeo.featureidkey": [
+5,
+52
+],
+"plotly.graph_objects.Scattergeo.geojson": [
+5,
+52
+],
+"plotly.graph_objects.Scattergeo.latsrc": [
+0,
+49
+],
+"plotly.graph_objects.Scattergeo.locationssrc": [
+0,
+49
+],
+"plotly.graph_objects.Scattergeo.lonsrc": [
+0,
+49
+],
+"plotly.graph_objects.Scattergl.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Scattergl.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Scattergl.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Scattergl.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Scattergl.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Scattergl.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Scattermap": [
+39,
+52
+],
+"plotly.graph_objects.Scattermap.customdatasrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.hoverinfosrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.hovertemplatesrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.hovertextsrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.idssrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.latsrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.lonsrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.metasrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.stream": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.textsrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermap.texttemplatesrc": [
+39,
+49
+],
+"plotly.graph_objects.Scattermapbox": [
+0,
+49
+],
+"plotly.graph_objects.Scattermapbox.below": [
+1,
+49
+],
+"plotly.graph_objects.Scattermapbox.cluster": [
+26,
+49
+],
+"plotly.graph_objects.Scattermapbox.hovertemplatefallback": [
+44,
+49
+],
+"plotly.graph_objects.Scattermapbox.legend": [
+30,
+49
+],
+"plotly.graph_objects.Scattermapbox.legendgrouptitle": [
+16,
+49
+],
+"plotly.graph_objects.Scattermapbox.legendrank": [
+15,
+49
+],
+"plotly.graph_objects.Scattermapbox.legendwidth": [
+26,
+49
+],
+"plotly.graph_objects.Scattermapbox.texttemplate": [
+2,
+49
+],
+"plotly.graph_objects.Scattermapbox.texttemplatefallback": [
+44,
+49
+],
+"plotly.graph_objects.Scattermapbox.to_json": [
+32,
+49
+],
+"plotly.graph_objects.Scatterpolar.rsrc": [
+0,
+49
+],
+"plotly.graph_objects.Scatterpolar.thetasrc": [
+0,
+49
+],
+"plotly.graph_objects.Scatterpolargl.rsrc": [
+0,
+49
+],
+"plotly.graph_objects.Scatterpolargl.thetasrc": [
+0,
+49
+],
+"plotly.graph_objects.Scattersmith": [
+19,
+52
+],
+"plotly.graph_objects.Scattersmith.customdatasrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.hoverinfosrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.hovertemplatesrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.hovertextsrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.idssrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.imagsrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.metasrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.realsrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.stream": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.textpositionsrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.textsrc": [
+19,
+49
+],
+"plotly.graph_objects.Scattersmith.texttemplatesrc": [
+19,
+49
+],
+"plotly.graph_objects.Scatterternary.asrc": [
+0,
+49
+],
+"plotly.graph_objects.Scatterternary.bsrc": [
+0,
+49
+],
+"plotly.graph_objects.Scatterternary.csrc": [
+0,
+49
+],
+"plotly.graph_objects.Stream": [
+0,
+49
+],
+"plotly.graph_objects.Streamtube.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Streamtube.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Streamtube.uhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Streamtube.usrc": [
+0,
+49
+],
+"plotly.graph_objects.Streamtube.vhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Streamtube.vsrc": [
+0,
+49
+],
+"plotly.graph_objects.Streamtube.whoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Streamtube.wsrc": [
+0,
+49
+],
+"plotly.graph_objects.Streamtube.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Sunburst.count": [
+2,
+52
+],
+"plotly.graph_objects.Sunburst.insidetextorientation": [
+5,
+52
+],
+"plotly.graph_objects.Sunburst.labelssrc": [
+0,
+49
+],
+"plotly.graph_objects.Sunburst.parentssrc": [
+0,
+49
+],
+"plotly.graph_objects.Sunburst.root": [
+14,
+52
+],
+"plotly.graph_objects.Sunburst.rotation": [
+12,
+52
+],
+"plotly.graph_objects.Sunburst.sort": [
+11,
+52
+],
+"plotly.graph_objects.Sunburst.valuessrc": [
+0,
+49
+],
+"plotly.graph_objects.Surface.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Surface.opacityscale": [
+6,
+52
+],
+"plotly.graph_objects.Surface.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Surface.surfacecolorsrc": [
+0,
+49
+],
+"plotly.graph_objects.Surface.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Table.columnordersrc": [
+0,
+49
+],
+"plotly.graph_objects.Table.columnwidthsrc": [
+0,
+49
+],
+"plotly.graph_objects.Treemap": [
+2,
+52
+],
+"plotly.graph_objects.Treemap.customdatasrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.hoverinfosrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.hovertemplatesrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.hovertextsrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.idssrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.labelssrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.metasrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.parentssrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.root": [
+14,
+52
+],
+"plotly.graph_objects.Treemap.sort": [
+11,
+52
+],
+"plotly.graph_objects.Treemap.stream": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.textsrc": [
+2,
+49
+],
+"plotly.graph_objects.Treemap.valuessrc": [
+2,
+49
+],
+"plotly.graph_objects.Violin.quartilemethod": [
+25,
+52
+],
+"plotly.graph_objects.Volume.legendgroup": [
+5,
+52
+],
+"plotly.graph_objects.Volume.showlegend": [
+5,
+52
+],
+"plotly.graph_objects.Volume.valuehoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Volume.valuesrc": [
+0,
+49
+],
+"plotly.graph_objects.Volume.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objects.Waterfall.measuresrc": [
+0,
+49
+],
+"plotly.graph_objects.Waterfall.offsetsrc": [
+0,
+49
+],
+"plotly.graph_objects.Waterfall.widthsrc": [
+0,
+49
+],
+"plotly.graph_objects.Waterfall.xperiod": [
+11,
+52
+],
+"plotly.graph_objects.Waterfall.xperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Waterfall.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.Waterfall.yperiod": [
+11,
+52
+],
+"plotly.graph_objects.Waterfall.yperiod0": [
+11,
+52
+],
+"plotly.graph_objects.Waterfall.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objects.absolute_import": [
+0,
+6
+],
+"plotly.graph_objs.Area": [
+0,
+14
+],
+"plotly.graph_objs.Bar.basesrc": [
+0,
+49
+],
+"plotly.graph_objs.Bar.offsetsrc": [
+0,
+49
+],
+"plotly.graph_objs.Bar.r": [
+0,
+14
+],
+"plotly.graph_objs.Bar.rsrc": [
+0,
+14
+],
+"plotly.graph_objs.Bar.t": [
+0,
+14
+],
+"plotly.graph_objs.Bar.tsrc": [
+0,
+14
+],
+"plotly.graph_objs.Bar.widthsrc": [
+0,
+49
+],
+"plotly.graph_objs.Bar.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Bar.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Bar.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Bar.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Bar.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Bar.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Barpolar.basesrc": [
+0,
+49
+],
+"plotly.graph_objs.Barpolar.offsetsrc": [
+0,
+49
+],
+"plotly.graph_objs.Barpolar.rsrc": [
+0,
+49
+],
+"plotly.graph_objs.Barpolar.thetasrc": [
+0,
+49
+],
+"plotly.graph_objs.Barpolar.widthsrc": [
+0,
+49
+],
+"plotly.graph_objs.Box.dx": [
+5,
+52
+],
+"plotly.graph_objs.Box.dy": [
+5,
+52
+],
+"plotly.graph_objs.Box.lowerfence": [
+5,
+52
+],
+"plotly.graph_objs.Box.lowerfencesrc": [
+5,
+49
+],
+"plotly.graph_objs.Box.mean": [
+5,
+52
+],
+"plotly.graph_objs.Box.meansrc": [
+5,
+49
+],
+"plotly.graph_objs.Box.median": [
+5,
+52
+],
+"plotly.graph_objs.Box.mediansrc": [
+5,
+49
+],
+"plotly.graph_objs.Box.notchspan": [
+5,
+52
+],
+"plotly.graph_objs.Box.notchspansrc": [
+5,
+49
+],
+"plotly.graph_objs.Box.q1": [
+5,
+52
+],
+"plotly.graph_objs.Box.q1src": [
+5,
+49
+],
+"plotly.graph_objs.Box.q3": [
+5,
+52
+],
+"plotly.graph_objs.Box.q3src": [
+5,
+49
+],
+"plotly.graph_objs.Box.quartilemethod": [
+5,
+52
+],
+"plotly.graph_objs.Box.sd": [
+5,
+52
+],
+"plotly.graph_objs.Box.sdmultiple": [
+32,
+52
+],
+"plotly.graph_objs.Box.sdsrc": [
+5,
+49
+],
+"plotly.graph_objs.Box.showwhiskers": [
+32,
+52
+],
+"plotly.graph_objs.Box.sizemode": [
+32,
+52
+],
+"plotly.graph_objs.Box.upperfence": [
+5,
+52
+],
+"plotly.graph_objs.Box.upperfencesrc": [
+5,
+49
+],
+"plotly.graph_objs.Box.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Box.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Box.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Box.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Box.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Box.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Candlestick.closesrc": [
+0,
+49
+],
+"plotly.graph_objs.Candlestick.highsrc": [
+0,
+49
+],
+"plotly.graph_objs.Candlestick.hovertemplate": [
+45,
+52
+],
+"plotly.graph_objs.Candlestick.hovertemplatefallback": [
+45,
+52
+],
+"plotly.graph_objs.Candlestick.hovertemplatesrc": [
+45,
+49
+],
+"plotly.graph_objs.Candlestick.lowsrc": [
+0,
+49
+],
+"plotly.graph_objs.Candlestick.opensrc": [
+0,
+49
+],
+"plotly.graph_objs.Candlestick.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Candlestick.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Candlestick.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Carpet.asrc": [
+0,
+49
+],
+"plotly.graph_objs.Carpet.bsrc": [
+0,
+49
+],
+"plotly.graph_objs.Carpet.hoverinfo": [
+0,
+1
+],
+"plotly.graph_objs.Carpet.hoverinfosrc": [
+0,
+1
+],
+"plotly.graph_objs.Carpet.hoverlabel": [
+0,
+1
+],
+"plotly.graph_objs.Choropleth.featureidkey": [
+5,
+52
+],
+"plotly.graph_objs.Choropleth.geojson": [
+5,
+52
+],
+"plotly.graph_objs.Choropleth.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Choropleth.locationssrc": [
+0,
+49
+],
+"plotly.graph_objs.Choropleth.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Choroplethmap": [
+39,
+52
+],
+"plotly.graph_objs.Choroplethmap.customdatasrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.hoverinfosrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.hovertemplatesrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.hovertextsrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.idssrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.locationssrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.metasrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.stream": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.textsrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmap.zsrc": [
+39,
+49
+],
+"plotly.graph_objs.Choroplethmapbox": [
+1,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.featureidkey": [
+5,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.hovertemplatefallback": [
+44,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.legend": [
+30,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.legendgroup": [
+5,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.legendgrouptitle": [
+16,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.legendrank": [
+15,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.legendwidth": [
+26,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.showlegend": [
+5,
+49
+],
+"plotly.graph_objs.Choroplethmapbox.to_json": [
+32,
+49
+],
+"plotly.graph_objs.Cone.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Cone.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Cone.uhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Cone.usrc": [
+0,
+49
+],
+"plotly.graph_objs.Cone.vhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Cone.vsrc": [
+0,
+49
+],
+"plotly.graph_objs.Cone.whoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Cone.wsrc": [
+0,
+49
+],
+"plotly.graph_objs.Cone.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Contour.hoverongaps": [
+3,
+52
+],
+"plotly.graph_objs.Contour.textfont": [
+20,
+52
+],
+"plotly.graph_objs.Contour.texttemplate": [
+20,
+52
+],
+"plotly.graph_objs.Contour.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Contour.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Contour.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Contour.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Contour.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Contour.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Contourcarpet.asrc": [
+0,
+49
+],
+"plotly.graph_objs.Contourcarpet.bsrc": [
+0,
+49
+],
+"plotly.graph_objs.Contourcarpet.hoverinfo": [
+0,
+1
+],
+"plotly.graph_objs.Contourcarpet.hoverinfosrc": [
+0,
+1
+],
+"plotly.graph_objs.Contourcarpet.hoverlabel": [
+0,
+1
+],
+"plotly.graph_objs.Densitymap": [
+39,
+52
+],
+"plotly.graph_objs.Densitymap.customdatasrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.hoverinfosrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.hovertemplatesrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.hovertextsrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.idssrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.latsrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.lonsrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.metasrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.radiussrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.stream": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.textsrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymap.zsrc": [
+39,
+49
+],
+"plotly.graph_objs.Densitymapbox": [
+1,
+49
+],
+"plotly.graph_objs.Densitymapbox.hovertemplatefallback": [
+44,
+49
+],
+"plotly.graph_objs.Densitymapbox.legend": [
+30,
+49
+],
+"plotly.graph_objs.Densitymapbox.legendgroup": [
+5,
+49
+],
+"plotly.graph_objs.Densitymapbox.legendgrouptitle": [
+16,
+49
+],
+"plotly.graph_objs.Densitymapbox.legendrank": [
+15,
+49
+],
+"plotly.graph_objs.Densitymapbox.legendwidth": [
+26,
+49
+],
+"plotly.graph_objs.Densitymapbox.showlegend": [
+5,
+49
+],
+"plotly.graph_objs.Densitymapbox.to_json": [
+32,
+49
+],
+"plotly.graph_objs.Figure.add_annotation": [
+2,
+52
+],
+"plotly.graph_objs.Figure.add_area": [
+0,
+14
+],
+"plotly.graph_objs.Figure.add_choroplethmap": [
+39,
+52
+],
+"plotly.graph_objs.Figure.add_choroplethmapbox": [
+1,
+49
+],
+"plotly.graph_objs.Figure.add_densitymap": [
+39,
+52
+],
+"plotly.graph_objs.Figure.add_densitymapbox": [
+1,
+49
+],
+"plotly.graph_objs.Figure.add_heatmapgl": [
+0,
+39
+],
+"plotly.graph_objs.Figure.add_hline": [
+12,
+52
+],
+"plotly.graph_objs.Figure.add_hrect": [
+12,
+52
+],
+"plotly.graph_objs.Figure.add_icicle": [
+15,
+52
+],
+"plotly.graph_objs.Figure.add_image": [
+3,
+52
+],
+"plotly.graph_objs.Figure.add_indicator": [
+1,
+52
+],
+"plotly.graph_objs.Figure.add_layout_image": [
+2,
+52
+],
+"plotly.graph_objs.Figure.add_pointcloud": [
+0,
+39
+],
+"plotly.graph_objs.Figure.add_quiver": [
+50,
+52
+],
+"plotly.graph_objs.Figure.add_scattermap": [
+39,
+52
+],
+"plotly.graph_objs.Figure.add_scattermapbox": [
+0,
+49
+],
+"plotly.graph_objs.Figure.add_scattersmith": [
+19,
+52
+],
+"plotly.graph_objs.Figure.add_selection": [
+25,
+52
+],
+"plotly.graph_objs.Figure.add_shape": [
+2,
+52
+],
+"plotly.graph_objs.Figure.add_treemap": [
+2,
+52
+],
+"plotly.graph_objs.Figure.add_vline": [
+12,
+52
+],
+"plotly.graph_objs.Figure.add_vrect": [
+12,
+52
+],
+"plotly.graph_objs.Figure.for_each_annotation": [
+2,
+52
+],
+"plotly.graph_objs.Figure.for_each_layout_image": [
+2,
+52
+],
+"plotly.graph_objs.Figure.for_each_legend": [
+30,
+52
+],
+"plotly.graph_objs.Figure.for_each_map": [
+39,
+52
+],
+"plotly.graph_objs.Figure.for_each_mapbox": [
+0,
+49
+],
+"plotly.graph_objs.Figure.for_each_selection": [
+25,
+52
+],
+"plotly.graph_objs.Figure.for_each_shape": [
+2,
+52
+],
+"plotly.graph_objs.Figure.for_each_smith": [
+19,
+52
+],
+"plotly.graph_objs.Figure.full_figure_for_development": [
+10,
+52
+],
+"plotly.graph_objs.Figure.select_annotations": [
+2,
+52
+],
+"plotly.graph_objs.Figure.select_layout_images": [
+2,
+52
+],
+"plotly.graph_objs.Figure.select_legends": [
+30,
+52
+],
+"plotly.graph_objs.Figure.select_mapboxes": [
+0,
+49
+],
+"plotly.graph_objs.Figure.select_maps": [
+39,
+52
+],
+"plotly.graph_objs.Figure.select_selections": [
+25,
+52
+],
+"plotly.graph_objs.Figure.select_shapes": [
+2,
+52
+],
+"plotly.graph_objs.Figure.select_smiths": [
+19,
+52
+],
+"plotly.graph_objs.Figure.set_subplots": [
+13,
+52
+],
+"plotly.graph_objs.Figure.update_annotations": [
+2,
+52
+],
+"plotly.graph_objs.Figure.update_layout_images": [
+2,
+52
+],
+"plotly.graph_objs.Figure.update_legends": [
+30,
+52
+],
+"plotly.graph_objs.Figure.update_mapboxes": [
+0,
+49
+],
+"plotly.graph_objs.Figure.update_maps": [
+39,
+52
+],
+"plotly.graph_objs.Figure.update_selections": [
+25,
+52
+],
+"plotly.graph_objs.Figure.update_shapes": [
+2,
+52
+],
+"plotly.graph_objs.Figure.update_smiths": [
+19,
+52
+],
+"plotly.graph_objs.FigureWidget": [
+7,
+52
+],
+"plotly.graph_objs.FigureWidget.add_hline": [
+12,
+52
+],
+"plotly.graph_objs.FigureWidget.add_hrect": [
+12,
+52
+],
+"plotly.graph_objs.FigureWidget.add_vline": [
+12,
+52
+],
+"plotly.graph_objs.FigureWidget.add_vrect": [
+12,
+52
+],
+"plotly.graph_objs.FigureWidget.full_figure_for_development": [
+10,
+52
+],
+"plotly.graph_objs.FigureWidget.set_subplots": [
+13,
+52
+],
+"plotly.graph_objs.Funnel.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Funnel.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Funnel.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Funnel.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Funnel.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Funnel.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Funnelarea.labelssrc": [
+0,
+49
+],
+"plotly.graph_objs.Funnelarea.valuessrc": [
+0,
+49
+],
+"plotly.graph_objs.Heatmap.hoverongaps": [
+3,
+52
+],
+"plotly.graph_objs.Heatmap.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Heatmap.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Heatmap.textfont": [
+20,
+52
+],
+"plotly.graph_objs.Heatmap.texttemplate": [
+20,
+52
+],
+"plotly.graph_objs.Heatmap.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Heatmap.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Heatmap.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Heatmap.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Heatmap.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Heatmap.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Heatmapgl": [
+0,
+39
+],
+"plotly.graph_objs.Heatmapgl.legend": [
+30,
+39
+],
+"plotly.graph_objs.Heatmapgl.legendgrouptitle": [
+16,
+39
+],
+"plotly.graph_objs.Heatmapgl.legendrank": [
+15,
+39
+],
+"plotly.graph_objs.Heatmapgl.legendwidth": [
+26,
+39
+],
+"plotly.graph_objs.Heatmapgl.to_json": [
+32,
+39
+],
+"plotly.graph_objs.Heatmapgl.zsmooth": [
+10,
+39
+],
+"plotly.graph_objs.Histogram.cliponaxis": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.constraintext": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.insidetextanchor": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.insidetextfont": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.outsidetextfont": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.textangle": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.textfont": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.textposition": [
+20,
+52
+],
+"plotly.graph_objs.Histogram.texttemplate": [
+20,
+52
+],
+"plotly.graph_objs.Histogram2d.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Histogram2d.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Histogram2d.textfont": [
+20,
+52
+],
+"plotly.graph_objs.Histogram2d.texttemplate": [
+20,
+52
+],
+"plotly.graph_objs.Histogram2dContour.textfont": [
+20,
+52
+],
+"plotly.graph_objs.Histogram2dContour.texttemplate": [
+20,
+52
+],
+"plotly.graph_objs.Icicle": [
+15,
+52
+],
+"plotly.graph_objs.Icicle.customdatasrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.hoverinfosrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.hovertemplatesrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.hovertextsrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.idssrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.labelssrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.metasrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.parentssrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.stream": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.textsrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.texttemplatesrc": [
+15,
+49
+],
+"plotly.graph_objs.Icicle.valuessrc": [
+15,
+49
+],
+"plotly.graph_objs.Image": [
+3,
+52
+],
+"plotly.graph_objs.Image.customdatasrc": [
+3,
+49
+],
+"plotly.graph_objs.Image.hoverinfosrc": [
+3,
+49
+],
+"plotly.graph_objs.Image.hovertemplatesrc": [
+3,
+49
+],
+"plotly.graph_objs.Image.hovertextsrc": [
+3,
+49
+],
+"plotly.graph_objs.Image.idssrc": [
+3,
+49
+],
+"plotly.graph_objs.Image.metasrc": [
+3,
+49
+],
+"plotly.graph_objs.Image.source": [
+10,
+52
+],
+"plotly.graph_objs.Image.stream": [
+3,
+49
+],
+"plotly.graph_objs.Image.textsrc": [
+3,
+49
+],
+"plotly.graph_objs.Image.zsmooth": [
+15,
+52
+],
+"plotly.graph_objs.Image.zsrc": [
+3,
+49
+],
+"plotly.graph_objs.Indicator": [
+1,
+52
+],
+"plotly.graph_objs.Indicator.customdatasrc": [
+1,
+49
+],
+"plotly.graph_objs.Indicator.idssrc": [
+1,
+49
+],
+"plotly.graph_objs.Indicator.metasrc": [
+1,
+49
+],
+"plotly.graph_objs.Indicator.stream": [
+1,
+49
+],
+"plotly.graph_objs.Isosurface.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Isosurface.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Isosurface.valuehoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Isosurface.valuesrc": [
+0,
+49
+],
+"plotly.graph_objs.Isosurface.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Layout.activeselection": [
+25,
+52
+],
+"plotly.graph_objs.Layout.activeshape": [
+7,
+52
+],
+"plotly.graph_objs.Layout.angularaxis": [
+0,
+14
+],
+"plotly.graph_objs.Layout.autotypenumbers": [
+14,
+52
+],
+"plotly.graph_objs.Layout.barcornerradius": [
+34,
+52
+],
+"plotly.graph_objs.Layout.clickanywhere": [
+47,
+52
+],
+"plotly.graph_objs.Layout.computed": [
+12,
+52
+],
+"plotly.graph_objs.Layout.direction": [
+0,
+14
+],
+"plotly.graph_objs.Layout.extendiciclecolors": [
+15,
+52
+],
+"plotly.graph_objs.Layout.extendtreemapcolors": [
+2,
+52
+],
+"plotly.graph_objs.Layout.hiddenlabelssrc": [
+0,
+49
+],
+"plotly.graph_objs.Layout.hidesources": [
+0,
+49
+],
+"plotly.graph_objs.Layout.hoveranywhere": [
+47,
+52
+],
+"plotly.graph_objs.Layout.hoversort": [
+48,
+52
+],
+"plotly.graph_objs.Layout.hoversubplots": [
+36,
+52
+],
+"plotly.graph_objs.Layout.iciclecolorway": [
+15,
+52
+],
+"plotly.graph_objs.Layout.map": [
+39,
+52
+],
+"plotly.graph_objs.Layout.mapbox": [
+0,
+49
+],
+"plotly.graph_objs.Layout.minreducedheight": [
+26,
+52
+],
+"plotly.graph_objs.Layout.minreducedwidth": [
+26,
+52
+],
+"plotly.graph_objs.Layout.newselection": [
+25,
+52
+],
+"plotly.graph_objs.Layout.newshape": [
+7,
+52
+],
+"plotly.graph_objs.Layout.orientation": [
+0,
+14
+],
+"plotly.graph_objs.Layout.radialaxis": [
+0,
+14
+],
+"plotly.graph_objs.Layout.scattergap": [
+27,
+52
+],
+"plotly.graph_objs.Layout.scattermode": [
+27,
+52
+],
+"plotly.graph_objs.Layout.selectiondefaults": [
+25,
+52
+],
+"plotly.graph_objs.Layout.selections": [
+25,
+52
+],
+"plotly.graph_objs.Layout.smith": [
+19,
+52
+],
+"plotly.graph_objs.Layout.titlefont": [
+0,
+39
+],
+"plotly.graph_objs.Layout.treemapcolorway": [
+2,
+52
+],
+"plotly.graph_objs.Layout.uniformtext": [
+5,
+52
+],
+"plotly.graph_objs.Mesh3d.facecolorsrc": [
+0,
+49
+],
+"plotly.graph_objs.Mesh3d.intensitymode": [
+5,
+52
+],
+"plotly.graph_objs.Mesh3d.intensitysrc": [
+0,
+49
+],
+"plotly.graph_objs.Mesh3d.isrc": [
+0,
+49
+],
+"plotly.graph_objs.Mesh3d.jsrc": [
+0,
+49
+],
+"plotly.graph_objs.Mesh3d.ksrc": [
+0,
+49
+],
+"plotly.graph_objs.Mesh3d.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Mesh3d.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Mesh3d.vertexcolorsrc": [
+0,
+49
+],
+"plotly.graph_objs.Mesh3d.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Ohlc.closesrc": [
+0,
+49
+],
+"plotly.graph_objs.Ohlc.highsrc": [
+0,
+49
+],
+"plotly.graph_objs.Ohlc.hovertemplate": [
+45,
+52
+],
+"plotly.graph_objs.Ohlc.hovertemplatefallback": [
+45,
+52
+],
+"plotly.graph_objs.Ohlc.hovertemplatesrc": [
+45,
+49
+],
+"plotly.graph_objs.Ohlc.lowsrc": [
+0,
+49
+],
+"plotly.graph_objs.Ohlc.opensrc": [
+0,
+49
+],
+"plotly.graph_objs.Ohlc.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Ohlc.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Ohlc.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Parcats.countssrc": [
+0,
+49
+],
+"plotly.graph_objs.Parcoords.labelangle": [
+1,
+52
+],
+"plotly.graph_objs.Parcoords.labelside": [
+1,
+52
+],
+"plotly.graph_objs.Parcoords.unselected": [
+25,
+52
+],
+"plotly.graph_objs.Pie.automargin": [
+3,
+52
+],
+"plotly.graph_objs.Pie.insidetextorientation": [
+5,
+52
+],
+"plotly.graph_objs.Pie.labelssrc": [
+0,
+49
+],
+"plotly.graph_objs.Pie.legendranksrc": [
+48,
+49
+],
+"plotly.graph_objs.Pie.legendsrc": [
+45,
+49
+],
+"plotly.graph_objs.Pie.pullsrc": [
+0,
+49
+],
+"plotly.graph_objs.Pie.showlegendsrc": [
+45,
+49
+],
+"plotly.graph_objs.Pie.titlefont": [
+0,
+39
+],
+"plotly.graph_objs.Pie.titleposition": [
+0,
+39
+],
+"plotly.graph_objs.Pie.valuessrc": [
+0,
+49
+],
+"plotly.graph_objs.Pointcloud": [
+0,
+39
+],
+"plotly.graph_objs.Pointcloud.legend": [
+30,
+39
+],
+"plotly.graph_objs.Pointcloud.legendgrouptitle": [
+16,
+39
+],
+"plotly.graph_objs.Pointcloud.legendrank": [
+15,
+39
+],
+"plotly.graph_objs.Pointcloud.legendwidth": [
+26,
+39
+],
+"plotly.graph_objs.Pointcloud.to_json": [
+32,
+39
+],
+"plotly.graph_objs.Quiver": [
+50,
+52
+],
+"plotly.graph_objs.Sankey.direction": [
+50,
+52
+],
+"plotly.graph_objs.Scatter.alignmentgroup": [
+27,
+52
+],
+"plotly.graph_objs.Scatter.fillgradient": [
+35,
+52
+],
+"plotly.graph_objs.Scatter.fillpattern": [
+22,
+52
+],
+"plotly.graph_objs.Scatter.offsetgroup": [
+27,
+52
+],
+"plotly.graph_objs.Scatter.r": [
+0,
+14
+],
+"plotly.graph_objs.Scatter.rsrc": [
+0,
+14
+],
+"plotly.graph_objs.Scatter.t": [
+0,
+14
+],
+"plotly.graph_objs.Scatter.tsrc": [
+0,
+14
+],
+"plotly.graph_objs.Scatter.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Scatter.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Scatter.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Scatter.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Scatter.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Scatter.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Scatter3d.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Scattercarpet.asrc": [
+0,
+49
+],
+"plotly.graph_objs.Scattercarpet.bsrc": [
+0,
+49
+],
+"plotly.graph_objs.Scattergeo.featureidkey": [
+5,
+52
+],
+"plotly.graph_objs.Scattergeo.geojson": [
+5,
+52
+],
+"plotly.graph_objs.Scattergeo.latsrc": [
+0,
+49
+],
+"plotly.graph_objs.Scattergeo.locationssrc": [
+0,
+49
+],
+"plotly.graph_objs.Scattergeo.lonsrc": [
+0,
+49
+],
+"plotly.graph_objs.Scattergl.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Scattergl.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Scattergl.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Scattergl.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Scattergl.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Scattergl.yperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Scattermap": [
+39,
+52
+],
+"plotly.graph_objs.Scattermap.customdatasrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.hoverinfosrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.hovertemplatesrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.hovertextsrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.idssrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.latsrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.lonsrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.metasrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.stream": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.textsrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermap.texttemplatesrc": [
+39,
+49
+],
+"plotly.graph_objs.Scattermapbox": [
+0,
+49
+],
+"plotly.graph_objs.Scattermapbox.below": [
+1,
+49
+],
+"plotly.graph_objs.Scattermapbox.cluster": [
+26,
+49
+],
+"plotly.graph_objs.Scattermapbox.hovertemplatefallback": [
+44,
+49
+],
+"plotly.graph_objs.Scattermapbox.legend": [
+30,
+49
+],
+"plotly.graph_objs.Scattermapbox.legendgrouptitle": [
+16,
+49
+],
+"plotly.graph_objs.Scattermapbox.legendrank": [
+15,
+49
+],
+"plotly.graph_objs.Scattermapbox.legendwidth": [
+26,
+49
+],
+"plotly.graph_objs.Scattermapbox.texttemplate": [
+2,
+49
+],
+"plotly.graph_objs.Scattermapbox.texttemplatefallback": [
+44,
+49
+],
+"plotly.graph_objs.Scattermapbox.to_json": [
+32,
+49
+],
+"plotly.graph_objs.Scatterpolar.rsrc": [
+0,
+49
+],
+"plotly.graph_objs.Scatterpolar.thetasrc": [
+0,
+49
+],
+"plotly.graph_objs.Scatterpolargl.rsrc": [
+0,
+49
+],
+"plotly.graph_objs.Scatterpolargl.thetasrc": [
+0,
+49
+],
+"plotly.graph_objs.Scattersmith": [
+19,
+52
+],
+"plotly.graph_objs.Scattersmith.customdatasrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.hoverinfosrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.hovertemplatesrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.hovertextsrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.idssrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.imagsrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.metasrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.realsrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.stream": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.textpositionsrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.textsrc": [
+19,
+49
+],
+"plotly.graph_objs.Scattersmith.texttemplatesrc": [
+19,
+49
+],
+"plotly.graph_objs.Scatterternary.asrc": [
+0,
+49
+],
+"plotly.graph_objs.Scatterternary.bsrc": [
+0,
+49
+],
+"plotly.graph_objs.Scatterternary.csrc": [
+0,
+49
+],
+"plotly.graph_objs.Stream": [
+0,
+49
+],
+"plotly.graph_objs.Streamtube.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Streamtube.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Streamtube.uhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Streamtube.usrc": [
+0,
+49
+],
+"plotly.graph_objs.Streamtube.vhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Streamtube.vsrc": [
+0,
+49
+],
+"plotly.graph_objs.Streamtube.whoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Streamtube.wsrc": [
+0,
+49
+],
+"plotly.graph_objs.Streamtube.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Sunburst.count": [
+2,
+52
+],
+"plotly.graph_objs.Sunburst.insidetextorientation": [
+5,
+52
+],
+"plotly.graph_objs.Sunburst.labelssrc": [
+0,
+49
+],
+"plotly.graph_objs.Sunburst.parentssrc": [
+0,
+49
+],
+"plotly.graph_objs.Sunburst.root": [
+14,
+52
+],
+"plotly.graph_objs.Sunburst.rotation": [
+12,
+52
+],
+"plotly.graph_objs.Sunburst.sort": [
+11,
+52
+],
+"plotly.graph_objs.Sunburst.valuessrc": [
+0,
+49
+],
+"plotly.graph_objs.Surface.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Surface.opacityscale": [
+6,
+52
+],
+"plotly.graph_objs.Surface.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Surface.surfacecolorsrc": [
+0,
+49
+],
+"plotly.graph_objs.Surface.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Table.columnordersrc": [
+0,
+49
+],
+"plotly.graph_objs.Table.columnwidthsrc": [
+0,
+49
+],
+"plotly.graph_objs.Treemap": [
+2,
+52
+],
+"plotly.graph_objs.Treemap.customdatasrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.hoverinfosrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.hovertemplatesrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.hovertextsrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.idssrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.labelssrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.metasrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.parentssrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.root": [
+14,
+52
+],
+"plotly.graph_objs.Treemap.sort": [
+11,
+52
+],
+"plotly.graph_objs.Treemap.stream": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.textsrc": [
+2,
+49
+],
+"plotly.graph_objs.Treemap.valuessrc": [
+2,
+49
+],
+"plotly.graph_objs.Violin.quartilemethod": [
+25,
+52
+],
+"plotly.graph_objs.Volume.legendgroup": [
+5,
+52
+],
+"plotly.graph_objs.Volume.showlegend": [
+5,
+52
+],
+"plotly.graph_objs.Volume.valuehoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Volume.valuesrc": [
+0,
+49
+],
+"plotly.graph_objs.Volume.zhoverformat": [
+15,
+52
+],
+"plotly.graph_objs.Waterfall.measuresrc": [
+0,
+49
+],
+"plotly.graph_objs.Waterfall.offsetsrc": [
+0,
+49
+],
+"plotly.graph_objs.Waterfall.widthsrc": [
+0,
+49
+],
+"plotly.graph_objs.Waterfall.xperiod": [
+11,
+52
+],
+"plotly.graph_objs.Waterfall.xperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Waterfall.xperiodalignment": [
+11,
+52
+],
+"plotly.graph_objs.Waterfall.yperiod": [
+11,
+52
+],
+"plotly.graph_objs.Waterfall.yperiod0": [
+11,
+52
+],
+"plotly.graph_objs.Waterfall.yperiodalignment": [
+11,
+52
+],
+"plotly.io.defaults": [
+41,
+52
+],
+"plotly.io.full_figure_for_development": [
+10,
+52
+],
+"plotly.io.get_chrome": [
+43,
+52
+],
+"plotly.io.write_images": [
+41,
+52
+],
+"plotly.missing_anywidget": [
+40,
+52
+],
+"plotly.missing_ipywidgets": [
+7,
+39
+],
+"plotly.missing_ipywidgets.BaseFigure.add_hline": [
+12,
+39
+],
+"plotly.missing_ipywidgets.BaseFigure.add_hrect": [
+12,
+39
+],
+"plotly.missing_ipywidgets.BaseFigure.add_vline": [
+12,
+39
+],
+"plotly.missing_ipywidgets.BaseFigure.add_vrect": [
+12,
+39
+],
+"plotly.missing_ipywidgets.BaseFigure.full_figure_for_development": [
+10,
+39
+],
+"plotly.missing_ipywidgets.BaseFigure.set_subplots": [
+13,
+39
+],
+"plotly.missing_ipywidgets.FigureWidget.add_hline": [
+12,
+39
+],
+"plotly.missing_ipywidgets.FigureWidget.add_hrect": [
+12,
+39
+],
+"plotly.missing_ipywidgets.FigureWidget.add_vline": [
+12,
+39
+],
+"plotly.missing_ipywidgets.FigureWidget.add_vrect": [
+12,
+39
+],
+"plotly.missing_ipywidgets.FigureWidget.full_figure_for_development": [
+10,
+39
+],
+"plotly.missing_ipywidgets.FigureWidget.set_subplots": [
+13,
+39
+],
+"plotly.shapeannotation": [
+12,
+52
+],
+"plotly.subplots.absolute_import": [
+0,
+22
+],
+"plotly.subplots.unicode_literals": [
+0,
+22
+],
+"plotly.tools.DIAG_CHOICES": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_2D_density": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_annotated_heatmap": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_candlestick": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_distplot": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_facet_grid": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_gantt": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_ohlc": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_scatterplotmatrix": [
+0,
+49
+],
+"plotly.tools.FigureFactory.create_violin": [
+0,
+49
+],
+"plotly.tools.VALID_COLORMAP_TYPES": [
+0,
+49
+],
+"plotly.tools.absolute_import": [
+0,
+32
+],
+"plotly.tools.get_config_plotly_server_url": [
+0,
+49
+],
+"plotly.tools.ipython_core_display": [
+0,
+39
+],
+"plotly.tools.sage_salvus": [
+0,
+39
+],
+"plotly.tools.warning_on_one_line": [
+0,
+45
+],
+"plotly.utils.BytesIO": [
+13,
+41
+],
+"plotly.utils.ImageUriValidator": [
+4,
+41
+],
+"plotly.utils.PY36_OR_LATER": [
+0,
+32
+],
+"plotly.utils.Writer": [
+13,
+41
+],
+"plotly.utils.absolute_import": [
+0,
+32
+],
+"plotly.utils.chomp_empty_strings": [
+13,
+41
+],
+"plotly.utils.convert_to_base64": [
+40,
+41
+],
+"plotly.utils.copy_to_readonly_numpy_array": [
+40,
+41
+],
+"plotly.utils.cumsum": [
+13,
+41
+],
+"plotly.utils.display_string_positions": [
+13,
+41
+],
+"plotly.utils.division": [
+0,
+32
+],
+"plotly.utils.find_closest_string": [
+13,
+41
+],
+"plotly.utils.from_array": [
+13,
+41
+],
+"plotly.utils.image_array_to_data_uri": [
+13,
+52
+],
+"plotly.utils.int16max": [
+40,
+41
+],
+"plotly.utils.int16min": [
+40,
+41
+],
+"plotly.utils.int32max": [
+40,
+41
+],
+"plotly.utils.int32min": [
+40,
+41
+],
+"plotly.utils.int8max": [
+40,
+41
+],
+"plotly.utils.int8min": [
+40,
+41
+],
+"plotly.utils.is_homogeneous_array": [
+40,
+41
+],
+"plotly.utils.is_skipped_key": [
+40,
+41
+],
+"plotly.utils.iso_to_plotly_time_string": [
+0,
+41
+],
+"plotly.utils.levenshtein": [
+13,
+41
+],
+"plotly.utils.pil_imported": [
+13,
+41
+],
+"plotly.utils.plotlyjsShortTypes": [
+40,
+41
+],
+"plotly.utils.reduce": [
+13,
+41
+],
+"plotly.utils.split_multichar": [
+13,
+41
+],
+"plotly.utils.split_string_positions": [
+13,
+41
+],
+"plotly.utils.template_doc": [
+0,
+41
+],
+"plotly.utils.to_typed_array_spec": [
+40,
+41
+],
+"plotly.utils.uint16max": [
+40,
+41
+],
+"plotly.utils.uint32max": [
+40,
+41
+],
+"plotly.utils.uint8max": [
+40,
+41
+],
+"plotly.validator_cache": [
+7,
+52
+],
+"plotly.validator_cache.DERIVED_CLASSES": [
+42,
+52
+],
+"plotly.validators": [
+0,
+41
+],
+"plotly.validators.AreaValidator": [
+0,
+14
+],
+"plotly.validators.ChoroplethmapValidator": [
+39,
+41
+],
+"plotly.validators.ChoroplethmapboxValidator": [
+1,
+41
+],
+"plotly.validators.DataValidator.class_map": [
+0,
+6
+],
+"plotly.validators.DataValidator.get_trace_class": [
+7,
+41
+],
+"plotly.validators.DensitymapValidator": [
+39,
+41
+],
+"plotly.validators.DensitymapboxValidator": [
+1,
+41
+],
+"plotly.validators.HeatmapglValidator": [
+0,
+39
+],
+"plotly.validators.Histogram2DValidator": [
+7,
+41
+],
+"plotly.validators.Histogram2DcontourValidator": [
+7,
+41
+],
+"plotly.validators.Histogram2dContourValidator": [
+0,
+6
+],
+"plotly.validators.Histogram2dValidator": [
+0,
+6
+],
+"plotly.validators.IcicleValidator": [
+15,
+41
+],
+"plotly.validators.ImageValidator": [
+3,
+41
+],
+"plotly.validators.IndicatorValidator": [
+1,
+41
+],
+"plotly.validators.Mesh3DValidator": [
+7,
+41
+],
+"plotly.validators.Mesh3dValidator": [
+0,
+6
+],
+"plotly.validators.PointcloudValidator": [
+0,
+39
+],
+"plotly.validators.Scatter3DValidator": [
+7,
+41
+],
+"plotly.validators.Scatter3dValidator": [
+0,
+6
+],
+"plotly.validators.ScattermapValidator": [
+39,
+41
+],
+"plotly.validators.ScattersmithValidator": [
+19,
+41
+],
+"plotly.validators.TreemapValidator": [
+2,
+41
+]
+},
+"target": "plotly",
+"unsampled": [],
+"versions": [
+"4.0",
+"4.1",
+"4.2",
+"4.3",
+"4.4",
+"4.5",
+"4.6",
+"4.7",
+"4.8",
+"4.9",
+"4.10",
+"4.11",
+"4.12",
+"4.13",
+"4.14",
+"5.0",
+"5.1",
+"5.2",
+"5.3",
+"5.4",
+"5.5",
+"5.6",
+"5.7",
+"5.8",
+"5.9",
+"5.10",
+"5.11",
+"5.12",
+"5.13",
+"5.14",
+"5.15",
+"5.16",
+"5.17",
+"5.18",
+"5.19",
+"5.20",
+"5.21",
+"5.22",
+"5.23",
+"5.24",
+"6.0",
+"6.1",
+"6.2",
+"6.3",
+"6.4",
+"6.5",
+"6.6",
+"6.7",
+"6.8",
+"6.9",
+"7.0",
+"7.1",
+"7.2"
+]
+}

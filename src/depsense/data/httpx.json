@@ -1,0 +1,389 @@
+{
+"attrs": {},
+"import": "httpx",
+"kind": "package",
+"kwargs": {
+"httpx.AsyncClient": {
+"app": [
+0,
+9
+],
+"default_encoding": [
+5,
+11
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.AsyncHTTPTransport": {
+"backend": [
+0,
+2
+],
+"socket_options": [
+7,
+11
+]
+},
+"httpx.Client": {
+"app": [
+0,
+9
+],
+"default_encoding": [
+5,
+11
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.HTTPTransport": {
+"backend": [
+0,
+2
+],
+"socket_options": [
+7,
+11
+]
+},
+"httpx.Proxy": {
+"auth": [
+4,
+11
+],
+"mode": [
+0,
+0
+],
+"ssl_context": [
+7,
+11
+]
+},
+"httpx.Request": {
+"extensions": [
+2,
+11
+]
+},
+"httpx.Response": {
+"default_encoding": [
+5,
+11
+]
+},
+"httpx.WSGITransport": {
+"wsgi_errors": [
+2,
+11
+]
+},
+"httpx.create_ssl_context": {
+"http2": [
+0,
+9
+]
+},
+"httpx.delete": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.get": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.head": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.options": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.patch": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.post": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.put": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.request": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+},
+"httpx.stream": {
+"allow_redirects": [
+0,
+1
+],
+"cert": [
+0,
+9
+],
+"follow_redirects": [
+2,
+11
+],
+"proxies": [
+0,
+9
+],
+"proxy": [
+8,
+11
+]
+}
+},
+"paths": {
+"httpx.AsyncByteStream.aread": [
+0,
+4
+],
+"httpx.ByteStream.aread": [
+0,
+4
+],
+"httpx.ByteStream.read": [
+0,
+4
+],
+"httpx.FunctionAuth": [
+11,
+11
+],
+"httpx.HTTPError.request": [
+5,
+11
+],
+"httpx.HTTPStatusError.request": [
+5,
+11
+],
+"httpx.NetRCAuth": [
+6,
+11
+],
+"httpx.Proxy.raw_auth": [
+4,
+11
+],
+"httpx.Response.apparent_encoding": [
+1,
+4
+],
+"httpx.Response.has_redirect_location": [
+2,
+11
+],
+"httpx.Response.is_client_error": [
+2,
+11
+],
+"httpx.Response.is_informational": [
+2,
+11
+],
+"httpx.Response.is_server_error": [
+2,
+11
+],
+"httpx.Response.is_success": [
+2,
+11
+],
+"httpx.SyncByteStream.read": [
+0,
+4
+],
+"httpx.main": [
+2,
+11
+]
+},
+"target": "httpx",
+"unsampled": [],
+"versions": [
+"0.18",
+"0.19",
+"0.20",
+"0.21",
+"0.22",
+"0.23",
+"0.24",
+"0.25",
+"0.26",
+"0.27",
+"0.28",
+"0.29"
+]
+}

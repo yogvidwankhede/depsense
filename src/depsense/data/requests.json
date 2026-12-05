@@ -1,0 +1,430 @@
+{
+"attrs": {},
+"import": "requests",
+"kind": "package",
+"kwargs": {
+"requests.check_compatibility": {
+"charset_normalizer_version": [
+6,
+14
+]
+}
+},
+"paths": {
+"requests.JSONDecodeError": [
+7,
+14
+],
+"requests.adapters.Any": [
+14,
+14
+],
+"requests.adapters.HTTPAdapter.build_connection_pool_key_attributes": [
+12,
+14
+],
+"requests.adapters.HTTPAdapter.get_connection_with_tls_context": [
+12,
+14
+],
+"requests.adapters.HTTPResponse": [
+0,
+8
+],
+"requests.adapters.InvalidHeader": [
+7,
+14
+],
+"requests.adapters.annotations": [
+14,
+14
+],
+"requests.adapters.extract_zipped_paths": [
+0,
+12
+],
+"requests.annotations": [
+14,
+14
+],
+"requests.api.Response": [
+14,
+14
+],
+"requests.api.TYPE_CHECKING": [
+14,
+14
+],
+"requests.api.annotations": [
+14,
+14
+],
+"requests.auth.Any": [
+14,
+14
+],
+"requests.auth.Final": [
+14,
+14
+],
+"requests.auth.TYPE_CHECKING": [
+14,
+14
+],
+"requests.auth.annotations": [
+14,
+14
+],
+"requests.auth.cast": [
+14,
+14
+],
+"requests.auth.overload": [
+14,
+14
+],
+"requests.chardet_version": [
+6,
+14
+],
+"requests.charset_normalizer_version": [
+6,
+14
+],
+"requests.cookies.Any": [
+14,
+14
+],
+"requests.cookies.Cookie": [
+14,
+14
+],
+"requests.cookies.CookieJar": [
+14,
+14
+],
+"requests.cookies.CookiePolicy": [
+14,
+14
+],
+"requests.cookies.Iterator": [
+14,
+14
+],
+"requests.cookies.TYPE_CHECKING": [
+14,
+14
+],
+"requests.cookies.TypeVar": [
+14,
+14
+],
+"requests.cookies.annotations": [
+14,
+14
+],
+"requests.cookies.overload": [
+14,
+14
+],
+"requests.exceptions.Any": [
+14,
+14
+],
+"requests.exceptions.CompatJSONDecodeError": [
+7,
+14
+],
+"requests.exceptions.InvalidJSONError": [
+6,
+14
+],
+"requests.exceptions.JSONDecodeError": [
+7,
+14
+],
+"requests.exceptions.TYPE_CHECKING": [
+14,
+14
+],
+"requests.exceptions.annotations": [
+14,
+14
+],
+"requests.help.Any": [
+14,
+14
+],
+"requests.help.chardet": [
+6,
+14
+],
+"requests.help.print_function": [
+0,
+7
+],
+"requests.hooks.Any": [
+14,
+14
+],
+"requests.hooks.Callable": [
+14,
+14
+],
+"requests.hooks.Iterable": [
+14,
+14
+],
+"requests.hooks.TYPE_CHECKING": [
+14,
+14
+],
+"requests.hooks.annotations": [
+14,
+14
+],
+"requests.models.Any": [
+14,
+14
+],
+"requests.models.Final": [
+14,
+14
+],
+"requests.models.Generator": [
+14,
+14
+],
+"requests.models.InvalidJSONError": [
+6,
+14
+],
+"requests.models.Iterable": [
+14,
+14
+],
+"requests.models.Iterator": [
+14,
+14
+],
+"requests.models.JSONDecodeError": [
+7,
+14
+],
+"requests.models.Literal": [
+14,
+14
+],
+"requests.models.RequestsJSONDecodeError": [
+7,
+14
+],
+"requests.models.RequestsSSLError": [
+8,
+14
+],
+"requests.models.SSLError": [
+8,
+14
+],
+"requests.models.TYPE_CHECKING": [
+14,
+14
+],
+"requests.models.annotations": [
+14,
+14
+],
+"requests.models.bytes": [
+0,
+7
+],
+"requests.models.cast": [
+14,
+14
+],
+"requests.models.is_py2": [
+0,
+7
+],
+"requests.models.overload": [
+14,
+14
+],
+"requests.models.str": [
+0,
+7
+],
+"requests.packages.target": [
+6,
+14
+],
+"requests.sessions.Any": [
+14,
+14
+],
+"requests.sessions.Generator": [
+14,
+14
+],
+"requests.sessions.HTTPAdapter.build_connection_pool_key_attributes": [
+12,
+14
+],
+"requests.sessions.HTTPAdapter.get_connection_with_tls_context": [
+12,
+14
+],
+"requests.sessions.MutableMapping": [
+14,
+14
+],
+"requests.sessions.Response": [
+14,
+14
+],
+"requests.sessions.SessionRedirectMixin.send": [
+14,
+14
+],
+"requests.sessions.TYPE_CHECKING": [
+14,
+14
+],
+"requests.sessions.annotations": [
+14,
+14
+],
+"requests.sessions.cast": [
+14,
+14
+],
+"requests.sessions.is_py3": [
+0,
+7
+],
+"requests.sessions.resolve_proxies": [
+7,
+14
+],
+"requests.structures.Any": [
+14,
+14
+],
+"requests.structures.Generic": [
+14,
+14
+],
+"requests.structures.Iterable": [
+14,
+14
+],
+"requests.structures.Iterator": [
+14,
+14
+],
+"requests.structures.TypeVar": [
+14,
+14
+],
+"requests.structures.annotations": [
+14,
+14
+],
+"requests.structures.overload": [
+14,
+14
+],
+"requests.utils.Any": [
+14,
+14
+],
+"requests.utils.DEFAULT_ACCEPT_ENCODING": [
+6,
+14
+],
+"requests.utils.Final": [
+14,
+14
+],
+"requests.utils.Generator": [
+14,
+14
+],
+"requests.utils.HEADER_VALIDATORS": [
+8,
+14
+],
+"requests.utils.Iterable": [
+14,
+14
+],
+"requests.utils.TYPE_CHECKING": [
+14,
+14
+],
+"requests.utils.TypeVar": [
+14,
+14
+],
+"requests.utils.annotations": [
+14,
+14
+],
+"requests.utils.atomic_open": [
+6,
+14
+],
+"requests.utils.basestring": [
+0,
+13
+],
+"requests.utils.cast": [
+14,
+14
+],
+"requests.utils.is_py3": [
+0,
+7
+],
+"requests.utils.is_urllib3_1": [
+12,
+14
+],
+"requests.utils.make_headers": [
+6,
+14
+],
+"requests.utils.overload": [
+14,
+14
+],
+"requests.utils.parse_url": [
+7,
+14
+],
+"requests.utils.resolve_proxies": [
+7,
+14
+]
+},
+"target": "requests",
+"unsampled": [],
+"versions": [
+"2.20",
+"2.21",
+"2.22",
+"2.23",
+"2.24",
+"2.25",
+"2.26",
+"2.27",
+"2.28",
+"2.29",
+"2.30",
+"2.31",
+"2.32",
+"2.33",
+"2.34"
+]
+}

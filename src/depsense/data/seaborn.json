@@ -1,0 +1,1582 @@
+{
+"attrs": {},
+"import": "seaborn",
+"kind": "package",
+"kwargs": {
+"seaborn.FacetGrid": {
+"size": [
+0,
+2
+]
+},
+"seaborn.JointGrid": {
+"hue": [
+2,
+4
+],
+"hue_norm": [
+2,
+4
+],
+"hue_order": [
+2,
+4
+],
+"marginal_ticks": [
+2,
+4
+],
+"palette": [
+2,
+4
+],
+"size": [
+0,
+2
+]
+},
+"seaborn.PairGrid": {
+"size": [
+0,
+2
+]
+},
+"seaborn.apionly.JointGrid": {
+"hue": [
+2,
+2
+],
+"hue_norm": [
+2,
+2
+],
+"hue_order": [
+2,
+2
+],
+"marginal_ticks": [
+2,
+2
+],
+"palette": [
+2,
+2
+]
+},
+"seaborn.apionly.color_palette": {
+"as_cmap": [
+2,
+2
+]
+},
+"seaborn.apionly.distplot": {
+"x": [
+2,
+2
+]
+},
+"seaborn.apionly.hls_palette": {
+"as_cmap": [
+2,
+2
+]
+},
+"seaborn.apionly.husl_palette": {
+"as_cmap": [
+2,
+2
+]
+},
+"seaborn.apionly.lmplot": {
+"facet_kws": [
+2,
+2
+]
+},
+"seaborn.apionly.mpl_palette": {
+"as_cmap": [
+2,
+2
+]
+},
+"seaborn.axisgrid.FacetGrid": {
+"size": [
+0,
+2
+]
+},
+"seaborn.axisgrid.JointGrid": {
+"hue": [
+2,
+4
+],
+"hue_norm": [
+2,
+4
+],
+"hue_order": [
+2,
+4
+],
+"marginal_ticks": [
+2,
+4
+],
+"palette": [
+2,
+4
+],
+"size": [
+0,
+2
+]
+},
+"seaborn.axisgrid.PairGrid": {
+"size": [
+0,
+2
+]
+},
+"seaborn.axisgrid.color_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.categorical.FacetGrid": {
+"size": [
+0,
+2
+]
+},
+"seaborn.categorical.categorical_order": {
+"values": [
+0,
+1
+],
+"vector": [
+2,
+4
+]
+},
+"seaborn.categorical.color_palette": {
+"as_cmap": [
+2,
+3
+]
+},
+"seaborn.categorical.husl_palette": {
+"as_cmap": [
+2,
+3
+]
+},
+"seaborn.categorical.remove_na": {
+"arr": [
+0,
+1
+],
+"vector": [
+2,
+3
+]
+},
+"seaborn.color_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.distplot": {
+"x": [
+2,
+4
+]
+},
+"seaborn.distributions.FacetGrid": {
+"size": [
+2,
+2
+]
+},
+"seaborn.distributions.color_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.distributions.distplot": {
+"x": [
+2,
+4
+]
+},
+"seaborn.distributions.remove_na": {
+"arr": [
+0,
+1
+],
+"vector": [
+2,
+4
+]
+},
+"seaborn.hls_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.husl_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.linearmodels.lmplot": {
+"facet_kws": [
+2,
+2
+]
+},
+"seaborn.lmplot": {
+"facet_kws": [
+2,
+4
+],
+"size": [
+0,
+2
+]
+},
+"seaborn.mpl_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.palettes.color_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.palettes.hls_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.palettes.husl_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.palettes.mpl_palette": {
+"as_cmap": [
+2,
+4
+]
+},
+"seaborn.regression.FacetGrid": {
+"size": [
+0,
+2
+]
+},
+"seaborn.regression.lmplot": {
+"facet_kws": [
+2,
+4
+],
+"size": [
+0,
+2
+]
+},
+"seaborn.relational.FacetGrid": {
+"size": [
+0,
+2
+]
+},
+"seaborn.timeseries.color_palette": {
+"as_cmap": [
+2,
+2
+]
+},
+"seaborn.utils.remove_na": {
+"arr": [
+0,
+1
+],
+"vector": [
+2,
+4
+]
+},
+"seaborn.widgets.color_palette": {
+"as_cmap": [
+2,
+4
+]
+}
+},
+"paths": {
+"seaborn.FacetGrid.apply": [
+3,
+4
+],
+"seaborn.FacetGrid.axes": [
+2,
+4
+],
+"seaborn.FacetGrid.axes_dict": [
+2,
+4
+],
+"seaborn.FacetGrid.fig": [
+2,
+4
+],
+"seaborn.FacetGrid.figure": [
+2,
+4
+],
+"seaborn.FacetGrid.legend": [
+2,
+4
+],
+"seaborn.FacetGrid.pipe": [
+3,
+4
+],
+"seaborn.FacetGrid.refline": [
+2,
+4
+],
+"seaborn.FacetGrid.tick_params": [
+3,
+4
+],
+"seaborn.FacetGrid.tight_layout": [
+2,
+4
+],
+"seaborn.JointGrid.annotate": [
+0,
+1
+],
+"seaborn.JointGrid.apply": [
+3,
+4
+],
+"seaborn.JointGrid.fig": [
+2,
+4
+],
+"seaborn.JointGrid.figure": [
+2,
+4
+],
+"seaborn.JointGrid.pipe": [
+3,
+4
+],
+"seaborn.JointGrid.refline": [
+2,
+4
+],
+"seaborn.JointGrid.set": [
+2,
+4
+],
+"seaborn.PairGrid.apply": [
+3,
+4
+],
+"seaborn.PairGrid.fig": [
+2,
+4
+],
+"seaborn.PairGrid.figure": [
+2,
+4
+],
+"seaborn.PairGrid.legend": [
+2,
+4
+],
+"seaborn.PairGrid.pipe": [
+3,
+4
+],
+"seaborn.PairGrid.tick_params": [
+3,
+4
+],
+"seaborn.PairGrid.tight_layout": [
+2,
+4
+],
+"seaborn.algorithms.division": [
+0,
+0
+],
+"seaborn.algorithms.range": [
+0,
+0
+],
+"seaborn.algorithms.string_types": [
+0,
+0
+],
+"seaborn.apionly": [
+0,
+2
+],
+"seaborn.apionly.FacetGrid.axes": [
+2,
+2
+],
+"seaborn.apionly.FacetGrid.axes_dict": [
+2,
+2
+],
+"seaborn.apionly.FacetGrid.fig": [
+2,
+2
+],
+"seaborn.apionly.FacetGrid.figure": [
+2,
+2
+],
+"seaborn.apionly.FacetGrid.legend": [
+2,
+2
+],
+"seaborn.apionly.FacetGrid.refline": [
+2,
+2
+],
+"seaborn.apionly.FacetGrid.tight_layout": [
+2,
+2
+],
+"seaborn.apionly.JointGrid.annotate": [
+0,
+1
+],
+"seaborn.apionly.JointGrid.fig": [
+2,
+2
+],
+"seaborn.apionly.JointGrid.figure": [
+2,
+2
+],
+"seaborn.apionly.JointGrid.refline": [
+2,
+2
+],
+"seaborn.apionly.JointGrid.set": [
+2,
+2
+],
+"seaborn.apionly.PairGrid.fig": [
+2,
+2
+],
+"seaborn.apionly.PairGrid.figure": [
+2,
+2
+],
+"seaborn.apionly.PairGrid.legend": [
+2,
+2
+],
+"seaborn.apionly.PairGrid.tight_layout": [
+2,
+2
+],
+"seaborn.apionly.displot": [
+2,
+2
+],
+"seaborn.apionly.ecdfplot": [
+2,
+2
+],
+"seaborn.apionly.get_data_home": [
+1,
+2
+],
+"seaborn.apionly.histplot": [
+2,
+2
+],
+"seaborn.apionly.lvplot": [
+0,
+1
+],
+"seaborn.apionly.move_legend": [
+2,
+2
+],
+"seaborn.apionly.set_theme": [
+2,
+2
+],
+"seaborn.apionly.tsplot": [
+0,
+0
+],
+"seaborn.axisgrid.DocstringComponents": [
+2,
+4
+],
+"seaborn.axisgrid.FacetGrid.apply": [
+3,
+4
+],
+"seaborn.axisgrid.FacetGrid.axes": [
+2,
+4
+],
+"seaborn.axisgrid.FacetGrid.axes_dict": [
+2,
+4
+],
+"seaborn.axisgrid.FacetGrid.fig": [
+2,
+4
+],
+"seaborn.axisgrid.FacetGrid.figure": [
+2,
+4
+],
+"seaborn.axisgrid.FacetGrid.legend": [
+2,
+4
+],
+"seaborn.axisgrid.FacetGrid.pipe": [
+3,
+4
+],
+"seaborn.axisgrid.FacetGrid.refline": [
+2,
+4
+],
+"seaborn.axisgrid.FacetGrid.tick_params": [
+3,
+4
+],
+"seaborn.axisgrid.FacetGrid.tight_layout": [
+2,
+4
+],
+"seaborn.axisgrid.Grid.apply": [
+3,
+4
+],
+"seaborn.axisgrid.Grid.fig": [
+2,
+4
+],
+"seaborn.axisgrid.Grid.figure": [
+2,
+4
+],
+"seaborn.axisgrid.Grid.legend": [
+2,
+4
+],
+"seaborn.axisgrid.Grid.pipe": [
+3,
+4
+],
+"seaborn.axisgrid.Grid.tick_params": [
+3,
+4
+],
+"seaborn.axisgrid.Grid.tight_layout": [
+2,
+4
+],
+"seaborn.axisgrid.JointGrid.annotate": [
+0,
+1
+],
+"seaborn.axisgrid.JointGrid.apply": [
+3,
+4
+],
+"seaborn.axisgrid.JointGrid.fig": [
+2,
+4
+],
+"seaborn.axisgrid.JointGrid.figure": [
+2,
+4
+],
+"seaborn.axisgrid.JointGrid.pipe": [
+3,
+4
+],
+"seaborn.axisgrid.JointGrid.refline": [
+2,
+4
+],
+"seaborn.axisgrid.JointGrid.set": [
+2,
+4
+],
+"seaborn.axisgrid.LooseVersion": [
+0,
+2
+],
+"seaborn.axisgrid.PairGrid.apply": [
+3,
+4
+],
+"seaborn.axisgrid.PairGrid.fig": [
+2,
+4
+],
+"seaborn.axisgrid.PairGrid.figure": [
+2,
+4
+],
+"seaborn.axisgrid.PairGrid.legend": [
+2,
+4
+],
+"seaborn.axisgrid.PairGrid.pipe": [
+3,
+4
+],
+"seaborn.axisgrid.PairGrid.tick_params": [
+3,
+4
+],
+"seaborn.axisgrid.PairGrid.tight_layout": [
+2,
+4
+],
+"seaborn.axisgrid.VectorPlotter": [
+2,
+4
+],
+"seaborn.axisgrid.VectorPlotter.add_legend_data": [
+4,
+4
+],
+"seaborn.axisgrid.VectorPlotter.get_semantics": [
+2,
+3
+],
+"seaborn.axisgrid.VectorPlotter.map_hue": [
+4,
+4
+],
+"seaborn.axisgrid.VectorPlotter.map_size": [
+4,
+4
+],
+"seaborn.axisgrid.VectorPlotter.map_style": [
+4,
+4
+],
+"seaborn.axisgrid.VectorPlotter.scale_categorical": [
+3,
+4
+],
+"seaborn.axisgrid.VectorPlotter.scale_datetime": [
+3,
+4
+],
+"seaborn.axisgrid.VectorPlotter.scale_native": [
+3,
+4
+],
+"seaborn.axisgrid.VectorPlotter.scale_numeric": [
+3,
+4
+],
+"seaborn.axisgrid.VectorPlotter.semantics": [
+2,
+3
+],
+"seaborn.axisgrid.adjust_legend_subtitles": [
+2,
+4
+],
+"seaborn.axisgrid.annotations": [
+3,
+4
+],
+"seaborn.axisgrid.categorical_order": [
+2,
+4
+],
+"seaborn.axisgrid.distplot": [
+0,
+1
+],
+"seaborn.axisgrid.division": [
+0,
+0
+],
+"seaborn.axisgrid.get_legend_handles": [
+4,
+4
+],
+"seaborn.axisgrid.handle_data_source": [
+4,
+4
+],
+"seaborn.axisgrid.kdeplot": [
+0,
+1
+],
+"seaborn.axisgrid.set_hls_values": [
+4,
+4
+],
+"seaborn.axisgrid.share_axis": [
+3,
+4
+],
+"seaborn.axisgrid.signature": [
+2,
+4
+],
+"seaborn.axisgrid.string_types": [
+0,
+0
+],
+"seaborn.axisgrid.variable_type": [
+2,
+4
+],
+"seaborn.categorical.Beeswarm": [
+3,
+4
+],
+"seaborn.categorical.BoxPlotArtists": [
+4,
+4
+],
+"seaborn.categorical.BoxPlotContainer": [
+4,
+4
+],
+"seaborn.categorical.EstimateAggregator": [
+3,
+4
+],
+"seaborn.categorical.FacetGrid.apply": [
+3,
+4
+],
+"seaborn.categorical.FacetGrid.axes": [
+2,
+4
+],
+"seaborn.categorical.FacetGrid.axes_dict": [
+2,
+4
+],
+"seaborn.categorical.FacetGrid.fig": [
+2,
+4
+],
+"seaborn.categorical.FacetGrid.figure": [
+2,
+4
+],
+"seaborn.categorical.FacetGrid.legend": [
+2,
+4
+],
+"seaborn.categorical.FacetGrid.pipe": [
+3,
+4
+],
+"seaborn.categorical.FacetGrid.refline": [
+2,
+4
+],
+"seaborn.categorical.FacetGrid.tick_params": [
+3,
+4
+],
+"seaborn.categorical.FacetGrid.tight_layout": [
+2,
+4
+],
+"seaborn.categorical.KDE": [
+4,
+4
+],
+"seaborn.categorical.LetterValues": [
+4,
+4
+],
+"seaborn.categorical.LooseVersion": [
+1,
+2
+],
+"seaborn.categorical.MarkerStyle": [
+4,
+4
+],
+"seaborn.categorical.Number": [
+2,
+3
+],
+"seaborn.categorical.Rectangle": [
+4,
+4
+],
+"seaborn.categorical.VectorPlotter": [
+4,
+4
+],
+"seaborn.categorical.WeightedAggregator": [
+4,
+4
+],
+"seaborn.categorical.bootstrap": [
+0,
+2
+],
+"seaborn.categorical.color_palette": [
+0,
+3
+],
+"seaborn.categorical.dark_palette": [
+0,
+3
+],
+"seaborn.categorical.default": [
+4,
+4
+],
+"seaborn.categorical.deprecated": [
+4,
+4
+],
+"seaborn.categorical.desaturate": [
+4,
+4
+],
+"seaborn.categorical.division": [
+0,
+0
+],
+"seaborn.categorical.factorplot": [
+0,
+2
+],
+"seaborn.categorical.gaussian_kde": [
+3,
+3
+],
+"seaborn.categorical.groupby_apply_include_groups": [
+4,
+4
+],
+"seaborn.categorical.husl_palette": [
+0,
+3
+],
+"seaborn.categorical.infer_orient": [
+2,
+4
+],
+"seaborn.categorical.iqr": [
+0,
+1
+],
+"seaborn.categorical.lvplot": [
+0,
+1
+],
+"seaborn.categorical.namedtuple": [
+4,
+4
+],
+"seaborn.categorical.normalize_kwargs": [
+4,
+4
+],
+"seaborn.categorical.partial": [
+3,
+4
+],
+"seaborn.categorical.range": [
+0,
+0
+],
+"seaborn.categorical.remove_na": [
+0,
+3
+],
+"seaborn.categorical.rgb_to_hls": [
+3,
+4
+],
+"seaborn.categorical.string_types": [
+0,
+0
+],
+"seaborn.categorical.variable_type": [
+2,
+3
+],
+"seaborn.cm.crest": [
+2,
+4
+],
+"seaborn.cm.crest_r": [
+2,
+4
+],
+"seaborn.cm.flare": [
+2,
+4
+],
+"seaborn.cm.flare_r": [
+2,
+4
+],
+"seaborn.displot": [
+2,
+4
+],
+"seaborn.distributions.DocstringComponents": [
+2,
+4
+],
+"seaborn.distributions.ECDF": [
+2,
+4
+],
+"seaborn.distributions.FacetGrid": [
+2,
+4
+],
+"seaborn.distributions.FacetGrid.apply": [
+3,
+4
+],
+"seaborn.distributions.FacetGrid.pipe": [
+3,
+4
+],
+"seaborn.distributions.FacetGrid.tick_params": [
+3,
+4
+],
+"seaborn.distributions.Hist": [
+3,
+4
+],
+"seaborn.distributions.Histogram": [
+2,
+4
+],
+"seaborn.distributions.KDE": [
+2,
+4
+],
+"seaborn.distributions.LooseVersion": [
+0,
+0
+],
+"seaborn.distributions.Number": [
+2,
+4
+],
+"seaborn.distributions.VectorPlotter": [
+2,
+4
+],
+"seaborn.distributions.VectorPlotter.add_legend_data": [
+4,
+4
+],
+"seaborn.distributions.VectorPlotter.get_semantics": [
+2,
+3
+],
+"seaborn.distributions.VectorPlotter.map_hue": [
+4,
+4
+],
+"seaborn.distributions.VectorPlotter.map_size": [
+4,
+4
+],
+"seaborn.distributions.VectorPlotter.map_style": [
+4,
+4
+],
+"seaborn.distributions.VectorPlotter.scale_categorical": [
+3,
+4
+],
+"seaborn.distributions.VectorPlotter.scale_datetime": [
+3,
+4
+],
+"seaborn.distributions.VectorPlotter.scale_native": [
+3,
+4
+],
+"seaborn.distributions.VectorPlotter.scale_numeric": [
+3,
+4
+],
+"seaborn.distributions.VectorPlotter.semantics": [
+2,
+3
+],
+"seaborn.distributions.blend_palette": [
+0,
+1
+],
+"seaborn.distributions.dark_palette": [
+0,
+1
+],
+"seaborn.distributions.displot": [
+2,
+4
+],
+"seaborn.distributions.division": [
+0,
+0
+],
+"seaborn.distributions.ecdfplot": [
+2,
+4
+],
+"seaborn.distributions.gaussian_kde": [
+3,
+4
+],
+"seaborn.distributions.histplot": [
+2,
+4
+],
+"seaborn.distributions.iqr": [
+0,
+1
+],
+"seaborn.distributions.light_palette": [
+0,
+1
+],
+"seaborn.distributions.normalize_kwargs": [
+4,
+4
+],
+"seaborn.distributions.partial": [
+2,
+4
+],
+"seaborn.distributions.string_types": [
+0,
+0
+],
+"seaborn.distributions.to_rgba": [
+2,
+4
+],
+"seaborn.ecdfplot": [
+2,
+4
+],
+"seaborn.factorplot": [
+0,
+2
+],
+"seaborn.get_data_home": [
+1,
+4
+],
+"seaborn.histplot": [
+2,
+4
+],
+"seaborn.linearmodels": [
+0,
+2
+],
+"seaborn.lvplot": [
+0,
+1
+],
+"seaborn.matrix.ClusterGrid.apply": [
+3,
+4
+],
+"seaborn.matrix.ClusterGrid.fig": [
+2,
+4
+],
+"seaborn.matrix.ClusterGrid.figure": [
+2,
+4
+],
+"seaborn.matrix.ClusterGrid.legend": [
+2,
+4
+],
+"seaborn.matrix.ClusterGrid.pipe": [
+3,
+4
+],
+"seaborn.matrix.ClusterGrid.tick_params": [
+3,
+4
+],
+"seaborn.matrix.ClusterGrid.tight_layout": [
+2,
+4
+],
+"seaborn.matrix.Grid.apply": [
+3,
+4
+],
+"seaborn.matrix.Grid.fig": [
+2,
+4
+],
+"seaborn.matrix.Grid.figure": [
+2,
+4
+],
+"seaborn.matrix.Grid.legend": [
+2,
+4
+],
+"seaborn.matrix.Grid.pipe": [
+3,
+4
+],
+"seaborn.matrix.Grid.tick_params": [
+3,
+4
+],
+"seaborn.matrix.Grid.tight_layout": [
+2,
+4
+],
+"seaborn.matrix.division": [
+0,
+0
+],
+"seaborn.matrix.get_colormap": [
+3,
+4
+],
+"seaborn.matrix.string_types": [
+0,
+0
+],
+"seaborn.miscplot.division": [
+0,
+0
+],
+"seaborn.move_legend": [
+2,
+4
+],
+"seaborn.objects": [
+3,
+4
+],
+"seaborn.objects.Plot.config": [
+4,
+4
+],
+"seaborn.palettes.division": [
+0,
+0
+],
+"seaborn.palettes.get_colormap": [
+3,
+4
+],
+"seaborn.palettes.range": [
+0,
+0
+],
+"seaborn.palettes.set_hls_values": [
+0,
+1
+],
+"seaborn.palettes.string_types": [
+0,
+0
+],
+"seaborn.rcmod.LooseVersion": [
+0,
+2
+],
+"seaborn.rcmod.cycler": [
+1,
+4
+],
+"seaborn.rcmod.mpl_ge_150": [
+0,
+0
+],
+"seaborn.rcmod.mpl_ge_2": [
+0,
+0
+],
+"seaborn.rcmod.set_theme": [
+2,
+4
+],
+"seaborn.regression.FacetGrid.apply": [
+3,
+4
+],
+"seaborn.regression.FacetGrid.axes": [
+2,
+4
+],
+"seaborn.regression.FacetGrid.axes_dict": [
+2,
+4
+],
+"seaborn.regression.FacetGrid.fig": [
+2,
+4
+],
+"seaborn.regression.FacetGrid.figure": [
+2,
+4
+],
+"seaborn.regression.FacetGrid.legend": [
+2,
+4
+],
+"seaborn.regression.FacetGrid.pipe": [
+3,
+4
+],
+"seaborn.regression.FacetGrid.refline": [
+2,
+4
+],
+"seaborn.regression.FacetGrid.tick_params": [
+3,
+4
+],
+"seaborn.regression.FacetGrid.tight_layout": [
+2,
+4
+],
+"seaborn.regression.division": [
+0,
+0
+],
+"seaborn.regression.string_types": [
+0,
+0
+],
+"seaborn.relational.DocstringComponents": [
+2,
+4
+],
+"seaborn.relational.EstimateAggregator": [
+3,
+4
+],
+"seaborn.relational.FacetGrid.apply": [
+3,
+4
+],
+"seaborn.relational.FacetGrid.axes": [
+2,
+4
+],
+"seaborn.relational.FacetGrid.axes_dict": [
+2,
+4
+],
+"seaborn.relational.FacetGrid.fig": [
+2,
+4
+],
+"seaborn.relational.FacetGrid.figure": [
+2,
+4
+],
+"seaborn.relational.FacetGrid.legend": [
+2,
+4
+],
+"seaborn.relational.FacetGrid.pipe": [
+3,
+4
+],
+"seaborn.relational.FacetGrid.refline": [
+2,
+4
+],
+"seaborn.relational.FacetGrid.tick_params": [
+3,
+4
+],
+"seaborn.relational.FacetGrid.tight_layout": [
+2,
+4
+],
+"seaborn.relational.LooseVersion": [
+0,
+0
+],
+"seaborn.relational.QUAL_PALETTES": [
+0,
+1
+],
+"seaborn.relational.VectorPlotter": [
+2,
+4
+],
+"seaborn.relational.VectorPlotter.add_legend_data": [
+4,
+4
+],
+"seaborn.relational.VectorPlotter.get_semantics": [
+2,
+3
+],
+"seaborn.relational.VectorPlotter.map_hue": [
+4,
+4
+],
+"seaborn.relational.VectorPlotter.map_size": [
+4,
+4
+],
+"seaborn.relational.VectorPlotter.map_style": [
+4,
+4
+],
+"seaborn.relational.VectorPlotter.scale_categorical": [
+3,
+4
+],
+"seaborn.relational.VectorPlotter.scale_datetime": [
+3,
+4
+],
+"seaborn.relational.VectorPlotter.scale_native": [
+3,
+4
+],
+"seaborn.relational.VectorPlotter.scale_numeric": [
+3,
+4
+],
+"seaborn.relational.VectorPlotter.semantics": [
+2,
+3
+],
+"seaborn.relational.WeightedAggregator": [
+4,
+4
+],
+"seaborn.relational.adjust_legend_subtitles": [
+2,
+4
+],
+"seaborn.relational.bootstrap": [
+0,
+2
+],
+"seaborn.relational.categorical_order": [
+0,
+1
+],
+"seaborn.relational.ci_func": [
+2,
+2
+],
+"seaborn.relational.ci_to_errsize": [
+0,
+2
+],
+"seaborn.relational.color_palette": [
+0,
+1
+],
+"seaborn.relational.cubehelix_palette": [
+0,
+1
+],
+"seaborn.relational.dedent": [
+0,
+1
+],
+"seaborn.relational.division": [
+0,
+0
+],
+"seaborn.relational.get_color_cycle": [
+0,
+1
+],
+"seaborn.relational.groupby_apply_include_groups": [
+4,
+4
+],
+"seaborn.relational.locator_to_legend_entries": [
+0,
+3
+],
+"seaborn.relational.normalize_kwargs": [
+4,
+4
+],
+"seaborn.relational.partial": [
+4,
+4
+],
+"seaborn.relational.product": [
+0,
+1
+],
+"seaborn.relational.remove_na": [
+0,
+1
+],
+"seaborn.relational.sort_df": [
+0,
+0
+],
+"seaborn.relational.string_types": [
+0,
+0
+],
+"seaborn.set_theme": [
+2,
+4
+],
+"seaborn.timeseries": [
+0,
+2
+],
+"seaborn.tsplot": [
+0,
+0
+],
+"seaborn.utils.DATASET_NAMES_URL": [
+4,
+4
+],
+"seaborn.utils.DATASET_SOURCE": [
+4,
+4
+],
+"seaborn.utils.HTTPException": [
+0,
+1
+],
+"seaborn.utils.ModuleType": [
+4,
+4
+],
+"seaborn.utils.Version": [
+3,
+4
+],
+"seaborn.utils.adjust_legend_subtitles": [
+2,
+4
+],
+"seaborn.utils.categorical_order": [
+0,
+1
+],
+"seaborn.utils.contextmanager": [
+3,
+4
+],
+"seaborn.utils.deprecated": [
+4,
+4
+],
+"seaborn.utils.division": [
+0,
+0
+],
+"seaborn.utils.iqr": [
+0,
+2
+],
+"seaborn.utils.move_legend": [
+2,
+4
+],
+"seaborn.utils.normalize_kwargs": [
+2,
+4
+],
+"seaborn.utils.percentiles": [
+0,
+2
+],
+"seaborn.utils.pmf_hist": [
+0,
+2
+],
+"seaborn.utils.print_function": [
+0,
+0
+],
+"seaborn.utils.sig_stars": [
+0,
+2
+],
+"seaborn.utils.sort_df": [
+0,
+2
+],
+"seaborn.utils.to_rgb": [
+3,
+4
+],
+"seaborn.utils.user_cache_dir": [
+3,
+4
+],
+"seaborn.widgets.division": [
+0,
+0
+],
+"seaborn.widgets.interact": [
+3,
+4
+]
+},
+"target": "seaborn",
+"unsampled": [],
+"versions": [
+"0.9",
+"0.10",
+"0.11",
+"0.12",
+"0.13"
+]
+}
