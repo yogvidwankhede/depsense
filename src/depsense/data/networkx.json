@@ -2838,6 +2838,22 @@
 10,
 12
 ],
+"networkx.convert.Collection": [
+1,
+12
+],
+"networkx.convert.Generator": [
+1,
+12
+],
+"networkx.convert.Iterator": [
+1,
+12
+],
+"networkx.convert_matrix.defaultdict": [
+3,
+12
+],
 "networkx.convert_matrix.from_numpy_matrix": [
 0,
 4
@@ -3850,6 +3866,10 @@
 8,
 12
 ],
+"networkx.utils.accumulate": [
+0,
+0
+],
 "networkx.utils.argmap": [
 2,
 12
@@ -3874,6 +3894,10 @@
 0,
 0
 ],
+"networkx.utils.chain": [
+0,
+1
+],
 "networkx.utils.config": [
 8,
 12
@@ -3886,9 +3910,17 @@
 0,
 4
 ],
+"networkx.utils.defaultdict": [
+0,
+1
+],
 "networkx.utils.deprecate_positional_args": [
 7,
 8
+],
+"networkx.utils.deque": [
+0,
+1
 ],
 "networkx.utils.dict_to_numpy_array1": [
 0,
