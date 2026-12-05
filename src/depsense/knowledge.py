@@ -523,6 +523,8 @@ NUMPY2_READY: dict[str, str] = {
     "pyarrow": "16.0.0",
     "shapely": "2.0.4",
     "astropy": "6.1.0",
+    "opencv-python": "4.10.0.84",
+    "torch": "2.3.0",  # older ones import, but every tensor <-> array conversion fails
 }
 
 

@@ -44,6 +44,20 @@ PACKAGES: dict[str, tuple[str, str]] = {
     "sqlalchemy": ("sqlalchemy", "1.3"),
     "networkx": ("networkx", "2.4"),
     "Pillow": ("PIL", "8.0"),
+    "requests": ("requests", "2.20"),
+    "httpx": ("httpx", "0.18"),
+    "opencv-python": ("cv2", "4.1"),
+    "seaborn": ("seaborn", "0.9"),
+    "statsmodels": ("statsmodels", "0.10"),
+    "scikit-image": ("skimage", "0.16"),
+    "plotly": ("plotly", "4.0"),
+    "transformers": ("transformers", "4.10"),
+    "torch": ("torch", "1.10"),
+    "tensorflow": ("tensorflow", "2.4"),
+}
+# Extra uv flags per package. CPU-only torch wheels are ~200 MB instead of ~2 GB with CUDA.
+INSTALL_FLAGS: dict[str, list[str]] = {
+    "torch": ["--index", "https://download.pytorch.org/whl/cpu"],
 }
 BUILTIN_TYPES = {
     "str",
@@ -172,12 +186,13 @@ def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tu
             if name == "numpy" and extra:
                 continue
             cmd = uv_python(py, [f"{name}=={version}", *extra])
+            flags = [*flags, *INSTALL_FLAGS.get(name, [])]
             data = _run([*cmd[:2], *flags, *cmd[2:], "python", str(INTROSPECT), "package", imp])
             if data is not None:
                 data["release"] = str(version)
                 cached.parent.mkdir(parents=True, exist_ok=True)
                 cached.write_text(json.dumps(data))
-                how = " (deps as of release)" if flags else (" +numpy<2" if extra else "")
+                how = " (deps as of release)" if "--exclude-newer" in flags else (" +numpy<2" if extra else "")
                 print(f"  {name} {version} on {py}{how}: {len(data['paths'])} names", file=sys.stderr)
                 for m, err in sorted(data.get("broken", {}).items()):
                     print(f"    could not import {m}: {err}", file=sys.stderr)
