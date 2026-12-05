@@ -63,7 +63,7 @@ Most rules are generated, not written by hand. `tools/genrules.py` installs the 
 
 The generator skips anything it can't be sure about: modules that imported in some releases but not others, keywords of callables whose signature isn't visible everywhere, and member names that also exist in the standard library. Hand-written rules in `knowledge.py` cover what the generator can't see and replace generated rules for the same name, since their messages are clearer.
 
-Current data: the stdlib (3.8 to 3.15) plus numpy, pandas, scikit-learn, scipy, matplotlib, pydantic, SQLAlchemy, networkx and Pillow. It was generated on Apple Silicon, so releases without arm64 macOS wheels (numpy before 1.21, for example) aren't sampled yet; their rules start at the oldest release that installs. If a release in the middle can't be installed, rules next to it keep a safe bound and say which versions weren't checked.
+Current data: the stdlib (3.8 to 3.15) plus numpy (from 1.17), pandas (1.0), scikit-learn (0.22), scipy (1.4), matplotlib (3.1), pydantic (1.8), SQLAlchemy (1.3), networkx (2.4) and Pillow (8.0). Library data is generated on Linux by the **Generate rules** workflow, since many older releases have no Apple Silicon wheels. Each release is installed with dependencies from its own era (`uv --exclude-newer`), so a submodule doesn't fail to import just because the scipy next to it is years newer. Submodules that still fail to import are skipped rather than read as missing. If a release in the middle can't be installed, rules next to it keep a safe bound and say which versions weren't checked.
 
 ## How well it works
 
@@ -71,13 +71,13 @@ Current data: the stdlib (3.8 to 3.15) plus numpy, pandas, scikit-learn, scipy, 
 
 | examples from | scripts | baseline | depsense |
 |---|---|---|---|
-| scikit-learn 0.22.2 | 252 | 204 (81%) | 231 (92%) |
-| scikit-learn 0.24.2 | 270 | 239 (89%) | 254 (94%) |
-| matplotlib 3.3.4 | 509 | 425 (83%) | 437 (86%) |
+| scikit-learn 0.22.2 | 252 | 204 (81%) | 233 (92%) |
+| scikit-learn 0.24.2 | 270 | 239 (89%) | 255 (94%) |
+| matplotlib 3.3.4 | 509 | 425 (83%) | 436 (86%) |
 | networkx 2.4 | 51 | 44 (86%) | 45 (88%) |
-| **total** | 1082 | 912 (84%) | **967 (89%)** |
+| **total** | 1082 | 912 (84%) | **969 (90%)** |
 
-depsense fixed 55 scripts the baseline breaks and broke none that the baseline handles. Most of what's left fails both ways: names re-exported from another package (`scipy.interp` was numpy's), and methods on objects whose type depsense can't infer. The first run of this check is what found the NumPy 2 binary break below, so it's worth rerunning after rule changes.
+depsense fixed 58 scripts the baseline breaks. The one it "breaks" is a platform artifact: it correctly pins `matplotlib<3.5` (the script uses `SpanSelector(rectprops=...)`, removed in 3.5), and 3.4.3 has wheels for Linux, Windows and Intel Macs but not the Apple Silicon machine the check ran on. Most of what's left fails both ways, usually methods on objects whose type depsense can't infer. The first run of this check is what found the NumPy 2 binary break below, so it's worth rerunning after rule changes.
 
 Old compiled libraries (scikit-learn before 1.4.2, matplotlib before 3.8.4, scipy, pandas, ...) were built against NumPy 1.x and crash on import under NumPy 2, and nothing in their metadata says so. When the code needs one of those, depsense also pins `numpy<2.0`.
 
@@ -139,8 +139,7 @@ Rules live in `src/depsense/knowledge.py`. Each rule carries the reason shown to
 
 ## Known gaps / next up
 
-- Generate rules on Linux in CI so releases without arm64 macOS wheels get sampled too, and add more libraries.
+- More libraries (torch, tensorflow, transformers, requests, opencv, ...).
 - Method calls on unknown objects (`df.append`) can't be resolved without type inference.
-- Names a library re-exports from another one (`scipy.interp` was numpy's) aren't seen by the generator.
 - Bench whole projects, not just single scripts, and let you mark the function to time.
 - More swaps (polars for simple pandas pipelines, msgspec, rapidfuzz rewrites) and an `--apply` that edits the file once you accept a suggestion.

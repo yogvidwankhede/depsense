@@ -372,7 +372,7 @@
 },
 "pydantic.functional_validators.FunctionType": {
 "kwdefaults": [
-11,
+15,
 15
 ]
 },
@@ -4863,6 +4863,14 @@
 "pydantic.FailFast.fail_fast": [
 11,
 17
+],
+"pydantic.FieldSerializationInfo": [
+3,
+17
+],
+"pydantic.FieldValidationInfo": [
+3,
+6
 ],
 "pydantic.FilePath.absolute": [
 0,
@@ -9792,7 +9800,15 @@
 0,
 2
 ],
+"pydantic.SerializationInfo": [
+3,
+17
+],
 "pydantic.SerializeAsAny": [
+3,
+17
+],
+"pydantic.SerializerFunctionWrapHandler": [
 3,
 17
 ],
@@ -11340,10 +11356,6 @@
 15,
 17
 ],
-"pydantic.ValidationError": [
-0,
-2
-],
 "pydantic.ValidationError.add_note": [
 0,
 2
@@ -11371,6 +11383,14 @@
 "pydantic.ValidationError.with_traceback": [
 0,
 2
+],
+"pydantic.ValidationInfo": [
+3,
+17
+],
+"pydantic.ValidatorFunctionWrapHandler": [
+3,
+17
 ],
 "pydantic.WebsocketUrl": [
 10,
@@ -11504,9 +11524,9 @@
 10,
 17
 ],
-"pydantic.aliases.Callable": [
-9,
-16
+"pydantic.aliases.Any": [
+10,
+17
 ],
 "pydantic.aliases.PydanticUndefined": [
 10,
@@ -11522,7 +11542,7 @@
 ],
 "pydantic.annotated_handlers.Union": [
 7,
-14
+16
 ],
 "pydantic.annotated_types": [
 0,
@@ -11540,11 +11560,19 @@
 2,
 2
 ],
+"pydantic.class_validators.Any": [
+0,
+2
+],
 "pydantic.class_validators.AnyCallable": [
 0,
 2
 ],
 "pydantic.class_validators.Callable": [
+0,
+2
+],
+"pydantic.class_validators.ChainMap": [
 0,
 2
 ],
@@ -11608,6 +11636,10 @@
 0,
 2
 ],
+"pydantic.class_validators.Union": [
+0,
+2
+],
 "pydantic.class_validators.VALIDATOR_CONFIG_KEY": [
 0,
 2
@@ -11656,6 +11688,10 @@
 0,
 2
 ],
+"pydantic.class_validators.chain": [
+0,
+2
+],
 "pydantic.class_validators.extract_root_validators": [
 0,
 2
@@ -11684,6 +11720,18 @@
 0,
 2
 ],
+"pydantic.class_validators.overload": [
+0,
+2
+],
+"pydantic.class_validators.partial": [
+2,
+2
+],
+"pydantic.class_validators.partialmethod": [
+2,
+2
+],
 "pydantic.class_validators.prep_validators": [
 0,
 2
@@ -11696,9 +11744,13 @@
 0,
 2
 ],
+"pydantic.class_validators.wraps": [
+0,
+2
+],
 "pydantic.color.Callable": [
 3,
-16
+17
 ],
 "pydantic.color.ColorError": [
 0,
@@ -11735,6 +11787,10 @@
 "pydantic.color.Optional": [
 0,
 16
+],
+"pydantic.color.PydanticCustomError": [
+3,
+17
 ],
 "pydantic.color.PydanticDeprecatedSince20": [
 3,
@@ -11773,12 +11829,16 @@
 17
 ],
 "pydantic.color.Union": [
-3,
-14
+0,
+16
 ],
 "pydantic.color.almost_equal_floats": [
 0,
 2
+],
+"pydantic.color.deprecated": [
+3,
+17
 ],
 "pydantic.color.r_hsl_v4_style": [
 3,
@@ -11968,10 +12028,6 @@
 1,
 2
 ],
-"pydantic.config.Callable": [
-1,
-16
-],
 "pydantic.config.ConfigDict": [
 2,
 17
@@ -12039,6 +12095,10 @@
 "pydantic.config.Dict": [
 1,
 13
+],
+"pydantic.config.Enum": [
+1,
+2
 ],
 "pydantic.config.Extra": [
 1,
@@ -12248,6 +12308,10 @@
 3,
 17
 ],
+"pydantic.config.ForwardRef": [
+2,
+2
+],
 "pydantic.config.GetterDict": [
 1,
 2
@@ -12293,6 +12357,14 @@
 13
 ],
 "pydantic.config.Optional": [
+1,
+2
+],
+"pydantic.config.Pattern": [
+13,
+17
+],
+"pydantic.config.Protocol": [
 1,
 2
 ],
@@ -12360,21 +12432,29 @@
 3,
 17
 ],
+"pydantic.config.TypeVar": [
+10,
+17
+],
 "pydantic.config.TypedDict": [
 2,
 17
 ],
-"pydantic.config.Union": [
-3,
-14
-],
 "pydantic.config.Unpack": [
+14,
+17
+],
+"pydantic.config.cast": [
 14,
 17
 ],
 "pydantic.config.compiled": [
 2,
 2
+],
+"pydantic.config.deprecated": [
+14,
+17
 ],
 "pydantic.config.get_config": [
 2,
@@ -12387,6 +12467,10 @@
 "pydantic.config.inherit_config": [
 1,
 2
+],
+"pydantic.config.overload": [
+14,
+17
 ],
 "pydantic.config.prepare_config": [
 1,
@@ -12539,10 +12623,6 @@
 "pydantic.dataclasses.BaseConfig.validate_assignment": [
 2,
 2
-],
-"pydantic.dataclasses.Callable": [
-0,
-16
 ],
 "pydantic.dataclasses.ClassAttribute": [
 0,
@@ -13036,6 +13116,10 @@
 2,
 2
 ],
+"pydantic.dataclasses.Generic": [
+3,
+17
+],
 "pydantic.dataclasses.Literal": [
 3,
 17
@@ -13084,6 +13168,10 @@
 0,
 2
 ],
+"pydantic.dataclasses.Union": [
+0,
+2
+],
 "pydantic.dataclasses.ValidationError": [
 0,
 2
@@ -13116,6 +13204,14 @@
 0,
 2
 ],
+"pydantic.dataclasses.cached_property": [
+2,
+2
+],
+"pydantic.dataclasses.contextmanager": [
+2,
+2
+],
 "pydantic.dataclasses.create_model": [
 0,
 2
@@ -13123,6 +13219,10 @@
 "pydantic.dataclasses.create_pydantic_model_from_dataclass": [
 2,
 2
+],
+"pydantic.dataclasses.dataclass_transform": [
+2,
+17
 ],
 "pydantic.dataclasses.gather_all_validators": [
 0,
@@ -13172,6 +13272,10 @@
 12,
 17
 ],
+"pydantic.dataclasses.wraps": [
+2,
+2
+],
 "pydantic.datetime_parse.Dict": [
 0,
 2
@@ -13200,11 +13304,23 @@
 0,
 2
 ],
+"pydantic.datetime_parse.Union": [
+0,
+2
+],
+"pydantic.datetime_parse.date": [
+0,
+2
+],
 "pydantic.datetime_parse.date_expr": [
 0,
 2
 ],
 "pydantic.datetime_parse.date_re": [
+0,
+2
+],
+"pydantic.datetime_parse.datetime": [
 0,
 2
 ],
@@ -13248,6 +13364,10 @@
 0,
 2
 ],
+"pydantic.datetime_parse.time": [
+0,
+2
+],
 "pydantic.datetime_parse.time_expr": [
 0,
 2
@@ -13256,11 +13376,23 @@
 0,
 2
 ],
+"pydantic.datetime_parse.timedelta": [
+0,
+2
+],
+"pydantic.datetime_parse.timezone": [
+0,
+2
+],
 "pydantic.decorator.ALT_V_ARGS": [
 0,
 2
 ],
 "pydantic.decorator.ALT_V_KWARGS": [
+0,
+2
+],
+"pydantic.decorator.Any": [
 0,
 2
 ],
@@ -13572,6 +13704,14 @@
 0,
 2
 ],
+"pydantic.decorator.TypeVar": [
+0,
+2
+],
+"pydantic.decorator.Union": [
+0,
+2
+],
 "pydantic.decorator.V_DUPLICATE_KWARGS": [
 0,
 2
@@ -13616,6 +13756,10 @@
 3,
 17
 ],
+"pydantic.decorator.overload": [
+0,
+2
+],
 "pydantic.decorator.to_camel": [
 0,
 2
@@ -13628,11 +13772,19 @@
 0,
 2
 ],
+"pydantic.decorator.wraps": [
+0,
+2
+],
 "pydantic.deprecated": [
 3,
 17
 ],
 "pydantic.env_settings.AbstractSet": [
+0,
+2
+],
+"pydantic.env_settings.Any": [
 0,
 2
 ],
@@ -14288,6 +14440,10 @@
 0,
 2
 ],
+"pydantic.env_settings.Path": [
+0,
+2
+],
 "pydantic.env_settings.SecretsSettingsSource": [
 0,
 2
@@ -14326,6 +14482,10 @@
 ],
 "pydantic.env_settings.Type": [
 1,
+2
+],
+"pydantic.env_settings.Union": [
+0,
 2
 ],
 "pydantic.env_settings.deep_update": [
@@ -14369,6 +14529,10 @@
 2
 ],
 "pydantic.env_settings.sequence_like": [
+0,
+2
+],
+"pydantic.error_wrappers.Any": [
 0,
 2
 ],
@@ -14421,6 +14585,10 @@
 2
 ],
 "pydantic.error_wrappers.Type": [
+0,
+2
+],
+"pydantic.error_wrappers.Union": [
 0,
 2
 ],
@@ -14793,6 +14961,10 @@
 2
 ],
 "pydantic.errors.DateTimeError.with_traceback": [
+0,
+2
+],
+"pydantic.errors.Decimal": [
 0,
 2
 ],
@@ -15944,6 +16116,10 @@
 0,
 2
 ],
+"pydantic.errors.Path": [
+0,
+2
+],
 "pydantic.errors.PathError": [
 0,
 2
@@ -16548,6 +16724,10 @@
 0,
 2
 ],
+"pydantic.errors.Union": [
+0,
+2
+],
 "pydantic.errors.UrlError": [
 0,
 2
@@ -16852,13 +17032,25 @@
 10,
 17
 ],
-"pydantic.fields.Callable": [
-13,
-14
+"pydantic.fields.AnnotationSource": [
+14,
+17
 ],
 "pydantic.fields.ClassVar": [
 3,
 17
+],
+"pydantic.fields.CollectionCounter": [
+1,
+2
+],
+"pydantic.fields.CollectionsHashable": [
+1,
+2
+],
+"pydantic.fields.CollectionsIterable": [
+0,
+2
 ],
 "pydantic.fields.ComputedFieldInfo": [
 3,
@@ -16940,6 +17132,10 @@
 1,
 2
 ],
+"pydantic.fields.DataclassField": [
+3,
+17
+],
 "pydantic.fields.DefaultDict": [
 0,
 2
@@ -16947,6 +17143,10 @@
 "pydantic.fields.DeferredType": [
 0,
 2
+],
+"pydantic.fields.Deprecated": [
+10,
+17
 ],
 "pydantic.fields.DeprecationWarning": [
 3,
@@ -17192,6 +17392,14 @@
 2,
 2
 ],
+"pydantic.fields.ForbiddenQualifier": [
+14,
+17
+],
+"pydantic.fields.ForwardRef": [
+0,
+2
+],
 "pydantic.fields.FrozenSet": [
 0,
 2
@@ -17263,10 +17471,6 @@
 "pydantic.fields.MISSING": [
 15,
 17
-],
-"pydantic.fields.Mapping": [
-0,
-2
 ],
 "pydantic.fields.MappingNamespace": [
 13,
@@ -17868,6 +18072,10 @@
 0,
 2
 ],
+"pydantic.fields.Union": [
+0,
+2
+],
 "pydantic.fields.Unpack": [
 3,
 17
@@ -17924,6 +18132,14 @@
 1,
 2
 ],
+"pydantic.fields.cached_property": [
+7,
+17
+],
+"pydantic.fields.cast": [
+13,
+15
+],
 "pydantic.fields.computed_field": [
 3,
 17
@@ -17936,6 +18152,22 @@
 1,
 2
 ],
+"pydantic.fields.copy": [
+3,
+17
+],
+"pydantic.fields.defaultdict": [
+0,
+2
+],
+"pydantic.fields.deprecated": [
+10,
+17
+],
+"pydantic.fields.deque": [
+0,
+2
+],
 "pydantic.fields.dict_validator": [
 0,
 2
@@ -17943,6 +18175,10 @@
 "pydantic.fields.display_as_type": [
 0,
 2
+],
+"pydantic.fields.final": [
+15,
+17
 ],
 "pydantic.fields.find_validators": [
 0,
@@ -17963,6 +18199,10 @@
 "pydantic.fields.get_unique_discriminator_alias": [
 1,
 2
+],
+"pydantic.fields.inspect_annotation": [
+14,
+17
 ],
 "pydantic.fields.is_finalvar": [
 2,
@@ -18012,6 +18252,10 @@
 0,
 2
 ],
+"pydantic.fields.overload": [
+13,
+17
+],
 "pydantic.fields.prep_validators": [
 0,
 2
@@ -18035,14 +18279,6 @@
 "pydantic.functional_serializers": [
 3,
 17
-],
-"pydantic.functional_serializers.Annotated": [
-11,
-17
-],
-"pydantic.functional_serializers.Callable": [
-3,
-16
 ],
 "pydantic.functional_serializers.FuncType": [
 3,
@@ -18080,6 +18316,14 @@
 16,
 17
 ],
+"pydantic.functional_serializers.SerializationInfo": [
+12,
+17
+],
+"pydantic.functional_serializers.SerializerFunctionWrapHandler": [
+12,
+17
+],
 "pydantic.functional_serializers.TypeForm": [
 17,
 17
@@ -18092,12 +18336,12 @@
 12,
 17
 ],
-"pydantic.functional_validators": [
-3,
+"pydantic.functional_serializers.partial": [
+12,
 17
 ],
-"pydantic.functional_validators.Annotated": [
-11,
+"pydantic.functional_validators": [
+3,
 17
 ],
 "pydantic.functional_validators.ArbitraryTypeWarning": [
@@ -18119,10 +18363,6 @@
 "pydantic.functional_validators.BeforeValidator.json_schema_input_type": [
 12,
 17
-],
-"pydantic.functional_validators.Callable": [
-3,
-16
 ],
 "pydantic.functional_validators.FreeModelBeforeValidator": [
 9,
@@ -18186,7 +18426,7 @@
 ],
 "pydantic.functional_validators.Union": [
 3,
-14
+16
 ],
 "pydantic.functional_validators.ValidateAs": [
 15,
@@ -18196,11 +18436,19 @@
 12,
 17
 ],
+"pydantic.functional_validators.cast": [
+7,
+17
+],
 "pydantic.functional_validators.version_short": [
 15,
 17
 ],
 "pydantic.generics.Annotated": [
+0,
+2
+],
+"pydantic.generics.Any": [
 0,
 2
 ],
@@ -18286,6 +18534,14 @@
 ],
 "pydantic.generics.ExtLiteral": [
 2,
+2
+],
+"pydantic.generics.ForwardRef": [
+2,
+2
+],
+"pydantic.generics.Generic": [
+0,
 2
 ],
 "pydantic.generics.GenericModel": [
@@ -18440,7 +18696,31 @@
 0,
 2
 ],
+"pydantic.generics.TypeVar": [
+0,
+2
+],
+"pydantic.generics.TypeVarType": [
+0,
+2
+],
+"pydantic.generics.Union": [
+0,
+2
+],
+"pydantic.generics.WeakKeyDictionary": [
+2,
+2
+],
+"pydantic.generics.WeakValueDictionary": [
+2,
+2
+],
 "pydantic.generics.all_identical": [
+0,
+2
+],
+"pydantic.generics.cast": [
 0,
 2
 ],
@@ -18492,9 +18772,17 @@
 0,
 2
 ],
+"pydantic.generics.typing_base": [
+0,
+2
+],
 "pydantic.getattr_migration": [
 3,
 7
+],
+"pydantic.json.Any": [
+0,
+2
 ],
 "pydantic.json.Callable": [
 0,
@@ -18532,6 +18820,10 @@
 0,
 2
 ],
+"pydantic.json.Decimal": [
+0,
+2
+],
 "pydantic.json.Dict": [
 0,
 2
@@ -18540,7 +18832,35 @@
 0,
 2
 ],
+"pydantic.json.Enum": [
+0,
+2
+],
 "pydantic.json.GeneratorType": [
+0,
+2
+],
+"pydantic.json.IPv4Address": [
+0,
+2
+],
+"pydantic.json.IPv4Interface": [
+0,
+2
+],
+"pydantic.json.IPv4Network": [
+0,
+2
+],
+"pydantic.json.IPv6Address": [
+0,
+2
+],
+"pydantic.json.IPv6Interface": [
+0,
+2
+],
+"pydantic.json.IPv6Network": [
 0,
 2
 ],
@@ -18558,6 +18878,14 @@
 ],
 "pydantic.json.NameEmail.validate": [
 1,
+2
+],
+"pydantic.json.Path": [
+0,
+2
+],
+"pydantic.json.Pattern": [
+0,
 2
 ],
 "pydantic.json.SecretBytes": [
@@ -18612,11 +18940,23 @@
 0,
 2
 ],
+"pydantic.json.UUID": [
+0,
+2
+],
+"pydantic.json.Union": [
+0,
+2
+],
 "pydantic.json.custom_pydantic_encoder": [
 0,
 2
 ],
 "pydantic.json.decimal_encoder": [
+0,
+2
+],
+"pydantic.json.deque": [
 0,
 2
 ],
@@ -18641,20 +18981,16 @@
 17
 ],
 "pydantic.json_schema.Annotated": [
-11,
+4,
 17
 ],
 "pydantic.json_schema.AnyType": [
 4,
 17
 ],
-"pydantic.json_schema.Callable": [
+"pydantic.json_schema.CoreConfig": [
 3,
-16
-],
-"pydantic.json_schema.Counter": [
-3,
-13
+6
 ],
 "pydantic.json_schema.Dict": [
 3,
@@ -18772,14 +19108,6 @@
 7,
 17
 ],
-"pydantic.json_schema.Hashable": [
-3,
-13
-],
-"pydantic.json_schema.Iterable": [
-3,
-13
-],
 "pydantic.json_schema.JsonDict": [
 8,
 17
@@ -18806,7 +19134,7 @@
 ],
 "pydantic.json_schema.Pattern": [
 11,
-13
+17
 ],
 "pydantic.json_schema.PydanticDeprecatedSince26": [
 9,
@@ -18856,10 +19184,6 @@
 10,
 16
 ],
-"pydantic.json_schema.Sequence": [
-3,
-13
-],
 "pydantic.json_schema.SkipJsonSchema": [
 4,
 17
@@ -18874,11 +19198,35 @@
 ],
 "pydantic.json_schema.Union": [
 3,
-14
+16
+],
+"pydantic.json_schema.deprecated": [
+9,
+17
+],
+"pydantic.json_schema.final": [
+9,
+17
+],
+"pydantic.json_schema.get_literal_values": [
+14,
+17
+],
+"pydantic.json_schema.is_dataclass": [
+3,
+12
+],
+"pydantic.json_schema.overload": [
+12,
+17
 ],
 "pydantic.json_schema.update_json_schema": [
 3,
 12
+],
+"pydantic.main.ABCMeta": [
+0,
+2
 ],
 "pydantic.main.ANNOTATED_FIELD_UNTOUCHED_TYPES": [
 0,
@@ -19279,6 +19627,10 @@
 "pydantic.main.EXTRA_LINK": [
 0,
 0
+],
+"pydantic.main.Enum": [
+0,
+2
 ],
 "pydantic.main.ErrorWrapper": [
 0,
@@ -20086,7 +20438,11 @@
 ],
 "pydantic.main.Generator": [
 10,
-13
+17
+],
+"pydantic.main.Generic": [
+15,
+17
 ],
 "pydantic.main.GetCoreSchemaHandler": [
 7,
@@ -20357,6 +20713,10 @@
 17
 ],
 "pydantic.main.Optional": [
+0,
+2
+],
+"pydantic.main.Path": [
 0,
 2
 ],
@@ -20720,17 +21080,9 @@
 0,
 2
 ],
-"pydantic.main.Union": [
-10,
-14
-],
 "pydantic.main.Unpack": [
 11,
 17
-],
-"pydantic.main.ValidationError": [
-0,
-2
 ],
 "pydantic.main.ValidationError.add_note": [
 0,
@@ -20796,12 +21148,24 @@
 1,
 2
 ],
+"pydantic.main.cached_property": [
+13,
+17
+],
 "pydantic.main.compiled": [
 0,
 1
 ],
+"pydantic.main.copy": [
+3,
+17
+],
 "pydantic.main.custom_pydantic_encoder": [
 0,
+2
+],
+"pydantic.main.dataclass_transform": [
+2,
 2
 ],
 "pydantic.main.default_ref_template": [
@@ -20888,8 +21252,20 @@
 0,
 2
 ],
+"pydantic.main.no_type_check": [
+0,
+2
+],
 "pydantic.main.object_setattr": [
 0,
+2
+],
+"pydantic.main.partial": [
+0,
+2
+],
+"pydantic.main.prepare_class": [
+2,
 2
 ],
 "pydantic.main.prepare_config": [
@@ -20902,6 +21278,10 @@
 ],
 "pydantic.main.resolve_annotations": [
 0,
+2
+],
+"pydantic.main.resolve_bases": [
+2,
 2
 ],
 "pydantic.main.sequence_like": [
@@ -21229,7 +21609,7 @@
 2
 ],
 "pydantic.networks.Annotated": [
-11,
+3,
 17
 ],
 "pydantic.networks.AnyHttpUrl.allowed_schemes": [
@@ -24108,6 +24488,14 @@
 2,
 2
 ],
+"pydantic.networks.MultiHostHost": [
+13,
+17
+],
+"pydantic.networks.MultiHostUrl": [
+3,
+12
+],
 "pydantic.networks.MySQLDsn": [
 3,
 17
@@ -24552,6 +24940,14 @@
 0,
 2
 ],
+"pydantic.networks.PydanticCustomError": [
+3,
+17
+],
+"pydantic.networks.PydanticSerializationUnexpectedValue": [
+13,
+17
+],
 "pydantic.networks.PydanticUserError": [
 13,
 17
@@ -24848,6 +25244,10 @@
 0,
 2
 ],
+"pydantic.networks.SchemaSerializer": [
+13,
+17
+],
 "pydantic.networks.Self": [
 10,
 17
@@ -24968,9 +25368,9 @@
 3,
 17
 ],
-"pydantic.networks.Union": [
-4,
-4
+"pydantic.networks.Url": [
+3,
+12
 ],
 "pydantic.networks.UrlConstraints": [
 3,
@@ -25072,9 +25472,17 @@
 0,
 2
 ],
+"pydantic.networks.cast": [
+0,
+2
+],
 "pydantic.networks.constr_length_validator": [
 0,
 2
+],
+"pydantic.networks.fields": [
+13,
+17
 ],
 "pydantic.networks.getattr_migration": [
 3,
@@ -25088,9 +25496,21 @@
 0,
 2
 ],
+"pydantic.networks.lru_cache": [
+13,
+17
+],
 "pydantic.networks.multi_host_url_regex": [
 2,
 2
+],
+"pydantic.networks.no_type_check": [
+0,
+2
+],
+"pydantic.networks.overload": [
+17,
+17
 ],
 "pydantic.networks.str_validator": [
 0,
@@ -25108,7 +25528,23 @@
 0,
 2
 ],
+"pydantic.networks.version": [
+9,
+17
+],
+"pydantic.parse.Any": [
+0,
+2
+],
 "pydantic.parse.Callable": [
+0,
+2
+],
+"pydantic.parse.Enum": [
+0,
+2
+],
+"pydantic.parse.Path": [
 0,
 2
 ],
@@ -25316,6 +25752,10 @@
 0,
 2
 ],
+"pydantic.parse.Union": [
+0,
+2
+],
 "pydantic.parse.getattr_migration": [
 3,
 17
@@ -25344,15 +25784,15 @@
 8,
 17
 ],
-"pydantic.plugin.Callable": [
-7,
-16
-],
 "pydantic.plugin.ExtraValues": [
 15,
 17
 ],
 "pydantic.plugin.Literal": [
+8,
+17
+],
+"pydantic.plugin.NamedTuple": [
 8,
 17
 ],
@@ -25396,8 +25836,20 @@
 3,
 17
 ],
+"pydantic.root_model.Any": [
+15,
+17
+],
 "pydantic.root_model.BaseModel.model_validate_strings": [
 7,
+17
+],
+"pydantic.root_model.Callable": [
+17,
+17
+],
+"pydantic.root_model.Generic": [
+15,
 17
 ],
 "pydantic.root_model.Literal": [
@@ -25436,7 +25888,27 @@
 15,
 17
 ],
+"pydantic.root_model.TypeVar": [
+15,
+17
+],
+"pydantic.root_model.copy": [
+5,
+17
+],
+"pydantic.root_model.dataclass_transform": [
+15,
+17
+],
+"pydantic.root_model.deepcopy": [
+5,
+17
+],
 "pydantic.schema.Annotated": [
+0,
+2
+],
+"pydantic.schema.Any": [
 0,
 2
 ],
@@ -26556,6 +27028,10 @@
 0,
 2
 ],
+"pydantic.schema.Decimal": [
+0,
+2
+],
 "pydantic.schema.Dict": [
 0,
 2
@@ -26756,6 +27232,10 @@
 0,
 2
 ],
+"pydantic.schema.Enum": [
+0,
+2
+],
 "pydantic.schema.FieldInfo": [
 0,
 2
@@ -26876,7 +27356,39 @@
 0,
 2
 ],
+"pydantic.schema.ForwardRef": [
+0,
+2
+],
 "pydantic.schema.FrozenSet": [
+0,
+2
+],
+"pydantic.schema.Generic": [
+0,
+2
+],
+"pydantic.schema.IPv4Address": [
+0,
+2
+],
+"pydantic.schema.IPv4Interface": [
+0,
+2
+],
+"pydantic.schema.IPv4Network": [
+0,
+2
+],
+"pydantic.schema.IPv6Address": [
+0,
+2
+],
+"pydantic.schema.IPv6Interface": [
+0,
+2
+],
+"pydantic.schema.IPv6Network": [
 0,
 2
 ],
@@ -27041,6 +27553,10 @@
 0
 ],
 "pydantic.schema.Optional": [
+0,
+2
+],
+"pydantic.schema.Path": [
 0,
 2
 ],
@@ -27608,11 +28124,27 @@
 0,
 2
 ],
+"pydantic.schema.TypeVar": [
+0,
+2
+],
+"pydantic.schema.UUID": [
+0,
+2
+],
+"pydantic.schema.Union": [
+0,
+2
+],
 "pydantic.schema.add_field_type_to_schema": [
 0,
 2
 ],
 "pydantic.schema.all_literal_values": [
+0,
+2
+],
+"pydantic.schema.cast": [
 0,
 2
 ],
@@ -27648,11 +28180,23 @@
 0,
 2
 ],
+"pydantic.schema.date": [
+0,
+2
+],
+"pydantic.schema.datetime": [
+0,
+2
+],
 "pydantic.schema.default_prefix": [
 0,
 2
 ],
 "pydantic.schema.default_ref_template": [
+0,
+2
+],
+"pydantic.schema.defaultdict": [
 0,
 2
 ],
@@ -27752,6 +28296,10 @@
 0,
 2
 ],
+"pydantic.schema.is_dataclass": [
+2,
+2
+],
 "pydantic.schema.is_literal_type": [
 0,
 2
@@ -27812,6 +28360,14 @@
 0,
 1
 ],
+"pydantic.schema.time": [
+0,
+2
+],
+"pydantic.schema.timedelta": [
+0,
+2
+],
 "pydantic.schema_json_of": [
 1,
 17
@@ -27824,6 +28380,10 @@
 0,
 2
 ],
+"pydantic.tools.Any": [
+0,
+2
+],
 "pydantic.tools.Callable": [
 0,
 2
@@ -27833,6 +28393,10 @@
 2
 ],
 "pydantic.tools.Optional": [
+0,
+2
+],
+"pydantic.tools.Path": [
 0,
 2
 ],
@@ -28052,6 +28616,14 @@
 0,
 2
 ],
+"pydantic.tools.TypeVar": [
+0,
+2
+],
+"pydantic.tools.Union": [
+0,
+2
+],
 "pydantic.tools.display_as_type": [
 0,
 2
@@ -28065,6 +28637,10 @@
 2
 ],
 "pydantic.tools.load_str_bytes": [
+0,
+2
+],
+"pydantic.tools.lru_cache": [
 0,
 2
 ],
@@ -28095,10 +28671,6 @@
 "pydantic.type_adapter.BaseModel.model_validate_strings": [
 7,
 17
-],
-"pydantic.type_adapter.Callable": [
-11,
-12
 ],
 "pydantic.type_adapter.Concatenate": [
 11,
@@ -28216,15 +28788,15 @@
 12,
 17
 ],
-"pydantic.type_adapter.Iterable": [
-3,
-13
-],
 "pydantic.type_adapter.Iterator": [
 11,
 12
 ],
 "pydantic.type_adapter.P": [
+11,
+17
+],
+"pydantic.type_adapter.ParamSpec": [
 11,
 17
 ],
@@ -28312,9 +28884,37 @@
 3,
 11
 ],
+"pydantic.type_adapter.cached_property": [
+11,
+12
+],
+"pydantic.type_adapter.cast": [
+8,
+17
+],
+"pydantic.type_adapter.contextmanager": [
+11,
+12
+],
 "pydantic.type_adapter.create_schema_validator": [
 7,
 17
+],
+"pydantic.type_adapter.final": [
+9,
+17
+],
+"pydantic.type_adapter.get_args": [
+9,
+10
+],
+"pydantic.type_adapter.overload": [
+3,
+16
+],
+"pydantic.type_adapter.wraps": [
+11,
+12
 ],
 "pydantic.types.AllowInfNan": [
 3,
@@ -28325,7 +28925,7 @@
 17
 ],
 "pydantic.types.Annotated": [
-11,
+3,
 17
 ],
 "pydantic.types.AnyItemType": [
@@ -28392,6 +28992,10 @@
 7,
 17
 ],
+"pydantic.types.BaseMetadata": [
+4,
+17
+],
 "pydantic.types.ByteSize.byte_sizes": [
 9,
 17
@@ -28407,10 +29011,6 @@
 "pydantic.types.ByteSize.validate": [
 0,
 2
-],
-"pydantic.types.Callable": [
-0,
-16
 ],
 "pydantic.types.ConfigDict": [
 3,
@@ -30404,6 +31004,10 @@
 3,
 17
 ],
+"pydantic.types.Generic": [
+3,
+17
+],
 "pydantic.types.GetCoreSchemaHandler": [
 7,
 17
@@ -30442,7 +31046,7 @@
 ],
 "pydantic.types.Hashable": [
 3,
-13
+17
 ],
 "pydantic.types.HashableItemType": [
 3,
@@ -30452,13 +31056,17 @@
 3,
 17
 ],
+"pydantic.types.InvalidOperation": [
+2,
+2
+],
 "pydantic.types.Iterable": [
 3,
 6
 ],
 "pydantic.types.Iterator": [
 4,
-13
+17
 ],
 "pydantic.types.JsonMeta": [
 0,
@@ -30486,6 +31094,14 @@
 ],
 "pydantic.types.Literal": [
 3,
+17
+],
+"pydantic.types.MaxLen": [
+4,
+17
+],
+"pydantic.types.MinLen": [
+4,
 17
 ],
 "pydantic.types.ModuleType": [
@@ -31176,6 +31792,10 @@
 0,
 2
 ],
+"pydantic.types.Protocol": [
+3,
+17
+],
 "pydantic.types.PyObject": [
 0,
 2
@@ -31187,6 +31807,10 @@
 "pydantic.types.PyObject.validate_always": [
 0,
 2
+],
+"pydantic.types.PydanticCustomError": [
+3,
+17
 ],
 "pydantic.types.PydanticDeprecatedSince20": [
 3,
@@ -31204,6 +31828,10 @@
 3,
 17
 ],
+"pydantic.types.PydanticKnownError": [
+3,
+6
+],
 "pydantic.types.PydanticUserError": [
 3,
 17
@@ -31218,6 +31846,10 @@
 ],
 "pydantic.types.PydanticUserError.with_traceback": [
 3,
+17
+],
+"pydantic.types.SchemaSerializer": [
+13,
 17
 ],
 "pydantic.types.Secret": [
@@ -31944,6 +32576,10 @@
 8,
 17
 ],
+"pydantic.types.TypeAliasType": [
+8,
+17
+],
 "pydantic.types.UUID1.bytes": [
 0,
 2
@@ -32228,10 +32864,6 @@
 14,
 17
 ],
-"pydantic.types.Union": [
-8,
-14
-],
 "pydantic.types.UuidVersion": [
 3,
 17
@@ -32243,6 +32875,10 @@
 "pydantic.types.UuidVersion.validate": [
 3,
 3
+],
+"pydantic.types.WeakSet": [
+0,
+2
 ],
 "pydantic.types.byte_string_re": [
 0,
@@ -32276,9 +32912,21 @@
 2,
 2
 ],
+"pydantic.types.date": [
+1,
+17
+],
+"pydantic.types.datetime": [
+3,
+17
+],
 "pydantic.types.decimal_validator": [
 0,
 2
+],
+"pydantic.types.deprecated": [
+3,
+17
 ],
 "pydantic.types.float_finite_validator": [
 2,
@@ -32292,6 +32940,14 @@
 1,
 2
 ],
+"pydantic.types.get_args": [
+10,
+17
+],
+"pydantic.types.get_origin": [
+10,
+17
+],
 "pydantic.types.getattr_migration": [
 3,
 17
@@ -32304,7 +32960,15 @@
 0,
 2
 ],
+"pydantic.types.is_union_origin": [
+14,
+15
+],
 "pydantic.types.list_validator": [
+0,
+2
+],
+"pydantic.types.new_class": [
 0,
 2
 ],
@@ -32313,6 +32977,10 @@
 2
 ],
 "pydantic.types.number_size_validator": [
+0,
+2
+],
+"pydantic.types.overload": [
 0,
 2
 ],
@@ -32368,11 +33036,19 @@
 0,
 2
 ],
+"pydantic.typing.Any": [
+0,
+2
+],
 "pydantic.typing.AnyArgTCallable": [
 2,
 2
 ],
 "pydantic.typing.AnyCallable": [
+0,
+2
+],
+"pydantic.typing.Callable": [
 0,
 2
 ],
@@ -32388,9 +33064,17 @@
 2,
 2
 ],
+"pydantic.typing.ForwardRef": [
+0,
+2
+],
 "pydantic.typing.Generator": [
 0,
 2
+],
+"pydantic.typing.GenericAlias": [
+0,
+0
 ],
 "pydantic.typing.Iterable": [
 1,
@@ -32416,6 +33100,10 @@
 0,
 2
 ],
+"pydantic.typing.NewType": [
+0,
+2
+],
 "pydantic.typing.NoArgAnyCallable": [
 0,
 2
@@ -32426,6 +33114,10 @@
 ],
 "pydantic.typing.Optional": [
 0,
+2
+],
+"pydantic.typing.PathLike": [
+1,
 2
 ],
 "pydantic.typing.Sequence": [
@@ -32452,6 +33144,10 @@
 0,
 2
 ],
+"pydantic.typing.TypeVar": [
+2,
+2
+],
 "pydantic.typing.TypedDictNotRequired": [
 2,
 2
@@ -32460,7 +33156,19 @@
 2,
 2
 ],
+"pydantic.typing.TypesUnionType": [
+1,
+2
+],
 "pydantic.typing.TypingCallable": [
+0,
+2
+],
+"pydantic.typing.TypingGenericAlias": [
+1,
+2
+],
+"pydantic.typing.Union": [
 0,
 2
 ],
@@ -32469,6 +33177,10 @@
 2
 ],
 "pydantic.typing.all_literal_values": [
+0,
+2
+],
+"pydantic.typing.cast": [
 0,
 2
 ],
@@ -32502,6 +33214,10 @@
 ],
 "pydantic.typing.get_sub_types": [
 1,
+2
+],
+"pydantic.typing.get_type_hints": [
+0,
 2
 ],
 "pydantic.typing.getattr_migration": [
@@ -32564,6 +33280,10 @@
 0,
 2
 ],
+"pydantic.typing.typing_base": [
+0,
+2
+],
 "pydantic.typing.update_field_forward_refs": [
 0,
 2
@@ -32578,6 +33298,10 @@
 ],
 "pydantic.utils.Annotated": [
 1,
+2
+],
+"pydantic.utils.Any": [
+0,
 2
 ],
 "pydantic.utils.BUILTIN_COLLECTIONS": [
@@ -32647,6 +33371,10 @@
 "pydantic.utils.GeneratorType": [
 0,
 2
+],
+"pydantic.utils.GenericAlias": [
+0,
+0
 ],
 "pydantic.utils.GetterDict": [
 0,
@@ -32773,6 +33501,10 @@
 2
 ],
 "pydantic.utils.Optional": [
+0,
+2
+],
+"pydantic.utils.OrderedDict": [
 0,
 2
 ],
@@ -32996,6 +33728,14 @@
 0,
 2
 ],
+"pydantic.utils.TypeVar": [
+0,
+2
+],
+"pydantic.utils.Union": [
+0,
+2
+],
 "pydantic.utils.VT": [
 1,
 1
@@ -33045,6 +33785,18 @@
 2
 ],
 "pydantic.utils.deep_update": [
+0,
+2
+],
+"pydantic.utils.deepcopy": [
+0,
+2
+],
+"pydantic.utils.defaultdict": [
+0,
+2
+],
+"pydantic.utils.deque": [
 0,
 2
 ],
@@ -33108,6 +33860,10 @@
 0,
 2
 ],
+"pydantic.utils.islice": [
+0,
+2
+],
 "pydantic.utils.lenient_isinstance": [
 1,
 2
@@ -33115,6 +33871,10 @@
 "pydantic.utils.lenient_issubclass": [
 0,
 2
+],
+"pydantic.utils.no_type_check": [
+0,
+0
 ],
 "pydantic.utils.path_type": [
 0,
@@ -33161,6 +33921,10 @@
 2
 ],
 "pydantic.utils.version_info": [
+0,
+2
+],
+"pydantic.utils.zip_longest": [
 0,
 2
 ],
@@ -33610,7 +34374,7 @@
 ],
 "pydantic.v1.DirectoryPath.is_reserved": [
 3,
-15
+16
 ],
 "pydantic.v1.DurationError": [
 3,
@@ -33718,7 +34482,7 @@
 ],
 "pydantic.v1.FilePath.is_reserved": [
 3,
-15
+16
 ],
 "pydantic.v1.FloatError": [
 3,
@@ -35248,10 +36012,6 @@
 13,
 17
 ],
-"pydantic.validate_call_decorator.Callable": [
-8,
-16
-],
 "pydantic.validate_call_decorator.PydanticUserError": [
 13,
 17
@@ -35268,7 +36028,19 @@
 13,
 17
 ],
+"pydantic.validate_call_decorator.cast": [
+13,
+17
+],
+"pydantic.validate_call_decorator.partial": [
+13,
+17
+],
 "pydantic.validate_model": [
+0,
+2
+],
+"pydantic.validators.Any": [
 0,
 2
 ],
@@ -35288,11 +36060,31 @@
 0,
 2
 ],
+"pydantic.validators.CollectionsHashable": [
+1,
+2
+],
+"pydantic.validators.Decimal": [
+0,
+2
+],
+"pydantic.validators.DecimalException": [
+0,
+2
+],
 "pydantic.validators.Deque": [
 0,
 2
 ],
 "pydantic.validators.Dict": [
+0,
+2
+],
+"pydantic.validators.Enum": [
+0,
+2
+],
+"pydantic.validators.ForwardRef": [
 0,
 2
 ],
@@ -35305,7 +36097,31 @@
 2
 ],
 "pydantic.validators.Hashable": [
-1,
+0,
+2
+],
+"pydantic.validators.IPv4Address": [
+0,
+2
+],
+"pydantic.validators.IPv4Interface": [
+0,
+2
+],
+"pydantic.validators.IPv4Network": [
+0,
+2
+],
+"pydantic.validators.IPv6Address": [
+0,
+2
+],
+"pydantic.validators.IPv6Interface": [
+0,
+2
+],
+"pydantic.validators.IPv6Network": [
+0,
 2
 ],
 "pydantic.validators.IfConfig": [
@@ -35313,6 +36129,10 @@
 2
 ],
 "pydantic.validators.IfConfig.check": [
+0,
+2
+],
+"pydantic.validators.IntEnum": [
 0,
 2
 ],
@@ -35328,7 +36148,19 @@
 0,
 0
 ],
+"pydantic.validators.NamedTuple": [
+0,
+2
+],
 "pydantic.validators.NamedTupleT": [
+0,
+2
+],
+"pydantic.validators.OrderedDict": [
+0,
+2
+],
+"pydantic.validators.Path": [
 0,
 2
 ],
@@ -35353,6 +36185,18 @@
 2
 ],
 "pydantic.validators.Type": [
+0,
+2
+],
+"pydantic.validators.TypeVar": [
+0,
+2
+],
+"pydantic.validators.UUID": [
+0,
+2
+],
+"pydantic.validators.Union": [
 0,
 2
 ],
@@ -35416,7 +36260,19 @@
 2,
 2
 ],
+"pydantic.validators.date": [
+0,
+2
+],
+"pydantic.validators.datetime": [
+0,
+2
+],
 "pydantic.validators.decimal_validator": [
+0,
+2
+],
+"pydantic.validators.deque": [
 0,
 2
 ],
@@ -35621,6 +36477,14 @@
 2
 ],
 "pydantic.validators.strict_str_validator": [
+0,
+2
+],
+"pydantic.validators.time": [
+0,
+2
+],
+"pydantic.validators.timedelta": [
 0,
 2
 ],

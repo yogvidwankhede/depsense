@@ -19,91 +19,91 @@
 "PIL.BlpImagePlugin.AlphaEncoding": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.BlpImagePlugin.Encoding": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.BlpImagePlugin.Format": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.EpsImagePlugin.Ghostscript": {
@@ -115,211 +115,211 @@
 "PIL.ExifTags.Base": {
 "boundary": [
 8,
-9
+10
 ],
 "module": [
 8,
-9
+10
 ],
 "names": [
 8,
-9
+10
 ],
 "qualname": [
 8,
-9
+10
 ],
 "start": [
 8,
-9
+10
 ],
 "type": [
 8,
-9
+10
 ],
 "value": [
 8,
-9
+10
 ]
 },
 "PIL.ExifTags.GPS": {
 "boundary": [
 8,
-9
+10
 ],
 "module": [
 8,
-9
+10
 ],
 "names": [
 8,
-9
+10
 ],
 "qualname": [
 8,
-9
+10
 ],
 "start": [
 8,
-9
+10
 ],
 "type": [
 8,
-9
+10
 ],
 "value": [
 8,
-9
+10
 ]
 },
 "PIL.ExifTags.IFD": {
 "boundary": [
 9,
-9
+10
 ],
 "module": [
 9,
-9
+10
 ],
 "names": [
 9,
-9
+10
 ],
 "qualname": [
 9,
-9
+10
 ],
 "start": [
 9,
-9
+10
 ],
 "type": [
 9,
-9
+10
 ],
 "value": [
 9,
-9
+10
 ]
 },
 "PIL.ExifTags.Interop": {
 "boundary": [
 9,
-9
+10
 ],
 "module": [
 9,
-9
+10
 ],
 "names": [
 9,
-9
+10
 ],
 "qualname": [
 9,
-9
+10
 ],
 "start": [
 9,
-9
+10
 ],
 "type": [
 9,
-9
+10
 ],
 "value": [
 9,
-9
+10
 ]
 },
 "PIL.ExifTags.LightSource": {
 "boundary": [
 9,
-9
+10
 ],
 "module": [
 9,
-9
+10
 ],
 "names": [
 9,
-9
+10
 ],
 "qualname": [
 9,
-9
+10
 ],
 "start": [
 9,
-9
+10
 ],
 "type": [
 9,
-9
+10
 ],
 "value": [
 9,
-9
+10
 ]
 },
 "PIL.FtexImagePlugin.Format": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.GifImagePlugin.LoadingStrategy": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.IcnsImagePlugin.deprecate": {
@@ -331,181 +331,181 @@
 "PIL.Image.Dither": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.Image.Palette": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.Image.Quantize": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.Image.Resampling": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.Image.Transform": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.Image.Transpose": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.Image.deprecate": {
@@ -517,91 +517,91 @@
 "PIL.Image.enum": {
 "boundary": [
 9,
-9
+10
 ],
 "module": [
 9,
-9
+10
 ],
 "names": [
 9,
-9
+10
 ],
 "qualname": [
 9,
-9
+10
 ],
 "start": [
 9,
-9
+10
 ],
 "type": [
 9,
-9
+10
 ],
 "value": [
 9,
-9
+10
 ]
 },
 "PIL.ImageCms.Direction": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.ImageCms.Intent": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.ImageCms.deprecate": {
@@ -631,31 +631,31 @@
 "PIL.ImageFont.Layout": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.ImageFont.load_default": {
@@ -725,61 +725,61 @@
 "PIL.PngImagePlugin.Blend": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.PngImagePlugin.Disposal": {
 "boundary": [
 7,
-9
+10
 ],
 "module": [
 6,
-9
+10
 ],
 "names": [
 6,
-9
+10
 ],
 "qualname": [
 6,
-9
+10
 ],
 "start": [
 6,
-9
+10
 ],
 "type": [
 6,
-9
+10
 ],
 "value": [
 6,
-9
+10
 ]
 },
 "PIL.PngImagePlugin.deprecate": {
@@ -825,6 +825,10 @@
 "PIL.BdfFontFile.BdfFontFile.to_imagefont": [
 22,
 24
+],
+"PIL.BdfFontFile.BinaryIO": [
+13,
+23
 ],
 "PIL.BdfFontFile.TYPE_CHECKING": [
 24,
@@ -887,7 +891,7 @@
 24
 ],
 "PIL.BlpImagePlugin.AlphaEncoding.is_integer": [
-10,
+11,
 24
 ],
 "PIL.BlpImagePlugin.AlphaEncoding.numerator": [
@@ -1047,7 +1051,7 @@
 24
 ],
 "PIL.BlpImagePlugin.Encoding.is_integer": [
-10,
+11,
 24
 ],
 "PIL.BlpImagePlugin.Encoding.numerator": [
@@ -1099,7 +1103,7 @@
 24
 ],
 "PIL.BlpImagePlugin.Format.is_integer": [
-10,
+11,
 24
 ],
 "PIL.BlpImagePlugin.Format.numerator": [
@@ -1114,6 +1118,14 @@
 7,
 24
 ],
+"PIL.BlpImagePlugin.IO": [
+15,
+23
+],
+"PIL.BlpImagePlugin.IntEnum": [
+6,
+24
+],
 "PIL.BlpImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -1125,6 +1137,10 @@
 "PIL.BlpImagePlugin.deprecate": [
 7,
 10
+],
+"PIL.BmpImagePlugin.Any": [
+16,
+23
 ],
 "PIL.BmpImagePlugin.BmpImageFile.apply_transparency": [
 7,
@@ -1222,6 +1238,10 @@
 18,
 24
 ],
+"PIL.BmpImagePlugin.IO": [
+15,
+23
+],
 "PIL.BmpImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -1269,6 +1289,10 @@
 "PIL.BufrStubImagePlugin.BufrStubImageFile.readonly": [
 18,
 24
+],
+"PIL.BufrStubImagePlugin.IO": [
+15,
+23
 ],
 "PIL.BufrStubImagePlugin.TYPE_CHECKING": [
 24,
@@ -1329,6 +1353,18 @@
 "PIL.ContainerIO.ContainerIO.writelines": [
 16,
 24
+],
+"PIL.ContainerIO.Generic": [
+13,
+15
+],
+"PIL.ContainerIO.IO": [
+13,
+24
+],
+"PIL.ContainerIO.Iterable": [
+16,
+23
 ],
 "PIL.ContainerIO.Literal": [
 13,
@@ -1461,6 +1497,10 @@
 "PIL.DcxImagePlugin.annotations": [
 13,
 24
+],
+"PIL.DdsImagePlugin.BytesIO": [
+0,
+12
 ],
 "PIL.DdsImagePlugin.D3DFMT": [
 13,
@@ -2718,6 +2758,18 @@
 13,
 24
 ],
+"PIL.DdsImagePlugin.IO": [
+15,
+23
+],
+"PIL.DdsImagePlugin.IntEnum": [
+13,
+24
+],
+"PIL.DdsImagePlugin.IntFlag": [
+13,
+24
+],
 "PIL.DdsImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -2785,6 +2837,10 @@
 "PIL.EpsImagePlugin.EpsImageFile.readonly": [
 18,
 24
+],
+"PIL.EpsImagePlugin.IO": [
+15,
+23
 ],
 "PIL.EpsImagePlugin.PSFile": [
 0,
@@ -3923,7 +3979,7 @@
 24
 ],
 "PIL.ExifTags.Base.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ExifTags.Base.numerator": [
@@ -4099,7 +4155,7 @@
 24
 ],
 "PIL.ExifTags.GPS.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ExifTags.GPS.numerator": [
@@ -4171,7 +4227,7 @@
 24
 ],
 "PIL.ExifTags.IFD.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ExifTags.IFD.numerator": [
@@ -4184,6 +4240,10 @@
 ],
 "PIL.ExifTags.IFD.to_bytes": [
 9,
+24
+],
+"PIL.ExifTags.IntEnum": [
+8,
 24
 ],
 "PIL.ExifTags.Interop": [
@@ -4243,7 +4303,7 @@
 24
 ],
 "PIL.ExifTags.Interop.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ExifTags.Interop.numerator": [
@@ -4375,7 +4435,7 @@
 24
 ],
 "PIL.ExifTags.LightSource.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ExifTags.LightSource.numerator": [
@@ -4534,6 +4594,10 @@
 0,
 23
 ],
+"PIL.FontFile.BinaryIO": [
+13,
+23
+],
 "PIL.FontFile.FontFile.to_imagefont": [
 22,
 24
@@ -4595,7 +4659,7 @@
 24
 ],
 "PIL.FtexImagePlugin.Format.is_integer": [
-10,
+11,
 24
 ],
 "PIL.FtexImagePlugin.Format.numerator": [
@@ -4640,6 +4704,10 @@
 ],
 "PIL.FtexImagePlugin.FtexImageFile.readonly": [
 18,
+24
+],
+"PIL.FtexImagePlugin.IntEnum": [
+6,
 24
 ],
 "PIL.FtexImagePlugin.annotations": [
@@ -4718,6 +4786,10 @@
 18,
 24
 ],
+"PIL.GdImageFile.IO": [
+14,
+23
+],
 "PIL.GdImageFile.StrOrBytesPath": [
 14,
 23
@@ -4737,6 +4809,10 @@
 "PIL.GdImageFile.i8": [
 0,
 0
+],
+"PIL.GifImagePlugin.Any": [
+15,
+23
 ],
 "PIL.GifImagePlugin.DeferredError": [
 18,
@@ -4776,6 +4852,14 @@
 ],
 "PIL.GifImagePlugin.GifImageFile.readonly": [
 18,
+24
+],
+"PIL.GifImagePlugin.IO": [
+15,
+19
+],
+"PIL.GifImagePlugin.IntEnum": [
+6,
 24
 ],
 "PIL.GifImagePlugin.LOADING_STRATEGY": [
@@ -4835,7 +4919,7 @@
 24
 ],
 "PIL.GifImagePlugin.LoadingStrategy.is_integer": [
-10,
+11,
 24
 ],
 "PIL.GifImagePlugin.LoadingStrategy.numerator": [
@@ -4850,16 +4934,28 @@
 7,
 24
 ],
+"PIL.GifImagePlugin.NamedTuple": [
+15,
+24
+],
 "PIL.GifImagePlugin.TYPE_CHECKING": [
 15,
 24
 ],
 "PIL.GifImagePlugin.Union": [
 15,
-18
+19
 ],
 "PIL.GifImagePlugin.annotations": [
 13,
+24
+],
+"PIL.GifImagePlugin.cached_property": [
+15,
+24
+],
+"PIL.GifImagePlugin.cast": [
+19,
 24
 ],
 "PIL.GifImagePlugin.i8": [
@@ -4867,6 +4963,10 @@
 0
 ],
 "PIL.GimpGradientFile.Callable": [
+15,
+19
+],
+"PIL.GimpGradientFile.IO": [
 15,
 19
 ],
@@ -4878,9 +4978,17 @@
 13,
 24
 ],
+"PIL.GimpPaletteFile.BytesIO": [
+18,
+24
+],
 "PIL.GimpPaletteFile.GimpPaletteFile.frombytes": [
 18,
 24
+],
+"PIL.GimpPaletteFile.IO": [
+15,
+19
 ],
 "PIL.GimpPaletteFile.TYPE_CHECKING": [
 20,
@@ -4926,6 +5034,10 @@
 18,
 24
 ],
+"PIL.GribStubImagePlugin.IO": [
+15,
+23
+],
 "PIL.GribStubImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -4970,6 +5082,10 @@
 18,
 24
 ],
+"PIL.Hdf5StubImagePlugin.IO": [
+15,
+23
+],
 "PIL.Hdf5StubImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -4977,6 +5093,10 @@
 "PIL.Hdf5StubImagePlugin.annotations": [
 13,
 24
+],
+"PIL.IcnsImagePlugin.IO": [
+15,
+23
 ],
 "PIL.IcnsImagePlugin.IcnsImageFile.apply_transparency": [
 7,
@@ -5029,6 +5149,10 @@
 "PIL.IcnsImagePlugin.i8": [
 0,
 0
+],
+"PIL.IcoImagePlugin.IO": [
+15,
+23
 ],
 "PIL.IcoImagePlugin.IcoImageFile.apply_transparency": [
 7,
@@ -5118,6 +5242,10 @@
 16,
 24
 ],
+"PIL.IcoImagePlugin.NamedTuple": [
+16,
+24
+],
 "PIL.IcoImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -5142,6 +5270,10 @@
 6,
 24
 ],
+"PIL.ImImagePlugin.Any": [
+15,
+23
+],
 "PIL.ImImagePlugin.DeferredError": [
 18,
 24
@@ -5149,6 +5281,10 @@
 "PIL.ImImagePlugin.DeferredError.new": [
 18,
 24
+],
+"PIL.ImImagePlugin.IO": [
+15,
+23
 ],
 "PIL.ImImagePlugin.ImImageFile.apply_transparency": [
 7,
@@ -5206,6 +5342,10 @@
 0,
 5
 ],
+"PIL.Image.Any": [
+14,
+19
+],
 "PIL.Image.CONTAINER": [
 0,
 1
@@ -5213,6 +5353,10 @@
 "PIL.Image.CUBIC": [
 0,
 5
+],
+"PIL.Image.Callable": [
+0,
+19
 ],
 "PIL.Image.DecoderInput": [
 23,
@@ -5283,7 +5427,7 @@
 24
 ],
 "PIL.Image.Dither.is_integer": [
-10,
+11,
 24
 ],
 "PIL.Image.Dither.numerator": [
@@ -5312,6 +5456,10 @@
 ],
 "PIL.Image.Exif.load_from_fp": [
 3,
+24
+],
+"PIL.Image.IO": [
+14,
 24
 ],
 "PIL.Image.Image.apply_transparency": [
@@ -5357,6 +5505,14 @@
 "PIL.Image.ImageTransformHandler.transform": [
 14,
 24
+],
+"PIL.Image.IntEnum": [
+6,
+24
+],
+"PIL.Image.Iterator": [
+16,
+19
 ],
 "PIL.Image.LINEAR": [
 0,
@@ -5423,7 +5579,7 @@
 24
 ],
 "PIL.Image.Palette.is_integer": [
-10,
+11,
 24
 ],
 "PIL.Image.Palette.numerator": [
@@ -5436,6 +5592,14 @@
 ],
 "PIL.Image.Palette.to_bytes": [
 7,
+24
+],
+"PIL.Image.Path": [
+0,
+13
+],
+"PIL.Image.Protocol": [
+15,
 24
 ],
 "PIL.Image.Quantize": [
@@ -5487,7 +5651,7 @@
 24
 ],
 "PIL.Image.Quantize.is_integer": [
-10,
+11,
 24
 ],
 "PIL.Image.Quantize.numerator": [
@@ -5567,7 +5731,7 @@
 24
 ],
 "PIL.Image.Resampling.is_integer": [
-10,
+11,
 24
 ],
 "PIL.Image.Resampling.numerator": [
@@ -5588,7 +5752,7 @@
 ],
 "PIL.Image.Sequence": [
 15,
-15
+19
 ],
 "PIL.Image.StrOrBytesPath": [
 15,
@@ -5667,7 +5831,7 @@
 24
 ],
 "PIL.Image.Transform.is_integer": [
-10,
+11,
 24
 ],
 "PIL.Image.Transform.numerator": [
@@ -5743,7 +5907,7 @@
 24
 ],
 "PIL.Image.Transpose.is_integer": [
-10,
+11,
 24
 ],
 "PIL.Image.Transpose.numerator": [
@@ -5780,6 +5944,10 @@
 ],
 "PIL.Image.annotations": [
 13,
+24
+],
+"PIL.Image.cast": [
+15,
 24
 ],
 "PIL.Image.cffi": [
@@ -5843,7 +6011,7 @@
 24
 ],
 "PIL.Image.enum.is_integer": [
-10,
+11,
 24
 ],
 "PIL.Image.enum.numerator": [
@@ -5897,6 +6065,10 @@
 "PIL.ImageChops.annotations": [
 13,
 24
+],
+"PIL.ImageCms.Any": [
+14,
+23
 ],
 "PIL.ImageCms.DESCRIPTION": [
 0,
@@ -5959,7 +6131,7 @@
 24
 ],
 "PIL.ImageCms.Direction.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ImageCms.Direction.numerator": [
@@ -6118,6 +6290,14 @@
 0,
 5
 ],
+"PIL.ImageCms.IntEnum": [
+6,
+24
+],
+"PIL.ImageCms.IntFlag": [
+14,
+24
+],
 "PIL.ImageCms.Intent": [
 6,
 24
@@ -6167,7 +6347,7 @@
 24
 ],
 "PIL.ImageCms.Intent.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ImageCms.Intent.numerator": [
@@ -6190,6 +6370,14 @@
 7,
 24
 ],
+"PIL.ImageCms.SupportsFloat": [
+14,
+23
+],
+"PIL.ImageCms.SupportsInt": [
+14,
+23
+],
 "PIL.ImageCms.SupportsRead": [
 14,
 23
@@ -6204,7 +6392,7 @@
 ],
 "PIL.ImageCms.Union": [
 14,
-18
+23
 ],
 "PIL.ImageCms.VERSION": [
 0,
@@ -6229,6 +6417,14 @@
 "PIL.ImageColor.annotations": [
 13,
 24
+],
+"PIL.ImageColor.lru_cache": [
+13,
+24
+],
+"PIL.ImageDraw.Any": [
+16,
+19
 ],
 "PIL.ImageDraw.AnyStr": [
 15,
@@ -6272,7 +6468,7 @@
 ],
 "PIL.ImageDraw.Sequence": [
 14,
-15
+23
 ],
 "PIL.ImageDraw.TYPE_CHECKING": [
 15,
@@ -6284,14 +6480,26 @@
 ],
 "PIL.ImageDraw.Union": [
 15,
-18
+19
 ],
 "PIL.ImageDraw.annotations": [
 13,
 24
 ],
+"PIL.ImageDraw.cast": [
+14,
+24
+],
+"PIL.ImageDraw2.Any": [
+16,
+23
+],
 "PIL.ImageDraw2.AnyStr": [
 16,
+23
+],
+"PIL.ImageDraw2.BinaryIO": [
+15,
 23
 ],
 "PIL.ImageDraw2.Coords": [
@@ -6330,6 +6538,10 @@
 13,
 24
 ],
+"PIL.ImageFile.Any": [
+13,
+23
+],
 "PIL.ImageFile.DeferredError": [
 18,
 24
@@ -6337,6 +6549,10 @@
 "PIL.ImageFile.DeferredError.new": [
 18,
 24
+],
+"PIL.ImageFile.IO": [
+14,
+23
 ],
 "PIL.ImageFile.ImageFile.apply_transparency": [
 7,
@@ -6368,6 +6584,10 @@
 ],
 "PIL.ImageFile.ImageFile.readonly": [
 18,
+24
+],
+"PIL.ImageFile.NamedTuple": [
+13,
 24
 ],
 "PIL.ImageFile.PyCodec": [
@@ -6478,6 +6698,10 @@
 13,
 24
 ],
+"PIL.ImageFile.cast": [
+16,
+24
+],
 "PIL.ImageFile.deprecate": [
 13,
 19
@@ -6502,6 +6726,10 @@
 0,
 19
 ],
+"PIL.ImageFilter.Any": [
+15,
+19
+],
 "PIL.ImageFilter.Callable": [
 15,
 19
@@ -6520,7 +6748,7 @@
 ],
 "PIL.ImageFilter.Sequence": [
 15,
-15
+23
 ],
 "PIL.ImageFilter.TYPE_CHECKING": [
 15,
@@ -6530,9 +6758,17 @@
 13,
 24
 ],
+"PIL.ImageFilter.cast": [
+15,
+24
+],
 "PIL.ImageFilter.numpy": [
 0,
 1
+],
+"PIL.ImageFont.Any": [
+15,
+23
 ],
 "PIL.ImageFont.Axis": [
 16,
@@ -6598,6 +6834,10 @@
 23,
 24
 ],
+"PIL.ImageFont.BinaryIO": [
+13,
+23
+],
 "PIL.ImageFont.DeferredError": [
 15,
 24
@@ -6618,6 +6858,10 @@
 0,
 10
 ],
+"PIL.ImageFont.IO": [
+15,
+23
+],
 "PIL.ImageFont.ImageFont.getbbox": [
 7,
 24
@@ -6629,6 +6873,10 @@
 "PIL.ImageFont.ImageFont.getsize": [
 0,
 10
+],
+"PIL.ImageFont.IntEnum": [
+6,
+24
 ],
 "PIL.ImageFont.LAYOUT_BASIC": [
 0,
@@ -6679,7 +6927,7 @@
 24
 ],
 "PIL.ImageFont.Layout.is_integer": [
-10,
+11,
 24
 ],
 "PIL.ImageFont.Layout.numerator": [
@@ -6702,6 +6950,10 @@
 15,
 24
 ],
+"PIL.ImageFont.Path": [
+13,
+13
+],
 "PIL.ImageFont.StrOrBytesPath": [
 14,
 23
@@ -6722,8 +6974,16 @@
 0,
 10
 ],
+"PIL.ImageFont.TypedDict": [
+16,
+24
+],
 "PIL.ImageFont.annotations": [
 13,
+24
+],
+"PIL.ImageFont.cast": [
+16,
 24
 ],
 "PIL.ImageFont.deprecate": [
@@ -6757,6 +7017,10 @@
 "PIL.ImageGrab.annotations": [
 13,
 24
+],
+"PIL.ImageMath.Any": [
+14,
+19
 ],
 "PIL.ImageMath.Callable": [
 14,
@@ -6830,6 +7094,10 @@
 15,
 24
 ],
+"PIL.ImageMode.NamedTuple": [
+15,
+24
+],
 "PIL.ImageMode.annotations": [
 13,
 24
@@ -6837,6 +7105,10 @@
 "PIL.ImageMode.deprecate": [
 15,
 19
+],
+"PIL.ImageMode.lru_cache": [
+13,
+24
 ],
 "PIL.ImageMorph.annotations": [
 13,
@@ -6846,9 +7118,13 @@
 18,
 23
 ],
+"PIL.ImageOps.Protocol": [
+14,
+24
+],
 "PIL.ImageOps.Sequence": [
 14,
-15
+23
 ],
 "PIL.ImageOps.SupportsGetMesh": [
 14,
@@ -6866,6 +7142,10 @@
 13,
 24
 ],
+"PIL.ImageOps.cast": [
+14,
+24
+],
 "PIL.ImageOps.contain": [
 3,
 24
@@ -6873,6 +7153,14 @@
 "PIL.ImageOps.cover": [
 12,
 24
+],
+"PIL.ImageOps.overload": [
+18,
+24
+],
+"PIL.ImagePalette.IO": [
+15,
+23
 ],
 "PIL.ImagePalette.ImagePalette.colors": [
 8,
@@ -6884,7 +7172,7 @@
 ],
 "PIL.ImagePalette.Sequence": [
 14,
-15
+23
 ],
 "PIL.ImagePalette.TYPE_CHECKING": [
 15,
@@ -6902,6 +7190,10 @@
 13,
 24
 ],
+"PIL.ImageQt.Any": [
+16,
+19
+],
 "PIL.ImageQt.Callable": [
 14,
 19
@@ -6912,7 +7204,7 @@
 ],
 "PIL.ImageQt.Union": [
 16,
-18
+19
 ],
 "PIL.ImageQt.annotations": [
 13,
@@ -6941,6 +7233,10 @@
 "PIL.ImageSequence.annotations": [
 13,
 24
+],
+"PIL.ImageShow.Any": [
+14,
+23
 ],
 "PIL.ImageShow.GmDisplayViewer": [
 2,
@@ -7150,6 +7446,10 @@
 13,
 24
 ],
+"PIL.ImageStat.cached_property": [
+15,
+24
+],
 "PIL.ImageText": [
 20,
 24
@@ -7162,6 +7462,14 @@
 22,
 22
 ],
+"PIL.ImageText.Generic": [
+22,
+24
+],
+"PIL.ImageText.NamedTuple": [
+22,
+24
+],
 "PIL.ImageText.TYPE_CHECKING": [
 24,
 24
@@ -7169,6 +7477,30 @@
 "PIL.ImageText.Text.wrap": [
 22,
 24
+],
+"PIL.ImageTk.Any": [
+16,
+23
+],
+"PIL.ImageTk.TYPE_CHECKING": [
+16,
+24
+],
+"PIL.ImageTk.annotations": [
+13,
+24
+],
+"PIL.ImageTk.cast": [
+16,
+17
+],
+"PIL.ImageTk.deprecate": [
+7,
+10
+],
+"PIL.ImageTransform.Any": [
+15,
+23
 ],
 "PIL.ImageTransform.PerspectiveTransform": [
 14,
@@ -7188,7 +7520,7 @@
 ],
 "PIL.ImageTransform.Sequence": [
 13,
-15
+23
 ],
 "PIL.ImageTransform.TYPE_CHECKING": [
 24,
@@ -7238,6 +7570,10 @@
 13,
 24
 ],
+"PIL.IptcImagePlugin.BytesIO": [
+13,
+24
+],
 "PIL.IptcImagePlugin.IptcImageFile.apply_transparency": [
 7,
 24
@@ -7276,10 +7612,14 @@
 ],
 "PIL.IptcImagePlugin.Sequence": [
 13,
-15
+19
 ],
 "PIL.IptcImagePlugin.annotations": [
 13,
+24
+],
+"PIL.IptcImagePlugin.cast": [
+16,
 24
 ],
 "PIL.IptcImagePlugin.deprecate": [
@@ -7321,6 +7661,14 @@
 "PIL.Jpeg2KImagePlugin.BoxReader.read_fields": [
 4,
 24
+],
+"PIL.Jpeg2KImagePlugin.Callable": [
+16,
+19
+],
+"PIL.Jpeg2KImagePlugin.IO": [
+15,
+19
 ],
 "PIL.Jpeg2KImagePlugin.Jpeg2KImageFile.apply_transparency": [
 7,
@@ -7365,6 +7713,18 @@
 "PIL.Jpeg2KImagePlugin.annotations": [
 13,
 24
+],
+"PIL.Jpeg2KImagePlugin.cast": [
+15,
+24
+],
+"PIL.JpegImagePlugin.Any": [
+15,
+19
+],
+"PIL.JpegImagePlugin.IO": [
+15,
+19
 ],
 "PIL.JpegImagePlugin.JpegImageFile.apply_transparency": [
 7,
@@ -7506,6 +7866,10 @@
 13,
 24
 ],
+"PIL.MpoImagePlugin.Any": [
+16,
+23
+],
 "PIL.MpoImagePlugin.DeferredError": [
 18,
 24
@@ -7513,6 +7877,10 @@
 "PIL.MpoImagePlugin.DeferredError.new": [
 18,
 24
+],
+"PIL.MpoImagePlugin.IO": [
+15,
+23
 ],
 "PIL.MpoImagePlugin.MpoImageFile.apply_transparency": [
 7,
@@ -7554,6 +7922,10 @@
 13,
 24
 ],
+"PIL.MpoImagePlugin.cast": [
+16,
+24
+],
 "PIL.MpoImagePlugin.i16": [
 0,
 13
@@ -7561,6 +7933,10 @@
 "PIL.MpoImagePlugin.o32le": [
 8,
 24
+],
+"PIL.MspImagePlugin.IO": [
+14,
+23
 ],
 "PIL.MspImagePlugin.MspImageFile.apply_transparency": [
 7,
@@ -7606,6 +7982,10 @@
 0,
 0
 ],
+"PIL.PSDraw.IO": [
+16,
+23
+],
 "PIL.PSDraw.TYPE_CHECKING": [
 15,
 24
@@ -7614,6 +7994,10 @@
 13,
 24
 ],
+"PIL.PaletteFile.IO": [
+15,
+23
+],
 "PIL.PaletteFile.TYPE_CHECKING": [
 24,
 24
@@ -7621,6 +8005,10 @@
 "PIL.PaletteFile.annotations": [
 13,
 24
+],
+"PIL.PalmImagePlugin.IO": [
+15,
+23
 ],
 "PIL.PalmImagePlugin.TYPE_CHECKING": [
 24,
@@ -7670,6 +8058,10 @@
 0,
 0
 ],
+"PIL.PcfFontFile.BinaryIO": [
+13,
+19
+],
 "PIL.PcfFontFile.Callable": [
 13,
 19
@@ -7685,6 +8077,10 @@
 "PIL.PcfFontFile.annotations": [
 13,
 24
+],
+"PIL.PcxImagePlugin.IO": [
+14,
+23
 ],
 "PIL.PcxImagePlugin.PcxImageFile.apply_transparency": [
 7,
@@ -7730,6 +8126,14 @@
 0,
 0
 ],
+"PIL.PdfImagePlugin.Any": [
+16,
+23
+],
+"PIL.PdfImagePlugin.IO": [
+15,
+23
+],
 "PIL.PdfImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -7737,6 +8141,14 @@
 "PIL.PdfImagePlugin.annotations": [
 13,
 24
+],
+"PIL.PdfParser.Any": [
+14,
+24
+],
+"PIL.PdfParser.IO": [
+16,
+19
 ],
 "PIL.PdfParser.IndirectReferenceTuple": [
 14,
@@ -7762,6 +8174,10 @@
 14,
 15
 ],
+"PIL.PdfParser.NamedTuple": [
+14,
+24
+],
 "PIL.PdfParser.PdfFormatError.add_note": [
 7,
 24
@@ -7776,7 +8192,7 @@
 ],
 "PIL.PdfParser.Union": [
 14,
-18
+19
 ],
 "PIL.PdfParser.annotations": [
 13,
@@ -7838,6 +8254,10 @@
 0,
 5
 ],
+"PIL.PngImagePlugin.Any": [
+15,
+19
+],
 "PIL.PngImagePlugin.Blend": [
 6,
 24
@@ -7879,7 +8299,7 @@
 24
 ],
 "PIL.PngImagePlugin.Blend.is_integer": [
-10,
+11,
 24
 ],
 "PIL.PngImagePlugin.Blend.numerator": [
@@ -7893,6 +8313,10 @@
 "PIL.PngImagePlugin.Blend.to_bytes": [
 7,
 24
+],
+"PIL.PngImagePlugin.Callable": [
+16,
+19
 ],
 "PIL.PngImagePlugin.DeferredError": [
 18,
@@ -7947,7 +8371,7 @@
 24
 ],
 "PIL.PngImagePlugin.Disposal.is_integer": [
-10,
+11,
 24
 ],
 "PIL.PngImagePlugin.Disposal.numerator": [
@@ -7960,6 +8384,22 @@
 ],
 "PIL.PngImagePlugin.Disposal.to_bytes": [
 7,
+24
+],
+"PIL.PngImagePlugin.Fraction": [
+21,
+24
+],
+"PIL.PngImagePlugin.IO": [
+15,
+24
+],
+"PIL.PngImagePlugin.IntEnum": [
+6,
+24
+],
+"PIL.PngImagePlugin.NamedTuple": [
+16,
 24
 ],
 "PIL.PngImagePlugin.NoReturn": [
@@ -8006,9 +8446,17 @@
 13,
 24
 ],
+"PIL.PngImagePlugin.cast": [
+16,
+24
+],
 "PIL.PngImagePlugin.i8": [
 0,
 0
+],
+"PIL.PpmImagePlugin.IO": [
+14,
+23
 ],
 "PIL.PpmImagePlugin.PpmDecoder": [
 6,
@@ -8134,6 +8582,10 @@
 18,
 24
 ],
+"PIL.PsdImagePlugin.IO": [
+16,
+23
+],
 "PIL.PsdImagePlugin.PsdImageFile.apply_transparency": [
 7,
 24
@@ -8186,6 +8638,10 @@
 13,
 24
 ],
+"PIL.PsdImagePlugin.cached_property": [
+15,
+24
+],
 "PIL.PsdImagePlugin.si16": [
 4,
 24
@@ -8232,6 +8688,10 @@
 ],
 "PIL.QoiImagePlugin": [
 10,
+24
+],
+"PIL.QoiImagePlugin.IO": [
+19,
 24
 ],
 "PIL.QoiImagePlugin.QoiEncoder": [
@@ -8302,6 +8762,10 @@
 19,
 24
 ],
+"PIL.SgiImagePlugin.IO": [
+14,
+23
+],
 "PIL.SgiImagePlugin.SgiImageFile.apply_transparency": [
 7,
 24
@@ -8346,6 +8810,10 @@
 0,
 0
 ],
+"PIL.SpiderImagePlugin.Any": [
+15,
+23
+],
 "PIL.SpiderImagePlugin.DeferredError": [
 18,
 24
@@ -8353,6 +8821,10 @@
 "PIL.SpiderImagePlugin.DeferredError.new": [
 18,
 24
+],
+"PIL.SpiderImagePlugin.IO": [
+15,
+23
 ],
 "PIL.SpiderImagePlugin.SpiderImageFile.apply_transparency": [
 7,
@@ -8405,6 +8877,10 @@
 "PIL.SpiderImagePlugin.annotations": [
 13,
 24
+],
+"PIL.SpiderImagePlugin.cast": [
+15,
+22
 ],
 "PIL.SunImagePlugin.SunImageFile.apply_transparency": [
 7,
@@ -8494,6 +8970,10 @@
 13,
 24
 ],
+"PIL.TgaImagePlugin.IO": [
+14,
+23
+],
 "PIL.TgaImagePlugin.TYPE_CHECKING": [
 24,
 24
@@ -8541,6 +9021,10 @@
 "PIL.TgaImagePlugin.i8": [
 0,
 0
+],
+"PIL.TiffImagePlugin.Any": [
+14,
+24
 ],
 "PIL.TiffImagePlugin.AppendingTiffWriter.closed": [
 16,
@@ -8616,7 +9100,7 @@
 ],
 "PIL.TiffImagePlugin.Callable": [
 14,
-19
+24
 ],
 "PIL.TiffImagePlugin.DeferredError": [
 18,
@@ -8629,6 +9113,10 @@
 "PIL.TiffImagePlugin.IFD_LEGACY_API": [
 0,
 15
+],
+"PIL.TiffImagePlugin.IO": [
+15,
+24
 ],
 "PIL.TiffImagePlugin.ImageFileDirectory.load_long8": [
 6,
@@ -8653,6 +9141,10 @@
 "PIL.TiffImagePlugin.ImageFileDirectory_v2.write_long8": [
 6,
 24
+],
+"PIL.TiffImagePlugin.Iterator": [
+16,
+19
 ],
 "PIL.TiffImagePlugin.MAX_SAMPLESPERPIXEL": [
 8,
@@ -8738,6 +9230,10 @@
 13,
 24
 ],
+"PIL.TiffImagePlugin.cast": [
+16,
+24
+],
 "PIL.TiffImagePlugin.deprecate": [
 15,
 19
@@ -8766,6 +9262,10 @@
 6,
 24
 ],
+"PIL.TiffTags.NamedTuple": [
+14,
+24
+],
 "PIL.TiffTags.TAGS_V2_GROUPS": [
 3,
 24
@@ -8778,9 +9278,17 @@
 13,
 24
 ],
+"PIL.TiffTags.namedtuple": [
+0,
+13
+],
 "PIL.UnidentifiedImageError.add_note": [
 7,
 24
+],
+"PIL.WalImageFile.IO": [
+16,
+23
 ],
 "PIL.WalImageFile.StrOrBytesPath": [
 16,
@@ -9050,6 +9558,14 @@
 13,
 24
 ],
+"PIL.WebPImagePlugin.Any": [
+15,
+19
+],
+"PIL.WebPImagePlugin.IO": [
+15,
+19
+],
 "PIL.WebPImagePlugin.TYPE_CHECKING": [
 20,
 24
@@ -9101,6 +9617,10 @@
 "PIL.WebPImagePlugin.i32": [
 24,
 24
+],
+"PIL.WmfImagePlugin.IO": [
+15,
+23
 ],
 "PIL.WmfImagePlugin.TYPE_CHECKING": [
 24,
@@ -9185,6 +9705,10 @@
 "PIL.XVThumbImagePlugin.i8": [
 0,
 0
+],
+"PIL.XbmImagePlugin.IO": [
+14,
+23
 ],
 "PIL.XbmImagePlugin.TYPE_CHECKING": [
 24,
@@ -9301,6 +9825,10 @@
 "PIL.annotations": [
 13,
 24
+],
+"PIL.features.IO": [
+15,
+23
 ],
 "PIL.features.TYPE_CHECKING": [
 24,

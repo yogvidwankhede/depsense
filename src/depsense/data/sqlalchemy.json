@@ -1210,16 +1210,6 @@
 2
 ]
 },
-"sqlalchemy.util.await_only": {
-"awaitable": [
-3,
-3
-],
-"thing": [
-1,
-2
-]
-},
 "sqlalchemy.util.clsname_as_plain_name": {
 "use_name": [
 2,
@@ -1986,6 +1976,10 @@
 ],
 "sqlalchemy.AliasedReturnsRows.with_cols": [
 3,
+3
+],
+"sqlalchemy.Any": [
+2,
 3
 ],
 "sqlalchemy.AssertionPool": [
@@ -24608,6 +24602,10 @@
 1,
 1
 ],
+"sqlalchemy.dialects.Any": [
+2,
+3
+],
 "sqlalchemy.dialects.Callable": [
 2,
 3
@@ -27684,6 +27682,10 @@
 1,
 3
 ],
+"sqlalchemy.exc.Any": [
+2,
+3
+],
 "sqlalchemy.exc.ArgumentError.add_note": [
 1,
 3
@@ -28244,6 +28246,10 @@
 1,
 3
 ],
+"sqlalchemy.exc.Union": [
+2,
+3
+],
 "sqlalchemy.exc.UnmappedColumnError": [
 0,
 0
@@ -28257,6 +28263,10 @@
 3
 ],
 "sqlalchemy.exc.annotations": [
+2,
+3
+],
+"sqlalchemy.exc.overload": [
 2,
 3
 ],
@@ -28720,11 +28730,19 @@
 2,
 3
 ],
+"sqlalchemy.inspection.Any": [
+2,
+3
+],
 "sqlalchemy.inspection.Callable": [
 2,
 3
 ],
 "sqlalchemy.inspection.Dict": [
+2,
+3
+],
+"sqlalchemy.inspection.Generic": [
 2,
 3
 ],
@@ -28740,11 +28758,27 @@
 2,
 3
 ],
+"sqlalchemy.inspection.Protocol": [
+2,
+3
+],
 "sqlalchemy.inspection.Type": [
 2,
 3
 ],
+"sqlalchemy.inspection.TypeVar": [
+2,
+3
+],
+"sqlalchemy.inspection.Union": [
+2,
+3
+],
 "sqlalchemy.inspection.annotations": [
+2,
+3
+],
+"sqlalchemy.inspection.overload": [
 2,
 3
 ],
@@ -28758,6 +28792,10 @@
 ],
 "sqlalchemy.lambda_stmt": [
 1,
+3
+],
+"sqlalchemy.log.Any": [
+2,
 3
 ],
 "sqlalchemy.log.InstanceLogger.echo": [
@@ -28792,7 +28830,19 @@
 2,
 3
 ],
+"sqlalchemy.log.TypeVar": [
+2,
+3
+],
+"sqlalchemy.log.Union": [
+2,
+3
+],
 "sqlalchemy.log.annotations": [
+2,
+3
+],
+"sqlalchemy.log.overload": [
 2,
 3
 ],
@@ -28842,6 +28892,10 @@
 ],
 "sqlalchemy.orm.AliasOption.statement_only": [
 3,
+3
+],
+"sqlalchemy.orm.Any": [
+2,
 3
 ],
 "sqlalchemy.orm.AppenderQuery": [
@@ -39628,6 +39682,10 @@
 3,
 3
 ],
+"sqlalchemy.sql.Any": [
+2,
+3
+],
 "sqlalchemy.sql.BaseDDLElement": [
 2,
 3
@@ -46152,6 +46210,10 @@
 2,
 3
 ],
+"sqlalchemy.util.ABC": [
+1,
+1
+],
 "sqlalchemy.util.EMPTY_DICT": [
 1,
 3
@@ -46444,6 +46506,10 @@
 2,
 3
 ],
+"sqlalchemy.util.StringIO": [
+0,
+1
+],
 "sqlalchemy.util.TYPE_CHECKING": [
 1,
 1
@@ -46492,10 +46558,6 @@
 2,
 2
 ],
-"sqlalchemy.util.asyncio": [
-1,
-1
-],
 "sqlalchemy.util.await_": [
 3,
 3
@@ -46520,6 +46582,10 @@
 1,
 1
 ],
+"sqlalchemy.util.byte_buffer": [
+0,
+1
+],
 "sqlalchemy.util.callable": [
 0,
 1
@@ -46531,6 +46597,10 @@
 "sqlalchemy.util.constructor_key": [
 1,
 3
+],
+"sqlalchemy.util.contextmanager": [
+0,
+1
 ],
 "sqlalchemy.util.create_proxy_methods": [
 1,
@@ -46648,6 +46718,10 @@
 0,
 1
 ],
+"sqlalchemy.util.itertools_filterfalse": [
+0,
+1
+],
 "sqlalchemy.util.jython": [
 0,
 0
@@ -46676,6 +46750,10 @@
 1,
 3
 ],
+"sqlalchemy.util.namedtuple": [
+0,
+1
+],
 "sqlalchemy.util.nested": [
 0,
 0
@@ -46694,6 +46772,10 @@
 ],
 "sqlalchemy.util.nullcontext": [
 1,
+1
+],
+"sqlalchemy.util.parse_qsl": [
+0,
 1
 ],
 "sqlalchemy.util.parse_user_argument_for_enum": [
@@ -46789,6 +46871,10 @@
 2
 ],
 "sqlalchemy.util.py3k": [
+0,
+1
+],
+"sqlalchemy.util.quote_plus": [
 0,
 1
 ],
@@ -46916,11 +47002,23 @@
 0,
 1
 ],
+"sqlalchemy.util.timezone": [
+0,
+1
+],
 "sqlalchemy.util.u": [
 0,
 1
 ],
 "sqlalchemy.util.ue": [
+0,
+1
+],
+"sqlalchemy.util.unquote": [
+0,
+1
+],
+"sqlalchemy.util.unquote_plus": [
 0,
 1
 ],
@@ -46937,6 +47035,10 @@
 0
 ],
 "sqlalchemy.util.with_metaclass": [
+0,
+1
+],
+"sqlalchemy.util.zip_longest": [
 0,
 1
 ],
