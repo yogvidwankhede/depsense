@@ -54,6 +54,7 @@ Options go anywhere; arguments meant for your script go after `--`:
 - **Library versions**: APIs that were added or removed in specific releases (numpy, pandas, scikit-learn, scipy, pydantic, SQLAlchemy, Pillow, matplotlib, networkx, tensorflow), resolved through import aliases, so `np.float` and `from numpy import float` both count. Some rules look at keyword arguments, like `read_csv(error_bad_lines=...)`.
 - **Python version**: syntax (walrus, `match`, `except*`, `type` aliases, generics `[T]`, t-strings, ...), stdlib additions (`tomllib`, `itertools.batched`, ...), and stdlib removals (`distutils`, `imp`, `collections.Mapping`, ...).
 - **Cross constraints**: an old library pins Python too. depsense asks PyPI which release uv will actually install and which CPython versions that release has wheels for, so `numpy<1.24` resolves to 1.23.5 and caps Python at `<3.12`. Responses are cached for a day in `~/.cache/depsense`. With `--offline`, or if PyPI can't be reached, it falls back to a small built-in table.
+- **Optional imports**: `try: import ujson / except ImportError: import json` is treated as either-or, so a Python 2 fallback like `cStringIO` doesn't cap anything.
 - **Conflicts**: if the code needs `numpy>=2.0` in one place and `<1.24` in another, it says so and points to both lines.
 
 ## Where the rules come from
@@ -62,7 +63,23 @@ Most rules are generated, not written by hand. `tools/genrules.py` installs the 
 
 The generator skips anything it can't be sure about: modules that imported in some releases but not others, keywords of callables whose signature isn't visible everywhere, and member names that also exist in the standard library. Hand-written rules in `knowledge.py` cover what the generator can't see and replace generated rules for the same name, since their messages are clearer.
 
-Current data: the stdlib (3.8 to 3.15) plus numpy, pandas, scikit-learn, scipy, matplotlib, pydantic, SQLAlchemy, networkx and Pillow. It was generated on Apple Silicon, so releases without arm64 macOS wheels (numpy before 1.21, for example) aren't sampled yet; their rules start at the oldest release that installs.
+Current data: the stdlib (3.8 to 3.15) plus numpy, pandas, scikit-learn, scipy, matplotlib, pydantic, SQLAlchemy, networkx and Pillow. It was generated on Apple Silicon, so releases without arm64 macOS wheels (numpy before 1.21, for example) aren't sampled yet; their rules start at the oldest release that installs. If a release in the middle can't be installed, rules next to it keep a safe bound and say which versions weren't checked.
+
+## How well it works
+
+`tools/evaluate.py` takes the example galleries shipped with old releases (scikit-learn 0.22.2 and 0.24.2, matplotlib 3.3.4, networkx 2.4), resolves each script with depsense, builds that environment with uv, and checks that every library API the script references actually exists there. Scripts are never executed. The baseline is what you get from a plain `pip install` today: the latest versions on Python 3.12.
+
+| examples from | scripts | baseline | depsense |
+|---|---|---|---|
+| scikit-learn 0.22.2 | 252 | 204 (81%) | 231 (92%) |
+| scikit-learn 0.24.2 | 270 | 239 (89%) | 254 (94%) |
+| matplotlib 3.3.4 | 509 | 425 (83%) | 437 (86%) |
+| networkx 2.4 | 51 | 44 (86%) | 45 (88%) |
+| **total** | 1082 | 912 (84%) | **967 (89%)** |
+
+depsense fixed 55 scripts the baseline breaks and broke none that the baseline handles. Most of what's left fails both ways: names re-exported from another package (`scipy.interp` was numpy's), and methods on objects whose type depsense can't infer. The first run of this check is what found the NumPy 2 binary break below, so it's worth rerunning after rule changes.
+
+Old compiled libraries (scikit-learn before 1.4.2, matplotlib before 3.8.4, scipy, pandas, ...) were built against NumPy 1.x and crash on import under NumPy 2, and nothing in their metadata says so. When the code needs one of those, depsense also pins `numpy<2.0`.
 
 ## Benchmarking
 
@@ -124,5 +141,6 @@ Rules live in `src/depsense/knowledge.py`. Each rule carries the reason shown to
 
 - Generate rules on Linux in CI so releases without arm64 macOS wheels get sampled too, and add more libraries.
 - Method calls on unknown objects (`df.append`) can't be resolved without type inference.
+- Names a library re-exports from another one (`scipy.interp` was numpy's) aren't seen by the generator.
 - Bench whole projects, not just single scripts, and let you mark the function to time.
 - More swaps (polars for simple pandas pipelines, msgspec, rapidfuzz rewrites) and an `--apply` that edits the file once you accept a suggestion.
