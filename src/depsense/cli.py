@@ -55,7 +55,8 @@ def format_report(path: Path, reqs: Requirements) -> str:
     if reqs.packages:
         out.append("Packages:")
         for p in reqs.packages:
-            out.append(f"  {p.requirement:<28} (import {p.import_name}, {p.loc})")
+            origin = f"needed by {p.via}" if p.via else f"import {p.import_name}, {p.loc}"
+            out.append(f"  {p.requirement:<28} ({origin})")
             out += _evidence_lines(p.bounds, "      ")
     else:
         out.append("Packages: none (stdlib only)")
@@ -82,6 +83,7 @@ def to_json(reqs: Requirements) -> dict:
                 "import": p.import_name,
                 "requirement": p.requirement,
                 "guessed_name": p.guessed,
+                "needed_by": p.via or None,
                 "evidence": ev(p.bounds),
             }
             for p in reqs.packages

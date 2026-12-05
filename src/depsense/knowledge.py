@@ -509,6 +509,23 @@ RULES: list[Rule] = [
 ]
 
 
+# First release of each library built against NumPy 2. Anything older was compiled
+# against NumPy 1.x and fails on import under NumPy 2 ("numpy.dtype size changed"),
+# and its metadata doesn't say so, so uv happily pairs scikit-learn 1.1 with numpy 2.4.
+NUMPY2_READY: dict[str, str] = {
+    "scikit-learn": "1.4.2",
+    "scipy": "1.13.0",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4",
+    "scikit-image": "0.23.0",
+    "statsmodels": "0.14.2",
+    "h5py": "3.11.0",
+    "pyarrow": "16.0.0",
+    "shapely": "2.0.4",
+    "astropy": "6.1.0",
+}
+
+
 # Old library releases ship no wheels for newer Pythons. If a package is capped
 # below `before`, Python must stay below `python_upper` or uv falls back to a
 # source build (which usually fails). Format: package -> [(before, python_upper)].

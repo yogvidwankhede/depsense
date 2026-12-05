@@ -19,6 +19,7 @@ from .generated import all_rules
 from .knowledge import (
     IMPORT_TO_PACKAGE,
     NEW_STDLIB,
+    NUMPY2_READY,
     PYTHON,
     PYTHON_CAPS,
     REMOVED_STDLIB,
@@ -86,6 +87,7 @@ class Package:
     guessed: bool  # True when we assumed PyPI name == import name
     bounds: Bounds = field(default_factory=Bounds)
     where: str = ""
+    via: str = ""  # set when the code doesn't import it but another requirement needs it
 
     @property
     def loc(self) -> str:
@@ -227,10 +229,28 @@ def collect(
 
 
 def finish(reqs: Requirements, pypi: PyPIClient | None = None) -> Requirements:
-    """Apply library -> Python caps (from PyPI, or the built-in table)."""
+    """Apply cross-package limits: old compiled libraries need NumPy 1.x, and every library
+    version limits Python (from PyPI wheel tags, or the built-in table)."""
+    _numpy_abi(reqs)
     for pkg in reqs.packages:
         _python_caps(pkg, reqs.python, pypi, reqs.warnings)
     return reqs
+
+
+def _numpy_abi(reqs: Requirements) -> None:
+    """Old scikit-learn/scipy/pandas/... crash on import under NumPy 2: pin numpy<2 for them."""
+    ready = {normalize(k): Version(v) for k, v in NUMPY2_READY.items()}
+    for pkg in list(reqs.packages):
+        first_ok = ready.get(normalize(pkg.name))
+        if first_ok is None or pkg.bounds.upper is None or pkg.bounds.upper[0] > first_ok:
+            continue
+        anchor = pkg.bounds.upper[1]
+        numpy = next((p for p in reqs.packages if normalize(p.name) == "numpy"), None)
+        if numpy is None:
+            numpy = Package("numpy", "numpy", anchor.line, False, where=anchor.where, via=pkg.requirement)
+            reqs.packages.append(numpy)
+        why = f"{pkg.requirement} was built against NumPy 1.x and fails to import under NumPy 2"
+        numpy.bounds.add(Evidence("<2.0", why, anchor.line, anchor.confidence, anchor.where))
 
 
 def merge(parts: list[Requirements]) -> Requirements:
@@ -245,7 +265,7 @@ def merge(parts: list[Requirements]) -> Requirements:
         for p in r.packages:
             key = normalize(p.name)
             if key not in packages:
-                packages[key] = Package(p.name, p.import_name, p.line, p.guessed, where=p.where)
+                packages[key] = Package(p.name, p.import_name, p.line, p.guessed, where=p.where, via=p.via)
             for ev in p.bounds.evidence:
                 packages[key].bounds.add(ev)
         local += [m for m in r.local_modules if m not in local]

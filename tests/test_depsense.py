@@ -166,3 +166,60 @@ def test_old_library_caps_python_version():
     assert r.python.specifier == "<3.13"
     r = reqs_for("import numpy as np\nnp.trapezoid\n")
     assert r.python.specifier == ""
+
+
+def test_old_compiled_library_pins_numpy_1():
+    # scikit-learn 1.1 imports fine with numpy 1.26 and crashes with numpy 2.
+    r = reqs_for("from sklearn.datasets import load_boston\n")
+    numpy = pkg(r, "numpy")
+    assert numpy.requirement == "numpy<2.0"
+    assert numpy.via == "scikit-learn<1.2"
+    # A new enough release doesn't need it.
+    r = reqs_for("import sklearn\n")
+    assert all(p.name != "numpy" for p in r.packages)
+
+
+def test_numpy_abi_pin_can_conflict_with_numpy_2_code():
+    r = reqs_for("import numpy as np\nfrom sklearn.datasets import load_boston\nnp.trapezoid\n")
+    assert pkg(r, "numpy").bounds.conflict
+    assert r.conflicts
+
+
+def test_import_with_fallback_is_optional():
+    r = reqs_for("""
+        try:
+            from cStringIO import StringIO
+        except ImportError:
+            from io import BytesIO as StringIO
+        try:
+            import ujson as json
+        except ImportError:
+            import json
+        StringIO(json.dumps({}))
+        """)
+    assert r.python.specifier == ""  # not capped at <3.0 by the Python 2 branch
+    assert r.packages == []
+
+
+def test_fallback_branch_does_not_pin_either_side():
+    r = reqs_for("""
+        import numpy as np
+        try:
+            from numpy import trapezoid as trap
+        except ImportError:
+            from numpy import trapz as trap
+        trap(np.ones(3))
+        """)
+    assert pkg(r, "numpy").requirement == "numpy"
+
+
+def test_import_without_fallback_is_still_required():
+    r = reqs_for("""
+        import sys
+        try:
+            import numpy as np
+        except ImportError:
+            sys.exit("pip install numpy")
+        np.float(1)
+        """)
+    assert pkg(r, "numpy").requirement == "numpy<1.24"

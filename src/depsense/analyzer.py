@@ -25,6 +25,8 @@ class SyntaxFeature:
 @dataclass
 class Analysis:
     imports: dict[str, int] = field(default_factory=dict)  # top-level module -> first line
+    # Imports guarded by `try: ... except ImportError:` (either branch): alternatives, not requirements.
+    optional_imports: dict[str, int] = field(default_factory=dict)
     paths: list[tuple[str, int]] = field(default_factory=list)
     calls: list[tuple[str, frozenset[str], int]] = field(default_factory=list)
     methods: list[tuple[str, int]] = field(default_factory=list)
@@ -44,6 +46,8 @@ class _Visitor(ast.NodeVisitor):
         self.builtins = builtins  # builtin names the script doesn't redefine
         self.aliases: dict[str, str] = result.aliases
         self.loop = 0
+        self.guarded = 0  # inside a try body or handler that catches ImportError
+        self.ambiguous: set[str] = set()  # names bound by guarded imports: which branch ran is unknown
 
     # ---------- helpers ----------
     def _dotted(self, node: ast.AST) -> str | None:
@@ -53,6 +57,8 @@ class _Visitor(ast.NodeVisitor):
             parts.append(node.attr)
             node = node.value
         if isinstance(node, ast.Name):
+            if node.id in self.ambiguous:
+                return None
             if node.id in self.aliases:
                 return ".".join([self.aliases[node.id], *reversed(parts)])
             if node.id in self.builtins:
@@ -81,6 +87,10 @@ class _Visitor(ast.NodeVisitor):
     def visit_Import(self, node: ast.Import) -> None:
         for a in node.names:
             top = a.name.split(".")[0]
+            if self.guarded:
+                self.r.optional_imports.setdefault(top, node.lineno)
+                self._bind_ambiguous(a.asname or top)
+                continue
             self.r.imports.setdefault(top, node.lineno)
             if a.asname:
                 self.aliases[a.asname] = a.name
@@ -93,6 +103,11 @@ class _Visitor(ast.NodeVisitor):
             return  # relative import: local code
         if node.module == "__future__":
             return
+        if self.guarded:
+            self.r.optional_imports.setdefault(node.module.split(".")[0], node.lineno)
+            for a in node.names:
+                self._bind_ambiguous(a.asname or a.name)
+            return
         self.r.imports.setdefault(node.module.split(".")[0], node.lineno)
         self.r.paths.append((node.module, node.lineno))
         for a in node.names:
@@ -101,6 +116,27 @@ class _Visitor(ast.NodeVisitor):
             full = f"{node.module}.{a.name}"
             self.aliases[a.asname or a.name] = full
             self.r.paths.append((full, node.lineno))
+
+    def _bind_ambiguous(self, name: str) -> None:
+        self.ambiguous.add(name)
+        self.aliases.pop(name, None)
+
+    def visit_Try(self, node: ast.Try) -> None:
+        """`try: import x / except ImportError: import y` means either works: don't pin on it."""
+        # Only when a handler offers a fallback (another import, or `x = None`). A handler that
+        # just exits with "please install numpy" means numpy is required after all.
+        if not any(_catches_import_error(h) and _has_fallback(h) for h in node.handlers):
+            self.generic_visit(node)
+            return
+        self.guarded += 1
+        for stmt in node.body:
+            self.visit(stmt)
+        for h in node.handlers:
+            for stmt in h.body:
+                self.visit(stmt)
+        self.guarded -= 1
+        for stmt in node.orelse + node.finalbody:
+            self.visit(stmt)
 
     # ---------- usage ----------
     def visit_Attribute(self, node: ast.Attribute) -> None:
@@ -113,6 +149,8 @@ class _Visitor(ast.NodeVisitor):
 
     def visit_Name(self, node: ast.Name) -> None:
         if not isinstance(node.ctx, ast.Load):
+            return
+        if node.id in self.ambiguous:
             return
         if node.id in self.aliases:
             self.r.paths.append((self.aliases[node.id], node.lineno))
@@ -237,6 +275,18 @@ def analyze_source(source: str, filename: str = "<script>") -> Analysis:
 
     _Visitor(result, builtin_names() - _defined_names(tree)).visit(tree)
     return result
+
+
+def _catches_import_error(h: ast.ExceptHandler) -> bool:
+    if h.type is None:
+        return True  # bare `except:`
+    types = h.type.elts if isinstance(h.type, ast.Tuple) else [h.type]
+    names = {t.id if isinstance(t, ast.Name) else t.attr if isinstance(t, ast.Attribute) else "" for t in types}
+    return bool(names & {"ImportError", "ModuleNotFoundError", "Exception", "BaseException"})
+
+
+def _has_fallback(h: ast.ExceptHandler) -> bool:
+    return any(isinstance(n, (ast.Import, ast.ImportFrom, ast.Assign)) for stmt in h.body for n in ast.walk(stmt))
 
 
 def _defined_names(tree: ast.AST) -> set[str]:
