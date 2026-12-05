@@ -28,6 +28,8 @@ depsense pin  script.py            # write a PEP 723 "# /// script" block into t
 depsense run  script.py [args]     # run it with uv in an environment that fits
 depsense run --dry-run script.py   # just print the uv command
 depsense bench script.py           # time it across Python/library versions
+depsense suggest script.py         # faster libraries and patterns for this code
+depsense suggest script.py --verify  # ...and measure the drop-in swaps on your script
 ```
 
 Options go anywhere; arguments meant for your script go after `--`:
@@ -61,6 +63,35 @@ Without `--python`, it tries every installed Python that fits the detected range
 
 Caveats: warm runs re-execute the whole script, so scripts with side effects (writing files, network calls) aren't good bench targets. Timings on a laptop are noisy, so use a bigger `--repeat` before trusting small differences.
 
+## Suggestions
+
+`depsense suggest` looks for code with a known faster alternative:
+
+| Pattern | Suggestion | Auto-verified |
+|---|---|---|
+| `json.dumps/loads/dump/load` | orjson | yes |
+| `asyncio.run(...)` | uvloop | yes |
+| `pd.read_csv(...)` | `engine="pyarrow"` | yes, unless it uses options pyarrow lacks |
+| `df.iterrows()` | vectorize / `itertuples()` / polars | no |
+| `requests.get` in a loop | one `requests.Session()` | no |
+| `list.pop(0)` in a loop | `collections.deque` | no |
+| `s += "..."` in a loop | `"".join(parts)` | no |
+| `difflib.SequenceMatcher` | rapidfuzz | no |
+| `np.vectorize` | real array operations | no |
+
+With `--verify`, each auto-verifiable swap is applied to a temp copy of the script (your file is never touched) and benchmarked against the original on the same Python. It also compares stdout from the first run, so a swap that changes behavior is flagged:
+
+```
+$ depsense suggest examples/slow_patterns.py --verify
+...
+Verified on Python 3.15.2, median of 5 warm runs:
+  original               196.3 ms
+  json-orjson             46.8 ms   4.19x faster, OUTPUT DIFFERS, check before switching
+  asyncio-uvloop         197.9 ms   no real difference, same output
+```
+
+Here orjson is 4x faster, but it writes compact JSON, so the printed length changed. uvloop doesn't help because the script does no network I/O. Both are the kind of answer you only get by measuring on your own code.
+
 ## Development
 
 ```
@@ -75,4 +106,4 @@ Rules live in `src/depsense/knowledge.py`. Each rule carries the reason shown to
 - Rules are hand-curated. The plan is to generate them by diffing library APIs across releases.
 - Method calls on unknown objects (`df.append`) can't be resolved without type inference.
 - Bench whole projects, not just single scripts, and let you mark the function to time.
-- Suggest faster libraries (e.g. `json` → `orjson`) and verify the suggestion with `bench`.
+- More swaps (polars for simple pandas pipelines, msgspec, rapidfuzz rewrites) and an `--apply` that edits the file once you accept a suggestion.

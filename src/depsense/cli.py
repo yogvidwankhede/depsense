@@ -4,6 +4,7 @@
     depsense pin  script.py         # write a PEP 723 block into the script
     depsense run  script.py [args]  # run it with uv in an environment that fits
     depsense bench script.py        # time it across Python/library versions, pick the fastest
+    depsense suggest script.py      # faster libraries/patterns; --verify measures them on your script
 """
 
 from __future__ import annotations
@@ -13,13 +14,15 @@ import json
 import shutil
 import subprocess
 import sys
+import tempfile
 from collections import defaultdict
 from pathlib import Path
 
 from packaging.version import Version
 
 from . import __version__
-from . import bench
+from . import bench, suggest
+from .analyzer import analyze_source
 from .pep723 import has_block, render, write_block
 from .pypi import PyPIClient
 from .resolve import Bounds, Requirements, resolve_file
@@ -132,6 +135,13 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--timeout", type=float, default=600, help="seconds per combination (default 600)")
     b.add_argument("--pin", action="store_true", help="write the fastest combination into the script as PEP 723")
     b.add_argument("args", nargs="*", help="arguments for the script (put them after --)")
+    g = sub.add_parser("suggest", help="suggest faster libraries and patterns")
+    common(g)
+    g.add_argument("--verify", action="store_true", help="benchmark each drop-in swap against the original")
+    g.add_argument("--python", metavar="X.Y", help="Python to verify on (default: newest installed that fits)")
+    g.add_argument("--repeat", type=int, default=5, help="warm runs per variant (default 5)")
+    g.add_argument("--timeout", type=float, default=600, help="seconds per variant (default 600)")
+    g.add_argument("args", nargs="*", help="arguments for the script (put them after --)")
 
     ns = ap.parse_args(argv)
     path: Path = ns.script
@@ -163,6 +173,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if ns.cmd == "bench":
         return _bench(ns, path, min_conf)
+    if ns.cmd == "suggest":
+        return _suggest(ns, path, min_conf)
 
     # run
     source = path.read_text(encoding="utf-8")
@@ -213,6 +225,85 @@ def _bench(ns: argparse.Namespace, path: Path, min_conf: str) -> int:
         path.write_text(write_block(path.read_text(encoding="utf-8"), block), encoding="utf-8")
         print(f"\nPinned the fastest combination into {path}:\n{block}", end="")
     return 0 if best else 1
+
+
+def format_suggestions(path: Path, items: list[suggest.Suggestion]) -> str:
+    if not items:
+        return f"No suggestions for {path}: nothing matched the known patterns."
+    out = [f"depsense suggestions for {path}", ""]
+    for i, s in enumerate(items, 1):
+        tag = ", verifiable" if s.verifiable else ""
+        where = ", ".join(str(n) for n in s.lines[:6]) + (" ..." if len(s.lines) > 6 else "")
+        out.append(f"{i}. {s.title}  [{s.effort}{tag}]  line {where}")
+        out.append(f"   {s.detail}")
+        if s.packages:
+            out.append(f"   needs: {', '.join(s.packages)}")
+        if s.caveat:
+            out.append(f"   note: {s.caveat}")
+        out.append("")
+    return "\n".join(out).rstrip()
+
+
+def format_verified(base: bench.Result, verified: list[suggest.Verified], repeat: int) -> str:
+    if not base.ok:
+        return f"Couldn't run the original script: {base.error}"
+    out = [f"Verified on Python {base.python_full}, median of {repeat} warm runs:",
+           f"  {'original':<20} {bench._fmt(base.warm):>10}"]
+    for v in verified:
+        name = v.suggestion.id
+        if v.speedup is None:
+            why = v.result.error if v.result else "could not build the rewritten copy"
+            out.append(f"  {name:<20} {'-':>10}   {why}")
+            continue
+        assert v.result is not None
+        if abs(v.speedup - 1) < bench.NOISE:
+            verdict = "no real difference"
+        elif v.speedup > 1:
+            verdict = f"{v.speedup:.2f}x faster"
+        else:
+            verdict = f"{1 / v.speedup:.2f}x SLOWER"
+        same = "same output" if v.same_output else "OUTPUT DIFFERS, check before switching"
+        out.append(f"  {name:<20} {bench._fmt(v.result.warm):>10}   {verdict}, {same}")
+    return "\n".join(out)
+
+
+def _suggest(ns: argparse.Namespace, path: Path, min_conf: str) -> int:
+    try:
+        analysis = analyze_source(path.read_text(encoding="utf-8"), str(path))
+    except SyntaxError as e:
+        sys.exit(f"depsense: could not parse {path}: {e.msg} (line {e.lineno}).")
+    items = suggest.find_suggestions(analysis)
+    print(format_suggestions(path, items))
+    verifiable = [s for s in items if s.verifiable]
+    if not ns.verify:
+        if verifiable:
+            print(f"\nRun with --verify to measure the {len(verifiable)} verifiable one(s) on this script.")
+        return 0
+    if not verifiable:
+        print("\nNothing here can be swapped automatically, so there's nothing to verify.")
+        return 0
+    if shutil.which("uv") is None:
+        sys.exit("depsense: `uv` is not installed. See https://docs.astral.sh/uv/getting-started/installation/")
+    reqs = _load(path, min_conf, ns.offline)
+    if reqs.conflicts:
+        print(format_report(path, reqs), file=sys.stderr)
+        return 1
+    python = ns.python
+    if not python:
+        fits = bench.candidate_pythons(reqs, bench.installed_pythons())
+        if not fits:
+            print(f"depsense: no installed Python fits {reqs.python.specifier!r}; pass --python X.Y.", file=sys.stderr)
+            return 1
+        python = fits[-1]
+    args = ns.args[1:] if ns.args[:1] == ["--"] else ns.args
+    print(f"\nVerifying {len(verifiable)} swap(s) on Python {python} ...", file=sys.stderr, flush=True)
+    with tempfile.TemporaryDirectory(prefix="depsense-suggest-") as tmp:
+        base, verified = suggest.verify(
+            path, reqs, verifiable, python, Path(tmp), ns.repeat, args, ns.timeout, PyPIClient(offline=ns.offline)
+        )
+    print()
+    print(format_verified(base, verified, ns.repeat))
+    return 0 if base.ok else 1
 
 
 if __name__ == "__main__":

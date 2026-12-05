@@ -31,12 +31,18 @@ class Analysis:
     attrs: list[tuple[str, int]] = field(default_factory=list)
     features: list[SyntaxFeature] = field(default_factory=list)
     future_annotations: bool = False
+    aliases: dict[str, str] = field(default_factory=dict)  # local name -> full dotted path
+    # Calls made inside a for/while loop: (resolved path, or ".method" if unresolved, line)
+    loop_calls: list[tuple[str, int]] = field(default_factory=list)
+    loop_pop0: list[int] = field(default_factory=list)  # lines with `x.pop(0)` inside a loop
+    loop_str_concat: list[int] = field(default_factory=list)  # lines with `s += "..."` inside a loop
 
 
 class _Visitor(ast.NodeVisitor):
     def __init__(self, result: Analysis) -> None:
         self.r = result
-        self.aliases: dict[str, str] = {}
+        self.aliases: dict[str, str] = result.aliases
+        self.loop = 0
 
     # ---------- helpers ----------
     def _dotted(self, node: ast.AST) -> str | None:
@@ -112,6 +118,40 @@ class _Visitor(ast.NodeVisitor):
             self.r.calls.append((path, kws, node.lineno))
         elif isinstance(node.func, ast.Attribute):
             self.r.methods.append((node.func.attr, node.lineno))
+        if self.loop:
+            name = path or (f".{node.func.attr}" if isinstance(node.func, ast.Attribute) else "")
+            if name:
+                self.r.loop_calls.append((name, node.lineno))
+            if (
+                name == ".pop"
+                and len(node.args) == 1
+                and isinstance(node.args[0], ast.Constant)
+                and node.args[0].value == 0
+            ):
+                self.r.loop_pop0.append(node.lineno)
+        self.generic_visit(node)
+
+    # ---------- loops ----------
+    def _in_loop(self, node: ast.AST) -> None:
+        self.loop += 1
+        self.generic_visit(node)
+        self.loop -= 1
+
+    visit_For = visit_AsyncFor = visit_While = _in_loop  # type: ignore[assignment]
+
+    def visit_AugAssign(self, node: ast.AugAssign) -> None:
+        if (
+            self.loop
+            and isinstance(node.op, ast.Add)
+            and isinstance(node.target, ast.Name)
+            and (
+                (isinstance(node.value, ast.Constant) and isinstance(node.value.value, str))
+                or isinstance(node.value, ast.JoinedStr)
+                or (isinstance(node.value, ast.Call) and isinstance(node.value.func, ast.Name)
+                    and node.value.func.id == "str")
+            )
+        ):
+            self.r.loop_str_concat.append(node.lineno)
         self.generic_visit(node)
 
     # ---------- syntax features ----------

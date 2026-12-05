@@ -27,21 +27,23 @@ NOISE = 0.05  # differences under 5% are reported as noise
 
 # Runs inside the target environment, so it must work on old Pythons too (no new syntax).
 TIMER_SOURCE = r'''
-import contextlib, json, os, runpy, sys, time
+import contextlib, hashlib, io, json, os, runpy, sys, time
 target, repeat, pkgs = sys.argv[1], int(sys.argv[2]), [p for p in sys.argv[3].split(",") if p]
 sys.argv = [target] + sys.argv[4:]
 sys.path.insert(0, os.path.dirname(os.path.abspath(target)))
 times = []
+first = io.StringIO()
 with open(os.devnull, "w") as sink:
-    for _ in range(repeat + 1):
+    for i in range(repeat + 1):
         start = time.perf_counter()
         try:
-            with contextlib.redirect_stdout(sink):
+            with contextlib.redirect_stdout(first if i == 0 else sink):
                 runpy.run_path(target, run_name="__main__")
         except SystemExit as e:
             if e.code not in (None, 0):
                 raise
         times.append(time.perf_counter() - start)
+output_hash = hashlib.sha256(first.getvalue().encode()).hexdigest()[:16]
 versions = {}
 try:
     from importlib.metadata import version
@@ -52,7 +54,8 @@ try:
             versions[p] = "?"
 except ImportError:
     pass
-print("DEPSENSE_RESULT " + json.dumps({"python": sys.version.split()[0], "times": times, "versions": versions}))
+print("DEPSENSE_RESULT " + json.dumps({"python": sys.version.split()[0], "times": times, "versions": versions,
+                                       "output": output_hash}))
 '''
 
 
@@ -61,6 +64,7 @@ class Combo:
     python: str  # "3.12"
     requirements: list[str]
     label: str  # short description of what's varied
+    script: Path | None = None  # run this file instead of the default script (rewritten variants)
 
 
 @dataclass
@@ -72,6 +76,7 @@ class Result:
     warm: float = 0.0
     versions: dict[str, str] = field(default_factory=dict)
     error: str = ""
+    output_hash: str = ""  # hash of the first run's stdout, to check a swap didn't change behavior
 
 
 def installed_pythons() -> list[str]:
@@ -145,7 +150,8 @@ def parse_output(combo: Combo, returncode: int, stdout: str, stderr: str) -> Res
             data = json.loads(line[len(MARKER):])
             times = data["times"]
             warm = statistics.median(times[1:]) if len(times) > 1 else times[0]
-            return Result(combo, True, data["python"], times[0], warm, data.get("versions", {}))
+            return Result(combo, True, data["python"], times[0], warm, data.get("versions", {}),
+                          output_hash=data.get("output", ""))
     tail = (stderr.strip().splitlines() or ["(no output)"])[-3:]
     return Result(combo, False, error=f"exit {returncode}: " + " | ".join(tail))
 
@@ -177,7 +183,8 @@ def run_bench(
         for combo in combos:
             if progress:
                 progress(combo)
-            cmd = uv_bench_command(combo, timer, script.resolve(), repeat, args or [])
+            target = (combo.script or script).resolve()
+            cmd = uv_bench_command(combo, timer, target, repeat, args or [])
             results.append(parse_output(combo, *runner(cmd, timeout)))
     return results
 
