@@ -51,7 +51,7 @@ Options go anywhere; arguments meant for your script go after `--`:
 ## What it detects
 
 - **Packages**: absolute imports minus stdlib and local modules, with import→PyPI name mapping (`cv2` → `opencv-python`, `sklearn` → `scikit-learn`, ...).
-- **Library versions**: APIs that were added or removed in specific releases (numpy, pandas, scikit-learn, scipy, pydantic, SQLAlchemy, Pillow, matplotlib, networkx, tensorflow), resolved through import aliases, so `np.float` and `from numpy import float` both count. Some rules look at keyword arguments, like `read_csv(error_bad_lines=...)`.
+- **Library versions**: APIs that were added or removed in specific releases of 19 libraries (numpy, pandas, scikit-learn, scipy, torch, tensorflow, transformers, httpx, ... see below), resolved through import aliases, so `np.float` and `from numpy import float` both count. Some rules look at keyword arguments, like `read_csv(error_bad_lines=...)`.
 - **Python version**: syntax (walrus, `match`, `except*`, `type` aliases, generics `[T]`, t-strings, ...), stdlib additions (`tomllib`, `itertools.batched`, ...), and stdlib removals (`distutils`, `imp`, `collections.Mapping`, ...).
 - **Cross constraints**: an old library pins Python too. depsense asks PyPI which release uv will actually install and which CPython versions that release has wheels for, so `numpy<1.24` resolves to 1.23.5 and caps Python at `<3.12`. Responses are cached for a day in `~/.cache/depsense`. With `--offline`, or if PyPI can't be reached, it falls back to a small built-in table.
 - **Optional imports**: `try: import ujson / except ImportError: import json` is treated as either-or, so a Python 2 fallback like `cStringIO` doesn't cap anything.
@@ -63,7 +63,7 @@ Most rules are generated, not written by hand. `tools/genrules.py` installs the 
 
 The generator skips anything it can't be sure about: modules that imported in some releases but not others, keywords of callables whose signature isn't visible everywhere, and member names that also exist in the standard library. Hand-written rules in `knowledge.py` cover what the generator can't see and replace generated rules for the same name, since their messages are clearer.
 
-Current data: the stdlib (3.8 to 3.15) plus numpy (from 1.17), pandas (1.0), scikit-learn (0.22), scipy (1.4), matplotlib (3.1), pydantic (1.8), SQLAlchemy (1.3), networkx (2.4) and Pillow (8.0). Library data is generated on Linux by the **Generate rules** workflow, since many older releases have no Apple Silicon wheels. Each release is installed with dependencies from its own era (`uv --exclude-newer`), so a submodule doesn't fail to import just because the scipy next to it is years newer. Submodules that still fail to import are skipped rather than read as missing. If a release in the middle can't be installed, rules next to it keep a safe bound and say which versions weren't checked.
+Current data: the stdlib (3.8 to 3.15) plus numpy (from 1.17), pandas (1.0), scikit-learn (0.22), scipy (1.4), matplotlib (3.1), pydantic (1.8), SQLAlchemy (1.3), networkx (2.4), Pillow (8.0), requests (2.20), httpx (0.18), opencv-python (4.1), seaborn (0.9), statsmodels (0.10), scikit-image (0.16), plotly (4.0), transformers (4.10), torch (1.13; older builds don't load on current Linux) and tensorflow (2.4). Library data is generated on Linux by the **Generate rules** workflow, since many older releases have no Apple Silicon wheels. Each release is installed with dependencies from its own era (`uv --exclude-newer`), so a submodule doesn't fail to import just because the scipy next to it is years newer. Submodules that still fail to import are skipped rather than read as missing. If a release in the middle can't be installed, rules next to it keep a safe bound and say which versions weren't checked.
 
 ## How well it works
 
@@ -139,7 +139,7 @@ Rules live in `src/depsense/knowledge.py`. Each rule carries the reason shown to
 
 ## Known gaps / next up
 
-- More libraries (torch, tensorflow, transformers, requests, opencv, ...).
+- More libraries, and submodules deeper than one level (`statsmodels.tsa.arima_model`).
 - Method calls on unknown objects (`df.append`) can't be resolved without type inference.
 - Bench whole projects, not just single scripts, and let you mark the function to time.
 - More swaps (polars for simple pandas pipelines, msgspec, rapidfuzz rewrites) and an `--apply` that edits the file once you accept a suggestion.

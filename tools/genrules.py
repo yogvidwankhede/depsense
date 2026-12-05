@@ -62,6 +62,9 @@ EXTRA_DEPS: dict[str, list[str]] = {
 }
 # Packages whose own wheels are fine but which depend on sdist-only helpers (termcolor, clang).
 ALLOW_BUILD = {"tensorflow"}
+# No unresolved `.name` rules for these: their classes moved API to instance attributes
+# (transformers 5's `tokenizer.eos_token`), so a "removed" member is often still there.
+NO_ATTR_RULES = {"transformers", "torch", "tensorflow"}
 # Extra uv flags per package. CPU-only torch wheels are ~200 MB instead of ~2 GB with CUDA.
 INSTALL_FLAGS: dict[str, list[str]] = {
     "torch": ["--index", "https://download.pytorch.org/whl/cpu"],
@@ -426,6 +429,8 @@ def main() -> None:
             snapshots, failed = collect_package(client, t)
             data = diff(snapshots, builtins_members)
             data["import"] = PACKAGES[t][0]
+            if t in NO_ATTR_RULES:
+                data["attrs"] = {}
             # Releases between sampled ones that didn't install (no wheels for this machine).
             # The loader uses them to keep bounds safe and messages honest around the gap.
             first, last = Version(data["versions"][0]), Version(data["versions"][-1])

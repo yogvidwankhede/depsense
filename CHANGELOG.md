@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Ten more libraries: requests, httpx, opencv-python, seaborn, statsmodels, scikit-image, plotly, transformers, torch and tensorflow.
+- Smaller rule data: class members that change together with their class, or on 25+ classes at once (a base-class change), are dropped.
+- Old opencv-python (< 4.10) and torch (< 2.3) also get `numpy<2.0`.
+
 ## 0.1.1 (2026-12-05)
 
 - Rules for older releases (numpy 1.17+, pandas 1.0+, scikit-learn 0.22+, scipy 1.4+, matplotlib 3.1+), generated on Linux with dependencies from each release's own era.

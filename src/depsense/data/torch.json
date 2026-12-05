@@ -1,38 +1,5 @@
 {
-"attrs": {
-"NamedShape": [
-0,
-13
-],
-"WORLD": [
-0,
-0
-],
-"align_as": [
-0,
-13
-],
-"align_to": [
-0,
-13
-],
-"has_names": [
-0,
-13
-],
-"is_ort": [
-0,
-4
-],
-"is_traceable": [
-0,
-4
-],
-"refine_names": [
-0,
-13
-]
-},
+"attrs": {},
 "import": "torch",
 "kind": "package",
 "kwargs": {
