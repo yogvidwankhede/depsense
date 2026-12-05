@@ -52,13 +52,16 @@ PACKAGES: dict[str, tuple[str, str]] = {
     "scikit-image": ("skimage", "0.16"),
     "plotly": ("plotly", "4.0"),
     "transformers": ("transformers", "4.10"),
-    "torch": ("torch", "1.10"),
+    # Older torch binaries need an executable stack, which current glibc refuses to load.
+    "torch": ("torch", "1.13"),
     "tensorflow": ("tensorflow", "2.4"),
 }
 # Optional dependencies a package's public submodules need (plotly.figure_factory needs numpy).
 EXTRA_DEPS: dict[str, list[str]] = {
     "plotly": ["numpy", "pandas"],
 }
+# Packages whose own wheels are fine but which depend on sdist-only helpers (termcolor, clang).
+ALLOW_BUILD = {"tensorflow"}
 # Extra uv flags per package. CPU-only torch wheels are ~200 MB instead of ~2 GB with CUDA.
 INSTALL_FLAGS: dict[str, list[str]] = {
     "torch": ["--index", "https://download.pytorch.org/whl/cpu"],
@@ -79,6 +82,7 @@ BUILTIN_TYPES = {
     "range",
 }
 GENERIC_METHODS = {"from_number"}  # plausible on user classes too; don't use as a Python-version signal
+WIDESPREAD = 25  # a member change seen on this many classes at once came from a shared base class
 MIN_ATTR_LEN = 5  # unresolved attribute rules: skip short, generic names
 
 
@@ -197,6 +201,8 @@ def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tu
             if name == "numpy" and extra:
                 continue
             cmd = uv_python(py, [f"{name}=={version}", *EXTRA_DEPS.get(name, []), *extra])
+            if name in ALLOW_BUILD:
+                cmd = [c for c in cmd if c != "--no-build"] + ["--no-build-package", name]
             flags = [*flags, *INSTALL_FLAGS.get(name, [])]
             data, err = _run_ex([*cmd[:2], *flags, *cmd[2:], "python", str(INTROSPECT), "package", imp])
             last_err = f"py{py}: {err}"
@@ -280,6 +286,19 @@ def diff(snapshots: dict[str, dict], builtin_members: set[str] | None = None) ->
         if any(paths.get(".".join(parts[:i])) == list(b) for i in range(len(parts) - 1, 0, -1)):
             continue
         paths[path] = list(b)
+
+    # A method added to a base class shows up on every subclass at once (hundreds of model classes
+    # in transformers). Those say nothing about any one class, so drop widespread member changes.
+    classes_any = set().union(*(set(s["classes"]) for s in snaps))
+    spread: dict[tuple[str, tuple[int, int]], list[str]] = {}
+    for path, b in paths.items():
+        owner, _, member = path.rpartition(".")
+        if owner in classes_any:
+            spread.setdefault((member, tuple(b)), []).append(path)
+    for group in spread.values():
+        if len(group) >= WIDESPREAD:
+            for path in group:
+                del paths[path]
 
     kwargs: dict[str, dict[str, list[int]]] = {}
     callables = set().union(*(s["kwargs"].keys() for s in snaps))
