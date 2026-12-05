@@ -9,6 +9,12 @@ from depsense.pep723 import has_block, render, write_block
 from depsense.resolve import resolve
 
 
+@pytest.fixture(autouse=True)
+def isolated_cache(tmp_path, monkeypatch):
+    # Never read the real PyPI cache or hit the network from tests.
+    monkeypatch.setenv("XDG_CACHE_HOME", str(tmp_path / "cache"))
+
+
 def reqs_for(code: str, script_dir: Path | None = None, **kw):
     return resolve(analyze_source(textwrap.dedent(code)), script_dir, **kw)
 
@@ -131,16 +137,16 @@ def test_uv_command():
 def test_cli_pin_writes_file(tmp_path, capsys):
     script = tmp_path / "s.py"
     script.write_text("import numpy as np\nprint(np.trapezoid([1, 2]))\n")
-    assert main(["pin", str(script)]) == 0
+    assert main(["pin", "--offline", str(script)]) == 0
     assert has_block(script.read_text())
-    assert main(["pin", str(script)]) == 1  # refuses to overwrite without --force
-    assert main(["pin", "--force", str(script)]) == 0
+    assert main(["pin", "--offline", str(script)]) == 1  # refuses to overwrite without --force
+    assert main(["pin", "--force", "--offline", str(script)]) == 0
 
 
 def test_cli_scan_exit_code_on_conflict(tmp_path):
     script = tmp_path / "s.py"
     script.write_text("import numpy as np\nnp.float\nnp.trapezoid\n")
-    assert main(["scan", str(script)]) == 1
+    assert main(["scan", "--offline", str(script)]) == 1
 
 
 def test_old_library_caps_python_version():

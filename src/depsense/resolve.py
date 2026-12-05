@@ -12,6 +12,7 @@ from pathlib import Path
 from packaging.version import Version
 
 from .analyzer import Analysis, analyze_source
+from .pypi import PyPIClient, PyPIError
 from .knowledge import IMPORT_TO_PACKAGE, PYTHON, PYTHON_CAPS, REMOVED_STDLIB, REMOVED_STDLIB_NOTES, RULES
 
 _STDLIB = set(sys.stdlib_module_names) | {"__future__"}
@@ -77,6 +78,7 @@ class Requirements:
     python: Bounds
     packages: list[Package]
     local_modules: list[str]
+    warnings: list[str] = field(default_factory=list)
 
     @property
     def conflicts(self) -> list[str]:
@@ -101,7 +103,12 @@ def _matches(path: str, rule_path: str) -> bool:
     return path == rule_path or path.startswith(rule_path + ".")
 
 
-def resolve(analysis: Analysis, script_dir: Path | None = None, min_confidence: str = "medium") -> Requirements:
+def resolve(
+    analysis: Analysis,
+    script_dir: Path | None = None,
+    min_confidence: str = "medium",
+    pypi: PyPIClient | None = None,
+) -> Requirements:
     python = Bounds()
     packages: dict[str, Package] = {}
     local: list[str] = []
@@ -120,10 +127,10 @@ def resolve(analysis: Analysis, script_dir: Path | None = None, min_confidence: 
         if _is_local(mod, script_dir):
             local.append(mod)
             continue
-        pypi = IMPORT_TO_PACKAGE.get(mod, mod)
-        key = normalize(pypi)
+        dist = IMPORT_TO_PACKAGE.get(mod, mod)
+        key = normalize(dist)
         if key not in packages:
-            packages[key] = Package(pypi, mod, line, guessed=mod not in IMPORT_TO_PACKAGE)
+            packages[key] = Package(dist, mod, line, guessed=mod not in IMPORT_TO_PACKAGE)
 
     allowed = {"high"} if min_confidence == "high" else {"high", "medium"}
     seen: set[tuple[int, int]] = set()  # (rule index, line) dedupe
@@ -157,24 +164,41 @@ def resolve(analysis: Analysis, script_dir: Path | None = None, min_confidence: 
                 if name == rule.match:
                     hit(i, rule, line)
 
-    # An old library version also caps the Python version (no wheels for newer Pythons).
-    caps = {normalize(k): v for k, v in PYTHON_CAPS.items()}
+    warnings: list[str] = []
     for pkg in packages.values():
-        if pkg.bounds.upper is None:
-            continue
-        for before, py_upper in caps.get(normalize(pkg.name), []):
-            if pkg.bounds.upper[0] <= Version(before):
-                python.add(Evidence(
-                    f"<{py_upper}",
-                    f"{pkg.name}{pkg.bounds.specifier} has no wheels for Python {py_upper}+",
-                    pkg.bounds.upper[1].line,
-                    pkg.bounds.upper[1].confidence,
-                ))
-                break
+        _python_caps(pkg, python, pypi, warnings)
 
-    return Requirements(python, list(packages.values()), local)
+    return Requirements(python, list(packages.values()), local, warnings)
 
 
-def resolve_file(path: Path, min_confidence: str = "medium") -> Requirements:
+def _python_caps(pkg: Package, python: Bounds, pypi: PyPIClient | None, warnings: list[str]) -> None:
+    """A library version also limits Python: old releases have no wheels for new Pythons.
+
+    Prefer live PyPI data; fall back to the curated table when offline or PyPI fails.
+    """
+    anchor = pkg.bounds.upper[1] if pkg.bounds.upper else None
+    line = anchor.line if anchor else pkg.line
+    conf = anchor.confidence if anchor else "high"
+    if pypi is not None:
+        try:
+            support = pypi.python_support(pkg.name, pkg.bounds.specifier)
+        except PyPIError as e:
+            warnings.append(f"{e}; using built-in table")
+        else:
+            if support.upper:
+                python.add(Evidence(f"<{support.upper}", support.upper_reason or "", line, conf))
+            if support.lower:
+                python.add(Evidence(f">={support.lower}", support.lower_reason or "", pkg.line, conf))
+            return
+    if pkg.bounds.upper is None:
+        return
+    for before, py_upper in {normalize(k): v for k, v in PYTHON_CAPS.items()}.get(normalize(pkg.name), []):
+        if pkg.bounds.upper[0] <= Version(before):
+            reason = f"{pkg.name}{pkg.bounds.specifier} has no wheels for Python {py_upper}+ (built-in table)"
+            python.add(Evidence(f"<{py_upper}", reason, line, conf))
+            return
+
+
+def resolve_file(path: Path, min_confidence: str = "medium", pypi: PyPIClient | None = None) -> Requirements:
     source = path.read_text(encoding="utf-8")
-    return resolve(analyze_source(source, str(path)), path.resolve().parent, min_confidence)
+    return resolve(analyze_source(source, str(path)), path.resolve().parent, min_confidence, pypi)

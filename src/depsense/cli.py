@@ -3,6 +3,7 @@
     depsense scan script.py         # explain what Python + library versions it needs
     depsense pin  script.py         # write a PEP 723 block into the script
     depsense run  script.py [args]  # run it with uv in an environment that fits
+    depsense bench script.py        # time it across Python/library versions, pick the fastest
 """
 
 from __future__ import annotations
@@ -18,7 +19,9 @@ from pathlib import Path
 from packaging.version import Version
 
 from . import __version__
+from . import bench
 from .pep723 import has_block, render, write_block
+from .pypi import PyPIClient
 from .resolve import Bounds, Requirements, resolve_file
 
 
@@ -52,6 +55,8 @@ def format_report(path: Path, reqs: Requirements) -> str:
         out.append("Packages: none (stdlib only)")
     if reqs.local_modules:
         out += ["", f"Local modules (not installed): {', '.join(reqs.local_modules)}"]
+    if reqs.warnings:
+        out += ["", "Warnings:"] + [f"  - {w}" for w in reqs.warnings]
     if reqs.conflicts:
         out += ["", "CONFLICTS (no single version satisfies the code):"]
         out += [f"  ! {c}" for c in reqs.conflicts]
@@ -72,6 +77,7 @@ def to_json(reqs: Requirements) -> dict:
         ],
         "local_modules": reqs.local_modules,
         "conflicts": reqs.conflicts,
+        "warnings": reqs.warnings,
     }
 
 
@@ -85,9 +91,9 @@ def uv_command(script: Path, reqs: Requirements | None, args: list[str]) -> list
     return [*cmd, str(script), *args]
 
 
-def _load(path: Path, min_conf: str) -> Requirements:
+def _load(path: Path, min_conf: str, offline: bool = False) -> Requirements:
     try:
-        return resolve_file(path, min_conf)
+        return resolve_file(path, min_conf, PyPIClient(offline=offline))
     except SyntaxError as e:
         sys.exit(
             f"depsense: could not parse {path}: {e.msg} (line {e.lineno}).\n"
@@ -104,6 +110,7 @@ def main(argv: list[str] | None = None) -> int:
     def common(p: argparse.ArgumentParser) -> None:
         p.add_argument("script", type=Path)
         p.add_argument("--high-only", action="store_true", help="ignore medium-confidence (method-name) rules")
+        p.add_argument("--offline", action="store_true", help="don't query PyPI; use cached data or the built-in table")
 
     s = sub.add_parser("scan", help="report the Python and library versions a script needs")
     common(s)
@@ -115,7 +122,16 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("run", help="run the script with uv in a matching environment")
     common(r)
     r.add_argument("--dry-run", action="store_true", help="print the uv command instead of running it")
-    r.add_argument("args", nargs=argparse.REMAINDER, help="arguments passed to the script")
+    r.add_argument("args", nargs="*", help="arguments for the script (put them after --)")
+    b = sub.add_parser("bench", help="time the script across Python and library versions")
+    common(b)
+    b.add_argument("--python", metavar="X.Y,X.Y", help="comma-separated Python versions (default: installed ones that fit)")
+    b.add_argument("--try", dest="tries", action="append", default=[], metavar="REQ",
+                   help='extra library variant to try, e.g. --try "numpy==1.26.4" (repeatable)')
+    b.add_argument("--repeat", type=int, default=5, help="warm runs per combination (default 5)")
+    b.add_argument("--timeout", type=float, default=600, help="seconds per combination (default 600)")
+    b.add_argument("--pin", action="store_true", help="write the fastest combination into the script as PEP 723")
+    b.add_argument("args", nargs="*", help="arguments for the script (put them after --)")
 
     ns = ap.parse_args(argv)
     path: Path = ns.script
@@ -124,12 +140,12 @@ def main(argv: list[str] | None = None) -> int:
     min_conf = "high" if ns.high_only else "medium"
 
     if ns.cmd == "scan":
-        reqs = _load(path, min_conf)
+        reqs = _load(path, min_conf, ns.offline)
         print(json.dumps(to_json(reqs), indent=2) if ns.json else format_report(path, reqs))
         return 1 if reqs.conflicts else 0
 
     if ns.cmd == "pin":
-        reqs = _load(path, min_conf)
+        reqs = _load(path, min_conf, ns.offline)
         if reqs.conflicts:
             print(format_report(path, reqs), file=sys.stderr)
             return 1
@@ -145,12 +161,15 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Wrote metadata to {path}:\n{block}", end="")
         return 0
 
+    if ns.cmd == "bench":
+        return _bench(ns, path, min_conf)
+
     # run
     source = path.read_text(encoding="utf-8")
     if has_block(source):
         reqs = None  # the script already declares its needs; let uv read them
     else:
-        reqs = _load(path, min_conf)
+        reqs = _load(path, min_conf, ns.offline)
         if reqs.conflicts:
             print(format_report(path, reqs), file=sys.stderr)
             return 1
@@ -163,6 +182,37 @@ def main(argv: list[str] | None = None) -> int:
         sys.exit("depsense: `uv` is not installed. See https://docs.astral.sh/uv/getting-started/installation/")
     print("depsense: " + " ".join(cmd), file=sys.stderr)
     return subprocess.run(cmd).returncode
+
+
+def _bench(ns: argparse.Namespace, path: Path, min_conf: str) -> int:
+    if shutil.which("uv") is None:
+        sys.exit("depsense: `uv` is not installed. See https://docs.astral.sh/uv/getting-started/installation/")
+    reqs = _load(path, min_conf, ns.offline)
+    if reqs.conflicts and not ns.tries:
+        print(format_report(path, reqs), file=sys.stderr)
+        return 1
+    pythons = [v.strip() for v in ns.python.split(",") if v.strip()] if ns.python else bench.candidate_pythons(reqs, bench.installed_pythons())
+    if not pythons:
+        print(f"depsense: no installed Python fits {reqs.python.specifier!r}; pass --python X.Y to download one.",
+              file=sys.stderr)
+        return 1
+    combos, skipped = bench.split_installable(
+        bench.build_matrix(reqs, pythons, ns.tries), PyPIClient(offline=ns.offline)
+    )
+    args = ns.args[1:] if ns.args[:1] == ["--"] else ns.args
+    print(f"depsense: {len(combos)} combination(s), {ns.repeat} warm run(s) each", file=sys.stderr)
+
+    def progress(c: bench.Combo) -> None:
+        print(f"  running python {c.python} / {c.label} ...", file=sys.stderr, flush=True)
+
+    results = bench.run_bench(path, combos, ns.repeat, args, ns.timeout, progress=progress) + skipped
+    print(bench.format_results(results))
+    best = bench.ranked(results)
+    if ns.pin and best:
+        block = bench.winner_block(best[0])
+        path.write_text(write_block(path.read_text(encoding="utf-8"), block), encoding="utf-8")
+        print(f"\nPinned the fastest combination into {path}:\n{block}", end="")
+    return 0 if best else 1
 
 
 if __name__ == "__main__":
