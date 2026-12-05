@@ -17,6 +17,7 @@ import json
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from packaging.version import Version
@@ -141,25 +142,40 @@ def tries(pythons: list[str]) -> list[str]:
     return out
 
 
+def era(client: PyPIClient, name: str, version: Version) -> str | None:
+    """A cutoff date for dependencies: ~3 months after this release was uploaded.
+
+    Without it uv pairs scikit-learn 0.22 with a scipy from years later, and whole
+    submodules fail to import, which looks exactly like they didn't exist yet."""
+    rel = next((r for r in client.releases(name) if r.version == version), None)
+    if rel is None or not rel.uploaded:
+        return None
+    when = datetime.fromisoformat(rel.uploaded.replace("Z", "+00:00")) + timedelta(days=90)
+    return when.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def collect_one(client: PyPIClient, name: str, imp: str, version: Version) -> tuple[str, dict | None]:
     key = f"{version.major}.{version.minor}"
     cached = CACHE / name / f"{key}.json"
     if cached.exists():
         return key, json.loads(cached.read_text())
+    cutoff = era(client, name, version)
     for py in tries(pythons_for(client, name, version)):
-        # Releases from before numpy 2 break when uv picks numpy 2, so retry with numpy<2.
-        for extra in ([], ["numpy<2"]):
+        # Dependencies from the release's own era first. Then latest dependencies, and for
+        # releases from before numpy 2, latest with numpy<2.
+        attempts = [(["--exclude-newer", cutoff] if cutoff else [], [])]
+        attempts += [([], []), ([], ["numpy<2"])]
+        for flags, extra in attempts:
             if name == "numpy" and extra:
                 continue
-            data = _run([*uv_python(py, [f"{name}=={version}", *extra]), "python", str(INTROSPECT), "package", imp])
+            cmd = uv_python(py, [f"{name}=={version}", *extra])
+            data = _run([*cmd[:2], *flags, *cmd[2:], "python", str(INTROSPECT), "package", imp])
             if data is not None:
                 data["release"] = str(version)
                 cached.parent.mkdir(parents=True, exist_ok=True)
                 cached.write_text(json.dumps(data))
-                print(
-                    f"  {name} {version} on {py}{' +numpy<2' if extra else ''}: {len(data['paths'])} names",
-                    file=sys.stderr,
-                )
+                how = " (deps as of release)" if flags else (" +numpy<2" if extra else "")
+                print(f"  {name} {version} on {py}{how}: {len(data['paths'])} names", file=sys.stderr)
                 return key, data
     print(f"  {name} {version}: FAILED on every Python", file=sys.stderr)
     return key, None

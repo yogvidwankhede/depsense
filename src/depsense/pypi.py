@@ -43,6 +43,7 @@ class Release:
     universal: bool  # has a py3-none-any or abi3 wheel: installs on any newer Python
     sdist_only: bool
     requires_python: str | None
+    uploaded: str | None = None  # earliest file upload time (ISO 8601), if PyPI reported it
 
 
 @dataclass
@@ -62,7 +63,7 @@ class PyPIClient:
     # ---------- fetching ----------
     def files(self, name: str) -> list[dict]:
         key = re.sub(r"[-_.]+", "-", name).lower()
-        path = self.cache / f"{key}.json"
+        path = self.cache / f"{key}.v2.json"  # v2: files carry upload-time
         fresh = path.exists() and time.time() - path.stat().st_mtime < CACHE_TTL
         if fresh or (self.offline and path.exists()):
             return json.loads(path.read_text())
@@ -84,7 +85,12 @@ class PyPIClient:
                 return json.loads(path.read_text())
             raise PyPIError(f"{name}: could not reach PyPI ({e})") from e
         trimmed = [
-            {"filename": f["filename"], "requires-python": f.get("requires-python"), "yanked": bool(f.get("yanked"))}
+            {
+                "filename": f["filename"],
+                "requires-python": f.get("requires-python"),
+                "yanked": bool(f.get("yanked")),
+                "upload-time": f.get("upload-time"),
+            }
             for f in data.get("files", [])
         ]
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -115,8 +121,13 @@ def releases_from_files(files: list[dict]) -> list[Release]:
                 continue
         except (InvalidWheelFilename, InvalidSdistFilename, InvalidVersion):
             continue
-        entry = by_version.setdefault(version, {"max": None, "universal": False, "wheels": False, "rp": None})
+        entry = by_version.setdefault(
+            version, {"max": None, "universal": False, "wheels": False, "rp": None, "up": None}
+        )
         entry["rp"] = entry["rp"] or f.get("requires-python")
+        up = f.get("upload-time")
+        if up and (entry["up"] is None or up < entry["up"]):
+            entry["up"] = up
         if tags is None:
             continue
         entry["wheels"] = True
@@ -127,7 +138,9 @@ def releases_from_files(files: list[dict]) -> list[Release]:
             if m and t.abi != "abi3":
                 minor = int(m.group(1))
                 entry["max"] = minor if entry["max"] is None else max(entry["max"], minor)
-    return [Release(v, e["max"], e["universal"], not e["wheels"], e["rp"]) for v, e in sorted(by_version.items())]
+    return [
+        Release(v, e["max"], e["universal"], not e["wheels"], e["rp"], e["up"]) for v, e in sorted(by_version.items())
+    ]
 
 
 def _lower_from_requires_python(rp: str | None) -> Version | None:
