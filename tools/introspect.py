@@ -112,13 +112,14 @@ def module_names(mod):
             v = getattr(mod, n)
         except Exception:
             continue
-        # Skip re-exported modules (``os.sys``) and other packages' objects.
+        # Skip re-exported modules (``os.sys``).
         if inspect.ismodule(v):
             continue
+        # Another package's object (``scipy.interp`` was numpy's) still counts as present, so a
+        # function scipy later defines itself doesn't look newly added. We just don't walk it.
         owner = getattr(v, "__module__", None)
-        if (inspect.isclass(v) or inspect.isfunction(v)) and owner and not _same_root(owner, mod.__name__):
-            continue
-        out.append((n, v))
+        foreign = bool((inspect.isclass(v) or inspect.isfunction(v)) and owner and not _same_root(owner, mod.__name__))
+        out.append((n, v, foreign))
     return out
 
 
@@ -130,9 +131,11 @@ def _same_root(owner, modname):
 def walk(mod, prefix, paths, kwargs, own_root, modules, classes):
     paths.add(prefix)
     modules.add(prefix)
-    for name, value in module_names(mod):
+    for name, value, foreign in module_names(mod):
         path = prefix + "." + name
         paths.add(path)
+        if foreign:
+            continue
         if callable(value):
             ks, ok = kwargs_of(value)
             if ok:
